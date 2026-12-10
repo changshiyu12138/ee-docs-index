@@ -103,6 +103,7 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .lv.l2{color:#8a5a00;border-color:#eaddc2;background:#fdf8ec}
 .lv.l3{color:#8a1b3c;border-color:#e6cdd5;background:#fbf2f5}
 .gate{background:#fff4e5;border:1px solid #f0d9b5;color:#8a5a00;border-radius:4px;padding:1px 6px;font-size:10.5px;white-space:nowrap}
+.dg{background:#eef6f1;border:1px solid #cfe6d8;color:#1a6b3c;border-radius:4px;padding:1px 6px;font-size:10.5px;white-space:nowrap;text-decoration:none}
 .ti{font-size:14.5px;font-weight:640;line-height:1.42;margin:0;letter-spacing:-.005em}
 .ti a{text-decoration:none}
 .ti a:hover{text-decoration:underline;text-decoration-color:#c9c6bc;text-underline-offset:3px}
@@ -251,7 +252,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   // ---- 精选 ----
   const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick).slice(0,14);
   document.getElementById('picks').innerHTML = picks.map(d=>`
-    <a class="pick" href="${d.url}" target="_blank" rel="noopener" style="--vc:${vc(d.vendor)}">
+    <a class="pick" href="${d.hasDigest&&d.id?`viewer.html?id=${encodeURIComponent(d.id)}`:esc(d.url)}"${d.hasDigest&&d.id?'':' target="_blank" rel="noopener"'} style="--vc:${vc(d.vendor)}">
       <div class="t"><span class="r">${d.pick}</span><span>${esc(d.titleZh||d.title)}</span></div>
       <div class="zh">${esc(d.vendor)} · ${esc(d.id||d.type)}${d.gated?' · 🔒 需登录':''}</div>
       <div class="note">${esc(d.pickNote||d.why||'')}</div>
@@ -350,10 +351,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
           <span class="badge">${esc(d.vendor)}</span>
           ${d.id?`<span class="docid">${esc(d.id)}</span>`:''}
           <span class="ty">${esc(d.type)}</span>
+          ${d.hasDigest?'<span class="dg">中文精读</span>':''}
           ${d.gated?`<span class="gate" title="需登录厂商账号才能下载">🔒 需登录</span>`:''}
           ${lv?`<span class="lv ${lv[1]}">${esc(d.level)}</span>`:''}
         </div>
-        <h3 class="ti"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></h3>
+        <h3 class="ti"><a href="${d.id?`viewer.html?id=${encodeURIComponent(d.id)}`:esc(d.url)}"${d.id?'':' target="_blank" rel="noopener"'}>${esc(d.title)}</a></h3>
         ${d.titleZh && d.titleZh!==d.title ? `<div class="zh">${esc(d.titleZh)}</div>`:''}
         <p class="why">${esc(d.why||'')}</p>
         <div class="tags">${(d.topics||[]).map(t=>`<span class="tg">${esc(t)}</span>`).join('')}</div>

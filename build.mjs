@@ -15,7 +15,12 @@ const ORDER = ['TI', 'Nexperia', 'ADI'];
 
 // --- 读取厂商数据 ---
 const files = fs.existsSync(DATA_DIR)
-  ? fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.json') && f !== 'all.json' && f !== 'curated.json')
+  ? fs.readdirSync(DATA_DIR).filter(f =>
+      f.endsWith('.json') &&
+      f !== 'all.json' &&
+      f !== 'curated.json' &&
+      !f.startsWith('digest')
+    )
   : [];
 
 const vendors = [];
@@ -87,12 +92,30 @@ if (fs.existsSync(curatedPath)) {
   console.log(`精选命中 ${rank} / ${(cur.picks || []).length}`);
 }
 
+// --- 精读内容 ---
+const digest = {};
+const digestFiles = fs.readdirSync(DATA_DIR).filter(f => /^digest.*\.json$/.test(f));
+for (const f of digestFiles) {
+  Object.assign(digest, JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8')));
+}
+let withDigest = 0;
+for (const d of docs) {
+  if (d.id && digest[d.id]) { d.digest = digest[d.id]; withDigest++; }
+}
+const usedIds = new Set(docs.map(d => d.id));
+const orphan = Object.keys(digest).filter(k => !usedIds.has(k));
+console.log(`精读覆盖 ${withDigest} / ${docs.length} 篇（来自 ${digestFiles.join('、')}）`);
+if (orphan.length) console.warn(`! 精读里这些编号没有对应文档: ${orphan.join(', ')}`);
+
 // --- 写出 ---
-const payload = {
-  builtAt: new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' }),
-  vendors,
-  docs
-};
+const builtAt = new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' });
+
+// 首页：不带精读正文，只标记是否有，减小体积
+const indexDocs = docs.map(d => {
+  const { digest: g, ...rest } = d;
+  return { ...rest, hasDigest: !!g };
+});
+const payload = { builtAt, vendors, docs: indexDocs };
 
 const tpl = fs.readFileSync(path.join(DIR, 'template.html'), 'utf8');
 const json = JSON.stringify(payload).replace(/<\//g, '<\\/');
@@ -100,7 +123,19 @@ const html = tpl.replace('__DATA__', () => json);
 fs.writeFileSync(path.join(DIR, 'index.html'), html, 'utf8');
 fs.writeFileSync(path.join(DATA_DIR, 'all.json'), JSON.stringify(payload, null, 2), 'utf8');
 
+// 阅读页：按首页默认顺序排列，上一篇/下一篇跟着走
+const viewerDocs = [...docs].sort((a, b) =>
+  (a.pick || 99) - (b.pick || 99) || a.vendor.localeCompare(b.vendor)
+);
+const viewerPayload = { builtAt, vendors, docs: viewerDocs };
+const viewerTpl = fs.readFileSync(path.join(DIR, 'viewer-template.html'), 'utf8');
+const viewerJson = JSON.stringify(viewerPayload).replace(/<\//g, '<\\/');
+const viewerHtml = viewerTpl.replace('__DATA__', () => viewerJson);
+fs.writeFileSync(path.join(DIR, 'viewer.html'), viewerHtml, 'utf8');
+
 const byV = {};
 docs.forEach(d => byV[d.vendor] = (byV[d.vendor] || 0) + 1);
-console.log(`\n合计 ${docs.length} 篇 -> index.html (${(html.length / 1024).toFixed(0)} KB)`);
+console.log(`\n合计 ${docs.length} 篇`);
+console.log(`  index.html   ${(html.length / 1024).toFixed(0)} KB`);
+console.log(`  viewer.html  ${(viewerHtml.length / 1024).toFixed(0)} KB`);
 console.log(byV);

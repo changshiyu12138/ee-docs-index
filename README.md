@@ -48,16 +48,30 @@
 - 按厂商 / 技术方向 / 文档类型筛选，可组合
 - 排序：推荐顺序 / 厂商 / 主题 / 难度
 - 「已读」标记，存在浏览器本地，关掉再开还在
-- 顶部「先读这 12 篇」——如果你只有一晚上，从这里开始
+- 顶部「先读这 13 篇」——如果你只有一晚上，从这里开始
 - 「导出当前结果」把筛选后的清单存成 Markdown，方便做学习计划
+
+### 中文精读页（二级界面）
+
+点任意卡片的标题，进入 `viewer.html` 阅读页。当前覆盖 **27 篇**（卡片上标有「中文精读」），每篇包含：
+
+- **这篇讲什么** —— 文档到底在解决什么问题
+- **关键结论** —— 4～5 条能直接拿去用的判断
+- **术语对照** —— 这篇里的英文术语 → 中文
+- **怎么读** —— 时间有限时先看哪几节
+- 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
+
+没写精读的文档也能点进去，会显示收录理由并提示去看原文。
 
 ## 目录结构
 
 ```
 ee-docs-index/
-├── index.html          成品（自包含，数据已内嵌）
-├── template.html       页面模板
-├── build.mjs           合并 data/*.json → index.html
+├── index.html          索引页（自包含，数据已内嵌）
+├── viewer.html         中文精读阅读页（自包含）
+├── template.html       索引页模板
+├── viewer-template.html 阅读页模板
+├── build.mjs           合并 data/*.json → index.html + viewer.html
 ├── data/
 │   ├── ti.json         TI 数据（主）
 │   ├── ti-extra.json   TI 数据（补：布局/EMC/电源/接口）
@@ -66,7 +80,9 @@ ee-docs-index/
 │   ├── nxp-extra.json  安世数据（补）
 │   ├── adi-mt.json     ADI 的 MT 系列教程
 │   ├── adi.json        ADI 其他文档
-│   ├── curated.json    「先读这 12 篇」的选择与短评
+│   ├── digest-adi.json 中文精读内容（ADI 部分）
+│   ├── digest-txn.json 中文精读内容（TI / 安世部分）
+│   ├── curated.json    「先读这 13 篇」的选择与短评
 │   └── all.json        构建产物，全部数据的合并视图
 └── tools/              数据抓取与校验脚本（不影响网页使用）
 ```
@@ -108,6 +124,8 @@ node tools/pdfinfo.mjs urls.txt
 
 ## 已知限制
 
+- **原版 PDF 无法内嵌**：TI 设了 `X-Frame-Options: SAMEORIGIN`，ADI 与安世设了 `Content-Security-Policy: frame-ancestors`，三家都禁止第三方页面嵌入。TI 和 ADI 也不返回 `Access-Control-Allow-Origin`，浏览器拿不到 PDF 字节流，所以没法用 PDF.js 自己渲染、再叠加译文并同步滚动。原文只能在新标签页打开，中文部分以「精读」形式提供。
+- **精读不是全文翻译**：27 篇是我按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
 - **TI 的登录墙**：Circuit Cookbook、LDO Basics 这类电子书需要免费 myTI 账号，点开会先跳到登录页，登录后自动回到文档。卡片上有「🔒 需登录」标记，页面顶部统计了总数。
 - **ADI**：《Linear Circuit Design Handbook》《Op Amp Applications Handbook》官网只提供分章 PDF，且部分用子集字体，机读不出章节名，所以只收了能确认标题的章节。
 - **安世**：官网对脚本抓取有 WAF 拦截，但**用浏览器打开完全正常**，链接本身没问题。

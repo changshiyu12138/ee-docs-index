@@ -40,7 +40,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 1,
-      "pickNote": "先读这篇。去耦不是「每个电源脚放 0.1µF」，而是一整条从电源到地的低阻抗路径。"
+      "pickNote": "先读这篇。去耦不是「每个电源脚放 0.1µF」，而是一整条从电源到地的低阻抗路径。",
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -59,7 +60,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 2,
-      "pickNote": "接着读接地。AGND 和 DGND 是同一块铜皮——这句话能纠正很多年的误解。"
+      "pickNote": "接着读接地。AGND 和 DGND 是同一块铜皮——这句话能纠正很多年的误解。",
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -75,7 +77,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -92,7 +95,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-004.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -109,7 +113,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-006.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -126,7 +131,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-008.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -142,7 +148,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-020.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -158,7 +165,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-021.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -175,7 +183,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-022.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -191,7 +200,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-024.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -208,7 +218,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-013.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -225,7 +236,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-087.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -241,7 +253,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-033.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -257,7 +270,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-035.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -274,7 +288,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-037.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -292,7 +307,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 8,
-      "pickNote": "噪声计算的模板文：三项噪声合成 + 噪声带宽积分，照着算一遍就懂了。"
+      "pickNote": "噪声计算的模板文：三项噪声合成 + 噪声带宽积分，照着算一遍就懂了。",
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -309,7 +325,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-050.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -325,7 +342,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-056.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -342,7 +360,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-063.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -359,7 +378,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-068.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -376,7 +396,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-076.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -392,7 +413,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-083.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -408,7 +430,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-086.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -425,7 +448,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-090.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -442,7 +466,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-092.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -459,7 +484,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-093.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -476,7 +502,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-095.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -493,7 +520,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-096.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -510,7 +538,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-098.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -526,7 +555,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-100.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -543,7 +573,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-088.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -560,7 +591,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-081.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -577,7 +609,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -594,7 +627,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -612,7 +646,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 5,
-      "pickNote": "高速 ADC 的有效位数是布局吃掉的。读完你会知道参考面和时钟走线该怎么做。"
+      "pickNote": "高速 ADC 的有效位数是布局吃掉的。读完你会知道参考面和时钟走线该怎么做。",
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -629,7 +664,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 9,
-      "pickNote": "电源环路补偿从抄参考设计变成自己算，判断负载跳变会不会振荡。"
+      "pickNote": "电源环路补偿从抄参考设计变成自己算，判断负载跳变会不会振荡。",
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -646,7 +682,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-83.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -663,7 +700,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-159.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -680,7 +718,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-358.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -697,7 +736,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-1026.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -714,7 +754,8 @@
       "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-0990.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -730,7 +771,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter2.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -747,7 +789,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter5.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -764,7 +807,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter6.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -782,7 +826,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter7.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -799,7 +844,8 @@
       "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter9.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -816,7 +862,8 @@
       "url": "https://www.analog.com/en/resources/analog-dialogue/articles/staying-well-grounded.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -833,7 +880,8 @@
       "url": "https://www.analog.com/en/resources/analog-dialogue/articles/adc-input-noise.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -850,7 +898,8 @@
       "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-3.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -866,7 +915,8 @@
       "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-5.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -882,7 +932,8 @@
       "url": "https://www.analog.com/en/resources/technical-articles/power-supply-loop-stability-loop-compensation.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "ADI",
@@ -898,7 +949,8 @@
       "url": "https://www.analog.com/en/signals/articles/putting-safety-data-integrity-first-last-and-always.html",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -916,7 +968,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50009.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -933,7 +986,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50016.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -950,7 +1004,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50017.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -967,7 +1022,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50019.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -984,7 +1040,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50020.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1001,7 +1058,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90010.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1018,7 +1076,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11358.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1035,7 +1094,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11127.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1052,7 +1112,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11158.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1070,7 +1131,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 10,
-      "pickNote": "MOSFET 炸管八次出在栅极。这篇是最系统的栅极驱动排查依据。"
+      "pickNote": "MOSFET 炸管八次出在栅极。这篇是最系统的栅极驱动排查依据。",
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1088,7 +1150,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 11,
-      "pickNote": "开关节点的振铃怎么定量，snubber 怎么算——不是靠试。"
+      "pickNote": "开关节点的振铃怎么定量，snubber 怎么算——不是靠试。",
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1105,7 +1168,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90011.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1122,7 +1186,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90004.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1139,7 +1204,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11243.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1156,7 +1222,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50006.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1173,7 +1240,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90015.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1189,7 +1257,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50014.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1206,7 +1275,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90009.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1223,7 +1293,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50005.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1239,7 +1310,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90031.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1256,7 +1328,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90024.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1273,7 +1346,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90005.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1290,7 +1364,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90006.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1307,7 +1382,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90021.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1324,7 +1400,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90030.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1342,7 +1419,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 12,
-      "pickNote": "结温到环境的热阻链怎么算，PCB 铜箔到底能带走多少热。"
+      "pickNote": "结温到环境的热阻链怎么算，PCB 铜箔到底能带走多少热。",
+      "hasDigest": true
     },
     {
       "vendor": "Nexperia",
@@ -1359,7 +1437,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11113.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1376,7 +1455,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90019.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1392,7 +1472,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90023.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1408,7 +1489,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11261.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1425,7 +1507,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90038.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1442,7 +1525,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90039.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1459,7 +1543,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11176.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1476,7 +1561,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50007.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1493,7 +1579,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90033.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1510,7 +1597,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN10441.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1526,7 +1614,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90037.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1543,7 +1632,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN10364.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1560,7 +1650,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50001.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1577,7 +1668,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50003.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1594,7 +1686,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50004.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1611,7 +1704,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN50002.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1628,7 +1722,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90017.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1645,7 +1740,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11119.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1662,7 +1758,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90034.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1679,7 +1776,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN11304.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "Nexperia",
@@ -1696,7 +1794,8 @@
       "url": "https://assets.nexperia.com/documents/application-note/AN90016.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1713,7 +1812,8 @@
       "url": "https://www.ti.com/lit/an/snva021/snva021.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -1731,7 +1831,8 @@
       "url": "https://www.ti.com/lit/an/snla302/snla302.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1748,7 +1849,8 @@
       "url": "https://www.ti.com/lit/an/scaa082/scaa082.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1765,7 +1867,8 @@
       "url": "https://www.ti.com/lit/an/sloa046/sloa046.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1782,7 +1885,8 @@
       "url": "https://www.ti.com/lit/an/slpa005/slpa005.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1799,7 +1903,8 @@
       "url": "https://www.ti.com/lit/an/snla016/snla016.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1816,7 +1921,8 @@
       "url": "https://www.ti.com/lit/an/snva489/snva489.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1832,7 +1938,8 @@
       "url": "https://www.ti.com/lit/an/snva571/snva571.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1850,7 +1957,8 @@
       "url": "https://www.ti.com/lit/an/sdaa401/sdaa401.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1867,7 +1975,8 @@
       "url": "https://www.ti.com/lit/an/snva538/snva538.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1883,7 +1992,8 @@
       "url": "https://www.ti.com/lit/an/slva633/slva633.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1899,7 +2009,8 @@
       "url": "https://www.ti.com/lit/an/slva390/slva390.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1915,7 +2026,8 @@
       "url": "https://www.ti.com/lit/an/snva207/snva207.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1931,7 +2043,8 @@
       "url": "https://www.ti.com/lit/an/slyy192/slyy192.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1947,7 +2060,8 @@
       "url": "https://www.ti.com/lit/an/slaa587/slaa587.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1963,7 +2077,8 @@
       "url": "https://www.ti.com/lit/an/slla070/slla070.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1980,7 +2095,8 @@
       "url": "https://www.ti.com/lit/an/slla431/slla431.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -1997,7 +2113,8 @@
       "url": "https://www.ti.com/lit/an/snaa408/snaa408.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2013,7 +2130,8 @@
       "url": "https://www.ti.com/lit/an/snla140/snla140.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2031,7 +2149,8 @@
       "url": "https://www.ti.com/lit/an/slyy169/slyy169.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2049,7 +2168,8 @@
       "gated": true,
       "gateNote": "需免费 myTI 账号登录后下载",
       "pick": 13,
-      "pickNote": "当字典用而不是通读：遇到具体电路需求时翻进去找配方。要一个免费 myTI 账号才能下。"
+      "pickNote": "当字典用而不是通读：遇到具体电路需求时翻进去找配方。要一个免费 myTI 账号才能下。",
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2066,7 +2186,8 @@
       "url": "https://www.ti.com/lit/pdf/SLYY138",
       "gated": true,
       "gateNote": "需免费 myTI 账号登录后下载",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2082,7 +2203,8 @@
       "url": "https://www.ti.com/lit/pdf/SLYY151",
       "gated": true,
       "gateNote": "需免费 myTI 账号登录后下载",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2099,7 +2221,8 @@
       "url": "https://www.ti.com/lit/pdf/SLYY153",
       "gated": true,
       "gateNote": "需免费 myTI 账号登录后下载",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2117,7 +2240,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 3,
-      "pickNote": "TI 版的接地真相，讲的是电流回路而不是符号。和 MT-031 互为印证。"
+      "pickNote": "TI 版的接地真相，讲的是电流回路而不是符号。和 MT-031 互为印证。",
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2134,7 +2258,8 @@
       "url": "https://www.ti.com/lit/an/slyt512/slyt512.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2152,7 +2277,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 4,
-      "pickNote": "四页纸讲完 EMI 布局规则，篇幅短、可执行，适合当画板前的检查清单。"
+      "pickNote": "四页纸讲完 EMI 布局规则，篇幅短、可执行，适合当画板前的检查清单。",
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2169,7 +2295,8 @@
       "url": "https://www.ti.com/lit/an/slyt166/slyt166.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2186,7 +2313,8 @@
       "url": "https://www.ti.com/lit/an/slyt298/slyt298.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2203,7 +2331,8 @@
       "url": "https://www.ti.com/lit/an/slyt782/slyt782.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2220,7 +2349,8 @@
       "url": "https://www.ti.com/lit/an/slyt812/slyt812.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2237,7 +2367,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 7,
-      "pickNote": "板子上那点寄生电容怎么让运放振荡，以及补偿电容该放多大。"
+      "pickNote": "板子上那点寄生电容怎么让运放振荡，以及补偿电容该放多大。",
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2254,7 +2385,8 @@
       "url": "https://www.ti.com/lit/an/slyt677/slyt677.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2271,7 +2403,8 @@
       "url": "https://www.ti.com/lit/an/slyt120/slyt120.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2288,7 +2421,8 @@
       "url": "https://www.ti.com/lit/an/slyt733/slyt733.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2305,7 +2439,8 @@
       "url": "https://www.ti.com/lit/an/slyt165/slyt165.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2321,7 +2456,8 @@
       "url": "https://www.ti.com/lit/an/slyt759/slyt759.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2337,7 +2473,8 @@
       "url": "https://www.ti.com/lit/an/slyt103/slyt103.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2353,7 +2490,8 @@
       "url": "https://www.ti.com/lit/an/slyt189/slyt189.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2369,7 +2507,8 @@
       "url": "https://www.ti.com/lit/an/slyt146/slyt146.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2385,7 +2524,8 @@
       "url": "https://www.ti.com/lit/an/slyt181/slyt181.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2402,7 +2542,8 @@
       "url": "https://www.ti.com/lit/an/slyt626/slyt626.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2420,7 +2561,8 @@
       "gated": false,
       "gateNote": "",
       "pick": 6,
-      "pickNote": "想知道 16 位 ADC 为什么只有 13 位有效，这篇把误差拆成了一张表。"
+      "pickNote": "想知道 16 位 ADC 为什么只有 13 位有效，这篇把误差拆成了一张表。",
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2436,7 +2578,8 @@
       "url": "https://www.ti.com/lit/an/slyt176/slyt176.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2453,7 +2596,8 @@
       "url": "https://www.ti.com/lit/an/slyt751/slyt751.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2470,7 +2614,8 @@
       "url": "https://www.ti.com/lit/an/slyt306/slyt306.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2486,7 +2631,8 @@
       "url": "https://www.ti.com/lit/an/slyt613/slyt613.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2503,7 +2649,8 @@
       "url": "https://www.ti.com/lit/an/slyt335/slyt335.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2520,7 +2667,8 @@
       "url": "https://www.ti.com/lit/an/slyt381/slyt381.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2537,7 +2685,8 @@
       "url": "https://www.ti.com/lit/an/slyt753/slyt753.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2553,7 +2702,8 @@
       "url": "https://www.ti.com/lit/an/slup239/slup239.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2569,7 +2719,8 @@
       "url": "https://www.ti.com/lit/an/slup424/slup424.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2585,7 +2736,8 @@
       "url": "https://www.ti.com/lit/an/slup390/slup390.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2602,7 +2754,8 @@
       "url": "https://www.ti.com/lit/an/slup421/slup421.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2618,7 +2771,8 @@
       "url": "https://www.ti.com/lit/an/slyt775/slyt775.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2634,7 +2788,8 @@
       "url": "https://www.ti.com/lit/an/slyt734/slyt734.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2652,7 +2807,8 @@
       "url": "https://www.ti.com/lit/an/slyt790/slyt790.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2669,7 +2825,8 @@
       "url": "https://www.ti.com/lit/an/slyt762/slyt762.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2686,7 +2843,8 @@
       "url": "https://www.ti.com/lit/an/slyt795/slyt795.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2703,7 +2861,8 @@
       "url": "https://www.ti.com/lit/an/slyt786/slyt786.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2720,7 +2879,8 @@
       "url": "https://www.ti.com/lit/an/slyt749/slyt749.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     },
     {
       "vendor": "TI",
@@ -2736,7 +2896,8 @@
       "url": "https://www.ti.com/lit/an/slyt778/slyt778.pdf",
       "gated": false,
       "gateNote": "",
-      "pick": null
+      "pick": null,
+      "hasDigest": false
     }
   ]
 }

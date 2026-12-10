@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>精读 · 硬件设计文档索引</title>
+<style>
+:root{
+  --bg:#f6f5f2;--panel:#fff;--ink:#16181d;--ink-2:#4a4f5a;--ink-3:#868c98;
+  --line:#e2e0d9;--line-2:#eeede8;--ti:#b3121b;--nx:#0b6b62;--adi:#1d4e89;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.vbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;
+  background:#f7f6f3;border-bottom:1px solid var(--line);padding:10px 24px;font-size:13px}
+.vbar .back{color:var(--ink-2);text-decoration:none;font-weight:600;white-space:nowrap}
+.vbar .back:hover{color:var(--ink)}
+.crumb{color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sp{flex:1}
+.nav{border:1px solid var(--line);background:#fff;border-radius:6px;width:30px;height:28px;
+  display:grid;place-items:center;text-decoration:none;color:var(--ink-2);font-size:14px}
+.nav:hover{border-color:#c2bfb5;color:var(--ink)}
+.nav.off{opacity:.35;pointer-events:none}
+
+main{max-width:720px;margin:0 auto;padding:38px 24px 90px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3)}
+.badge{background:var(--vc,#16181d);color:#fff;border-radius:4px;padding:2px 8px;font-size:11.5px;font-weight:600}
+.docid{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f1efe9;border-radius:4px;padding:2px 6px;color:var(--ink-2)}
+.gate{background:#fff4e5;border:1px solid #f0d9b5;color:#8a5a00;border-radius:4px;padding:1px 6px;font-size:11px}
+h1{font-size:26px;line-height:1.35;letter-spacing:-.01em;margin:14px 0 4px;font-weight:650}
+.en{color:var(--ink-3);font-size:14px;margin:0 0 22px;line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 8px}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--vc,#16181d);color:#fff;
+  text-decoration:none;border-radius:8px;padding:10px 16px;font-size:14px;font-weight:600}
+.btn:hover{filter:brightness(1.12)}
+.done{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-2);cursor:pointer;user-select:none;
+  border:1px solid var(--line);border-radius:8px;padding:9px 14px;background:#fff}
+.done input{accent-color:#16181d;margin:0}
+.hint{font-size:12px;color:var(--ink-3);margin:6px 0 0}
+hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);
+  font-weight:600;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line-2)}
+p.body{margin:0;font-size:16.5px;line-height:1.9;color:var(--ink)}
+ol.pts{margin:0;padding:0;list-style:none;counter-reset:p}
+ol.pts li{position:relative;padding:11px 0 11px 34px;border-bottom:1px solid var(--line-2);font-size:15.5px;line-height:1.75}
+ol.pts li:last-child{border-bottom:none}
+ol.pts li::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:13px;
+  width:21px;height:21px;border-radius:50%;background:#f1efe9;color:var(--ink-2);
+  font-size:11.5px;font-weight:700;display:grid;place-items:center}
+table.g{width:100%;border-collapse:collapse;font-size:14.5px}
+table.g td{padding:9px 10px;border-bottom:1px solid var(--line-2);vertical-align:top}
+table.g td:first-child{width:46%;color:var(--ink-2);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+table.g tr:last-child td{border-bottom:none}
+ul.how{margin:0;padding-left:0;list-style:none}
+ul.how li{position:relative;padding:7px 0 7px 20px;font-size:15px;color:var(--ink-2)}
+ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
+.nodigest{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:var(--ink-2);font-size:14.5px}
+.pager{display:flex;justify-content:space-between;gap:14px;margin-top:46px;border-top:1px solid var(--line);padding-top:20px}
+.pager a{flex:1;text-decoration:none;color:var(--ink-2);font-size:13.5px;border:1px solid var(--line);
+  background:#fff;border-radius:8px;padding:12px 14px;line-height:1.5}
+.pager a:hover{border-color:#c2bfb5;color:var(--ink)}
+.pager a span{display:block;font-size:11px;color:var(--ink-3);margin-bottom:3px}
+.pager .n2{text-align:right}
+.err{padding:60px 0;text-align:center;color:var(--ink-3)}
+@media(max-width:640px){
+  main{padding:26px 18px 70px}
+  h1{font-size:22px}
+  .vbar{padding:9px 16px}
+  .pager{flex-direction:column}
+  .pager .n2{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="vbar">
+  <a class="back" href="index.html">← 索引</a>
+  <span class="crumb" id="crumb"></span>
+  <span class="sp"></span>
+  <a class="nav" id="prev" title="上一篇 (←)">←</a>
+  <a class="nav" id="next" title="下一篇 (→)">→</a>
+</div>
+<main id="app"></main>
+
+<script id="doc-data" type="application/json">__DATA__</script>
+<script>
+(function(){
+  "use strict";
+  const DATA = JSON.parse(document.getElementById('doc-data').textContent);
+  const DOCS = DATA.docs;
+  const KEY = 'eeidx.read.v1';
+  let read = new Set();
+  try { read = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch(e){}
+  const saveRead = () => { try { localStorage.setItem(KEY, JSON.stringify([...read])); } catch(e){} };
+
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const vc = v => (DATA.vendors.find(x=>x.vendor===v) || {}).color || '#16181d';
+
+  const id = new URLSearchParams(location.search).get('id');
+  const app = document.getElementById('app');
+  const idx = DOCS.findIndex(d => d.id === id);
+  const doc = idx >= 0 ? DOCS[idx] : null;
+
+  if (!doc) {
+    document.getElementById('crumb').textContent = '未找到';
+    document.getElementById('prev').classList.add('off');
+    document.getElementById('next').classList.add('off');
+    app.innerHTML = '<div class="err">没有找到编号为「' + esc(id || '') + '」的文档。<br><br><a href="index.html" style="text-decoration:underline">返回索引</a></div>';
+    return;
+  }
+
+  document.title = (doc.titleZh || doc.title) + ' · 精读';
+  document.getElementById('crumb').textContent = doc.id + ' · ' + doc.title;
+  app.style.setProperty('--vc', vc(doc.vendor));
+
+  const prev = idx > 0 ? DOCS[idx-1] : null;
+  const next = idx < DOCS.length-1 ? DOCS[idx+1] : null;
+  if (prev) document.getElementById('prev').href = 'viewer.html?id=' + encodeURIComponent(prev.id);
+  else document.getElementById('prev').classList.add('off');
+  if (next) document.getElementById('next').href = 'viewer.html?id=' + encodeURIComponent(next.id);
+  else document.getElementById('next').classList.add('off');
+
+  const d = doc.digest;
+  const isRead = read.has(doc.url);
+
+  let html = '';
+  html += '<div class="meta" style="--vc:' + vc(doc.vendor) + '">'
+        + '<span class="badge">' + esc(doc.vendor) + '</span>'
+        + (doc.id ? '<span class="docid">' + esc(doc.id) + '</span>' : '')
+        + '<span>' + esc(doc.type) + '</span>'
+        + '<span>·</span><span>' + esc(doc.level) + '</span>'
+        + (doc.gated ? '<span class="gate">🔒 需登录</span>' : '')
+        + '</div>';
+  html += '<h1>' + esc(doc.titleZh || doc.title) + '</h1>';
+  if (doc.titleZh && doc.titleZh !== doc.title) html += '<p class="en">' + esc(doc.title) + '</p>';
+
+  html += '<div class="actions" style="--vc:' + vc(doc.vendor) + '">'
+        + '<a class="btn" href="' + esc(doc.url) + '" target="_blank" rel="noopener">'
+        + (doc.gated ? '登录后下载英文原版 ↗' : '打开英文原版 PDF ↗') + '</a>'
+        + '<label class="done"><input type="checkbox" id="rd" ' + (isRead?'checked':'') + '> 标记为已读</label>'
+        + '</div>';
+  html += '<p class="hint">厂商禁止跨域嵌入 PDF，所以原文在新标签页打开，这里只放中文精读。</p>';
+
+  if (d) {
+    html += '<h2>这篇讲什么</h2><p class="body">' + esc(d.summary) + '</p>';
+    if (d.points && d.points.length) {
+      html += '<h2>关键结论</h2><ol class="pts">' + d.points.map(p => '<li>' + esc(p) + '</li>').join('') + '</ol>';
+    }
+    if (d.glossary && d.glossary.length) {
+      html += '<h2>术语对照</h2><table class="g">'
+            + d.glossary.map(g => '<tr><td>' + esc(g.en) + '</td><td>' + esc(g.zh) + '</td></tr>').join('')
+            + '</table>';
+    }
+    if (d.howto && d.howto.length) {
+      html += '<h2>怎么读</h2><ul class="how">' + d.howto.map(h => '<li>' + esc(h) + '</li>').join('') + '</ul>';
+    }
+  } else {
+    html += '<h2>说明</h2>'
+          + '<div class="nodigest">这篇我还没写中文精读。<br><br>'
+          + (doc.why ? '收录时的判断：' + esc(doc.why) + '<br><br>' : '')
+          + '直接看英文原版，或者告诉我你想先要哪几篇的精读。</div>';
+  }
+
+  html += '<div class="pager">';
+  html += prev
+    ? '<a href="viewer.html?id=' + encodeURIComponent(prev.id) + '"><span>← 上一篇</span>' + esc(prev.titleZh || prev.title) + '</a>'
+    : '<a class="off" style="visibility:hidden"></a>';
+  html += next
+    ? '<a class="n2" href="viewer.html?id=' + encodeURIComponent(next.id) + '"><span>下一篇 →</span>' + esc(next.titleZh || next.title) + '</a>'
+    : '<a class="off" style="visibility:hidden"></a>';
+  html += '</div>';
+
+  app.innerHTML = html;
+
+  const rd = document.getElementById('rd');
+  if (rd) rd.addEventListener('change', () => {
+    rd.checked ? read.add(doc.url) : read.delete(doc.url);
+    saveRead();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.target && /input|textarea/i.test(e.target.tagName)) return;
+    if (e.key === 'ArrowLeft' && prev) location.href = 'viewer.html?id=' + encodeURIComponent(prev.id);
+    if (e.key === 'ArrowRight' && next) location.href = 'viewer.html?id=' + encodeURIComponent(next.id);
+    if (e.key === 'Escape') location.href = 'index.html';
+  });
+})();
+</script>
+</body>
+</html>
