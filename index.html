@@ -79,10 +79,8 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .sel{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 8px;font:inherit;font-size:12.5px;color:var(--ink-2);cursor:pointer;font-family:inherit}
 .tgl{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2);cursor:pointer;user-select:none;white-space:nowrap}
 .tgl input{accent-color:#16181d;margin:0}
-.filters{display:flex;gap:5px;align-items:center;padding:0 28px 6px;overflow-x:auto;scrollbar-width:thin}
-.filters::-webkit-scrollbar{height:3px}
-.filters::-webkit-scrollbar-thumb{background:#dcd9d0;border-radius:9px}
-.filters .lbl{font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);text-transform:uppercase;margin-right:2px;flex:0 0 auto}
+.filters{position:relative;display:flex;flex-wrap:wrap;gap:5px;align-items:center;padding:0 28px 5px 64px}
+.filters .lbl{position:absolute;left:28px;top:4px;width:32px;font-size:10.5px;letter-spacing:.06em;color:var(--ink-3);text-transform:uppercase}
 #f-type{padding-bottom:9px}
 .sep{width:1px;height:18px;background:var(--line);margin:0 4px}
 .mini{border:none;background:none;color:var(--ink-3);font:inherit;font-size:12px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
@@ -127,6 +125,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   .wrap{padding:0 18px}
   .bar .wrap,.filters{padding-left:18px;padding-right:18px}
   h1{font-size:23px}
+}
+/* 窄屏把筛选组改成整行横滑（隐藏滚动条），避免换行把固定栏撑到占满屏幕 */
+@media(max-width:700px){
+  .filters{flex-wrap:nowrap;overflow-x:auto;padding-left:18px;scrollbar-width:none;-ms-overflow-style:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters .lbl{position:static;width:auto;margin-right:2px;flex:0 0 auto}
 }
 @media print{
   .bar,.vinfo,.cur,.foot,footer .wrap a{display:none}
