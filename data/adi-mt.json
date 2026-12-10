@@ -1,0 +1,328 @@
+{
+  "vendor": "ADI",
+  "vendorFull": "Analog Devices",
+  "site": "https://www.analog.com",
+  "intro": "ADI 的文档体系里最值钱的是 MT 系列教程（MT-001 到 MT-101，共 101 篇），它是一套从采样定理讲到接地的完整模拟电路课程，比绝大多数教材讲得清楚。其次是 AN 系列应用笔记和几本免费的设计手册。建议从 MT-101 去耦、MT-031 接地、MT-002 采样定理这三篇切入。",
+  "docs": [
+    {
+      "id": "MT-101",
+      "title": "MT-101: Decoupling Techniques",
+      "titleZh": "去耦技术",
+      "type": "系列教程",
+      "topics": ["PCB Layout", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "把「0.1µF 去耦电容」这个所有人都在抄的习惯拆开讲：电容的 ESL 从哪来、为什么 10µF 和 0.01µF 要并联、地平面比电容值更重要。读完你会重新审视自己板子上每一颗去耦电容。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf"
+    },
+    {
+      "id": "MT-031",
+      "title": "MT-031: Grounding Data Converters and Solving the Mystery of \"AGND\" and \"DGND\"",
+      "titleZh": "数据转换器的接地：破解 AGND 与 DGND 之谜",
+      "type": "系列教程",
+      "topics": ["PCB Layout", "数据转换", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "电子工程里被误解最深的一个问题。它说清楚了 AGND 和 DGND 其实是同一块铜皮、分开的只是噪声电流路径，以及混合信号芯片的地该怎么接。画过 ADC 板子的人都该读。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-031.pdf"
+    },
+    {
+      "id": "MT-002",
+      "title": "MT-002: What the Nyquist Criterion Means to Your Sampled Data System Design",
+      "titleZh": "奈奎斯特准则对采样系统设计到底意味着什么",
+      "type": "系列教程",
+      "topics": ["数据转换"],
+      "level": "入门",
+      "why": "采样定理人人背过，但「为什么实际要过采样 2.5 倍以上」「混叠在频谱上长什么样」很少有人讲透。抗混叠滤波器怎么定阶数，看完这篇就有依据了。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf"
+    },
+    {
+      "id": "MT-004",
+      "title": "MT-004: The Good, the Bad, and the Ugly Aspects of ADC Input Noise-Is No Noise Good Noise?",
+      "titleZh": "ADC 输入噪声的好坏与丑陋——没有噪声就是好噪声吗？",
+      "type": "系列教程",
+      "topics": ["数据转换", "精密测量"],
+      "level": "深水区",
+      "why": "反直觉的一篇：少量输入噪声能改善 ADC 的量化失真（抖动效应）。理解了它，你才知道什么时候该加噪声、什么时候必须把噪声压到底。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-004.pdf"
+    },
+    {
+      "id": "MT-006",
+      "title": "MT-006: ADC Noise Figure-An Often Misunderstood and Misinterpreted Specification",
+      "titleZh": "ADC 噪声系数——一个常被误解的指标",
+      "type": "系列教程",
+      "topics": ["数据转换", "精密测量"],
+      "level": "深水区",
+      "why": "把射频里的噪声系数概念正确搬到 ADC 上，讲清 SNR、满量程、带宽三者的换算关系。做接收链路预算时，这篇能救你于错误估算。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-006.pdf"
+    },
+    {
+      "id": "MT-008",
+      "title": "MT-008: Converting Oscillator Phase Noise to Time Jitter",
+      "titleZh": "把振荡器相位噪声换算成时间抖动",
+      "type": "系列教程",
+      "topics": ["时钟与射频", "数据转换"],
+      "level": "深水区",
+      "why": "高速 ADC 采样时钟的抖动直接吃掉 SNR，但 datasheet 只给相位噪声曲线。这篇给出两者的换算公式和积分带宽怎么取，是做时钟方案时的必备工具。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-008.pdf"
+    },
+    {
+      "id": "MT-020",
+      "title": "MT-020: ADC Architectures I: The Flash Converter",
+      "titleZh": "ADC 架构（一）：闪速转换器",
+      "type": "系列教程",
+      "topics": ["数据转换"],
+      "level": "入门",
+      "why": "MT-020 到 MT-027 是一整套 ADC 架构课。闪速型是理解所有 ADC 的起点：为什么它最快、为什么它功耗高、为什么位数上不去。建议按序号连着读。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-020.pdf"
+    },
+    {
+      "id": "MT-021",
+      "title": "MT-021 ADC Architectures II: Successive Approximation ADCs",
+      "titleZh": "ADC 架构（二）：逐次逼近型 ADC",
+      "type": "系列教程",
+      "topics": ["数据转换"],
+      "level": "入门",
+      "why": "SAR ADC 是嵌入式设计里最常用的类型。这篇讲清电荷再分配 DAC 的工作原理、采样保持开关的影响，以及为什么 SAR 的输入驱动要求那么苛刻。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-021.pdf"
+    },
+    {
+      "id": "MT-022",
+      "title": "MT-022: ADC Architectures III, Sigma-Delta ADC Basics",
+      "titleZh": "ADC 架构（三）：Σ-Δ ADC 基础",
+      "type": "系列教程",
+      "topics": ["数据转换", "精密测量"],
+      "level": "进阶",
+      "why": "过采样加噪声整形，用 1 位量化器换 24 位精度。搞懂 Σ-Δ 之后，你才能理解为什么称重、测温、音频这些场合非它不可。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-022.pdf"
+    },
+    {
+      "id": "MT-024",
+      "title": "MT-024: ADC Architectures V: Pipelined Subranging ADCs",
+      "titleZh": "ADC 架构（五）：流水线型 ADC",
+      "type": "系列教程",
+      "topics": ["数据转换"],
+      "level": "深水区",
+      "why": "高速中高精度场合的主力架构。讲清级间余量放大、数字校正怎么补掉子 ADC 的误差，以及流水线延迟对系统环路的实际影响。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-024.pdf"
+    },
+    {
+      "id": "MT-013",
+      "title": "MT-013: Evaluating High Speed DAC Performance",
+      "titleZh": "如何评估高速 DAC 的性能",
+      "type": "系列教程",
+      "topics": ["数据转换", "测试测量"],
+      "level": "深水区",
+      "why": "DAC 的指标比 ADC 更难测：SFDR、IMD、建立时间彼此牵制。这篇讲的是怎么在实验室里真正把这些数字测出来，而不是只信 datasheet。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-013.pdf"
+    },
+    {
+      "id": "MT-087",
+      "title": "MT-087: Voltage References",
+      "titleZh": "电压基准",
+      "type": "系列教程",
+      "topics": ["精密测量", "电源"],
+      "level": "进阶",
+      "why": "基准源是整个测量精度的天花板。带隙、埋齐纳、XFET 三种原理的取舍，初始精度与温漂哪个更致命，怎么算基准误差对系统的影响——都在这一篇里。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-087.pdf"
+    },
+    {
+      "id": "MT-033",
+      "title": "MT-033: Voltage Feedback Op Amp Gain and Bandwidth",
+      "titleZh": "电压反馈运放的增益与带宽",
+      "type": "系列教程",
+      "topics": ["放大器"],
+      "level": "入门",
+      "why": "增益带宽积到底怎么用、为什么闭环带宽 = GBW/噪声增益、压摆率什么时候才是真正的瓶颈。运放选型的第一课，比看 datasheet 参数表有用得多。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-033.pdf"
+    },
+    {
+      "id": "MT-035",
+      "title": "MT-035: Op Amp Inputs, Outputs, Single-Supply, and Rail-to-Rail Issues",
+      "titleZh": "运放的输入、输出、单电源与轨到轨问题",
+      "type": "系列教程",
+      "topics": ["放大器"],
+      "level": "入门",
+      "why": "「轨到轨」是个营销词，实际能到多近、只在轻载时成立、输入共模范围还分两种。这篇专治单电源设计里那些莫名其妙的削顶和失真。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-035.pdf"
+    },
+    {
+      "id": "MT-037",
+      "title": "MT-037: Op Amp Input Offset Voltage",
+      "titleZh": "运放的输入失调电压",
+      "type": "系列教程",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "失调电压随温度漂移才是真正的问题，初始值反而好修。讲清 Vos 与漂移的关系、斩波与自动调零怎么选，以及直流误差预算该怎么列。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-037.pdf"
+    },
+    {
+      "id": "MT-049",
+      "title": "MT-049: Op Amp Total Output Noise Calculations for a Single-Pole System",
+      "titleZh": "单极点系统的运放输出总噪声计算",
+      "type": "系列教程",
+      "topics": ["放大器", "精密测量"],
+      "level": "深水区",
+      "why": "噪声计算最实用的一篇：把电压噪声、电流噪声乘源阻抗、电阻热噪声三项合成，再用噪声带宽积分。照着算一遍，你就不会再被 nV/√Hz 这种参数唬住。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-049.pdf"
+    },
+    {
+      "id": "MT-050",
+      "title": "MT-050: Op Amp Total Output Noise Calculations for Second-Order System",
+      "titleZh": "二阶系统的运放输出总噪声计算",
+      "type": "系列教程",
+      "topics": ["放大器", "精密测量"],
+      "level": "深水区",
+      "why": "MT-049 的续集。当电路里有二阶低通或 ADC 驱动滤波器时，噪声带宽的算法会变，这篇给出闭环下的正确积分方式。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-050.pdf"
+    },
+    {
+      "id": "MT-056",
+      "title": "MT-056: High Speed Voltage Feedback Op Amps",
+      "titleZh": "高速电压反馈运放",
+      "type": "系列教程",
+      "topics": ["放大器"],
+      "level": "深水区",
+      "why": "高速运放不是「带宽大的普通运放」：输入电容、反馈电阻、PCB 寄生电容会一起把相位裕度吃掉。做高速信号链前先读这篇，能省掉几轮打样。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-056.pdf"
+    },
+    {
+      "id": "MT-063",
+      "title": "MT-063: Basic Three Op Amp In-Amp Configuration",
+      "titleZh": "三运放仪表放大器基础",
+      "type": "系列教程",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "三运放拓扑是仪表放大器的标准答案，但 CMRR 取决于电阻匹配这件事常被忽略。MT-062/063/068 连着读，仪表放大器就不会再选错。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-063.pdf"
+    },
+    {
+      "id": "MT-068",
+      "title": "MT-068: Difference and Current Sense Amplifiers",
+      "titleZh": "差分放大器与电流检测放大器",
+      "type": "系列教程",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "高边电流检测的难点全在共模电压和增益误差上。这篇讲清为什么普通差分电路做不了高边检测，以及专用电流检测放大器内部补了什么。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-068.pdf"
+    },
+    {
+      "id": "MT-076",
+      "title": "MT-076: Differential Driver Analysis",
+      "titleZh": "差分驱动器的分析",
+      "type": "系列教程",
+      "topics": ["放大器", "数据转换"],
+      "level": "深水区",
+      "why": "驱动高速 ADC 的差分电路，最难的是共模电平与带宽的折中。这篇做了完整的误差与带宽分析，是设计 ADC 前端时最实在的一份推导。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-076.pdf"
+    },
+    {
+      "id": "MT-083",
+      "title": "MT-083: Comparators",
+      "titleZh": "比较器",
+      "type": "系列教程",
+      "topics": ["放大器"],
+      "level": "进阶",
+      "why": "比较器不是「开环运放」。迟滞怎么加、输入过驱与传输延迟的关系、为什么输出级结构决定了它不能当运放用——都是踩过坑才明白的事。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-083.pdf"
+    },
+    {
+      "id": "MT-086",
+      "title": "MT-086: Fundamentals of Phase Locked Loops (PLLs)",
+      "titleZh": "锁相环基础",
+      "type": "系列教程",
+      "topics": ["时钟与射频"],
+      "level": "进阶",
+      "why": "环路带宽、相位裕度、鉴相器增益这些概念，用一篇教程讲明白。做时钟树或者给 ADC 配采样时钟时，这是绕不开的基础。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-086.pdf"
+    },
+    {
+      "id": "MT-090",
+      "title": "MT-090: Sample-and-Hold Amplifiers",
+      "titleZh": "采样保持放大器",
+      "type": "系列教程",
+      "topics": ["数据转换", "放大器"],
+      "level": "深水区",
+      "why": "采样保持的孔径抖动、馈通、保持电容下垂，直接决定系统能到多少位。理解它才能看懂 ADC 内部采样开关对外部驱动的要求。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-090.pdf"
+    },
+    {
+      "id": "MT-092",
+      "title": "MT-092: Electrostatic Discharge (ESD)",
+      "titleZh": "静电放电（ESD）",
+      "type": "系列教程",
+      "topics": ["ESD与浪涌", "分立器件"],
+      "level": "入门",
+      "why": "人体模型、机器模型、带电器件模型到底差在哪，芯片内部的 ESD 结构为什么扛不住板级浪涌。做接口防护前的基础课。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-092.pdf"
+    },
+    {
+      "id": "MT-093",
+      "title": "MT-093: Thermal Design Basics",
+      "titleZh": "热设计基础",
+      "type": "系列教程",
+      "topics": ["热与封装", "电源"],
+      "level": "入门",
+      "why": "热阻、结温、PCB 铜箔散热能力怎么算。小功率线性稳压和功率器件布局时最实用的一篇，公式少、结论硬。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-093.pdf"
+    },
+    {
+      "id": "MT-095",
+      "title": "MT-095: EMI, RFI, and Shielding Concepts",
+      "titleZh": "EMI、RFI 与屏蔽概念",
+      "type": "系列教程",
+      "topics": ["EMC与信号完整性", "PCB Layout"],
+      "level": "进阶",
+      "why": "从电磁场角度解释辐射怎么产生、屏蔽罩为什么接地方式不对就完全没用。做 EMC 整改时，这篇能帮你判断是该加屏蔽还是该改走线。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-095.pdf"
+    },
+    {
+      "id": "MT-096",
+      "title": "MT-096: RFI Rectification Concepts",
+      "titleZh": "射频干扰整流效应",
+      "type": "系列教程",
+      "topics": ["EMC与信号完整性", "放大器"],
+      "level": "深水区",
+      "why": "为什么手机靠近时运放输出会漂、ADC 读数会跳？因为 PN 结把射频整流成了直流失调。这是最难查的一类故障，读完你就有了排查方向。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-096.pdf"
+    },
+    {
+      "id": "MT-098",
+      "title": "MT-098: Low Voltage Logic Interfacing",
+      "titleZh": "低压逻辑接口",
+      "type": "系列教程",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "入门",
+      "why": "1.8V 器件接 3.3V 系统时的电平兼容判据，不是看 VIH/VIL 够不够那么简单。什么时候能直连、什么时候必须加转换器，这篇给了明确规则。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-098.pdf"
+    },
+    {
+      "id": "MT-100",
+      "title": "MT-100: Breadboarding and Prototyping Techniques",
+      "titleZh": "面包板与原型验证技术",
+      "type": "系列教程",
+      "topics": ["测试测量"],
+      "level": "入门",
+      "why": "为什么面包板上的精密电路永远测不准——接触电阻、寄生电感、地弹。想做一块能用的验证板而不是一堆接触不良，先读这篇。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-100.pdf"
+    },
+    {
+      "id": "MT-088",
+      "title": "MT-088: Analog Switches and Multiplexers Basics",
+      "titleZh": "模拟开关与多路复用器基础",
+      "type": "系列教程",
+      "topics": ["接口", "分立器件"],
+      "level": "进阶",
+      "why": "导通电阻、电荷注入、关断隔离这些参数怎么影响你的信号。多路采集系统里，开关往往是精度损失最隐蔽的一环。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-088.pdf"
+    },
+    {
+      "id": "MT-081",
+      "title": "MT-081: RMS to DC Converters",
+      "titleZh": "真有效值（RMS）转直流转换器",
+      "type": "系列教程",
+      "topics": ["精密测量", "放大器"],
+      "level": "深水区",
+      "why": "有效值测量在非正弦波形下极易出错。这篇讲清热式与计算式两种原理的差异、波峰因数带来的误差，是做功率测量时的关键一课。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-081.pdf"
+    }
+  ]
+}

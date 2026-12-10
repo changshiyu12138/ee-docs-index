@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>硬件设计文档索引 · TI / 安世半导体 / ADI</title>
+<style>
+:root{
+  --bg:#f6f5f2;
+  --panel:#ffffff;
+  --ink:#16181d;
+  --ink-2:#4a4f5a;
+  --ink-3:#868c98;
+  --line:#e2e0d9;
+  --line-2:#eeede8;
+  --ti:#b3121b;
+  --nx:#0b6b62;
+  --adi:#1d4e89;
+  --accent:#16181d;
+  --radius:10px;
+  --shadow:0 1px 2px rgba(20,22,26,.05), 0 6px 18px -10px rgba(20,22,26,.18);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-feature-settings:"kern" 1;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;letter-spacing:.01em}
+
+/* ---------- header ---------- */
+header.top{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfaf7,#f6f5f2)}
+header.top .wrap{padding-top:38px;padding-bottom:26px}
+h1{margin:0 0 6px;font-size:27px;letter-spacing:-.02em;font-weight:650}
+h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);letter-spacing:.06em;margin-left:8px}
+.sub{margin:0;color:var(--ink-2);font-size:14px;max-width:820px}
+.hbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;font-size:13px;color:var(--ink-3)}
+.hbar b{color:var(--ink);font-weight:600}
+.prog{position:relative;flex:1 1 180px;min-width:140px;height:4px;background:#e6e4dd;border-radius:99px;overflow:hidden}
+.prog i{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
+
+/* ---------- vendor cards ---------- */
+.vinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 0}
+.vcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 14px;position:relative;overflow:hidden}
+.vcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--vc)}
+.vcard h3{margin:0 0 2px;font-size:15px;font-weight:650;display:flex;align-items:baseline;gap:8px}
+.vcard h3 span{font-size:12px;color:var(--ink-3);font-weight:400}
+.vcard p{margin:8px 0 10px;font-size:13px;color:var(--ink-2);line-height:1.6}
+.vcard .n{font-size:12px;color:var(--ink-3)}
+.vcard button{margin-top:2px;border:1px solid var(--line);background:#fbfaf7;border-radius:6px;padding:3px 9px;font-size:12px;color:var(--ink-2);cursor:pointer;font-family:inherit}
+.vcard button:hover{border-color:var(--vc);color:var(--vc)}
+
+/* ---------- curated ---------- */
+.cur{margin:30px 0 0}
+.cur h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.cur h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.pick{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px;display:flex;flex-direction:column;gap:6px;text-decoration:none;transition:.16s}
+.pick:hover{border-color:#c9c6bc;box-shadow:var(--shadow);transform:translateY(-1px)}
+.pick .r{font-size:11px;font-weight:700;color:#fff;background:var(--vc);width:19px;height:19px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
+.pick .t{font-size:14px;font-weight:600;line-height:1.4;display:flex;gap:8px;align-items:flex-start}
+.pick .zh{font-size:12.5px;color:var(--ink-2)}
+.pick .note{font-size:12.5px;color:var(--ink-3);line-height:1.55;border-top:1px dashed var(--line-2);padding-top:7px;margin-top:1px}
+
+/* ---------- toolbar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:#f7f6f3;border-bottom:1px solid var(--line);margin-top:30px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:9px 28px}
+#q{flex:1 1 240px;min-width:180px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;color:var(--ink);outline:none}
+#q:focus{border-color:#16181d;box-shadow:0 0 0 3px rgba(22,24,29,.07)}
+.chip{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;padding:3px 9px;font-size:12px;cursor:pointer;user-select:none;font-family:inherit;transition:.13s;white-space:nowrap;flex:0 0 auto}
+.chip:hover{border-color:#c2bfb5;color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .c{opacity:.55;font-size:10.5px}
+.chip.v.on{background:var(--vc);border-color:var(--vc)}
+.sel{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 8px;font:inherit;font-size:12.5px;color:var(--ink-2);cursor:pointer;font-family:inherit}
+.tgl{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2);cursor:pointer;user-select:none;white-space:nowrap}
+.tgl input{accent-color:#16181d;margin:0}
+.filters{display:flex;gap:5px;align-items:center;padding:0 28px 6px;overflow-x:auto;scrollbar-width:thin}
+.filters::-webkit-scrollbar{height:3px}
+.filters::-webkit-scrollbar-thumb{background:#dcd9d0;border-radius:9px}
+.filters .lbl{font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);text-transform:uppercase;margin-right:2px;flex:0 0 auto}
+#f-type{padding-bottom:9px}
+.sep{width:1px;height:18px;background:var(--line);margin:0 4px}
+.mini{border:none;background:none;color:var(--ink-3);font:inherit;font-size:12px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
+.mini:hover{color:var(--ink)}
+
+/* ---------- list ---------- */
+.layout{padding-top:24px;padding-bottom:80px}
+#count{font-size:12.5px;color:var(--ink-3);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 13px;display:flex;flex-direction:column;gap:8px;position:relative;transition:.16s}
+.card:hover{border-color:#c9c6bc;box-shadow:var(--shadow)}
+.card.read{opacity:.55}
+.card.read .ti{text-decoration:line-through;text-decoration-color:var(--ink-3);text-decoration-thickness:1px}
+.head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.badge{background:var(--vc);color:#fff;border-radius:4px;padding:1.5px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.docid{background:#f1efe9;border-radius:4px;padding:1.5px 6px;color:var(--ink-2);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px}
+.ty{color:var(--ink-3)}
+.lv{margin-left:auto;border:1px solid var(--line);border-radius:99px;padding:1px 8px;font-size:11px;white-space:nowrap}
+.lv.l1{color:#1a6b3c;border-color:#cfe6d8;background:#f2f9f4}
+.lv.l2{color:#8a5a00;border-color:#eaddc2;background:#fdf8ec}
+.lv.l3{color:#8a1b3c;border-color:#e6cdd5;background:#fbf2f5}
+.gate{background:#fff4e5;border:1px solid #f0d9b5;color:#8a5a00;border-radius:4px;padding:1px 6px;font-size:10.5px;white-space:nowrap}
+.ti{font-size:14.5px;font-weight:640;line-height:1.42;margin:0;letter-spacing:-.005em}
+.ti a{text-decoration:none}
+.ti a:hover{text-decoration:underline;text-decoration-color:#c9c6bc;text-underline-offset:3px}
+.zh{font-size:12.5px;color:var(--ink-2);margin:-2px 0 0}
+.why{font-size:13px;color:var(--ink-2);line-height:1.62;margin:0;padding-top:1px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.tg{font-size:11px;color:var(--ink-3);background:#f4f2ec;border-radius:4px;padding:1.5px 6px}
+.foot{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line-2);padding-top:9px;margin-top:2px;font-size:12px}
+.foot a{color:var(--vc);text-decoration:none;font-weight:600}
+.foot a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot .sp{flex:1}
+.done{display:inline-flex;align-items:center;gap:5px;color:var(--ink-3);cursor:pointer;user-select:none}
+.done input{accent-color:#16181d;margin:0}
+.empty{padding:60px 0;text-align:center;color:var(--ink-3);font-size:14px}
+footer{border-top:1px solid var(--line);padding:22px 0 46px;color:var(--ink-3);font-size:12px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:900px){
+  .vinfo{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .wrap{padding:0 18px}
+  .bar .wrap,.filters{padding-left:18px;padding-right:18px}
+  h1{font-size:23px}
+}
+@media print{
+  .bar,.vinfo,.cur,.foot,footer .wrap a{display:none}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>硬件设计文档索引<span class="tag">TI · NEXPERIA · ADI</span></h1>
+    <p class="sub">从三家官网里筛出来的设计指南、应用手册与工程方法论文献。剔掉了 datasheet、产品页和营销材料，只留"读完能改变你画板子方式"的那一类。</p>
+    <div class="hbar">
+      <span><b id="s-docs">0</b> 篇文档</span>
+      <span><b id="s-topics">0</b> 个方向</span>
+      <span id="s-gate" hidden>其中 <b>0</b> 篇需登录</span>
+      <span>已读 <b id="s-read">0</b></span>
+      <div class="prog"><i id="prog"></i></div>
+      <span class="mono" id="s-date"></span>
+    </div>
+    <div class="vinfo" id="vinfo"></div>
+  </div>
+</header>
+
+<section class="wrap cur" id="curated-sec">
+  <h2 id="curated-title">先读这 12 篇</h2>
+  <div class="picks" id="picks"></div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="搜标题、编号、主题……（按 / 聚焦）" autocomplete="off" spellcheck="false">
+    <select class="sel" id="sort">
+      <option value="rec">排序：推荐顺序</option>
+      <option value="vendor">按厂商</option>
+      <option value="topic">按主题</option>
+      <option value="level">按难度</option>
+    </select>
+    <label class="tgl"><input type="checkbox" id="unread"> 只看未读</label>
+    <button class="mini" id="export">导出当前结果</button>
+    <button class="mini" id="reset">清空筛选</button>
+  </div>
+  <div class="filters" id="f-vendor"><span class="lbl">厂商</span></div>
+  <div class="filters" id="f-topic"><span class="lbl">方向</span></div>
+  <div class="filters" id="f-type"><span class="lbl">类型</span></div>
+</div>
+
+<main class="wrap layout">
+  <p id="count"></p>
+  <div class="grid" id="list"></div>
+  <div class="empty" id="empty" hidden>没有匹配的文档，换个关键词试试。</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>共 <b id="f-n">0</b> 篇 · 全部链接指向厂商官网原文 · 生成于 <span id="f-date"></span></span>
+    <span>已读进度存在本机浏览器，换设备不会同步</span>
+  </div>
+</footer>
+
+<script id="doc-data" type="application/json">__DATA__</script>
+<script>
+(function(){
+  "use strict";
+  const DATA = JSON.parse(document.getElementById('doc-data').textContent);
+  const DOCS = DATA.docs;
+  const VENDORS = DATA.vendors;
+  const LEVELS = [['入门','l1'],['进阶','l2'],['深水区','l3']];
+  const KEY = 'eeidx.read.v1';
+
+  // ---- 已读 ----
+  let read = new Set();
+  try{ read = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); }catch(e){}
+  const saveRead = () => { try{ localStorage.setItem(KEY, JSON.stringify([...read])); }catch(e){} };
+
+  // ---- 状态 ----
+  const st = { q:'', v:new Set(), t:new Set(), ty:new Set(), unread:false, sort:'rec' };
+  const norm = s => (s||'').toLowerCase();
+
+  // ---- 索引 ----
+  const byVendor = {}, byTopic = {}, byType = {};
+  DOCS.forEach(d=>{
+    byVendor[d.vendor] = (byVendor[d.vendor]||0)+1;
+    (d.topics||[]).forEach(t=> byTopic[t]=(byTopic[t]||0)+1);
+    byType[d.type] = (byType[d.type]||0)+1;
+  });
+  const topics = Object.keys(byTopic).sort((a,b)=> byTopic[b]-byTopic[a]);
+  const types  = Object.keys(byType).sort((a,b)=> byType[b]-byType[a]);
+
+  // ---- 头部 ----
+  document.getElementById('s-docs').textContent = DOCS.length;
+  document.getElementById('s-topics').textContent = topics.length;
+  const gatedCount = DOCS.filter(d=>d.gated).length;
+  if(gatedCount){
+    const g = document.getElementById('s-gate');
+    g.hidden = false;
+    g.querySelector('b').textContent = gatedCount;
+  }
+  document.getElementById('f-n').textContent = DOCS.length;
+  document.getElementById('s-date').textContent = DATA.builtAt || '';
+  document.getElementById('f-date').textContent = DATA.builtAt || '';
+  document.getElementById('vinfo').innerHTML = VENDORS.map(v=>`
+    <div class="vcard" style="--vc:${v.color}">
+      <h3>${v.vendor}<span>${v.vendorFull}</span></h3>
+      <p>${v.intro||''}</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <button data-v="${v.vendor}">只看这家 (${byVendor[v.vendor]||0})</button>
+        <span class="n">${v.site ? '<a href="'+v.site+'" target="_blank" rel="noopener" style="color:var(--ink-3)">官网 ↗</a>' : ''}</span>
+      </div>
+    </div>`).join('');
+  document.getElementById('vinfo').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-v]'); if(!b) return;
+    st.v.clear(); st.v.add(b.dataset.v); syncChips(); render();
+    document.querySelector('.bar').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  // ---- 精选 ----
+  const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick).slice(0,14);
+  document.getElementById('picks').innerHTML = picks.map(d=>`
+    <a class="pick" href="${d.url}" target="_blank" rel="noopener" style="--vc:${vc(d.vendor)}">
+      <div class="t"><span class="r">${d.pick}</span><span>${esc(d.titleZh||d.title)}</span></div>
+      <div class="zh">${esc(d.vendor)} · ${esc(d.id||d.type)}${d.gated?' · 🔒 需登录':''}</div>
+      <div class="note">${esc(d.pickNote||d.why||'')}</div>
+    </a>`).join('');
+  if(!picks.length) document.getElementById('curated-sec').hidden = true;
+  else document.getElementById('curated-title').textContent = `先读这 ${picks.length} 篇`;
+
+  function vc(v){ const f = VENDORS.find(x=>x.vendor===v); return f? f.color : '#16181d'; }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+  // ---- 筛选器 ----
+  function buildFilters(){
+    document.getElementById('f-vendor').innerHTML = '<span class="lbl">厂商</span>' +
+      VENDORS.map(v=> `<button class="chip v" style="--vc:${v.color}" data-v="${esc(v.vendor)}">${esc(v.vendor)}<span class="c">${byVendor[v.vendor]||0}</span></button>`).join('');
+    document.getElementById('f-topic').innerHTML = '<span class="lbl">方向</span>' +
+      topics.map(t=> `<button class="chip" data-t="${esc(t)}">${esc(t)}<span class="c">${byTopic[t]}</span></button>`).join('');
+    document.getElementById('f-type').innerHTML = '<span class="lbl">类型</span>' +
+      types.map(t=> `<button class="chip" data-ty="${esc(t)}">${esc(t)}<span class="c">${byType[t]}</span></button>`).join('');
+  }
+  function syncChips(){
+    document.querySelectorAll('#f-vendor .chip').forEach(b=> b.classList.toggle('on', st.v.has(b.dataset.v)));
+    document.querySelectorAll('#f-topic .chip').forEach(b=> b.classList.toggle('on', st.t.has(b.dataset.t)));
+    document.querySelectorAll('#f-type .chip').forEach(b=> b.classList.toggle('on', st.ty.has(b.dataset.ty)));
+  }
+  buildFilters();
+  document.getElementById('f-vendor').addEventListener('click', e=>{
+    const b = e.target.closest('[data-v]'); if(!b) return;
+    st.v.has(b.dataset.v) ? st.v.delete(b.dataset.v) : st.v.add(b.dataset.v);
+    syncChips(); render();
+  });
+  document.getElementById('f-topic').addEventListener('click', e=>{
+    const b = e.target.closest('[data-t]'); if(!b) return;
+    st.t.has(b.dataset.t) ? st.t.delete(b.dataset.t) : st.t.add(b.dataset.t);
+    syncChips(); render();
+  });
+  document.getElementById('f-type').addEventListener('click', e=>{
+    const b = e.target.closest('[data-ty]'); if(!b) return;
+    st.ty.has(b.dataset.ty) ? st.ty.delete(b.dataset.ty) : st.ty.add(b.dataset.ty);
+    syncChips(); render();
+  });
+
+  // ---- 搜索/排序 ----
+  let qt = null;
+  document.getElementById('q').addEventListener('input', e=>{
+    clearTimeout(qt);
+    qt = setTimeout(()=>{ st.q = norm(e.target.value).trim(); render(); }, 110);
+  });
+  document.getElementById('sort').addEventListener('change', e=>{ st.sort = e.target.value; render(); });
+  document.getElementById('unread').addEventListener('change', e=>{ st.unread = e.target.checked; render(); });
+  document.getElementById('reset').addEventListener('click', ()=>{
+    st.q=''; st.v.clear(); st.t.clear(); st.ty.clear(); st.unread=false;
+    document.getElementById('q').value=''; document.getElementById('unread').checked=false;
+    syncChips(); render();
+  });
+  document.addEventListener('keydown', e=>{
+    if(e.key==='/' && document.activeElement.tagName!=='INPUT'){ e.preventDefault(); document.getElementById('q').focus(); }
+    if(e.key==='Escape' && document.activeElement.tagName==='INPUT'){ document.getElementById('q').value=''; st.q=''; render(); }
+  });
+
+  // ---- 过滤 ----
+  function hay(d){
+    return norm([d.title,d.titleZh,d.id,d.why,d.vendor,d.type,(d.topics||[]).join(' ')].join(' '));
+  }
+  const HAY = new Map(DOCS.map(d=>[d, hay(d)]));
+
+  function filtered(){
+    const q = st.q;
+    let out = DOCS.filter(d=>{
+      if(st.v.size && !st.v.has(d.vendor)) return false;
+      if(st.t.size && !(d.topics||[]).some(t=>st.t.has(t))) return false;
+      if(st.ty.size && !st.ty.has(d.type)) return false;
+      if(st.unread && read.has(d.url)) return false;
+      if(q && HAY.get(d).indexOf(q) < 0) return false;
+      return true;
+    });
+    const lv = { '入门':0,'进阶':1,'深水区':2 };
+    if(st.sort==='vendor') out.sort((a,b)=> a.vendor.localeCompare(b.vendor) || (a.pick||99)-(b.pick||99));
+    else if(st.sort==='topic') out.sort((a,b)=> (a.topics[0]||'').localeCompare(b.topics[0]||'') || (a.pick||99)-(b.pick||99));
+    else if(st.sort==='level') out.sort((a,b)=> (lv[a.level]??9)-(lv[b.level]??9) || (a.pick||99)-(b.pick||99));
+    else out.sort((a,b)=> (a.pick||99)-(b.pick||99) || a.vendor.localeCompare(b.vendor));
+    return out;
+  }
+
+  // ---- 渲染 ----
+  const listEl = document.getElementById('list');
+  function render(){
+    const rows = filtered();
+    const active = st.q || st.v.size || st.t.size || st.ty.size || st.unread;
+    document.getElementById('curated-sec').hidden = !!active || !picks.length;
+
+    listEl.innerHTML = rows.map(d=>{
+      const isRead = read.has(d.url);
+      const lv = LEVELS.find(l=> l[0]===d.level);
+      return `<article class="card ${isRead?'read':''}" style="--vc:${vc(d.vendor)}">
+        <div class="head">
+          <span class="badge">${esc(d.vendor)}</span>
+          ${d.id?`<span class="docid">${esc(d.id)}</span>`:''}
+          <span class="ty">${esc(d.type)}</span>
+          ${d.gated?`<span class="gate" title="需登录厂商账号才能下载">🔒 需登录</span>`:''}
+          ${lv?`<span class="lv ${lv[1]}">${esc(d.level)}</span>`:''}
+        </div>
+        <h3 class="ti"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></h3>
+        ${d.titleZh && d.titleZh!==d.title ? `<div class="zh">${esc(d.titleZh)}</div>`:''}
+        <p class="why">${esc(d.why||'')}</p>
+        <div class="tags">${(d.topics||[]).map(t=>`<span class="tg">${esc(t)}</span>`).join('')}</div>
+        <div class="foot">
+          <a href="${esc(d.url)}" target="_blank" rel="noopener">${d.gated?'登录后下载 ↗':'打开原文 ↗'}</a>
+          ${d.gated&&d.gateNote?`<span style="color:var(--ink-3);font-size:11.5px">${esc(d.gateNote)}</span>`:''}
+          <span class="sp"></span>
+          <label class="done"><input type="checkbox" data-u="${esc(d.url)}" ${isRead?'checked':''}> 已读</label>
+        </div>
+      </article>`;
+    }).join('');
+
+    document.getElementById('empty').hidden = rows.length>0;
+    document.getElementById('count').textContent =
+      rows.length===DOCS.length ? `全部 ${DOCS.length} 篇` : `筛出 ${rows.length} / ${DOCS.length} 篇`;
+    updateProgress();
+  }
+  listEl.addEventListener('change', e=>{
+    const c = e.target.closest('input[data-u]'); if(!c) return;
+    c.checked ? read.add(c.dataset.u) : read.delete(c.dataset.u);
+    saveRead(); render();
+  });
+  function updateProgress(){
+    document.getElementById('s-read').textContent = read.size;
+    document.getElementById('prog').style.width = (DOCS.length? read.size/DOCS.length*100 : 0) + '%';
+  }
+
+  // ---- 导出 ----
+  document.getElementById('export').addEventListener('click', ()=>{
+    const rows = filtered();
+    let md = `# 硬件设计文档 · 学习清单\n\n> 导出于 ${new Date().toLocaleString('zh-CN')} · 共 ${rows.length} 篇\n\n`;
+    let last = '';
+    rows.forEach(d=>{
+      if(d.vendor!==last){ md += `\n## ${d.vendor}\n\n`; last = d.vendor; }
+      md += `- **${d.titleZh||d.title}**${d.id?`（${d.id}）`:''}\n  - ${d.why||''}\n  - ${d.url}\n`;
+    });
+    const blob = new Blob([md], {type:'text/markdown;charset=utf-8'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = '硬件设计文档清单.md';
+    a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 1500);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

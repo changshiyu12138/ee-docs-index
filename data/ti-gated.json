@@ -1,0 +1,55 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYY137",
+      "title": "Analog Engineer's Circuit Cookbook: Amplifiers",
+      "titleZh": "模拟工程师电路手册：放大器",
+      "type": "教材手册",
+      "topics": ["放大器", "数据转换"],
+      "level": "进阶",
+      "why": "几十个放大器子电路，每个都给完整参数、传递函数推导和仿真曲线，改两个电阻就能直接用在自己的设计里。TI 最实用的一本。",
+      "url": "https://www.ti.com/lit/pdf/SLYY137",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载"
+    },
+    {
+      "id": "SLYY138",
+      "title": "Analog Engineer's Circuit Cookbook: Data Converters",
+      "titleZh": "模拟工程师电路手册：数据转换器",
+      "type": "教材手册",
+      "topics": ["数据转换", "放大器"],
+      "level": "进阶",
+      "why": "和放大器版同属一套：ADC/DAC 前端怎么接、驱动放大器怎么选、单端转差分怎么算。每个电路都配了实测波形和误差数据。",
+      "url": "https://www.ti.com/lit/pdf/SLYY138",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载"
+    },
+    {
+      "id": "SLYY151",
+      "title": "LDO Basics",
+      "titleZh": "LDO 基础",
+      "type": "教材手册",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "把 LDO 的关键概念一章一章拆开：压差、静态电流、PSRR、噪声、热。每章原本是独立的博客文章，串起来正好是一本小册子。",
+      "url": "https://www.ti.com/lit/pdf/SLYY151",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载"
+    },
+    {
+      "id": "SLYY153",
+      "title": "Solutions to Common Questions - Logic",
+      "titleZh": "逻辑器件常见问题解答",
+      "type": "教材手册",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "入门",
+      "why": "电平不匹配怎么办、未用输入能不能悬空、输出过冲怎么压、上下电顺序有什么讲究。都是实际会遇到的问答，答案直接给结论。",
+      "url": "https://www.ti.com/lit/pdf/SLYY153",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载"
+    }
+  ]
+}

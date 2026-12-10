@@ -1,0 +1,398 @@
+{
+  "vendor": "Nexperia",
+  "vendorFull": "Nexperia（安世半导体）",
+  "site": "https://www.nexperia.com",
+  "intro": "安世的文档走的是「分立器件怎么真的用起来」这条线，别的厂不太写。编号有规律：AN5xxxx 是应用层设计笔记（汽车、电机、LED 驱动），AN9xxxx 是器件层设计指南（栅极驱动、SOA、热设计、ESD、GaN），AN11xxx 是较早的应用笔记。想看热设计和开关损耗，直接翻 AN9 系列。",
+  "docs": [
+    {
+      "id": "AN11158",
+      "title": "Understanding power MOSFET data sheet parameters",
+      "titleZh": "读懂功率 MOSFET 数据手册里的参数",
+      "type": "应用手册",
+      "topics": ["MOSFET", "分立器件"],
+      "level": "入门",
+      "why": "RDS(on) 标的是 25°C 还是 125°C、VGS(th) 的范围为什么那么宽、SOA 曲线怎么用——把 datasheet 里那些含糊的地方一次讲清。选型前必读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11158.pdf"
+    },
+    {
+      "id": "AN90001",
+      "title": "Designing in MOSFETs for safe and reliable gate-drive operation",
+      "titleZh": "为安全可靠的栅极驱动设计 MOSFET",
+      "type": "设计指南",
+      "topics": ["MOSFET", "电源"],
+      "level": "进阶",
+      "why": "栅极电阻怎么定、米勒平台期间为什么会误导通、负压尖峰怎么防。MOSFET 炸管十次有八次出在栅极，这篇是最系统的排查依据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90001.pdf"
+    },
+    {
+      "id": "AN11160",
+      "title": "Designing RC snubbers",
+      "titleZh": "RC 缓冲电路的设计",
+      "type": "应用手册",
+      "topics": ["EMC与信号完整性", "MOSFET"],
+      "level": "深水区",
+      "why": "开关节点的振铃怎么测、RC snubber 的电阻电容怎么算、为什么乱加 snubber 会让效率掉得比 EMI 改善还多。给出的是可计算的方法而不是经验值。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11160.pdf"
+    },
+    {
+      "id": "AN90011",
+      "title": "Half-bridge MOSFET switching and its impact on EMC",
+      "titleZh": "半桥 MOSFET 开关及其对 EMC 的影响",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "MOSFET"],
+      "level": "深水区",
+      "why": "把 dv/dt、di/dt 与辐射发射的关系量化，再讲清死区时间、体二极管反向恢复怎么变成共模噪声源。做电机驱动和同步整流的必读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90011.pdf"
+    },
+    {
+      "id": "AN90004",
+      "title": "Probing considerations for fast switching applications",
+      "titleZh": "快速开关电路的探头使用注意事项",
+      "type": "应用手册",
+      "topics": ["测试测量", "MOSFET"],
+      "level": "进阶",
+      "why": "你测到的 80V 尖峰可能只是探头的地线环拾取的。这篇讲清探头带宽、接地弹簧、共模干扰对波形的影响——不读它，你会为不存在的振铃改三天板子。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90004.pdf"
+    },
+    {
+      "id": "AN11243",
+      "title": "Failure signature of electrical overstress on MOSFETs",
+      "titleZh": "MOSFET 电过应力失效的特征识别",
+      "type": "应用手册",
+      "topics": ["MOSFET", "测试测量"],
+      "level": "进阶",
+      "why": "炸开的管子能告诉你死因：栅氧击穿、雪崩、闩锁、过流熔融在显微镜下形态不同。做失效分析或者想避免二次炸机时非常有用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11243.pdf"
+    },
+    {
+      "id": "AN50006",
+      "title": "Power MOSFETs in linear mode",
+      "titleZh": "功率 MOSFET 的线性区工作",
+      "type": "应用手册",
+      "topics": ["MOSFET", "热与封装"],
+      "level": "深水区",
+      "why": "软启动、电子负载、热插拔都会让 MOSFET 落在饱和区，此时 SOA 与热失控才是真限制，RDS(on) 毫无意义。这篇是线性区应用的生死线。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50006.pdf"
+    },
+    {
+      "id": "AN90015",
+      "title": "Reverse bias Safe Operating Area (SOA) of rectifiers",
+      "titleZh": "整流二极管的反偏安全工作区",
+      "type": "应用手册",
+      "topics": ["分立器件", "电源"],
+      "level": "深水区",
+      "why": "二极管也会被反向恢复过程打坏，而 datasheet 通常只给一个浪涌电流值。这篇讲清反向 SOA 的边界条件与怎么在电路里留余量。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90015.pdf"
+    },
+    {
+      "id": "AN50014",
+      "title": "Understanding the MOSFET peak drain current rating",
+      "titleZh": "理解 MOSFET 的峰值漏极电流额定值",
+      "type": "应用手册",
+      "topics": ["MOSFET"],
+      "level": "进阶",
+      "why": "那个动辄几百安的 Id(peak) 是硅片极限，不是封装和 PCB 能承受的。这篇解释额定值怎么来的、什么条件下必须打折。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50014.pdf"
+    },
+    {
+      "id": "AN90009",
+      "title": "Leakage of small-signal MOSFETs",
+      "titleZh": "小信号 MOSFET 的漏电流",
+      "type": "应用手册",
+      "topics": ["MOSFET", "精密测量"],
+      "level": "进阶",
+      "why": "做高阻节点、采样保持或低功耗开关时，nA 级漏电就足以毁掉精度。这篇给出漏电随温度变化的规律和选型建议。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90009.pdf"
+    },
+    {
+      "id": "AN50005",
+      "title": "Paralleling power MOSFETs in high power applications",
+      "titleZh": "大功率应用中并联功率 MOSFET",
+      "type": "应用手册",
+      "topics": ["MOSFET", "电源"],
+      "level": "深水区",
+      "why": "并联均流靠的不是挑同一批次的管子，而是正温度系数带来的自动均流——前提是布局对称。讲清了栅极电阻、源极电感和动态均流的关系。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50005.pdf"
+    },
+    {
+      "id": "AN90031",
+      "title": "Zener diodes - physical basics, parameters and application examples",
+      "titleZh": "稳压二极管：原理、参数与应用实例",
+      "type": "应用手册",
+      "topics": ["分立器件"],
+      "level": "进阶",
+      "why": "齐纳击穿与雪崩击穿的差别、动态电阻怎么影响钳位效果、为什么 5.1V 附近的稳压管温度系数最小。做钳位和保护电路时的实用参考。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90031.pdf"
+    },
+    {
+      "id": "AN90024",
+      "title": "Resistor Equipped Transistors (RETs): Key parameters and application insights",
+      "titleZh": "带阻晶体管（RET）：关键参数与应用要点",
+      "type": "应用手册",
+      "topics": ["双极晶体管", "分立器件"],
+      "level": "进阶",
+      "why": "把「三极管+两个电阻」做成一颗器件后，hFE 的定义和普通三极管完全不同。数字晶体管选型踩坑的人不少，这篇讲清内置电阻比怎么算。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90024.pdf"
+    },
+    {
+      "id": "AN90005",
+      "title": "Understanding power GaN FET data sheet parameters",
+      "titleZh": "读懂功率 GaN FET 数据手册参数",
+      "type": "应用手册",
+      "topics": ["宽禁带", "MOSFET"],
+      "level": "进阶",
+      "why": "GaN 没有体二极管、栅极阈值很窄、反向导通压降高。拿 MOSFET 的经验直接套 GaN 会出事，这篇逐项对照讲差异。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90005.pdf"
+    },
+    {
+      "id": "AN90006",
+      "title": "Circuit design and PCB layout recommendations for GaN FET half bridges",
+      "titleZh": "GaN FET 半桥的电路设计与 PCB 布局建议",
+      "type": "Layout指南",
+      "topics": ["宽禁带", "PCB Layout"],
+      "level": "深水区",
+      "why": "GaN 的开关速度让布局寄生电感成了主要矛盾：功率回路怎么收紧、栅极回路怎么与功率回路解耦、去耦电容放在哪。带具体布局图。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90006.pdf"
+    },
+    {
+      "id": "AN90021",
+      "title": "Power GaN technology: the need for efficient power conversion",
+      "titleZh": "功率 GaN 技术：为什么需要更高效的功率变换",
+      "type": "技术文章",
+      "topics": ["宽禁带", "电源"],
+      "level": "入门",
+      "why": "用器件物理讲清 GaN 相比硅 MOSFET 到底赢在哪、在哪些频率和电压区间赢不了。作为宽禁带入门的第一篇很合适。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90021.pdf"
+    },
+    {
+      "id": "AN90030",
+      "title": "Paralleling of Nexperia cascode GaN FETs in half-bridge topology",
+      "titleZh": "半桥拓扑中共源共栅 GaN FET 的并联",
+      "type": "应用手册",
+      "topics": ["宽禁带", "电源"],
+      "level": "深水区",
+      "why": "GaN 并联比 MOSFET 并联难得多，阈值离散和栅极振荡会直接导致直通。这篇给的是大功率 GaN 方案能不能落地的关键约束。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90030.pdf"
+    },
+    {
+      "id": "AN90003",
+      "title": "LFPAK MOSFET thermal design guide",
+      "titleZh": "LFPAK 封装 MOSFET 热设计指南",
+      "type": "设计指南",
+      "topics": ["热与封装", "MOSFET"],
+      "level": "进阶",
+      "why": "从结温到环境的热阻链怎么算、PCB 铜箔面积能带走多少热、多小的占位能做到多少瓦。功率密度设计的基本功。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90003.pdf"
+    },
+    {
+      "id": "AN11113",
+      "title": "LFPAK MOSFET thermal design guide - Part 2",
+      "titleZh": "LFPAK 封装 MOSFET 热设计指南（二）",
+      "type": "设计指南",
+      "topics": ["热与封装", "MOSFET"],
+      "level": "进阶",
+      "why": "上篇讲理论，这篇讲实测：瞬态热阻抗曲线怎么用、脉冲功率能扛多久、多个热源相邻时的相互加热。做间歇大电流负载很有用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11113.pdf"
+    },
+    {
+      "id": "AN90019",
+      "title": "LFPAK MOSFET thermal resistance - simulation, test and optimization of PCB layout",
+      "titleZh": "LFPAK MOSFET 热阻：仿真、实测与 PCB 布局优化",
+      "type": "Layout指南",
+      "topics": ["热与封装", "PCB Layout"],
+      "level": "深水区",
+      "why": "同一颗管子在不同布局下热阻能差一倍。这篇用仿真加实测对比，给出散热焊盘、过孔阵列、铜层厚度的具体优化结论。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90019.pdf"
+    },
+    {
+      "id": "AN90023",
+      "title": "Thermal performance of DFN packages",
+      "titleZh": "DFN 封装的热性能",
+      "type": "应用手册",
+      "topics": ["热与封装"],
+      "level": "进阶",
+      "why": "DFN 没有引脚散热，全靠底部焊盘。这篇讲清 DFN 的热阻构成和 PCB 设计要点，是小型化设计绕不开的一课。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90023.pdf"
+    },
+    {
+      "id": "AN11261",
+      "title": "RC Thermal Models",
+      "titleZh": "RC 热模型",
+      "type": "应用手册",
+      "topics": ["热与封装"],
+      "level": "进阶",
+      "why": "把热系统等效成 RC 网络来做瞬态计算，是评估脉冲负载温升的通用方法。这篇给出模型参数怎么取、怎么用 SPICE 算。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11261.pdf"
+    },
+    {
+      "id": "AN90038",
+      "title": "ESD protection for high-speed interfaces without latch-up",
+      "titleZh": "高速接口的无闩锁 ESD 保护",
+      "type": "应用手册",
+      "topics": ["ESD与浪涌", "接口"],
+      "level": "深水区",
+      "why": "高速接口加 ESD 器件最怕两件事：结电容拉低眼图、上电时序导致闩锁。这篇讲清选型判据和上电顺序的处理。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90038.pdf"
+    },
+    {
+      "id": "AN90039",
+      "title": "ESD protection devices for automotive Ethernet applications (100Base-T1, 1000Base-T1)",
+      "titleZh": "汽车以太网（100Base-T1 / 1000Base-T1）的 ESD 保护器件",
+      "type": "应用手册",
+      "topics": ["ESD与浪涌", "汽车电子"],
+      "level": "深水区",
+      "why": "车载以太网要求极低结电容与高共模耐受，普通 TVS 直接上会通信失败。这篇给出针对性的器件参数与测试条件。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90039.pdf"
+    },
+    {
+      "id": "AN11176",
+      "title": "Automotive qualified ESD protection for LVDS interfaces",
+      "titleZh": "车规级 LVDS 接口的 ESD 保护",
+      "type": "应用手册",
+      "topics": ["ESD与浪涌", "汽车电子"],
+      "level": "进阶",
+      "why": "LVDS 差分对加保护器件后，共模与差模的对称性会被破坏。讲清了怎么在满足 ISO 10605 的同时不牺牲信号完整性。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11176.pdf"
+    },
+    {
+      "id": "AN50007",
+      "title": "Applying ISO standard conducted transients to MOSFETs in 12 V, 24 V and 48 V systems",
+      "titleZh": "在 12V/24V/48V 系统中对 MOSFET 施加 ISO 标准传导瞬态",
+      "type": "应用手册",
+      "topics": ["ESD与浪涌", "汽车电子"],
+      "level": "深水区",
+      "why": "ISO 7637-2 的脉冲 1/2a/3a/3b 到底怎么加在真实电路上、MOSFET 需要多大余量。做车载电源输入保护时的标准动作。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50007.pdf"
+    },
+    {
+      "id": "AN90033",
+      "title": "Bidirectional multi-voltage level translator applications using Nexperia's LSF010x auto-sense devices",
+      "titleZh": "用 LSF010x 自动侦测器件做双向多电压电平转换",
+      "type": "应用手册",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "进阶",
+      "why": "无方向控制脚的双向电平转换靠什么工作、上拉电阻怎么定、为什么开漏和推挽要区别对待。1.8V/3.3V/5V 混合系统的实用方案。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90033.pdf"
+    },
+    {
+      "id": "AN10441",
+      "title": "Level shifting techniques in I²C-bus design",
+      "titleZh": "I²C 总线设计中的电平转换技术",
+      "type": "应用手册",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "入门",
+      "why": "I²C 是双向开漏总线，用普通转换器会自锁。这篇讲清单向 MOS 管转换电路的原理与取值，是混合电压 I²C 系统的标准解法。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN10441.pdf"
+    },
+    {
+      "id": "AN90037",
+      "title": "NXS0506 SD-card voltage level translator",
+      "titleZh": "NXS0506 SD 卡电平转换",
+      "type": "应用手册",
+      "topics": ["逻辑与电平转换"],
+      "level": "进阶",
+      "why": "SD 卡在初始化阶段工作在 3.3V、高速模式切到 1.8V，转换器得跟着切。这篇讲清了这种动态切换的实现方式。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90037.pdf"
+    },
+    {
+      "id": "AN10364",
+      "title": "Opto-electrical isolation of the I2C-bus",
+      "titleZh": "I²C 总线的光电隔离",
+      "type": "应用手册",
+      "topics": ["隔离", "接口"],
+      "level": "进阶",
+      "why": "I²C 是双向线，光耦单向传输天然矛盾。这篇给出经典的双光耦加隔离时钟方案，以及它在速率上的代价。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN10364.pdf"
+    },
+    {
+      "id": "AN50001",
+      "title": "Reverse battery protection in automotive applications",
+      "titleZh": "汽车应用中的电池反接保护",
+      "type": "设计指南",
+      "topics": ["汽车电子", "分立器件"],
+      "level": "进阶",
+      "why": "二极管方案压降大、P-MOS 方案要防栅极过压、N-MOS 方案要电荷泵。三种反接保护的取舍与实测对比，车载电源入口必看。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50001.pdf"
+    },
+    {
+      "id": "AN50003",
+      "title": "Driving solenoids in automotive applications",
+      "titleZh": "汽车应用中电磁阀的驱动",
+      "type": "设计指南",
+      "topics": ["汽车电子", "电源"],
+      "level": "进阶",
+      "why": "电磁阀是感性负载，关断时的能量必须有去处。续流二极管、齐纳钳位、有源钳位三种方式对关断时间和器件应力的影响讲得很实在。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50003.pdf"
+    },
+    {
+      "id": "AN50004",
+      "title": "Using power MOSFETs in DC motor control applications",
+      "titleZh": "在直流电机控制中使用功率 MOSFET",
+      "type": "设计指南",
+      "topics": ["汽车电子", "MOSFET"],
+      "level": "进阶",
+      "why": "堵转电流、反电动势、 PWM 频率与开关损耗的权衡，以及 H 桥里为什么要关注体二极管。做电机驱动前的整体图景。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50004.pdf"
+    },
+    {
+      "id": "AN50002",
+      "title": "Automotive LED side light SEPIC DC-to-DC converter design example",
+      "titleZh": "汽车 LED 侧灯 SEPIC 变换器设计实例",
+      "type": "设计指南",
+      "topics": ["电源", "汽车电子"],
+      "level": "深水区",
+      "why": "一份完整的设计实例：为什么这里选 SEPIC 而不是 Buck-Boost、元件怎么算、效率与 EMI 怎么权衡。适合照着走一遍流程。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50002.pdf"
+    },
+    {
+      "id": "AN90017",
+      "title": "Load switches for mobile and computing applications",
+      "titleZh": "移动与计算设备中的负载开关",
+      "type": "应用手册",
+      "topics": ["电源", "分立器件"],
+      "level": "进阶",
+      "why": "负载开关不只是「一个 MOS 管加使能」：浪涌电流限制、反向电流阻断、快速关断都会影响系统可靠性。选型前值得一读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90017.pdf"
+    },
+    {
+      "id": "AN11119",
+      "title": "Medium power small-signal MOSFETs in DC-to-DC conversion",
+      "titleZh": "DC-DC 变换中的中等功率小信号 MOSFET",
+      "type": "应用手册",
+      "topics": ["电源", "MOSFET"],
+      "level": "进阶",
+      "why": "小功率 DC-DC 里，栅极电荷和封装热阻往往比 RDS(on) 更决定效率。这篇讲清小信号 MOSFET 在该场景的选型逻辑。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11119.pdf"
+    },
+    {
+      "id": "AN90034",
+      "title": "Nexperia Precision Electrothermal models in SPICE and VHDL-AMS for Power MOSFETs",
+      "titleZh": "功率 MOSFET 的精密电热模型（SPICE 与 VHDL-AMS）",
+      "type": "应用手册",
+      "topics": ["热与封装", "MOSFET"],
+      "level": "深水区",
+      "why": "普通 SPICE 模型不算温升，算不出热失控。这篇介绍带电热耦合的模型怎么用，适合要做可靠性仿真而不是「跑通就行」的场合。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90034.pdf"
+    },
+    {
+      "id": "AN11304",
+      "title": "AN11304 MOSFET load switch PCB with thermal measurement",
+      "titleZh": "带热测量的 MOSFET 负载开关 PCB",
+      "type": "Layout指南",
+      "topics": ["热与封装", "PCB Layout"],
+      "level": "进阶",
+      "why": "一份可以直接照做的参考布局：负载开关的散热焊盘、测温点位置、铜箔面积与温升的对应关系，都带了实测数据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11304.pdf"
+    },
+    {
+      "id": "AN90016",
+      "title": "Maximum continuous currents in NEXPERIA LFPAK power MOSFETs",
+      "titleZh": "LFPAK 功率 MOSFET 的最大连续电流",
+      "type": "应用手册",
+      "topics": ["MOSFET", "热与封装"],
+      "level": "进阶",
+      "why": "datasheet 上那个「连续电流」是在 25°C 壳温下算的，实际板子上根本达不到。这篇教你怎么按真实热阻反推可用电流。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90016.pdf"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+// 把 data/*.json + curated.json 合并成自包含的 index.html
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const DIR = path.dirname(fileURLToPath(import.meta.url));
+const DATA_DIR = path.join(DIR, 'data');
+
+const COLORS = {
+  TI: '#b3121b',
+  Nexperia: '#0b6b62',
+  ADI: '#1d4e89'
+};
+const ORDER = ['TI', 'Nexperia', 'ADI'];
+
+// --- 读取厂商数据 ---
+const files = fs.existsSync(DATA_DIR)
+  ? fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.json') && f !== 'all.json' && f !== 'curated.json')
+  : [];
+
+const vendors = [];
+const docs = [];
+const seen = new Set();
+const vIndex = new Map(); // vendor -> vendors[] 中的引用
+
+for (const f of files) {
+  const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+  if (!raw.docs || !raw.docs.length) { console.warn(`! ${f} 没有 docs`); continue; }
+  if (!vIndex.has(raw.vendor)) {
+    const v = {
+      vendor: raw.vendor,
+      vendorFull: raw.vendorFull || raw.vendor,
+      site: raw.site || '',
+      intro: raw.intro || '',
+      color: COLORS[raw.vendor] || '#16181d'
+    };
+    vendors.push(v);
+    vIndex.set(raw.vendor, v);
+  } else if (!vIndex.get(raw.vendor).intro && raw.intro) {
+    vIndex.get(raw.vendor).intro = raw.intro;
+  }
+  let kept = 0, dropped = 0;
+  for (const d of raw.docs) {
+    if (!d.url || !d.title) { dropped++; continue; }
+    const key = d.url.replace(/^http:/, 'https:').replace(/#.*$/, '').toLowerCase();
+    if (seen.has(key)) { dropped++; continue; }
+    seen.add(key);
+    docs.push({
+      vendor: raw.vendor,
+      id: d.id || '',
+      title: d.title,
+      titleZh: d.titleZh || '',
+      type: d.type || '应用手册',
+      topics: Array.isArray(d.topics) && d.topics.length ? d.topics : ['其他'],
+      level: d.level || '进阶',
+      why: d.why || '',
+      url: d.url,
+      gated: !!d.gated,
+      gateNote: d.gateNote || '',
+      pick: null
+    });
+    kept++;
+  }
+  console.log(`${raw.vendor} (${f}): 收录 ${kept} 篇${dropped ? `（去重/丢弃 ${dropped}）` : ''}`);
+}
+
+// 按 ORDER 排序厂商
+vendors.sort((a, b) => {
+  const ia = ORDER.indexOf(a.vendor), ib = ORDER.indexOf(b.vendor);
+  return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+});
+
+// --- 精选 ---
+const curatedPath = path.join(DATA_DIR, 'curated.json');
+if (fs.existsSync(curatedPath)) {
+  const cur = JSON.parse(fs.readFileSync(curatedPath, 'utf8'));
+  let rank = 0;
+  for (const p of cur.picks || []) {
+    const hit = docs.find(d =>
+      (p.url && d.url.toLowerCase() === p.url.toLowerCase()) ||
+      (p.id && d.id && d.id.toLowerCase() === p.id.toLowerCase())
+    );
+    if (!hit) { console.warn(`! curated 未匹配: ${p.id || p.url}`); continue; }
+    hit.pick = ++rank;
+    if (p.note) hit.pickNote = p.note;
+  }
+  console.log(`精选命中 ${rank} / ${(cur.picks || []).length}`);
+}
+
+// --- 写出 ---
+const payload = {
+  builtAt: new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' }),
+  vendors,
+  docs
+};
+
+const tpl = fs.readFileSync(path.join(DIR, 'template.html'), 'utf8');
+const json = JSON.stringify(payload).replace(/<\//g, '<\\/');
+const html = tpl.replace('__DATA__', () => json);
+fs.writeFileSync(path.join(DIR, 'index.html'), html, 'utf8');
+fs.writeFileSync(path.join(DATA_DIR, 'all.json'), JSON.stringify(payload, null, 2), 'utf8');
+
+const byV = {};
+docs.forEach(d => byV[d.vendor] = (byV[d.vendor] || 0) + 1);
+console.log(`\n合计 ${docs.length} 篇 -> index.html (${(html.length / 1024).toFixed(0)} KB)`);
+console.log(byV);

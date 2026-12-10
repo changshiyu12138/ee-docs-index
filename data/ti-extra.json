@@ -1,0 +1,262 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SNVA021",
+      "title": "AN-1149 Layout Guidelines for Switching Power Supplies",
+      "titleZh": "开关电源布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "开关电源布局的经典清单：功率环路面积、输入电容紧贴、反馈取样点、地平面与散热焊盘处理。照它画能把开关噪声与误触发问题挡在调试之前。",
+      "url": "https://www.ti.com/lit/an/snva021/snva021.pdf"
+    },
+    {
+      "id": "SNLA302",
+      "title": "High-Speed Layout Guidelines for Reducing EMI for LVDS SerDes Designs",
+      "titleZh": "降低 LVDS SerDes EMI 的高速布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "高速差分链路的辐射几乎全由布局决定：走线对称性、参考平面连续性、连接器与屏蔽接地。读完能判断 SerDes 辐射来自布线不匹配还是回流路径断裂。",
+      "url": "https://www.ti.com/lit/an/snla302/snla302.pdf"
+    },
+    {
+      "id": "SCAA082",
+      "title": "High-Speed Layout Guidelines",
+      "titleZh": "高速布局通用指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "从叠层设计、阻抗控制、过孔返流到 AC 耦合电容位置，系统给出高速板的通用布线规则与常见错误。做多层高速板之前的总纲，比零散经验可靠。",
+      "url": "https://www.ti.com/lit/an/scaa082/scaa082.pdf"
+    },
+    {
+      "id": "SLOA046",
+      "title": "High-Speed Operational Amplifier Layout Made Easy",
+      "titleZh": "高速运放布局其实很简单",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "运放布局只有几件事却决定成败：反馈走线最短、反相端寄生电容最小、电源去耦就近、地平面完整。篇幅短，当天就能改到自己的板子上。",
+      "url": "https://www.ti.com/lit/an/sloa046/sloa046.pdf"
+    },
+    {
+      "id": "SLPA005",
+      "title": "Reducing Ringing Through PCB Layout Techniques",
+      "titleZh": "用 PCB 布局手段抑制振铃",
+      "type": "Layout指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "振铃来自走线电感与容性负载的欠阻尼，不一定要改电路。文档给出靠布局与端接压掉过冲的具体做法，读完能收拾时钟与接口线上的毛刺。",
+      "url": "https://www.ti.com/lit/an/slpa005/slpa005.pdf"
+    },
+    {
+      "id": "SNLA016",
+      "title": "AN-643 EMI/RFI Board Design (Rev. B)",
+      "titleZh": "板级 EMI/RFI 设计",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "老但极实用：分区、屏蔽、滤波、电缆与连接器处理，讲的是板级 EMI 的设计顺序而非零散技巧。EMC 整改时按它的检查项走一遍能省大量试错。",
+      "url": "https://www.ti.com/lit/an/snla016/snla016.pdf"
+    },
+    {
+      "id": "SNVA489",
+      "title": "AN-2162 Simple Success With Conducted EMI From DC-DC Converters",
+      "titleZh": "让 DC-DC 传导 EMI 一次过关",
+      "type": "EMC指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把传导发射拆成差模与共模两条路径，给出输入滤波与布局的具体改法。读完能解释测试曲线某个频段为何翘起，而不是盲目堆电容。",
+      "url": "https://www.ti.com/lit/an/snva489/snva489.pdf"
+    },
+    {
+      "id": "SNVA571",
+      "title": "Fixing EMI Across the Board",
+      "titleZh": "系统级 EMI 整改",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "由电源专家 Maniktala 写的实战总结，讲哪些 EMI 改法真有效、哪些只是心理安慰。适合在做整机 EMC 预测试前建立正确的排查优先级。",
+      "url": "https://www.ti.com/lit/an/snva571/snva571.pdf"
+    },
+    {
+      "id": "SDAA401",
+      "title": "Optimizing EMC in Isolated Designs: 10 PCB Techniques for CISPR and IEC Compliance",
+      "titleZh": "隔离设计 EMC 优化：满足 CISPR 与 IEC 的 10 条 PCB 做法",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "隔离",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "隔离器件的共模瞬态会把噪声耦合过隔离栅，很多设计栽在这里。十条具体 PCB 做法直接对应 CISPR/IEC 测试项，做隔离接口过认证时最省时间。",
+      "url": "https://www.ti.com/lit/an/sdaa401/sdaa401.pdf"
+    },
+    {
+      "id": "SNVA538",
+      "title": "Input Filter Design for Switching Power Supplies",
+      "titleZh": "开关电源的输入滤波器设计",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "输入 LC 滤波器会与电源的负输入阻抗相互作用而振荡。文档给出阻尼设计与稳定性判据，读完能算出需要多大阻尼，而不是靠换容值碰运气。",
+      "url": "https://www.ti.com/lit/an/snva538/snva538.pdf"
+    },
+    {
+      "id": "SLVA633",
+      "title": "Practical Feedback Loop Analysis for Voltage-Mode Boost Converter",
+      "titleZh": "电压模式 Boost 变换器的实用环路分析",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "Boost 的右半平面零点是最容易被忽略的稳定性陷阱。文档从功率级传递函数推到补偿网络取值，读完能估算穿越频率上限并解释负载跳变时的振铃。",
+      "url": "https://www.ti.com/lit/an/slva633/slva633.pdf"
+    },
+    {
+      "id": "SLVA390",
+      "title": "Calculating Efficiency",
+      "titleZh": "效率的计算方法",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "把损耗拆成导通、开关、驱动、磁性与死区各项，并说明怎么用数据手册参数逐项估算。读完能在打样前判断温升与电池续航是否达标。",
+      "url": "https://www.ti.com/lit/an/slva390/slva390.pdf"
+    },
+    {
+      "id": "SNVA207",
+      "title": "AN-1566 Techniques for Thermal Analysis of Switching Power Supply Designs (Rev. A)",
+      "titleZh": "开关电源设计的热分析方法",
+      "type": "设计指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "把热设计做成可算的流程：损耗分解、热阻网络、结温估算与降额。读完能在打样前判断温升是否超限，而不是上电后用手指试温度。",
+      "url": "https://www.ti.com/lit/an/snva207/snva207.pdf"
+    },
+    {
+      "id": "SLYY192",
+      "title": "Fundamentals of Precision ADC Noise Analysis (Rev. A)",
+      "titleZh": "精密 ADC 噪声分析基础",
+      "type": "教材手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "讲透 ΔΣ ADC 的噪声来源与算法：噪声密度、有效位数、参考源与输入缓冲各占多少。读完能自己算系统噪声预算，而不是只信数据手册的 ENOB。",
+      "url": "https://www.ti.com/lit/an/slyy192/slyy192.pdf"
+    },
+    {
+      "id": "SLAA587",
+      "title": "ADC Performance Parameters - Convert the Units Correctly!",
+      "titleZh": "ADC 性能参数：把单位换算对",
+      "type": "应用手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "dBFS、dBc、LSB、Vrms 之间换算错一次，整份测试报告就失去意义。文档统一各指标的定义与换算步骤，读完能核对厂商给出的 ENOB 与噪声密度。",
+      "url": "https://www.ti.com/lit/an/slaa587/slaa587.pdf"
+    },
+    {
+      "id": "SLLA070",
+      "title": "RS-422 and RS-485 Standards Overview and System Configurations",
+      "titleZh": "RS-422 与 RS-485 标准概览与系统配置",
+      "type": "应用手册",
+      "topics": [
+        "接口"
+      ],
+      "level": "入门",
+      "why": "讲清两个标准的电气边界、共模范围与多点拓扑，纠正“RS-485 一定能跑 1200 米”这类误解。布总线前读一遍能避开终端与拓扑的结构性错误。",
+      "url": "https://www.ti.com/lit/an/slla070/slla070.pdf"
+    },
+    {
+      "id": "SLLA431",
+      "title": "Signal Integrity Versus Data Rate and Cable Length for RS-485 Transceivers",
+      "titleZh": "RS-485 收发器的信号完整性、速率与线长关系",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用实测眼图给出速率、线长、终端与抖动之间的取舍边界。读完能判断现场误码究竟是线太长、终端缺失，还是收发器速率选得过高。",
+      "url": "https://www.ti.com/lit/an/slla431/slla431.pdf"
+    },
+    {
+      "id": "SNAA408",
+      "title": "EMI Reduction Strategies With Clocking Devices",
+      "titleZh": "时钟器件的 EMI 抑制策略",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "时钟是整机辐射最大的嫌疑源。文档讲压摆率控制、扩频、输出驱动强度与端接对频谱的影响，读完能判断某个频点的辐射是否由时钟谐波带出。",
+      "url": "https://www.ti.com/lit/an/snaa408/snaa408.pdf"
+    },
+    {
+      "id": "SNLA140",
+      "title": "AN-31 Amplifier Circuit Collection (Rev. D)",
+      "titleZh": "AN-31 放大器电路集",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "几十种经典运放电路的图集：加减法、仪表放大、有源滤波、恒流源、比较器。查电路拓扑最快的一手资料，比在网上翻博客拼凑可靠得多。",
+      "url": "https://www.ti.com/lit/an/snla140/snla140.pdf"
+    },
+    {
+      "id": "SLYY169",
+      "title": "IGBT & SiC Gate Driver Fundamentals",
+      "titleZh": "IGBT 与 SiC 栅极驱动基础",
+      "type": "教材手册",
+      "topics": [
+        "电源",
+        "隔离",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "栅极驱动的完整基础：驱动电流与栅电荷、米勒钳位、去饱和保护、负压关断与隔离耐压。做电机驱动或功率级之前读一遍，能避免炸管级错误。",
+      "url": "https://www.ti.com/lit/an/slyy169/slyy169.pdf"
+    }
+  ]
+}

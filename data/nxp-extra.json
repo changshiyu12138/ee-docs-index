@@ -1,0 +1,87 @@
+{
+  "vendor": "Nexperia",
+  "vendorFull": "Nexperia（安世半导体）",
+  "site": "https://www.nexperia.com",
+  "docs": [
+    {
+      "id": "AN50009",
+      "title": "Power MOSFET applications in automotive BLDC and PMSM drives",
+      "titleZh": "汽车 BLDC 与 PMSM 驱动中的功率 MOSFET 应用",
+      "type": "设计指南",
+      "topics": ["汽车电子", "MOSFET", "电源"],
+      "level": "深水区",
+      "why": "逆变器里导通损耗和开关损耗各占多少，六步换相与 FOC 下的器件应力差别在哪。做电机控制器选型时的定量依据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50009.pdf"
+    },
+    {
+      "id": "AN50016",
+      "title": "MOSFETs for airbag applications",
+      "titleZh": "气囊点火回路中的 MOSFET",
+      "type": "设计指南",
+      "topics": ["汽车电子", "MOSFET"],
+      "level": "深水区",
+      "why": "气囊回路要同时满足毫秒级大电流点火和微安级电阻诊断，两个极端对器件的要求几乎相反。安全件设计的典型难题。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50016.pdf"
+    },
+    {
+      "id": "AN50017",
+      "title": "Multiphase machines in automotive applications",
+      "titleZh": "汽车应用中的多相电机",
+      "type": "设计指南",
+      "topics": ["汽车电子", "电源"],
+      "level": "深水区",
+      "why": "五相、六相电机在缺相时还能降额运行，这是功能安全要求下的容错方案。讲清了多相带来的自由度怎么用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50017.pdf"
+    },
+    {
+      "id": "AN50019",
+      "title": "Thermal boundary condition study on MOSFET packages and PCB substrates",
+      "titleZh": "MOSFET 封装与 PCB 基板的热边界条件研究",
+      "type": "应用手册",
+      "topics": ["热与封装", "PCB Layout"],
+      "level": "深水区",
+      "why": "datasheet 里的 Rth(j-a) 是在标准板上测的，你的板子永远达不到。这篇用仿真说明铜面积、板厚、邻件发热如何改变真实热阻。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50019.pdf"
+    },
+    {
+      "id": "AN50020",
+      "title": "MOSFETs in Power Switch applications",
+      "titleZh": "MOSFET 用作电源开关",
+      "type": "设计指南",
+      "topics": ["电源", "MOSFET"],
+      "level": "进阶",
+      "why": "做 eFuse 或负载开关时，真正难的是短路瞬间的电流限制和 SOA，而不是 RDS(on)。讲清了保护窗口怎么留。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50020.pdf"
+    },
+    {
+      "id": "AN90010",
+      "title": "Pin FMEA for CBT(D) family",
+      "titleZh": "CBT(D) 系列引脚级 FMEA",
+      "type": "应用手册",
+      "topics": ["逻辑与电平转换", "测试测量"],
+      "level": "进阶",
+      "why": "一份现成的引脚级失效模式与影响分析范例。就算不做 CBT 器件，也可以照这个格式给自己板子做一遍 FMEA——很实用的模板。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90010.pdf"
+    },
+    {
+      "id": "AN11358",
+      "title": "Parallel Schottkys as secondary rectifiers in flyback adapter: power losses and junction temperatures",
+      "titleZh": "反激适配器副边并联肖特基的损耗与结温",
+      "type": "应用手册",
+      "topics": ["电源", "热与封装"],
+      "level": "深水区",
+      "why": "并联肖特基并不能简单按数量分电流——正向压降的正温度系数会让电流自动均衡，但热耦合又会反过来影响。带完整反算过程。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11358.pdf"
+    },
+    {
+      "id": "AN11127",
+      "title": "Bidirectional voltage level translators NVT2001/02/03/04/06/08/10, PCA9306, GTL2000/02/03/10",
+      "titleZh": "双向电平转换器选型：NVT2001 系列 / PCA9306 / GTL2000 系列",
+      "type": "选型指南",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "进阶",
+      "why": "同一套原理的不同封装与通道数怎么挑，上拉电阻、驱动能力、速率上限的对应关系一次列清。做混合电压系统时的对照表。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11127.pdf"
+    }
+  ]
+}

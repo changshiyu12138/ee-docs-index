@@ -1,0 +1,264 @@
+{
+  "vendor": "ADI",
+  "vendorFull": "Analog Devices",
+  "site": "https://www.analog.com",
+  "intro": "ADI 文档体系以工程师教育见长：应用笔记盯具体设计问题，官书成体系，Analog Dialogue 长文带方法论。建议按项目卡点查笔记，补原理读《Data Conversion Handbook》。",
+  "docs": [
+    {
+      "id": "AN-136",
+      "title": "PCB Layout Considerations for Non-Isolated Switching Power Supplies",
+      "titleZh": "非隔离开关电源的 PCB 布局考虑",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "开关电源能否一次上电就干净，八成取决于布局。按功率回路面积、地平面、反馈取样点、散热逐项给出规则，读完能在画板阶段消掉大部分噪声。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf"
+    },
+    {
+      "id": "AN-139",
+      "title": "Power Supply Layout and EMI",
+      "titleZh": "电源布局与 EMI",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "专门回答布局如何影响 EMI 测试：热环路、屏蔽层、输入滤波位置与接地过孔的取舍。读完能把辐射整改从试错变成有依据的布局修改。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf"
+    },
+    {
+      "id": "AN-1142",
+      "title": "Techniques for High Speed ADC PCB Layout",
+      "titleZh": "高速 ADC 的 PCB 布局技术",
+      "type": "Layout指南",
+      "topics": [
+        "数据转换",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "高速 ADC 的可用位数常被布局吃掉：输入与时钟走线、电源去耦、地平面、数字输出分离。读完能把 16 位板做成真 16 位而非 12 位有效位。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-1142.pdf"
+    },
+    {
+      "id": "AN-149",
+      "title": "Modeling and Loop Compensation Design of Switching Mode Power Supplies",
+      "titleZh": "开关电源的建模与环路补偿设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "把开关电源当控制环路分析：功率级传递函数、补偿零极点、相位裕度与瞬态响应的对应。读完能自己算补偿，判断电源在负载跳变下会不会振。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-149.pdf"
+    },
+    {
+      "id": "AN-83",
+      "title": "Performance Verification of Low Noise, Low Dropout Regulators",
+      "titleZh": "低噪声低压差稳压器的性能验证",
+      "type": "应用手册",
+      "topics": [
+        "精密测量",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "LDO 的噪声与 PSRR 手册值很难复现。给出正确的测量方法：专用夹具、带宽限制、屏蔽与接地。读完能自建可信测量台，分辨器件噪声与系统噪声。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-83.pdf"
+    },
+    {
+      "id": "AN-159",
+      "title": "Measuring 2nV/√Hz Noise and 120dB Supply Rejection on Linear Regulators",
+      "titleZh": "测量线性稳压器的 2nV/√Hz 噪声与 120dB 电源抑制",
+      "type": "应用手册",
+      "topics": [
+        "精密测量",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "当噪声低到 2nV/√Hz、PSRR 高到 120dB，测量系统本身成为瓶颈。读完理解超低噪声测量的极限，并避免测到自己的测试电路。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-159.pdf"
+    },
+    {
+      "id": "AN-358",
+      "title": "Noise and Operational Amplifier Circuits",
+      "titleZh": "噪声与运算放大器电路",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "经典运放噪声计算手册：噪声增益、源阻抗、反馈网络与多级级联的总输出噪声推导带完整算例。读完能独立做噪声预算，找出主导的那只电阻。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-358.pdf"
+    },
+    {
+      "id": "AN-1026",
+      "title": "High Speed Differential ADC Driver Design Considerations",
+      "titleZh": "高速差分 ADC 驱动器设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "差分驱动器的带宽、失真、噪声与接口匹配共同决定 ADC 的实际动态性能。读完能从 ADC 输入要求反推驱动器指标，选得不失真也不浪费功耗。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-1026.pdf"
+    },
+    {
+      "id": "AN-0990",
+      "title": "Terminating a Differential Amplifier in Single-Ended Input Applications",
+      "titleZh": "单端输入应用中差分放大器的端接",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "单端信号送进差分放大器时，端接电阻与增益网络互相牵制，算错就出现增益偏差与共模偏移。读完能一次算对输入阻抗、增益和共模电平。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-0990.pdf"
+    },
+    {
+      "id": "DCH-CH2",
+      "title": "Chapter 2: Fundamentals of Sampled Data Systems",
+      "titleZh": "《Data Conversion Handbook》第2章：采样数据系统基础",
+      "type": "教材手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "官书基础章：量化、编码、混叠、采样保持与奈奎斯特准则的系统叙述。读完能建立从模拟输入到数字码的完整认知，自学数据转换最省时间的一章。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter2.pdf"
+    },
+    {
+      "id": "DCH-CH5",
+      "title": "Chapter 5: Testing Data Converters",
+      "titleZh": "《Data Conversion Handbook》第5章：数据转换器测试",
+      "type": "教材手册",
+      "topics": [
+        "测试测量",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "讲清静态与动态指标怎么真正测出来：直方图测 DNL/INL、FFT 测 SNR/SFDR，以及对信号源与时钟纯净度的要求。读完能自建可信评估台。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter5.pdf"
+    },
+    {
+      "id": "DCH-CH6",
+      "title": "Chapter 6: Interfacing to Data Converters",
+      "titleZh": "《Data Conversion Handbook》第6章：与数据转换器的接口",
+      "type": "教材手册",
+      "topics": [
+        "数据转换",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "从模拟前端的驱动、滤波、电平匹配讲到数字侧输出时序、LVDS/CMOS 接口与时钟回传。读完能避开采样时钟与数据输出之间的时序陷阱。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter6.pdf"
+    },
+    {
+      "id": "DCH-CH7",
+      "title": "Chapter 7: Data Converter Support Circuits",
+      "titleZh": "《Data Conversion Handbook》第7章：数据转换器的支持电路",
+      "type": "教材手册",
+      "topics": [
+        "数据转换",
+        "电源",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "基准源、基准缓冲、电源去耦与运放供电这些配角，实际决定转换器能否达标称精度。读完明白 16 位系统为何常被一只基准拖到 12 位。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter7.pdf"
+    },
+    {
+      "id": "DCH-CH9",
+      "title": "Chapter 9: Hardware Design Techniques",
+      "titleZh": "《Data Conversion Handbook》第9章：硬件设计技术",
+      "type": "教材手册",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "把接地、屏蔽、去耦、布局、屏蔽盒与低噪声供电汇成一章，是混合信号硬件的集大成材料。读完能系统规划精密板的地区域与电源结构。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter9.pdf"
+    },
+    {
+      "id": "AD-GROUNDING",
+      "title": "Staying Well Grounded",
+      "titleZh": "Analog Dialogue：把接地做对",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用回流电流的视角解释地平面、分割地与星形接地的适用边界。读完能判断什么时候分割地是错的，并用回流路径而不是习惯来规划地平面。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/staying-well-grounded.html"
+    },
+    {
+      "id": "AD-ADC-NOISE",
+      "title": "ADC Input Noise: The Good The Bad and The Ugly. Is No Noise Good Noise?",
+      "titleZh": "Analog Dialogue：ADC 输入噪声的好坏之分",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "讨论输入噪声是敌是友：抖动与噪声如何影响量化、何时能改善 SFDR、何时只吃分辨率。读完能判断前端该不该加噪、加多少。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/adc-input-noise.html"
+    },
+    {
+      "id": "TA-EMI-3",
+      "title": "Passing EMI Compliance Testing the First Time—Part 3: From Schematic to Placement and Grounding Architecture",
+      "titleZh": "一次通过 EMI 认证之三：从原理图到布局与接地架构",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "用电磁场视角讲布局如何决定辐射测试结果：地从原理图阶段就已定下，接地架构最难返工。读完能在投板前做出通过 EMI 的架构决策。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-3.html"
+    },
+    {
+      "id": "TA-EMI-5",
+      "title": "Passing EMI Compliance Testing the First Time—Part 5: Advanced Consideration for Precision Analog, Shielding, and Thermal Management",
+      "titleZh": "一次通过 EMI 认证之五：精密模拟、屏蔽与热管理进阶",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "聚焦精密模拟在 EMI 压力下的表现、屏蔽罩的正确用法与热设计对 EMC 的连带影响。读完能处理指标很好却一进暗室就超标的案例。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-5.html"
+    },
+    {
+      "id": "TA-LOOP-1",
+      "title": "Understand Power Supply Loop Stability and Loop Compensation - Part 1: Basic Concepts and Tools",
+      "titleZh": "理解电源环路稳定性与环路补偿（一）：基本概念与工具",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用伯德图讲清穿越频率、相位裕度与瞬态过冲的定量关系，并介绍环路增益实测方法。读完能判断补偿是否足够，而不只看纹波小就以为稳。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-supply-loop-stability-loop-compensation.html"
+    },
+    {
+      "id": "TA-ISOLATION",
+      "title": "Digital Isolation Technology: Putting Safety and Data Integrity First, Last, and Always",
+      "titleZh": "数字隔离技术：把安全与数据完整性放在首位",
+      "type": "技术文章",
+      "topics": [
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "讲清数字隔离的三种物理机制、隔离等级与安规认证，以及共模瞬变抗扰度为何比速率更关键。读完能为工业接口选对隔离方案与两侧供电。",
+      "url": "https://www.analog.com/en/signals/articles/putting-safety-data-integrity-first-last-and-always.html"
+    }
+  ]
+}

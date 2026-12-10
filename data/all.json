@@ -1,0 +1,2742 @@
+{
+  "builtAt": "2026/12/10",
+  "vendors": [
+    {
+      "vendor": "TI",
+      "vendorFull": "Texas Instruments",
+      "site": "https://www.ti.com",
+      "intro": "TI 每篇文献都有编号（Literature Number），前缀就代表文档性质：SLYT 是《Analog Design Journal》杂志文章，最接近「行业实践经验」；SLUP 是电源设计研讨会（PSDS）讲义；SZZA 偏封装与 EMI；SLAA/SLVA 是应用报告。想找方法论优先看 SLYT，想找某一类电路的完整推导看 SBOA。",
+      "color": "#b3121b"
+    },
+    {
+      "vendor": "Nexperia",
+      "vendorFull": "Nexperia（安世半导体）",
+      "site": "https://www.nexperia.com",
+      "intro": "安世的文档走的是「分立器件怎么真的用起来」这条线，别的厂不太写。编号有规律：AN5xxxx 是应用层设计笔记（汽车、电机、LED 驱动），AN9xxxx 是器件层设计指南（栅极驱动、SOA、热设计、ESD、GaN），AN11xxx 是较早的应用笔记。想看热设计和开关损耗，直接翻 AN9 系列。",
+      "color": "#0b6b62"
+    },
+    {
+      "vendor": "ADI",
+      "vendorFull": "Analog Devices",
+      "site": "https://www.analog.com",
+      "intro": "ADI 的文档体系里最值钱的是 MT 系列教程（MT-001 到 MT-101，共 101 篇），它是一套从采样定理讲到接地的完整模拟电路课程，比绝大多数教材讲得清楚。其次是 AN 系列应用笔记和几本免费的设计手册。建议从 MT-101 去耦、MT-031 接地、MT-002 采样定理这三篇切入。",
+      "color": "#1d4e89"
+    }
+  ],
+  "docs": [
+    {
+      "vendor": "ADI",
+      "id": "MT-101",
+      "title": "MT-101: Decoupling Techniques",
+      "titleZh": "去耦技术",
+      "type": "系列教程",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "把「0.1µF 去耦电容」这个所有人都在抄的习惯拆开讲：电容的 ESL 从哪来、为什么 10µF 和 0.01µF 要并联、地平面比电容值更重要。读完你会重新审视自己板子上每一颗去耦电容。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 1,
+      "pickNote": "先读这篇。去耦不是「每个电源脚放 0.1µF」，而是一整条从电源到地的低阻抗路径。"
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-031",
+      "title": "MT-031: Grounding Data Converters and Solving the Mystery of \"AGND\" and \"DGND\"",
+      "titleZh": "数据转换器的接地：破解 AGND 与 DGND 之谜",
+      "type": "系列教程",
+      "topics": [
+        "PCB Layout",
+        "数据转换",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "电子工程里被误解最深的一个问题。它说清楚了 AGND 和 DGND 其实是同一块铜皮、分开的只是噪声电流路径，以及混合信号芯片的地该怎么接。画过 ADC 板子的人都该读。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-031.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 2,
+      "pickNote": "接着读接地。AGND 和 DGND 是同一块铜皮——这句话能纠正很多年的误解。"
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-002",
+      "title": "MT-002: What the Nyquist Criterion Means to Your Sampled Data System Design",
+      "titleZh": "奈奎斯特准则对采样系统设计到底意味着什么",
+      "type": "系列教程",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "采样定理人人背过，但「为什么实际要过采样 2.5 倍以上」「混叠在频谱上长什么样」很少有人讲透。抗混叠滤波器怎么定阶数，看完这篇就有依据了。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-004",
+      "title": "MT-004: The Good, the Bad, and the Ugly Aspects of ADC Input Noise-Is No Noise Good Noise?",
+      "titleZh": "ADC 输入噪声的好坏与丑陋——没有噪声就是好噪声吗？",
+      "type": "系列教程",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "反直觉的一篇：少量输入噪声能改善 ADC 的量化失真（抖动效应）。理解了它，你才知道什么时候该加噪声、什么时候必须把噪声压到底。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-004.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-006",
+      "title": "MT-006: ADC Noise Figure-An Often Misunderstood and Misinterpreted Specification",
+      "titleZh": "ADC 噪声系数——一个常被误解的指标",
+      "type": "系列教程",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "把射频里的噪声系数概念正确搬到 ADC 上，讲清 SNR、满量程、带宽三者的换算关系。做接收链路预算时，这篇能救你于错误估算。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-006.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-008",
+      "title": "MT-008: Converting Oscillator Phase Noise to Time Jitter",
+      "titleZh": "把振荡器相位噪声换算成时间抖动",
+      "type": "系列教程",
+      "topics": [
+        "时钟与射频",
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "高速 ADC 采样时钟的抖动直接吃掉 SNR，但 datasheet 只给相位噪声曲线。这篇给出两者的换算公式和积分带宽怎么取，是做时钟方案时的必备工具。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-008.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-020",
+      "title": "MT-020: ADC Architectures I: The Flash Converter",
+      "titleZh": "ADC 架构（一）：闪速转换器",
+      "type": "系列教程",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "MT-020 到 MT-027 是一整套 ADC 架构课。闪速型是理解所有 ADC 的起点：为什么它最快、为什么它功耗高、为什么位数上不去。建议按序号连着读。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-020.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-021",
+      "title": "MT-021 ADC Architectures II: Successive Approximation ADCs",
+      "titleZh": "ADC 架构（二）：逐次逼近型 ADC",
+      "type": "系列教程",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "SAR ADC 是嵌入式设计里最常用的类型。这篇讲清电荷再分配 DAC 的工作原理、采样保持开关的影响，以及为什么 SAR 的输入驱动要求那么苛刻。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-021.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-022",
+      "title": "MT-022: ADC Architectures III, Sigma-Delta ADC Basics",
+      "titleZh": "ADC 架构（三）：Σ-Δ ADC 基础",
+      "type": "系列教程",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "过采样加噪声整形，用 1 位量化器换 24 位精度。搞懂 Σ-Δ 之后，你才能理解为什么称重、测温、音频这些场合非它不可。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-022.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-024",
+      "title": "MT-024: ADC Architectures V: Pipelined Subranging ADCs",
+      "titleZh": "ADC 架构（五）：流水线型 ADC",
+      "type": "系列教程",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "高速中高精度场合的主力架构。讲清级间余量放大、数字校正怎么补掉子 ADC 的误差，以及流水线延迟对系统环路的实际影响。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-024.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-013",
+      "title": "MT-013: Evaluating High Speed DAC Performance",
+      "titleZh": "如何评估高速 DAC 的性能",
+      "type": "系列教程",
+      "topics": [
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "DAC 的指标比 ADC 更难测：SFDR、IMD、建立时间彼此牵制。这篇讲的是怎么在实验室里真正把这些数字测出来，而不是只信 datasheet。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-013.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-087",
+      "title": "MT-087: Voltage References",
+      "titleZh": "电压基准",
+      "type": "系列教程",
+      "topics": [
+        "精密测量",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "基准源是整个测量精度的天花板。带隙、埋齐纳、XFET 三种原理的取舍，初始精度与温漂哪个更致命，怎么算基准误差对系统的影响——都在这一篇里。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-087.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-033",
+      "title": "MT-033: Voltage Feedback Op Amp Gain and Bandwidth",
+      "titleZh": "电压反馈运放的增益与带宽",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "增益带宽积到底怎么用、为什么闭环带宽 = GBW/噪声增益、压摆率什么时候才是真正的瓶颈。运放选型的第一课，比看 datasheet 参数表有用得多。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-033.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-035",
+      "title": "MT-035: Op Amp Inputs, Outputs, Single-Supply, and Rail-to-Rail Issues",
+      "titleZh": "运放的输入、输出、单电源与轨到轨问题",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "「轨到轨」是个营销词，实际能到多近、只在轻载时成立、输入共模范围还分两种。这篇专治单电源设计里那些莫名其妙的削顶和失真。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-035.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-037",
+      "title": "MT-037: Op Amp Input Offset Voltage",
+      "titleZh": "运放的输入失调电压",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "失调电压随温度漂移才是真正的问题，初始值反而好修。讲清 Vos 与漂移的关系、斩波与自动调零怎么选，以及直流误差预算该怎么列。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-037.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-049",
+      "title": "MT-049: Op Amp Total Output Noise Calculations for a Single-Pole System",
+      "titleZh": "单极点系统的运放输出总噪声计算",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "噪声计算最实用的一篇：把电压噪声、电流噪声乘源阻抗、电阻热噪声三项合成，再用噪声带宽积分。照着算一遍，你就不会再被 nV/√Hz 这种参数唬住。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-049.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 8,
+      "pickNote": "噪声计算的模板文：三项噪声合成 + 噪声带宽积分，照着算一遍就懂了。"
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-050",
+      "title": "MT-050: Op Amp Total Output Noise Calculations for Second-Order System",
+      "titleZh": "二阶系统的运放输出总噪声计算",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "MT-049 的续集。当电路里有二阶低通或 ADC 驱动滤波器时，噪声带宽的算法会变，这篇给出闭环下的正确积分方式。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-050.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-056",
+      "title": "MT-056: High Speed Voltage Feedback Op Amps",
+      "titleZh": "高速电压反馈运放",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "高速运放不是「带宽大的普通运放」：输入电容、反馈电阻、PCB 寄生电容会一起把相位裕度吃掉。做高速信号链前先读这篇，能省掉几轮打样。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-056.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-063",
+      "title": "MT-063: Basic Three Op Amp In-Amp Configuration",
+      "titleZh": "三运放仪表放大器基础",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "三运放拓扑是仪表放大器的标准答案，但 CMRR 取决于电阻匹配这件事常被忽略。MT-062/063/068 连着读，仪表放大器就不会再选错。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-063.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-068",
+      "title": "MT-068: Difference and Current Sense Amplifiers",
+      "titleZh": "差分放大器与电流检测放大器",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "高边电流检测的难点全在共模电压和增益误差上。这篇讲清为什么普通差分电路做不了高边检测，以及专用电流检测放大器内部补了什么。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-068.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-076",
+      "title": "MT-076: Differential Driver Analysis",
+      "titleZh": "差分驱动器的分析",
+      "type": "系列教程",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "驱动高速 ADC 的差分电路，最难的是共模电平与带宽的折中。这篇做了完整的误差与带宽分析，是设计 ADC 前端时最实在的一份推导。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-076.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-083",
+      "title": "MT-083: Comparators",
+      "titleZh": "比较器",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "比较器不是「开环运放」。迟滞怎么加、输入过驱与传输延迟的关系、为什么输出级结构决定了它不能当运放用——都是踩过坑才明白的事。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-083.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-086",
+      "title": "MT-086: Fundamentals of Phase Locked Loops (PLLs)",
+      "titleZh": "锁相环基础",
+      "type": "系列教程",
+      "topics": [
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "环路带宽、相位裕度、鉴相器增益这些概念，用一篇教程讲明白。做时钟树或者给 ADC 配采样时钟时，这是绕不开的基础。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-086.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-090",
+      "title": "MT-090: Sample-and-Hold Amplifiers",
+      "titleZh": "采样保持放大器",
+      "type": "系列教程",
+      "topics": [
+        "数据转换",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "采样保持的孔径抖动、馈通、保持电容下垂，直接决定系统能到多少位。理解它才能看懂 ADC 内部采样开关对外部驱动的要求。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-090.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-092",
+      "title": "MT-092: Electrostatic Discharge (ESD)",
+      "titleZh": "静电放电（ESD）",
+      "type": "系列教程",
+      "topics": [
+        "ESD与浪涌",
+        "分立器件"
+      ],
+      "level": "入门",
+      "why": "人体模型、机器模型、带电器件模型到底差在哪，芯片内部的 ESD 结构为什么扛不住板级浪涌。做接口防护前的基础课。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-092.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-093",
+      "title": "MT-093: Thermal Design Basics",
+      "titleZh": "热设计基础",
+      "type": "系列教程",
+      "topics": [
+        "热与封装",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "热阻、结温、PCB 铜箔散热能力怎么算。小功率线性稳压和功率器件布局时最实用的一篇，公式少、结论硬。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-093.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-095",
+      "title": "MT-095: EMI, RFI, and Shielding Concepts",
+      "titleZh": "EMI、RFI 与屏蔽概念",
+      "type": "系列教程",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从电磁场角度解释辐射怎么产生、屏蔽罩为什么接地方式不对就完全没用。做 EMC 整改时，这篇能帮你判断是该加屏蔽还是该改走线。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-095.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-096",
+      "title": "MT-096: RFI Rectification Concepts",
+      "titleZh": "射频干扰整流效应",
+      "type": "系列教程",
+      "topics": [
+        "EMC与信号完整性",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "为什么手机靠近时运放输出会漂、ADC 读数会跳？因为 PN 结把射频整流成了直流失调。这是最难查的一类故障，读完你就有了排查方向。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-096.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-098",
+      "title": "MT-098: Low Voltage Logic Interfacing",
+      "titleZh": "低压逻辑接口",
+      "type": "系列教程",
+      "topics": [
+        "逻辑与电平转换",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "1.8V 器件接 3.3V 系统时的电平兼容判据，不是看 VIH/VIL 够不够那么简单。什么时候能直连、什么时候必须加转换器，这篇给了明确规则。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-098.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-100",
+      "title": "MT-100: Breadboarding and Prototyping Techniques",
+      "titleZh": "面包板与原型验证技术",
+      "type": "系列教程",
+      "topics": [
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "为什么面包板上的精密电路永远测不准——接触电阻、寄生电感、地弹。想做一块能用的验证板而不是一堆接触不良，先读这篇。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-100.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-088",
+      "title": "MT-088: Analog Switches and Multiplexers Basics",
+      "titleZh": "模拟开关与多路复用器基础",
+      "type": "系列教程",
+      "topics": [
+        "接口",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "导通电阻、电荷注入、关断隔离这些参数怎么影响你的信号。多路采集系统里，开关往往是精度损失最隐蔽的一环。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-088.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "MT-081",
+      "title": "MT-081: RMS to DC Converters",
+      "titleZh": "真有效值（RMS）转直流转换器",
+      "type": "系列教程",
+      "topics": [
+        "精密测量",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "有效值测量在非正弦波形下极易出错。这篇讲清热式与计算式两种原理的差异、波峰因数带来的误差，是做功率测量时的关键一课。",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-081.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-136",
+      "title": "PCB Layout Considerations for Non-Isolated Switching Power Supplies",
+      "titleZh": "非隔离开关电源的 PCB 布局考虑",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "开关电源能否一次上电就干净，八成取决于布局。按功率回路面积、地平面、反馈取样点、散热逐项给出规则，读完能在画板阶段消掉大部分噪声。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-139",
+      "title": "Power Supply Layout and EMI",
+      "titleZh": "电源布局与 EMI",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "专门回答布局如何影响 EMI 测试：热环路、屏蔽层、输入滤波位置与接地过孔的取舍。读完能把辐射整改从试错变成有依据的布局修改。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-1142",
+      "title": "Techniques for High Speed ADC PCB Layout",
+      "titleZh": "高速 ADC 的 PCB 布局技术",
+      "type": "Layout指南",
+      "topics": [
+        "数据转换",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "高速 ADC 的可用位数常被布局吃掉：输入与时钟走线、电源去耦、地平面、数字输出分离。读完能把 16 位板做成真 16 位而非 12 位有效位。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-1142.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 5,
+      "pickNote": "高速 ADC 的有效位数是布局吃掉的。读完你会知道参考面和时钟走线该怎么做。"
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-149",
+      "title": "Modeling and Loop Compensation Design of Switching Mode Power Supplies",
+      "titleZh": "开关电源的建模与环路补偿设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "把开关电源当控制环路分析：功率级传递函数、补偿零极点、相位裕度与瞬态响应的对应。读完能自己算补偿，判断电源在负载跳变下会不会振。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-149.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 9,
+      "pickNote": "电源环路补偿从抄参考设计变成自己算，判断负载跳变会不会振荡。"
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-83",
+      "title": "Performance Verification of Low Noise, Low Dropout Regulators",
+      "titleZh": "低噪声低压差稳压器的性能验证",
+      "type": "应用手册",
+      "topics": [
+        "精密测量",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "LDO 的噪声与 PSRR 手册值很难复现。给出正确的测量方法：专用夹具、带宽限制、屏蔽与接地。读完能自建可信测量台，分辨器件噪声与系统噪声。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-83.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-159",
+      "title": "Measuring 2nV/√Hz Noise and 120dB Supply Rejection on Linear Regulators",
+      "titleZh": "测量线性稳压器的 2nV/√Hz 噪声与 120dB 电源抑制",
+      "type": "应用手册",
+      "topics": [
+        "精密测量",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "当噪声低到 2nV/√Hz、PSRR 高到 120dB，测量系统本身成为瓶颈。读完理解超低噪声测量的极限，并避免测到自己的测试电路。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-159.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-358",
+      "title": "Noise and Operational Amplifier Circuits",
+      "titleZh": "噪声与运算放大器电路",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "经典运放噪声计算手册：噪声增益、源阻抗、反馈网络与多级级联的总输出噪声推导带完整算例。读完能独立做噪声预算，找出主导的那只电阻。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-358.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-1026",
+      "title": "High Speed Differential ADC Driver Design Considerations",
+      "titleZh": "高速差分 ADC 驱动器设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "差分驱动器的带宽、失真、噪声与接口匹配共同决定 ADC 的实际动态性能。读完能从 ADC 输入要求反推驱动器指标，选得不失真也不浪费功耗。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-1026.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AN-0990",
+      "title": "Terminating a Differential Amplifier in Single-Ended Input Applications",
+      "titleZh": "单端输入应用中差分放大器的端接",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "单端信号送进差分放大器时，端接电阻与增益网络互相牵制，算错就出现增益偏差与共模偏移。读完能一次算对输入阻抗、增益和共模电平。",
+      "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-0990.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "DCH-CH2",
+      "title": "Chapter 2: Fundamentals of Sampled Data Systems",
+      "titleZh": "《Data Conversion Handbook》第2章：采样数据系统基础",
+      "type": "教材手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "官书基础章：量化、编码、混叠、采样保持与奈奎斯特准则的系统叙述。读完能建立从模拟输入到数字码的完整认知，自学数据转换最省时间的一章。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter2.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "DCH-CH5",
+      "title": "Chapter 5: Testing Data Converters",
+      "titleZh": "《Data Conversion Handbook》第5章：数据转换器测试",
+      "type": "教材手册",
+      "topics": [
+        "测试测量",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "讲清静态与动态指标怎么真正测出来：直方图测 DNL/INL、FFT 测 SNR/SFDR，以及对信号源与时钟纯净度的要求。读完能自建可信评估台。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter5.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "DCH-CH6",
+      "title": "Chapter 6: Interfacing to Data Converters",
+      "titleZh": "《Data Conversion Handbook》第6章：与数据转换器的接口",
+      "type": "教材手册",
+      "topics": [
+        "数据转换",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "从模拟前端的驱动、滤波、电平匹配讲到数字侧输出时序、LVDS/CMOS 接口与时钟回传。读完能避开采样时钟与数据输出之间的时序陷阱。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter6.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "DCH-CH7",
+      "title": "Chapter 7: Data Converter Support Circuits",
+      "titleZh": "《Data Conversion Handbook》第7章：数据转换器的支持电路",
+      "type": "教材手册",
+      "topics": [
+        "数据转换",
+        "电源",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "基准源、基准缓冲、电源去耦与运放供电这些配角，实际决定转换器能否达标称精度。读完明白 16 位系统为何常被一只基准拖到 12 位。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter7.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "DCH-CH9",
+      "title": "Chapter 9: Hardware Design Techniques",
+      "titleZh": "《Data Conversion Handbook》第9章：硬件设计技术",
+      "type": "教材手册",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "把接地、屏蔽、去耦、布局、屏蔽盒与低噪声供电汇成一章，是混合信号硬件的集大成材料。读完能系统规划精密板的地区域与电源结构。",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/Data-Conversion-Handbook/Chapter9.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AD-GROUNDING",
+      "title": "Staying Well Grounded",
+      "titleZh": "Analog Dialogue：把接地做对",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用回流电流的视角解释地平面、分割地与星形接地的适用边界。读完能判断什么时候分割地是错的，并用回流路径而不是习惯来规划地平面。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/staying-well-grounded.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "AD-ADC-NOISE",
+      "title": "ADC Input Noise: The Good The Bad and The Ugly. Is No Noise Good Noise?",
+      "titleZh": "Analog Dialogue：ADC 输入噪声的好坏之分",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "讨论输入噪声是敌是友：抖动与噪声如何影响量化、何时能改善 SFDR、何时只吃分辨率。读完能判断前端该不该加噪、加多少。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/adc-input-noise.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "TA-EMI-3",
+      "title": "Passing EMI Compliance Testing the First Time—Part 3: From Schematic to Placement and Grounding Architecture",
+      "titleZh": "一次通过 EMI 认证之三：从原理图到布局与接地架构",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "用电磁场视角讲布局如何决定辐射测试结果：地从原理图阶段就已定下，接地架构最难返工。读完能在投板前做出通过 EMI 的架构决策。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-3.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "TA-EMI-5",
+      "title": "Passing EMI Compliance Testing the First Time—Part 5: Advanced Consideration for Precision Analog, Shielding, and Thermal Management",
+      "titleZh": "一次通过 EMI 认证之五：精密模拟、屏蔽与热管理进阶",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "聚焦精密模拟在 EMI 压力下的表现、屏蔽罩的正确用法与热设计对 EMC 的连带影响。读完能处理指标很好却一进暗室就超标的案例。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passing-emi-compliance-testing-the-first-time-part-5.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "TA-LOOP-1",
+      "title": "Understand Power Supply Loop Stability and Loop Compensation - Part 1: Basic Concepts and Tools",
+      "titleZh": "理解电源环路稳定性与环路补偿（一）：基本概念与工具",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用伯德图讲清穿越频率、相位裕度与瞬态过冲的定量关系，并介绍环路增益实测方法。读完能判断补偿是否足够，而不只看纹波小就以为稳。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-supply-loop-stability-loop-compensation.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "ADI",
+      "id": "TA-ISOLATION",
+      "title": "Digital Isolation Technology: Putting Safety and Data Integrity First, Last, and Always",
+      "titleZh": "数字隔离技术：把安全与数据完整性放在首位",
+      "type": "技术文章",
+      "topics": [
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "讲清数字隔离的三种物理机制、隔离等级与安规认证，以及共模瞬变抗扰度为何比速率更关键。读完能为工业接口选对隔离方案与两侧供电。",
+      "url": "https://www.analog.com/en/signals/articles/putting-safety-data-integrity-first-last-and-always.html",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50009",
+      "title": "Power MOSFET applications in automotive BLDC and PMSM drives",
+      "titleZh": "汽车 BLDC 与 PMSM 驱动中的功率 MOSFET 应用",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "MOSFET",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "逆变器里导通损耗和开关损耗各占多少，六步换相与 FOC 下的器件应力差别在哪。做电机控制器选型时的定量依据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50009.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50016",
+      "title": "MOSFETs for airbag applications",
+      "titleZh": "气囊点火回路中的 MOSFET",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "MOSFET"
+      ],
+      "level": "深水区",
+      "why": "气囊回路要同时满足毫秒级大电流点火和微安级电阻诊断，两个极端对器件的要求几乎相反。安全件设计的典型难题。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50016.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50017",
+      "title": "Multiphase machines in automotive applications",
+      "titleZh": "汽车应用中的多相电机",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "五相、六相电机在缺相时还能降额运行，这是功能安全要求下的容错方案。讲清了多相带来的自由度怎么用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50017.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50019",
+      "title": "Thermal boundary condition study on MOSFET packages and PCB substrates",
+      "titleZh": "MOSFET 封装与 PCB 基板的热边界条件研究",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "datasheet 里的 Rth(j-a) 是在标准板上测的，你的板子永远达不到。这篇用仿真说明铜面积、板厚、邻件发热如何改变真实热阻。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50019.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50020",
+      "title": "MOSFETs in Power Switch applications",
+      "titleZh": "MOSFET 用作电源开关",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "做 eFuse 或负载开关时，真正难的是短路瞬间的电流限制和 SOA，而不是 RDS(on)。讲清了保护窗口怎么留。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50020.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90010",
+      "title": "Pin FMEA for CBT(D) family",
+      "titleZh": "CBT(D) 系列引脚级 FMEA",
+      "type": "应用手册",
+      "topics": [
+        "逻辑与电平转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "一份现成的引脚级失效模式与影响分析范例。就算不做 CBT 器件，也可以照这个格式给自己板子做一遍 FMEA——很实用的模板。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90010.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11358",
+      "title": "Parallel Schottkys as secondary rectifiers in flyback adapter: power losses and junction temperatures",
+      "titleZh": "反激适配器副边并联肖特基的损耗与结温",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "热与封装"
+      ],
+      "level": "深水区",
+      "why": "并联肖特基并不能简单按数量分电流——正向压降的正温度系数会让电流自动均衡，但热耦合又会反过来影响。带完整反算过程。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11358.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11127",
+      "title": "Bidirectional voltage level translators NVT2001/02/03/04/06/08/10, PCA9306, GTL2000/02/03/10",
+      "titleZh": "双向电平转换器选型：NVT2001 系列 / PCA9306 / GTL2000 系列",
+      "type": "选型指南",
+      "topics": [
+        "逻辑与电平转换",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "同一套原理的不同封装与通道数怎么挑，上拉电阻、驱动能力、速率上限的对应关系一次列清。做混合电压系统时的对照表。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11127.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11158",
+      "title": "Understanding power MOSFET data sheet parameters",
+      "titleZh": "读懂功率 MOSFET 数据手册里的参数",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "分立器件"
+      ],
+      "level": "入门",
+      "why": "RDS(on) 标的是 25°C 还是 125°C、VGS(th) 的范围为什么那么宽、SOA 曲线怎么用——把 datasheet 里那些含糊的地方一次讲清。选型前必读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11158.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90001",
+      "title": "Designing in MOSFETs for safe and reliable gate-drive operation",
+      "titleZh": "为安全可靠的栅极驱动设计 MOSFET",
+      "type": "设计指南",
+      "topics": [
+        "MOSFET",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "栅极电阻怎么定、米勒平台期间为什么会误导通、负压尖峰怎么防。MOSFET 炸管十次有八次出在栅极，这篇是最系统的排查依据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90001.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 10,
+      "pickNote": "MOSFET 炸管八次出在栅极。这篇是最系统的栅极驱动排查依据。"
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11160",
+      "title": "Designing RC snubbers",
+      "titleZh": "RC 缓冲电路的设计",
+      "type": "应用手册",
+      "topics": [
+        "EMC与信号完整性",
+        "MOSFET"
+      ],
+      "level": "深水区",
+      "why": "开关节点的振铃怎么测、RC snubber 的电阻电容怎么算、为什么乱加 snubber 会让效率掉得比 EMI 改善还多。给出的是可计算的方法而不是经验值。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11160.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 11,
+      "pickNote": "开关节点的振铃怎么定量，snubber 怎么算——不是靠试。"
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90011",
+      "title": "Half-bridge MOSFET switching and its impact on EMC",
+      "titleZh": "半桥 MOSFET 开关及其对 EMC 的影响",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "MOSFET"
+      ],
+      "level": "深水区",
+      "why": "把 dv/dt、di/dt 与辐射发射的关系量化，再讲清死区时间、体二极管反向恢复怎么变成共模噪声源。做电机驱动和同步整流的必读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90011.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90004",
+      "title": "Probing considerations for fast switching applications",
+      "titleZh": "快速开关电路的探头使用注意事项",
+      "type": "应用手册",
+      "topics": [
+        "测试测量",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "你测到的 80V 尖峰可能只是探头的地线环拾取的。这篇讲清探头带宽、接地弹簧、共模干扰对波形的影响——不读它，你会为不存在的振铃改三天板子。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90004.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11243",
+      "title": "Failure signature of electrical overstress on MOSFETs",
+      "titleZh": "MOSFET 电过应力失效的特征识别",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "炸开的管子能告诉你死因：栅氧击穿、雪崩、闩锁、过流熔融在显微镜下形态不同。做失效分析或者想避免二次炸机时非常有用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11243.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50006",
+      "title": "Power MOSFETs in linear mode",
+      "titleZh": "功率 MOSFET 的线性区工作",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "热与封装"
+      ],
+      "level": "深水区",
+      "why": "软启动、电子负载、热插拔都会让 MOSFET 落在饱和区，此时 SOA 与热失控才是真限制，RDS(on) 毫无意义。这篇是线性区应用的生死线。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50006.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90015",
+      "title": "Reverse bias Safe Operating Area (SOA) of rectifiers",
+      "titleZh": "整流二极管的反偏安全工作区",
+      "type": "应用手册",
+      "topics": [
+        "分立器件",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "二极管也会被反向恢复过程打坏，而 datasheet 通常只给一个浪涌电流值。这篇讲清反向 SOA 的边界条件与怎么在电路里留余量。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90015.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50014",
+      "title": "Understanding the MOSFET peak drain current rating",
+      "titleZh": "理解 MOSFET 的峰值漏极电流额定值",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "那个动辄几百安的 Id(peak) 是硅片极限，不是封装和 PCB 能承受的。这篇解释额定值怎么来的、什么条件下必须打折。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50014.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90009",
+      "title": "Leakage of small-signal MOSFETs",
+      "titleZh": "小信号 MOSFET 的漏电流",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "做高阻节点、采样保持或低功耗开关时，nA 级漏电就足以毁掉精度。这篇给出漏电随温度变化的规律和选型建议。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90009.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50005",
+      "title": "Paralleling power MOSFETs in high power applications",
+      "titleZh": "大功率应用中并联功率 MOSFET",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "并联均流靠的不是挑同一批次的管子，而是正温度系数带来的自动均流——前提是布局对称。讲清了栅极电阻、源极电感和动态均流的关系。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50005.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90031",
+      "title": "Zener diodes - physical basics, parameters and application examples",
+      "titleZh": "稳压二极管：原理、参数与应用实例",
+      "type": "应用手册",
+      "topics": [
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "齐纳击穿与雪崩击穿的差别、动态电阻怎么影响钳位效果、为什么 5.1V 附近的稳压管温度系数最小。做钳位和保护电路时的实用参考。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90031.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90024",
+      "title": "Resistor Equipped Transistors (RETs): Key parameters and application insights",
+      "titleZh": "带阻晶体管（RET）：关键参数与应用要点",
+      "type": "应用手册",
+      "topics": [
+        "双极晶体管",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "把「三极管+两个电阻」做成一颗器件后，hFE 的定义和普通三极管完全不同。数字晶体管选型踩坑的人不少，这篇讲清内置电阻比怎么算。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90024.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90005",
+      "title": "Understanding power GaN FET data sheet parameters",
+      "titleZh": "读懂功率 GaN FET 数据手册参数",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "GaN 没有体二极管、栅极阈值很窄、反向导通压降高。拿 MOSFET 的经验直接套 GaN 会出事，这篇逐项对照讲差异。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90005.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90006",
+      "title": "Circuit design and PCB layout recommendations for GaN FET half bridges",
+      "titleZh": "GaN FET 半桥的电路设计与 PCB 布局建议",
+      "type": "Layout指南",
+      "topics": [
+        "宽禁带",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "GaN 的开关速度让布局寄生电感成了主要矛盾：功率回路怎么收紧、栅极回路怎么与功率回路解耦、去耦电容放在哪。带具体布局图。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90006.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90021",
+      "title": "Power GaN technology: the need for efficient power conversion",
+      "titleZh": "功率 GaN 技术：为什么需要更高效的功率变换",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "用器件物理讲清 GaN 相比硅 MOSFET 到底赢在哪、在哪些频率和电压区间赢不了。作为宽禁带入门的第一篇很合适。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90021.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90030",
+      "title": "Paralleling of Nexperia cascode GaN FETs in half-bridge topology",
+      "titleZh": "半桥拓扑中共源共栅 GaN FET 的并联",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "GaN 并联比 MOSFET 并联难得多，阈值离散和栅极振荡会直接导致直通。这篇给的是大功率 GaN 方案能不能落地的关键约束。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90030.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90003",
+      "title": "LFPAK MOSFET thermal design guide",
+      "titleZh": "LFPAK 封装 MOSFET 热设计指南",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "从结温到环境的热阻链怎么算、PCB 铜箔面积能带走多少热、多小的占位能做到多少瓦。功率密度设计的基本功。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90003.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 12,
+      "pickNote": "结温到环境的热阻链怎么算，PCB 铜箔到底能带走多少热。"
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11113",
+      "title": "LFPAK MOSFET thermal design guide - Part 2",
+      "titleZh": "LFPAK 封装 MOSFET 热设计指南（二）",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "上篇讲理论，这篇讲实测：瞬态热阻抗曲线怎么用、脉冲功率能扛多久、多个热源相邻时的相互加热。做间歇大电流负载很有用。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11113.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90019",
+      "title": "LFPAK MOSFET thermal resistance - simulation, test and optimization of PCB layout",
+      "titleZh": "LFPAK MOSFET 热阻：仿真、实测与 PCB 布局优化",
+      "type": "Layout指南",
+      "topics": [
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "同一颗管子在不同布局下热阻能差一倍。这篇用仿真加实测对比，给出散热焊盘、过孔阵列、铜层厚度的具体优化结论。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90019.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90023",
+      "title": "Thermal performance of DFN packages",
+      "titleZh": "DFN 封装的热性能",
+      "type": "应用手册",
+      "topics": [
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "DFN 没有引脚散热，全靠底部焊盘。这篇讲清 DFN 的热阻构成和 PCB 设计要点，是小型化设计绕不开的一课。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90023.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11261",
+      "title": "RC Thermal Models",
+      "titleZh": "RC 热模型",
+      "type": "应用手册",
+      "topics": [
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把热系统等效成 RC 网络来做瞬态计算，是评估脉冲负载温升的通用方法。这篇给出模型参数怎么取、怎么用 SPICE 算。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11261.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90038",
+      "title": "ESD protection for high-speed interfaces without latch-up",
+      "titleZh": "高速接口的无闩锁 ESD 保护",
+      "type": "应用手册",
+      "topics": [
+        "ESD与浪涌",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "高速接口加 ESD 器件最怕两件事：结电容拉低眼图、上电时序导致闩锁。这篇讲清选型判据和上电顺序的处理。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90038.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90039",
+      "title": "ESD protection devices for automotive Ethernet applications (100Base-T1, 1000Base-T1)",
+      "titleZh": "汽车以太网（100Base-T1 / 1000Base-T1）的 ESD 保护器件",
+      "type": "应用手册",
+      "topics": [
+        "ESD与浪涌",
+        "汽车电子"
+      ],
+      "level": "深水区",
+      "why": "车载以太网要求极低结电容与高共模耐受，普通 TVS 直接上会通信失败。这篇给出针对性的器件参数与测试条件。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90039.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11176",
+      "title": "Automotive qualified ESD protection for LVDS interfaces",
+      "titleZh": "车规级 LVDS 接口的 ESD 保护",
+      "type": "应用手册",
+      "topics": [
+        "ESD与浪涌",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "LVDS 差分对加保护器件后，共模与差模的对称性会被破坏。讲清了怎么在满足 ISO 10605 的同时不牺牲信号完整性。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11176.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50007",
+      "title": "Applying ISO standard conducted transients to MOSFETs in 12 V, 24 V and 48 V systems",
+      "titleZh": "在 12V/24V/48V 系统中对 MOSFET 施加 ISO 标准传导瞬态",
+      "type": "应用手册",
+      "topics": [
+        "ESD与浪涌",
+        "汽车电子"
+      ],
+      "level": "深水区",
+      "why": "ISO 7637-2 的脉冲 1/2a/3a/3b 到底怎么加在真实电路上、MOSFET 需要多大余量。做车载电源输入保护时的标准动作。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50007.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90033",
+      "title": "Bidirectional multi-voltage level translator applications using Nexperia's LSF010x auto-sense devices",
+      "titleZh": "用 LSF010x 自动侦测器件做双向多电压电平转换",
+      "type": "应用手册",
+      "topics": [
+        "逻辑与电平转换",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "无方向控制脚的双向电平转换靠什么工作、上拉电阻怎么定、为什么开漏和推挽要区别对待。1.8V/3.3V/5V 混合系统的实用方案。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90033.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN10441",
+      "title": "Level shifting techniques in I²C-bus design",
+      "titleZh": "I²C 总线设计中的电平转换技术",
+      "type": "应用手册",
+      "topics": [
+        "逻辑与电平转换",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "I²C 是双向开漏总线，用普通转换器会自锁。这篇讲清单向 MOS 管转换电路的原理与取值，是混合电压 I²C 系统的标准解法。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN10441.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90037",
+      "title": "NXS0506 SD-card voltage level translator",
+      "titleZh": "NXS0506 SD 卡电平转换",
+      "type": "应用手册",
+      "topics": [
+        "逻辑与电平转换"
+      ],
+      "level": "进阶",
+      "why": "SD 卡在初始化阶段工作在 3.3V、高速模式切到 1.8V，转换器得跟着切。这篇讲清了这种动态切换的实现方式。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90037.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN10364",
+      "title": "Opto-electrical isolation of the I2C-bus",
+      "titleZh": "I²C 总线的光电隔离",
+      "type": "应用手册",
+      "topics": [
+        "隔离",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "I²C 是双向线，光耦单向传输天然矛盾。这篇给出经典的双光耦加隔离时钟方案，以及它在速率上的代价。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN10364.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50001",
+      "title": "Reverse battery protection in automotive applications",
+      "titleZh": "汽车应用中的电池反接保护",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "二极管方案压降大、P-MOS 方案要防栅极过压、N-MOS 方案要电荷泵。三种反接保护的取舍与实测对比，车载电源入口必看。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50001.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50003",
+      "title": "Driving solenoids in automotive applications",
+      "titleZh": "汽车应用中电磁阀的驱动",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "电磁阀是感性负载，关断时的能量必须有去处。续流二极管、齐纳钳位、有源钳位三种方式对关断时间和器件应力的影响讲得很实在。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50003.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50004",
+      "title": "Using power MOSFETs in DC motor control applications",
+      "titleZh": "在直流电机控制中使用功率 MOSFET",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "堵转电流、反电动势、 PWM 频率与开关损耗的权衡，以及 H 桥里为什么要关注体二极管。做电机驱动前的整体图景。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50004.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN50002",
+      "title": "Automotive LED side light SEPIC DC-to-DC converter design example",
+      "titleZh": "汽车 LED 侧灯 SEPIC 变换器设计实例",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "汽车电子"
+      ],
+      "level": "深水区",
+      "why": "一份完整的设计实例：为什么这里选 SEPIC 而不是 Buck-Boost、元件怎么算、效率与 EMI 怎么权衡。适合照着走一遍流程。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN50002.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90017",
+      "title": "Load switches for mobile and computing applications",
+      "titleZh": "移动与计算设备中的负载开关",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "负载开关不只是「一个 MOS 管加使能」：浪涌电流限制、反向电流阻断、快速关断都会影响系统可靠性。选型前值得一读。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90017.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11119",
+      "title": "Medium power small-signal MOSFETs in DC-to-DC conversion",
+      "titleZh": "DC-DC 变换中的中等功率小信号 MOSFET",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "小功率 DC-DC 里，栅极电荷和封装热阻往往比 RDS(on) 更决定效率。这篇讲清小信号 MOSFET 在该场景的选型逻辑。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11119.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90034",
+      "title": "Nexperia Precision Electrothermal models in SPICE and VHDL-AMS for Power MOSFETs",
+      "titleZh": "功率 MOSFET 的精密电热模型（SPICE 与 VHDL-AMS）",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "MOSFET"
+      ],
+      "level": "深水区",
+      "why": "普通 SPICE 模型不算温升，算不出热失控。这篇介绍带电热耦合的模型怎么用，适合要做可靠性仿真而不是「跑通就行」的场合。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90034.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN11304",
+      "title": "AN11304 MOSFET load switch PCB with thermal measurement",
+      "titleZh": "带热测量的 MOSFET 负载开关 PCB",
+      "type": "Layout指南",
+      "topics": [
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "一份可以直接照做的参考布局：负载开关的散热焊盘、测温点位置、铜箔面积与温升的对应关系，都带了实测数据。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN11304.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "Nexperia",
+      "id": "AN90016",
+      "title": "Maximum continuous currents in NEXPERIA LFPAK power MOSFETs",
+      "titleZh": "LFPAK 功率 MOSFET 的最大连续电流",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "datasheet 上那个「连续电流」是在 25°C 壳温下算的，实际板子上根本达不到。这篇教你怎么按真实热阻反推可用电流。",
+      "url": "https://assets.nexperia.com/documents/application-note/AN90016.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNVA021",
+      "title": "AN-1149 Layout Guidelines for Switching Power Supplies",
+      "titleZh": "开关电源布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "开关电源布局的经典清单：功率环路面积、输入电容紧贴、反馈取样点、地平面与散热焊盘处理。照它画能把开关噪声与误触发问题挡在调试之前。",
+      "url": "https://www.ti.com/lit/an/snva021/snva021.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNLA302",
+      "title": "High-Speed Layout Guidelines for Reducing EMI for LVDS SerDes Designs",
+      "titleZh": "降低 LVDS SerDes EMI 的高速布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "高速差分链路的辐射几乎全由布局决定：走线对称性、参考平面连续性、连接器与屏蔽接地。读完能判断 SerDes 辐射来自布线不匹配还是回流路径断裂。",
+      "url": "https://www.ti.com/lit/an/snla302/snla302.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SCAA082",
+      "title": "High-Speed Layout Guidelines",
+      "titleZh": "高速布局通用指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "从叠层设计、阻抗控制、过孔返流到 AC 耦合电容位置，系统给出高速板的通用布线规则与常见错误。做多层高速板之前的总纲，比零散经验可靠。",
+      "url": "https://www.ti.com/lit/an/scaa082/scaa082.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLOA046",
+      "title": "High-Speed Operational Amplifier Layout Made Easy",
+      "titleZh": "高速运放布局其实很简单",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "运放布局只有几件事却决定成败：反馈走线最短、反相端寄生电容最小、电源去耦就近、地平面完整。篇幅短，当天就能改到自己的板子上。",
+      "url": "https://www.ti.com/lit/an/sloa046/sloa046.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLPA005",
+      "title": "Reducing Ringing Through PCB Layout Techniques",
+      "titleZh": "用 PCB 布局手段抑制振铃",
+      "type": "Layout指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "振铃来自走线电感与容性负载的欠阻尼，不一定要改电路。文档给出靠布局与端接压掉过冲的具体做法，读完能收拾时钟与接口线上的毛刺。",
+      "url": "https://www.ti.com/lit/an/slpa005/slpa005.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNLA016",
+      "title": "AN-643 EMI/RFI Board Design (Rev. B)",
+      "titleZh": "板级 EMI/RFI 设计",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "老但极实用：分区、屏蔽、滤波、电缆与连接器处理，讲的是板级 EMI 的设计顺序而非零散技巧。EMC 整改时按它的检查项走一遍能省大量试错。",
+      "url": "https://www.ti.com/lit/an/snla016/snla016.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNVA489",
+      "title": "AN-2162 Simple Success With Conducted EMI From DC-DC Converters",
+      "titleZh": "让 DC-DC 传导 EMI 一次过关",
+      "type": "EMC指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把传导发射拆成差模与共模两条路径，给出输入滤波与布局的具体改法。读完能解释测试曲线某个频段为何翘起，而不是盲目堆电容。",
+      "url": "https://www.ti.com/lit/an/snva489/snva489.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNVA571",
+      "title": "Fixing EMI Across the Board",
+      "titleZh": "系统级 EMI 整改",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "由电源专家 Maniktala 写的实战总结，讲哪些 EMI 改法真有效、哪些只是心理安慰。适合在做整机 EMC 预测试前建立正确的排查优先级。",
+      "url": "https://www.ti.com/lit/an/snva571/snva571.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SDAA401",
+      "title": "Optimizing EMC in Isolated Designs: 10 PCB Techniques for CISPR and IEC Compliance",
+      "titleZh": "隔离设计 EMC 优化：满足 CISPR 与 IEC 的 10 条 PCB 做法",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "隔离",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "隔离器件的共模瞬态会把噪声耦合过隔离栅，很多设计栽在这里。十条具体 PCB 做法直接对应 CISPR/IEC 测试项，做隔离接口过认证时最省时间。",
+      "url": "https://www.ti.com/lit/an/sdaa401/sdaa401.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNVA538",
+      "title": "Input Filter Design for Switching Power Supplies",
+      "titleZh": "开关电源的输入滤波器设计",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "输入 LC 滤波器会与电源的负输入阻抗相互作用而振荡。文档给出阻尼设计与稳定性判据，读完能算出需要多大阻尼，而不是靠换容值碰运气。",
+      "url": "https://www.ti.com/lit/an/snva538/snva538.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLVA633",
+      "title": "Practical Feedback Loop Analysis for Voltage-Mode Boost Converter",
+      "titleZh": "电压模式 Boost 变换器的实用环路分析",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "Boost 的右半平面零点是最容易被忽略的稳定性陷阱。文档从功率级传递函数推到补偿网络取值，读完能估算穿越频率上限并解释负载跳变时的振铃。",
+      "url": "https://www.ti.com/lit/an/slva633/slva633.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLVA390",
+      "title": "Calculating Efficiency",
+      "titleZh": "效率的计算方法",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "把损耗拆成导通、开关、驱动、磁性与死区各项，并说明怎么用数据手册参数逐项估算。读完能在打样前判断温升与电池续航是否达标。",
+      "url": "https://www.ti.com/lit/an/slva390/slva390.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNVA207",
+      "title": "AN-1566 Techniques for Thermal Analysis of Switching Power Supply Designs (Rev. A)",
+      "titleZh": "开关电源设计的热分析方法",
+      "type": "设计指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "把热设计做成可算的流程：损耗分解、热阻网络、结温估算与降额。读完能在打样前判断温升是否超限，而不是上电后用手指试温度。",
+      "url": "https://www.ti.com/lit/an/snva207/snva207.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY192",
+      "title": "Fundamentals of Precision ADC Noise Analysis (Rev. A)",
+      "titleZh": "精密 ADC 噪声分析基础",
+      "type": "教材手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "讲透 ΔΣ ADC 的噪声来源与算法：噪声密度、有效位数、参考源与输入缓冲各占多少。读完能自己算系统噪声预算，而不是只信数据手册的 ENOB。",
+      "url": "https://www.ti.com/lit/an/slyy192/slyy192.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLAA587",
+      "title": "ADC Performance Parameters - Convert the Units Correctly!",
+      "titleZh": "ADC 性能参数：把单位换算对",
+      "type": "应用手册",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "dBFS、dBc、LSB、Vrms 之间换算错一次，整份测试报告就失去意义。文档统一各指标的定义与换算步骤，读完能核对厂商给出的 ENOB 与噪声密度。",
+      "url": "https://www.ti.com/lit/an/slaa587/slaa587.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLLA070",
+      "title": "RS-422 and RS-485 Standards Overview and System Configurations",
+      "titleZh": "RS-422 与 RS-485 标准概览与系统配置",
+      "type": "应用手册",
+      "topics": [
+        "接口"
+      ],
+      "level": "入门",
+      "why": "讲清两个标准的电气边界、共模范围与多点拓扑，纠正“RS-485 一定能跑 1200 米”这类误解。布总线前读一遍能避开终端与拓扑的结构性错误。",
+      "url": "https://www.ti.com/lit/an/slla070/slla070.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLLA431",
+      "title": "Signal Integrity Versus Data Rate and Cable Length for RS-485 Transceivers",
+      "titleZh": "RS-485 收发器的信号完整性、速率与线长关系",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用实测眼图给出速率、线长、终端与抖动之间的取舍边界。读完能判断现场误码究竟是线太长、终端缺失，还是收发器速率选得过高。",
+      "url": "https://www.ti.com/lit/an/slla431/slla431.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNAA408",
+      "title": "EMI Reduction Strategies With Clocking Devices",
+      "titleZh": "时钟器件的 EMI 抑制策略",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "时钟是整机辐射最大的嫌疑源。文档讲压摆率控制、扩频、输出驱动强度与端接对频谱的影响，读完能判断某个频点的辐射是否由时钟谐波带出。",
+      "url": "https://www.ti.com/lit/an/snaa408/snaa408.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SNLA140",
+      "title": "AN-31 Amplifier Circuit Collection (Rev. D)",
+      "titleZh": "AN-31 放大器电路集",
+      "type": "系列教程",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "几十种经典运放电路的图集：加减法、仪表放大、有源滤波、恒流源、比较器。查电路拓扑最快的一手资料，比在网上翻博客拼凑可靠得多。",
+      "url": "https://www.ti.com/lit/an/snla140/snla140.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY169",
+      "title": "IGBT & SiC Gate Driver Fundamentals",
+      "titleZh": "IGBT 与 SiC 栅极驱动基础",
+      "type": "教材手册",
+      "topics": [
+        "电源",
+        "隔离",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "栅极驱动的完整基础：驱动电流与栅电荷、米勒钳位、去饱和保护、负压关断与隔离耐压。做电机驱动或功率级之前读一遍，能避免炸管级错误。",
+      "url": "https://www.ti.com/lit/an/slyy169/slyy169.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY137",
+      "title": "Analog Engineer's Circuit Cookbook: Amplifiers",
+      "titleZh": "模拟工程师电路手册：放大器",
+      "type": "教材手册",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "几十个放大器子电路，每个都给完整参数、传递函数推导和仿真曲线，改两个电阻就能直接用在自己的设计里。TI 最实用的一本。",
+      "url": "https://www.ti.com/lit/pdf/SLYY137",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载",
+      "pick": 13,
+      "pickNote": "当字典用而不是通读：遇到具体电路需求时翻进去找配方。要一个免费 myTI 账号才能下。"
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY138",
+      "title": "Analog Engineer's Circuit Cookbook: Data Converters",
+      "titleZh": "模拟工程师电路手册：数据转换器",
+      "type": "教材手册",
+      "topics": [
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "和放大器版同属一套：ADC/DAC 前端怎么接、驱动放大器怎么选、单端转差分怎么算。每个电路都配了实测波形和误差数据。",
+      "url": "https://www.ti.com/lit/pdf/SLYY138",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY151",
+      "title": "LDO Basics",
+      "titleZh": "LDO 基础",
+      "type": "教材手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "把 LDO 的关键概念一章一章拆开：压差、静态电流、PSRR、噪声、热。每章原本是独立的博客文章，串起来正好是一本小册子。",
+      "url": "https://www.ti.com/lit/pdf/SLYY151",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYY153",
+      "title": "Solutions to Common Questions - Logic",
+      "titleZh": "逻辑器件常见问题解答",
+      "type": "教材手册",
+      "topics": [
+        "逻辑与电平转换",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "电平不匹配怎么办、未用输入能不能悬空、输出过冲怎么压、上下电顺序有什么讲究。都是实际会遇到的问答，答案直接给结论。",
+      "url": "https://www.ti.com/lit/pdf/SLYY153",
+      "gated": true,
+      "gateNote": "需免费 myTI 账号登录后下载",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT499",
+      "title": "Grounding in mixed-signal systems demystified, Part 1",
+      "titleZh": "混合信号系统接地详解（上）",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把「地」讲成电流回路而不是符号：分区、单点连接、地平面割裂什么时候是错的。上下两篇连着看，是中文互联网上那些接地口诀的真正出处。",
+      "url": "https://www.ti.com/lit/an/slyt499/slyt499.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 3,
+      "pickNote": "TI 版的接地真相，讲的是电流回路而不是符号。和 MT-031 互为印证。"
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT512",
+      "title": "Grounding in mixed-signal systems demystified, Part 2",
+      "titleZh": "混合信号系统接地详解（下）",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "下篇进入实际布局：ADC 与 MCU 共地怎么处理、分割地的跨接点放哪里、多板系统的地环路。读完能自己判断该不该割地。",
+      "url": "https://www.ti.com/lit/an/slyt512/slyt512.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SZZA009",
+      "title": "PCB Design Guidelines For Reduced EMI",
+      "titleZh": "降低 EMI 的 PCB 设计指南",
+      "type": "Layout指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "篇幅不长但每条都能落地：回流路径、环路面积、连接器引脚分配、时钟走线。是硬件新人最快建立「EMI 是布局问题」认知的一篇。",
+      "url": "https://www.ti.com/lit/an/szza009/szza009.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 4,
+      "pickNote": "四页纸讲完 EMI 布局规则，篇幅短、可执行，适合当画板前的检查清单。"
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT166",
+      "title": "The PCB is a component of op amp design",
+      "titleZh": "PCB 本身就是运放电路的一个元件",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "把寄生电容、走线电感当成电路元件来算，解释为什么仿真完美的运放电路上板就振。这篇改变的是「画完原理图再随便布线」的习惯。",
+      "url": "https://www.ti.com/lit/an/slyt166/slyt166.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT298",
+      "title": "When good grounds turn bad?isolate!",
+      "titleZh": "好地变坏的时候——隔离",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "讲清楚什么时候该放弃「共地」改用隔离：地电位差、共模噪声、安全隔离三种场景的判据。做工业采集和电机驱动时会反复用到。",
+      "url": "https://www.ti.com/lit/an/slyt298/slyt298.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT782",
+      "title": "EMI filter components and their nonidealities for automotive DC/DC regulators",
+      "titleZh": "汽车 DC/DC 的 EMI 滤波器元件及其非理想特性",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "电感和电容到了 MHz 就不再是理想元件：自谐振、ESL、直流偏置导致的容量衰减。做传导发射整改时，这篇能解释为什么加了滤波器反而更差。",
+      "url": "https://www.ti.com/lit/an/slyt782/slyt782.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT812",
+      "title": "Active EMI filters to reduce size and cost of EMI filters in automotive systems",
+      "titleZh": "用有源 EMI 滤波器缩小汽车系统的滤波体积与成本",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "无源滤波器的体积和成本在高压大电流下很难看，有源补偿是近年主流方案。适合已经在做 EMC 整改、想突破无源方案瓶颈的人。",
+      "url": "https://www.ti.com/lit/an/slyt812/slyt812.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT087",
+      "title": "Op amp stability and input capacitance",
+      "titleZh": "运放稳定性与输入电容",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "反相输入端几 pF 的寄生电容就足以让运放振荡。这篇给出相位裕度的估算方法和补偿电容的取值思路，是运放稳定性问题最短的入门路径。",
+      "url": "https://www.ti.com/lit/an/slyt087/slyt087.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 7,
+      "pickNote": "板子上那点寄生电容怎么让运放振荡，以及补偿电容该放多大。"
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT677",
+      "title": "Modeling the output impedance of an op amp for stability analysis",
+      "titleZh": "为稳定性分析建模运放的输出阻抗",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "开环输出阻抗 Ro 是判断「能不能直接驱动容性负载」的关键参数，但 datasheet 很少给。这篇教你怎么测、怎么建模，然后算出稳定边界。",
+      "url": "https://www.ti.com/lit/an/slyt677/slyt677.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT120",
+      "title": "Worst-case design of op amp circuits",
+      "titleZh": "运放电路的最坏情况设计",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "不是算典型值，而是把电阻容差、失调、温漂、偏置电流一起推到最坏组合上。做量产产品而不是实验板时，这种思路才是分水岭。",
+      "url": "https://www.ti.com/lit/an/slyt120/slyt120.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT733",
+      "title": "Using noise-gain shaping to stabilize fully-differential amplifiers",
+      "titleZh": "用噪声增益整形稳定全差分放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "全差分放大器驱动 ADC 时最容易振，而加反馈电容又会牺牲带宽。噪声增益整形是在两者之间找平衡的实用技巧，配公式和曲线。",
+      "url": "https://www.ti.com/lit/an/slyt733/slyt733.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT165",
+      "title": "Fully differential amplifiers",
+      "titleZh": "全差分放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "从单端到全差分的转换为什么能白拿 6dB 动态范围、共模反馈怎么工作、输出共模电平怎么设。是理解现代 ADC 前端的基础。",
+      "url": "https://www.ti.com/lit/an/slyt165/slyt165.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT759",
+      "title": "Op amps with complementary-pair input stages: What are the design trade-offs?",
+      "titleZh": "互补差分对输入级运放的设计取舍",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "轨到轨输入是靠两对差分对切换实现的， crossover 区会有失调和失真突变。理解了这一点，你才知道为什么有些「轨到轨」运放做精密测量并不合适。",
+      "url": "https://www.ti.com/lit/an/slyt759/slyt759.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT103",
+      "title": "Analyzing feedback loops containing secondary amplifiers",
+      "titleZh": "分析含次级放大器的反馈环路",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "复合放大器（精密+高速级联）能同时拿到高直流精度和宽带宽，但也把稳定性问题复杂化。这篇给出环路增益的分解方法。",
+      "url": "https://www.ti.com/lit/an/slyt103/slyt103.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT189",
+      "title": "Single-supply op amp design",
+      "titleZh": "单电源运放设计",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "单电源下「虚地」怎么建、信号摆幅怎么留余量、交流耦合的位置怎么选。很多人第一次做单电源电路就卡在这几件事上。",
+      "url": "https://www.ti.com/lit/an/slyt189/slyt189.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT146",
+      "title": "Frequency response errors in voltage feedback op amps",
+      "titleZh": "电压反馈运放的频率响应误差",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "闭环带宽不够会带来增益误差和相位滞后，两者都会变成测量误差。这篇把频响误差折算成系统精度，是信号链误差预算里常被漏掉的一项。",
+      "url": "https://www.ti.com/lit/an/slyt146/slyt146.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT181",
+      "title": "Matching operational amplifier bandwidth with applications",
+      "titleZh": "让运放带宽与应用需求匹配",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "带宽不是越大越好：噪声、功耗、稳定性都跟着变。这篇给出一套从信号频率反推所需 GBW 的选型思路。",
+      "url": "https://www.ti.com/lit/an/slyt181/slyt181.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT626",
+      "title": "Designing an anti-aliasing filter for ADCs in the frequency domain",
+      "titleZh": "在频域里为 ADC 设计抗混叠滤波器",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "抗混叠滤波器的阶数、截止点、带内平坦度怎么定，用频域图一步步推。比教科书上的滤波器设计更贴近实际采样系统。",
+      "url": "https://www.ti.com/lit/an/slyt626/slyt626.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT798",
+      "title": "Breaking down accuracy errors in a precision high-speed ADC signal chain",
+      "titleZh": "拆解精密高速 ADC 信号链里的精度误差",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "把 SNR、THD、参考源噪声、时钟抖动、驱动放大器失真拆成一张误差预算表。想知道你的 16 位 ADC 实际只有 13 位，就从这篇开始查。",
+      "url": "https://www.ti.com/lit/an/slyt798/slyt798.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 6,
+      "pickNote": "想知道 16 位 ADC 为什么只有 13 位有效，这篇把误差拆成了一张表。"
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT176",
+      "title": "The operation of the SAR-ADC based on charge redistribution",
+      "titleZh": "基于电荷再分配的 SAR ADC 工作原理",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "逐次逼近的每一位到底在开关什么、采样电容阵列怎么工作、为什么输入阻抗是开关电容性的。看懂它才能理解 SAR 前面为什么必须加驱动缓冲。",
+      "url": "https://www.ti.com/lit/an/slyt176/slyt176.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT751",
+      "title": "Analyzing the impact of clock noise on an RF-sampling DAC system",
+      "titleZh": "分析时钟噪声对射频采样 DAC 系统的影响",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "时钟与射频"
+      ],
+      "level": "深水区",
+      "why": "射频采样架构里，时钟相位噪声直接决定输出频谱纯度。这篇把相位噪声、抖动和 DAC 输出 SNR 的关系量化为可计算的公式。",
+      "url": "https://www.ti.com/lit/an/slyt751/slyt751.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT306",
+      "title": "Stop-band limitations of the Sallen-Key, low-pass filter",
+      "titleZh": "Sallen-Key 低通滤波器的阻带局限",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "Sallen-Key 结构简单但高频阻带会「翘起来」，抑制不了射频干扰。做 ADC 前端抗混叠时踩过这个坑的人很多，这篇讲清原因和解法。",
+      "url": "https://www.ti.com/lit/an/slyt306/slyt306.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT613",
+      "title": "Bandstop filters and the Bainter topology",
+      "titleZh": "带阻滤波器与 Bainter 拓扑",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "想滤掉 50Hz 工频或某个固定干扰，带阻比高通+低通更省事。Bainter 拓扑用两个运放实现，元件灵敏度低——很实用的一个小众结构。",
+      "url": "https://www.ti.com/lit/an/slyt613/slyt613.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT335",
+      "title": "Designing with digital isolators",
+      "titleZh": "数字隔离器设计指南",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "光耦换成数字隔离器后，很多人忽略了共模瞬态抗扰度（CMTI）和电源侧去耦。这篇讲清选型参数与布局要点，做隔离接口必备。",
+      "url": "https://www.ti.com/lit/an/slyt335/slyt335.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT381",
+      "title": "Magnetic-field immunity of digital capacitive isolators",
+      "titleZh": "电容式数字隔离器的磁场抗扰度",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "隔离器放在电机或变压器旁边会受强磁场干扰。这篇解释电容隔离为什么天生比磁隔离抗磁场，以及什么布局下这个优势会失效。",
+      "url": "https://www.ti.com/lit/an/slyt381/slyt381.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT753",
+      "title": "How to implement wire-break detection and diagnostics in isolated digital inputs",
+      "titleZh": "在隔离数字输入中实现断线检测与诊断",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "工业输入模块要求能区分「开关断开」和「线断了」，两者电气状态一样。这篇给出用偏置电流做区分的具体电路和门限计算。",
+      "url": "https://www.ti.com/lit/an/slyt753/slyt753.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLUP239",
+      "title": "Understanding Low Drop Out (LDO) Regulators",
+      "titleZh": "理解低压差（LDO）线性稳压器",
+      "type": "研讨会资料",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "电源设计研讨会里最经典的一讲：压差、静态电流、环路稳定性、PSRR 与噪声的取舍。讲得比大多数 LDO datasheet 清楚。",
+      "url": "https://www.ti.com/lit/an/slup239/slup239.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLUP424",
+      "title": "Tips, tricks and advanced applications of linear regulators presentation",
+      "titleZh": "线性稳压器的技巧与进阶应用",
+      "type": "研讨会资料",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用 LDO 做恒流源、并联扩流、降噪、提高 PSRR 的各种非常规用法，都带实测数据。手边只有 LDO 却要解决奇怪需求时的灵感来源。",
+      "url": "https://www.ti.com/lit/an/slup424/slup424.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLUP390",
+      "title": "Power Factor Correction (PFC) Circuit Basics",
+      "titleZh": "功率因数校正（PFC）电路基础",
+      "type": "研讨会资料",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "为什么大于 75W 的电源必须做 PFC、CCM 与 DCM 怎么选、平均电流控制环怎么搭。做离线电源绕不开的一课。",
+      "url": "https://www.ti.com/lit/an/slup390/slup390.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLUP421",
+      "title": "Demystifying clearance and creepage distance for high-voltage end equipment presentation",
+      "titleZh": "高压设备的电气间隙与爬电距离",
+      "type": "研讨会资料",
+      "topics": [
+        "隔离",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "安规里最容易算错的两项：间隙看电压峰值，爬电看污染等级和材料组别。这篇把 IEC 标准的表格讲成了可操作的判断流程。",
+      "url": "https://www.ti.com/lit/an/slup421/slup421.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT775",
+      "title": "Select inductors for buck converters to get optimum efficiency and reliability",
+      "titleZh": "为 Buck 变换器选电感：兼顾效率与可靠性",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "电感值不是照参考设计抄就行：纹波电流、饱和电流、DCR、磁芯损耗彼此牵制。这篇给出了完整的选型计算路径。",
+      "url": "https://www.ti.com/lit/an/slyt775/slyt775.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT734",
+      "title": "Design tips for linear and switched-mode power supplies",
+      "titleZh": "线性与开关电源的设计要点",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "一份紧凑的电源设计检查清单，覆盖布局、散热、反馈取样、启动与保护。适合作为画电源板之前的最后一遍自查。",
+      "url": "https://www.ti.com/lit/an/slyt734/slyt734.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT790",
+      "title": "Push-pull converter simplifies isolated power supply in automotive HEV/EV system (Rev. B)",
+      "titleZh": "用推挽变换器简化汽车 HEV/EV 的隔离电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "隔离",
+        "汽车电子"
+      ],
+      "level": "深水区",
+      "why": "推挽拓扑在小功率隔离场合比反激更简单可靠。这篇给出汽车场景下的完整设计与器件选型，含变压器参数。",
+      "url": "https://www.ti.com/lit/an/slyt790/slyt790.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT762",
+      "title": "Selecting amplifiers for shunt-based current sensing in 3-phase motor drives",
+      "titleZh": "三相电机驱动中分流电阻电流采样的运放选型",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "低边、高边、相线三种采样位置的共模电压差别巨大，直接决定该用普通运放、差分放大器还是隔离放大器。选型逻辑讲得很清楚。",
+      "url": "https://www.ti.com/lit/an/slyt762/slyt762.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT795",
+      "title": "Designing high-performance PWM DACs for field transmitters",
+      "titleZh": "为现场变送器设计高性能 PWM DAC",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "没有 DAC 时用 PWM 加滤波做模拟输出的完整方案：分辨率、纹波、建立时间怎么折中，以及 4-20mA 环路怎么接。",
+      "url": "https://www.ti.com/lit/an/slyt795/slyt795.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT786",
+      "title": "Error analysis for ratiometric and absolute methods of temperature sensing",
+      "titleZh": "比率法与绝对法测温的误差分析",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "比率法能消掉激励源误差，但有前提条件。这篇把两种测温方法的误差来源逐项列出，做高精度测温前值得先看。",
+      "url": "https://www.ti.com/lit/an/slyt786/slyt786.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT749",
+      "title": "Designing a front-end interface for vibration sensors that monitor machine health",
+      "titleZh": "为设备健康监测的振动传感器设计前端接口",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "压电加速度计的 IEPE 偏置、电荷放大与高通滤波怎么设计，才能既保住低频又抑制噪声。状态监测类项目的实战参考。",
+      "url": "https://www.ti.com/lit/an/slyt749/slyt749.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT778",
+      "title": "Analog Design Journal Article Archive Guide (Rev. D)",
+      "titleZh": "《Analog Design Journal》文章总目录",
+      "type": "系列教程",
+      "topics": [
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "TI 那本模拟设计杂志的全部文章索引，按主题分类。这份索引本身就是一张地图——你可以顺着它把 SLYT 系列挖个遍。",
+      "url": "https://www.ti.com/lit/an/slyt778/slyt778.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null
+    }
+  ]
+}
