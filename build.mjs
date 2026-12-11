@@ -9,9 +9,26 @@ const DATA_DIR = path.join(DIR, 'data');
 const COLORS = {
   TI: '#b3121b',
   Nexperia: '#0b6b62',
-  ADI: '#1d4e89'
+  ADI: '#1d4e89',
+  ST: '#c2410c',
+  NXP: '#6d28d9',
+  Renesas: '#2f855a',
+  Microchip: '#a16207'
 };
-const ORDER = ['TI', 'Nexperia', 'ADI'];
+const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip'];
+
+// URL 去重时保留 #page= 等文档内定位片段；同一 PDF 的不同章节仍是不同文档。
+function docKey(url) {
+  try {
+    const u = new URL(url);
+    u.protocol = u.protocol.toLowerCase();
+    u.hostname = u.hostname.toLowerCase();
+    if (u.protocol === 'http:') u.protocol = 'https:';
+    return u.href;
+  } catch {
+    return url.trim().replace(/^http:/i, 'https:');
+  }
+}
 
 // --- 读取厂商数据 ---
 const files = fs.existsSync(DATA_DIR)
@@ -49,7 +66,7 @@ for (const f of files) {
   let kept = 0, dropped = 0;
   for (const d of raw.docs) {
     if (!d.url || !d.title) { dropped++; continue; }
-    const key = d.url.replace(/^http:/, 'https:').replace(/#.*$/, '').toLowerCase();
+    const key = docKey(d.url);
     if (seen.has(key)) { dropped++; continue; }
     seen.add(key);
     docs.push({

@@ -21,6 +21,34 @@
       "site": "https://www.analog.com",
       "intro": "ADI 的文档体系里最值钱的是 MT 系列教程（MT-001 到 MT-101，共 101 篇），它是一套从采样定理讲到接地的完整模拟电路课程，比绝大多数教材讲得清楚。其次是 AN 系列应用笔记和几本免费的设计手册。建议从 MT-101 去耦、MT-031 接地、MT-002 采样定理这三篇切入。",
       "color": "#1d4e89"
+    },
+    {
+      "vendor": "ST",
+      "vendorFull": "STMicroelectronics",
+      "site": "https://www.st.com",
+      "intro": "ST 的应用笔记覆盖 MCU、模拟、功率、MEMS 与射频，强项是把器件外围设计写成可复用的工程流程。入门先看 STM32 供电/时钟/复位，进阶重点读 EMC、ADC 精度、热设计与 RF 布局，模拟设计可从运放稳定性切入。",
+      "color": "#c2410c"
+    },
+    {
+      "vendor": "NXP",
+      "vendorFull": "NXP Semiconductors（恩智浦）",
+      "site": "https://www.nxp.com",
+      "intro": "NXP 文档以应用笔记和硬件设计指南为主，覆盖汽车 MCU、i.MX、NFC、电源与接口；RF 有官方通用技术索引。建议先看 AN10897、AN3962 和 AN1525。",
+      "color": "#6d28d9"
+    },
+    {
+      "vendor": "Renesas",
+      "vendorFull": "Renesas Electronics",
+      "site": "https://www.renesas.com",
+      "intro": "瑞萨文档以应用笔记、硬件/用户手册和设计指南为主，官方文档搜索与 MCP 可覆盖全部产品线。跨产品复用优先看 EMC、接地、隔离、时钟、电源与 PCB 布局方法，再查具体产品手册落实参数。",
+      "color": "#2f855a"
+    },
+    {
+      "vendor": "Microchip",
+      "vendorFull": "Microchip Technology",
+      "site": "https://www.microchip.com",
+      "intro": "Microchip 总索引 microchip.com/appnotes 收录 4221 篇应用笔记，覆盖 MCU、模拟、接口与电源。先看通用 PCB/EMC、单电源运放、ADC 采集和开关电源拓扑。",
+      "color": "#a16207"
     }
   ],
   "docs": [
@@ -953,6 +981,452 @@
       "hasDigest": true
     },
     {
+      "vendor": "Microchip",
+      "id": "AN-111",
+      "title": "AN-111 General PCB Design and Layout Guidelines",
+      "titleZh": "通用 PCB 设计与布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "虽以 Micrel 10/100 以太网器件为例，却明确把规则推广到整块 PCB。读后可建立回流路径、连续地平面、差分对与屏蔽的布局检查框架。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN111-UNG.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 17,
+      "pickNote": "通用整板布局框架：回流路径、连续地平面、差分对与屏蔽，规则可从以太网例子推广到整块 PCB。",
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN-56",
+      "title": "High-Speed Design Guidelines",
+      "titleZh": "高速设计指南",
+      "type": "设计指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "从传输线、反射、端接和层叠结构讲高速布局，帮助判断何时必须做阻抗控制，以及时钟、总线和连接器走线为何会出问题。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/G53065.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN2587",
+      "title": "EMI, EMC, EFT, and ESD Circuit Design Considerations for 32-bit MCUs",
+      "titleZh": "32 位 MCU 的 EMI、EMC、EFT 与 ESD 电路设计考虑",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把抗扰度问题落到 MCU 系统的电源、复位、时钟和 I/O 端口。读完可按噪声耦合路径逐项排查，而不是只靠加磁珠和 TVS 碰运气。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00002587A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN18.15",
+      "title": "PCB Design Guide for QFN and DQFN Packages",
+      "titleZh": "QFN 与 DQFN 封装的 PCB 设计指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "讲清底部裸露焊盘、过孔阵列、阻焊层和钢网开窗如何影响焊接与散热。做高密度板或返修不良时，可直接对照检查封装与焊盘设计。",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN18.15-PCB-Design-Guide-QFN-DQFN-Packages-00001843.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN682",
+      "title": "Using Single Supply Operational Amplifiers in Embedded Systems",
+      "titleZh": "在嵌入式系统中使用单电源运算放大器",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "单电源系统没有负电源，偏置、输入输出范围和增益设置都容易踩坑。本文给出一套可复用的运放接口设计方法，适合模拟前端入门。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00682D.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN1177",
+      "title": "Op Amp Precision Design: DC Errors",
+      "titleZh": "运放精度设计：直流误差",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "把失调电压、偏置电流、有限开环增益和容差纳入误差预算，解释为什么仿真正确的精密放大电路实测总有系统性偏差。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/01177A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN884",
+      "title": "Driving Capacitive Loads with Op Amps",
+      "titleZh": "用运算放大器驱动容性负载",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "容性负载会与运放输出阻抗形成额外极点，导致过冲或振荡。文章比较多种补偿与隔离方法，并给出稳定性判断和取舍依据。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/00884B.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS21841B",
+      "title": "Analog-to-Digital Converter Design Guide",
+      "titleZh": "模数转换器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "数据转换",
+        "测试测量",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "从采样、量化、输入驱动到参考与去耦，串起 ADC 前端设计的完整链路。适合把 datasheet 参数转化为可测量的系统误差预算。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21841B.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00588B",
+      "title": "PICmicro™ Microcontroller Oscillator Design Guide",
+      "titleZh": "PICmicro 单片机振荡器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕 Pierce 振荡器讲负载电容、起振裕量、板级寄生和晶振选型。时钟复位、随机死机或通信误码问题，往往能从这份指南找到根因。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00588B.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN1114",
+      "title": "Switch Mode Power Supply (SMPS) Topologies",
+      "titleZh": "开关电源拓扑",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "系统比较降压、升压、反激等常见拓扑的电压电流关系、器件应力和适用场景，是先建立电源架构判断力再进入公式设计的最佳入口。",
+      "url": "https://ww1.microchip.com/downloads/en/appnotes/01114A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN786",
+      "title": "Driving Power MOSFETs in High-Current, Switch Mode Regulators",
+      "titleZh": "在大电流开关稳压器中驱动功率 MOSFET",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "MOSFET 数据手册只给静态参数，真实驱动还受栅极电荷、米勒效应和寄生电感影响。本文给出驱动能力、开关损耗与布局的工程折中。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00786A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "AN857",
+      "title": "Brushless DC Motor Control Made Easy",
+      "titleZh": "无刷直流电机控制入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "从换相逻辑、霍尔/无传感器位置检测到功率级驱动，给出 BLDC 控制的最小可用框架。适合把电机控制拆成可验证的软硬件模块。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/AN857-Brushless-DC-Motor-Control-00000857C.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "doc4278",
+      "title": "Guidelines to Keep ADC Resolution within Specification",
+      "titleZh": "让 ADC 分辨率保持在规格范围内的设计准则",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "精密测量",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "ADC 标称位数不等于系统有效位数。文章从参考噪声、采样时钟、模拟输入和 PCB 回流入手，教你把丢位问题定位到具体误差源。",
+      "url": "https://ww1.microchip.com/downloads/en/appnotes/doc4278.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS50003274",
+      "title": "Basic 16-Bit MCU Design and Troubleshooting Checklist",
+      "titleZh": "基础 16 位 MCU 设计与故障排查清单",
+      "type": "设计指南",
+      "topics": [
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "把电源、复位、时钟、编程和调试排成可执行清单。新板不启动或运行不稳定时，按顺序勾选能快速排除最低级但最常见的硬件问题。",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/SupportingCollateral/Basic-16-Bit-MCU-Design-and-Troubleshooting-Checklist-DS50003274.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-01",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 1 – The Art Of Laying Out Two Layer Boards",
+      "titleZh": "混合信号布局直觉法（一）：双层板的布局艺术",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "从两层板的成本约束出发，讲自动布线、地平面与回流路径的取舍。读后会知道没有完整地平面时，哪些布局规则仍能保住模拟性能。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=3",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-02",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 2 – Could It Be Possible That Analog Layout Differs From Digital Layout Techniques?",
+      "titleZh": "混合信号布局直觉法（二）：模拟布局真的不同于数字布局吗？",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "比较模拟与数字电路在去耦、电源地回路、器件摆放和寄生参数上的同与不同，帮助建立按噪声敏感度分区布局的判断框架。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=7",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-03",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 3 – Where the Board and Component Parasitics Can Do the Most Damage",
+      "titleZh": "混合信号布局直觉法（三）：板级与器件寄生参数在哪里造成最大伤害",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "用 16 位 DAC 实例量化走线电容耦合，展示数字信号如何污染高阻模拟线。读后可迅速识别板上最危险的寄生耦合路径。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=10",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-04",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 4 – Layout Techniques To Use As The ADC Accuracy And Resolution Increases",
+      "titleZh": "混合信号布局直觉法（四）：ADC 精度与分辨率提高后的布局技巧",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "分别讨论 SAR 与 Σ-Δ ADC 的电源、接地和数字回流布局，说明为什么高位宽转换器需要更严格地隔离数字反馈与模拟前端。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=13",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-05",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 5 – The Trouble With Troubleshooting Your Layout Without The Right Tools",
+      "titleZh": "混合信号布局直觉法（五）：没有正确工具时如何排查布局问题",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "测试测量",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "把时域、FFT 和直方图三种分析手段用于定位电源噪声、时钟串扰与运放过驱动，是布局整改从猜原因转向可证据排查的关键一篇。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=15",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-06",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 6 – Layout Tricks For A 12-Bit Sensing System",
+      "titleZh": "混合信号布局直觉法（六）：12 位传感系统的布局技巧",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "以称重传感系统为例，从器件分区、地平面、电源走线到高阻输入逐项验证，展示如何用 ADC 码域直方图证明布局改动确实有效。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=17",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-07",
+      "title": "Keeping Power Hungry Circuits Under Thermal Control",
+      "titleZh": "让高功耗电路保持热可控",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "传感器",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "从风扇驱动、温度检测和风扇噪声三个维度讨论热管理，帮助判断单风扇系统该用独立控制器还是 MCU，并理解 PWM 调速的效率优势。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=21",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-08",
+      "title": "Instrumentation Electronics At A Juncture",
+      "titleZh": "仪表放大电子学正处于转折点",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "传感器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "比较多路 PGA 与传统仪表放大器的系统取舍，说明如何用多路复用、数字相减和校准减少传感器信号链复杂度，同时保住共模抑制能力。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=23",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-09",
+      "title": "Select The Right Operational Amplifier For Your Filtering Circuits",
+      "titleZh": "为滤波电路选择合适的运算放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把有源低通滤波器的运放选择压缩为带宽、压摆率、共模范围和偏置电流四项指标，并给出 Sallen-Key 与多反馈拓扑的选型边界。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=25",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Microchip",
+      "id": "DS00924B-10",
+      "title": "Ease Into The Flexible CANbus Network",
+      "titleZh": "轻松进入灵活的 CAN 总线网络",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "汽车电子",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "从分布式网络、报文仲裁和节点组成解释 CAN 为何适合实时控制，并说明控制器、收发器与 MCU 的职责边界，是通信硬件入门的好入口。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=27",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
       "vendor": "Nexperia",
       "id": "AN50009",
       "title": "Power MOSFET applications in automotive BLDC and PMSM drives",
@@ -1092,6 +1566,551 @@
       "level": "进阶",
       "why": "同一套原理的不同封装与通道数怎么挑，上拉电阻、驱动能力、速率上限的对应关系一次列清。做混合电压系统时的对照表。",
       "url": "https://assets.nexperia.com/documents/application-note/AN11127.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN10897",
+      "title": "A guide to designing for ESD and EMC",
+      "titleZh": "ESD 与 EMC 设计指南",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从系统级 ESD 脉冲与器件级 HBM/CDM 的区别讲起，解释放电电流在板上的路径、无源元件的高频响应，再把抑制措施落实到层叠、地平面、滤波、屏蔽和机壳搭接。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN10897.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN3962",
+      "title": "PCB Layout Design Guide for Analog Applications",
+      "titleZh": "模拟应用 PCB 布局设计指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把模拟板的可制造性、层叠、器件布局、电源/地噪声隔离和热设计放在同一套规则里。适合在画原理图前确定板级约束，也适合板子做完后按清单排查可靠性问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3962.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 15,
+      "pickNote": "跨产品模拟 PCB 布局方法：层叠、器件摆放、电源/地噪声隔离和热设计，适合在原理图阶段确定板级约束。",
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN4826",
+      "title": "Schematic and PCB Layout Guidelines for Digital Signal Controllers",
+      "titleZh": "数字信号控制器的原理图与 PCB 布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕 DSC 的电源去耦、JTAG、未用引脚、模拟输入和外部晶振给出具体规则。低阻抗供电路径、模拟地处理和 ADC 输入滤波的方法可直接迁移到 MCU 板。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN4826.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1525",
+      "title": "The ABCs of Signal-Conditioning Amplifier Design for Sensor Applications",
+      "titleZh": "传感器应用信号调理放大器设计入门",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "用双运放和可选的第三级运放，推导传感器信号调理的增益、共模抑制与直流偏置调整。读完能自己把毫伏级差分传感器信号搬进 ADC 或运放的合适量程。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1525.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN12082",
+      "title": "Capacitive Touch Sensor Design",
+      "titleZh": "电容触摸传感器设计",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "PCB Layout",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "从互电容模型、寄生电容、电极几何、材料厚度和面板贴合讲清触摸传感器怎么设计。适合解决触摸灵敏度不一致、误触发、面板间隙和防水表面带来的现场问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN12082.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN12709",
+      "title": "NXP Touch Development Guide",
+      "titleZh": "NXP 触摸应用开发指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "把 TSI 触摸硬件、电极布局、屏蔽、噪声免疫、低功耗和水容忍度串成完整开发流程。适合从零做触摸面板，或已有设计在 EMC、湿手误触和功耗上反复踩坑时系统排查。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN12709.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1622",
+      "title": "EMC Considerations for Automotive Sensors",
+      "titleZh": "汽车传感器的 EMC 考虑",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "汽车电子",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "以汽车压力传感器为例，展示辐射抗扰度测试的场地、线束、场强、调制、极性和判据，并解释测试装置如何影响结果。适合建立可重复的 EMC 测试方法。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1622.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN13202",
+      "title": "EMC Design Recommendation on i.MXRT Series",
+      "titleZh": "i.MXRT 系列 EMC 设计建议",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "按噪声源、耦合路径、接收器拆解 EMC，再落到电源、去耦、晶振、复位、高速信号、屏蔽和回流路径。虽以 i.MXRT 为例，方法可迁移到其他 MCU 板卡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN13202.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN3898",
+      "title": "PCB Layout Guidelines for MPC5674x Switch Mode Power Supply (SMPS)",
+      "titleZh": "MPC5674x 开关电源的 PCB 布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "电源",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用集成 SMPS 实例讲清高 di/dt 回路、开关节点、输入/输出电容、电感和地平面怎么摆。核心结论对 buck、boost 和同步整流布局同样适用。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3898.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN10418",
+      "title": "Level shifting I2C-bus buffers",
+      "titleZh": "I2C 总线电平移位缓冲器",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "比较 NXP I2C 电平移位缓冲器的工作原理、上拉电阻、上升时间和总线电容限制。适合排查混合电压板卡中通信不稳、边沿过慢和上电时序问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN10418.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN4092",
+      "title": "Design of an Electrically Isolated USB Interface",
+      "titleZh": "电气隔离 USB 接口设计",
+      "type": "设计指南",
+      "topics": [
+        "隔离",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "用完整实例讲清 USB 数字隔离、隔离 DC-DC 供电、地分割、电源切换与限流。做高压、电机或医疗调试接口时，可避免把危险地电位带回 PC。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN4092.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1107",
+      "title": "Understanding RF Data Sheet Parameters",
+      "titleZh": "读懂 RF 数据手册参数",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "测试测量",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "逐类解释 RF 晶体管和模块的直流、功能、热、阻抗、噪声和线性指标，说明参数怎么测、为什么这样规定。做 RF 选型时可少踩隐含条件的坑。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1107.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1526",
+      "title": "RF Power Device Impedances: Practical Considerations",
+      "titleZh": "RF 功率器件阻抗的实用考虑",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "解释大信号等效输入/输出阻抗的物理意义、测量方法和随负载/偏置变化的规律，并用 load-pull 说明为什么数据手册上的匹配点不等于最优效率点。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1526.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN721",
+      "title": "Impedance Matching Networks Applied to RF Power Transistors",
+      "titleZh": "RF 功率晶体管的阻抗匹配网络",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "从 RF 功率晶体管的输入输出阻抗出发，推导 L 型、三电抗匹配网络的元件值、Q、带宽和插入损耗。适合把 Smith 圆图上的匹配变成可计算的电路。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN721.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN548A",
+      "title": "Microstrip Design Techniques for UHF Amplifiers",
+      "titleZh": "UHF 放大器的微带设计技术",
+      "type": "Layout指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "以一个 25 W UHF 放大器为例，讲微带线特性阻抗、有效波长、Smith 圆图匹配、器件接地和稳定性。适合从集总参数匹配过渡到射频 PCB 实体设计。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN548A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN139A",
+      "title": "Understanding Transistor Response Parameters",
+      "titleZh": "理解晶体管频率响应参数",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "把 hfe、hfb、fae、fab、fT、fmax 等高频参数的关系和换算讲清，并提供诺模图。适合读懂晶体管数据手册、比较不同器件的频率响应。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN139A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1617",
+      "title": "Mounting Recommendations for Copper Tungsten Flanged Transistors",
+      "titleZh": "铜钨法兰晶体管的安装建议",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "讲 CuW 法兰功率 RF 晶体管的散热器平面度、表面粗糙度、导热脂和两步拧紧扭矩。装配细节直接决定热阻、RF 接地和长期可靠性。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1617.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1696",
+      "title": "Broadband Intermodulation Performance Development Using the Rohde and Schwarz Vector Network Analyzer ZVR",
+      "titleZh": "用 R&S ZVR 矢量网络分析仪开发宽带互调性能",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "测试测量",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "用双音扫频系统同时测量增益、输入回损和 IMD，并给系统搭建与校准流程。适合把宽带线性度测试从反复调谐变成可重复的测量。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1696.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1907",
+      "title": "Solder Reflow Attach Method for High Power RF Devices in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 器件的回流焊安装方法",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "讲 OMP 封装功率 RF 器件的回流焊安装，包括 carrier/pallet、PCB 开槽、焊盘、钢网和工艺窗口。适合同时追求热、电、RF 与装配可靠性。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1907.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1977",
+      "title": "Quiescent Current Control for the RF Integrated Circuit Device Family",
+      "titleZh": "RF 集成电路器件系列的静态电流控制",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "解释 RF IC 内置热跟踪电路如何用栅极电阻实现准恒流偏置，并定量分析电阻值对跟踪精度和栅极电压的影响。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1977.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN1987",
+      "title": "Quiescent Current Control for the RF Integrated Circuit Device Family",
+      "titleZh": "RF 集成电路器件系列的静态电流控制（主动偏置）",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "在热跟踪原理上介绍主动偏置补偿和电流源控制策略，用 MHVIC915 说明各级静态电流怎么设、怎么验证。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1987.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN215A",
+      "title": "RF Small Signal Design Using Two-Port Parameters",
+      "titleZh": "用二端口参数设计 RF 小信号电路",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "用二端口参数系统求解小信号 RF 放大器的增益、稳定性和输入输出匹配，涵盖导纳、S 参数、反馈与中性化。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN215A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN267",
+      "title": "Matching Network Designs with Computer Solutions",
+      "titleZh": "用计算机求解匹配网络设计",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "给出四种计算机求解的匹配网络及适用条件，并强调 VHF/UHF 元件必须在工作频率实测。适合快速得到可实现的匹配元件值。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN267.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN282A",
+      "title": "Systemizing RF Power Amplifier Design",
+      "titleZh": "系统化 RF 功率放大器设计",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "系统讲大信号输入/输出阻抗的定义、测试条件、数据格式和测量方法，说明为什么小信号参数不能直接用于功率放大器。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN282A.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN3263",
+      "title": "Bolt Down Mounting Method for High Power RF Transistors and RFICs in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 晶体管与 RFIC 的螺栓安装方法",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "讲 OMP 功率 RF 器件螺栓安装的 PCB 开槽、焊盘、散热器、扭矩和装配流程。适合无法回焊但仍需稳定热/电接地的高功率板卡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3263.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN3789",
+      "title": "Clamping of High Power RF Transistors and RFICs in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 晶体管与 RFIC 的夹紧安装",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "讲 OMP 功率 RF 器件夹紧安装的夹具设计、界面材料、扭矩和工艺流程。适合在 reflow 与 bolt-down 之间做可制造性权衡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3789.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN419",
+      "title": "UHF Amplifier Design Using Data Sheet Design Curves",
+      "titleZh": "使用数据手册设计曲线设计 UHF 放大器",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "直接使用数据手册设计曲线确定 UHF 放大器的输入/输出负载导纳、增益和稳定性，再完成 1 GHz 微带匹配实例。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN419.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN923",
+      "title": "800 MHz Test Fixture Design",
+      "titleZh": "800 MHz 测试夹具设计",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以 800 MHz 功率放大器测试夹具为例，讲寄生电感、匹配电容、四分之一波长线和参考面校准。适合建立可重复的 RF 性能测试。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN923.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "NXP",
+      "id": "AN955",
+      "title": "A Cost Effective VHF Amplifier for Land Mobile Radios",
+      "titleZh": "用于陆地移动电台的低成本 VHF 放大器",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "用一个 30 W VHF 放大器实例讲史密斯圆图匹配、微带线、偏置、接地和散热。适合学习低成本宽带功率放大器的完整实现。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN955.pdf",
       "gated": false,
       "gateNote": "",
       "pick": null,
@@ -1792,6 +2811,828 @@
       "level": "进阶",
       "why": "datasheet 上那个「连续电流」是在 25°C 壳温下算的，实际板子上根本达不到。这篇教你怎么按真实热阻反推可用电流。",
       "url": "https://assets.nexperia.com/documents/application-note/AN90016.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r32an0008",
+      "title": "AHL EMC Design Considerations Application Note",
+      "titleZh": "AHL 系统的 EMC 设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "EMC与信号完整性",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "从汽车视频链路的辐射与抗扰度问题出发，把共模扼流圈、端接、去耦和线束滤波的作用讲清楚，帮助设计者判断 EMI 整改该改原理图、布局还是线束。",
+      "url": "https://www.renesas.com/en/document/apn/ahl-emc-design-considerations-application-note",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r16an0049",
+      "title": "Importance of Grounding in Battery Management Systems",
+      "titleZh": "电池管理系统中接地的重要性",
+      "type": "应用手册",
+      "topics": [
+        "隔离",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕 BMS 的测量准确性、安全性和地环路电流，解释何时必须隔离、何时可用替代方案，并给出评估板、适配器与整机连接的检查思路。",
+      "url": "https://www.renesas.com/en/document/apn/r16an0049eu-importance-grounding-battery-management-systems",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an1980",
+      "title": "AN1980: Ground Potential Differences: Origin and Remedies",
+      "titleZh": "地电位差：来源与补救措施",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "隔离",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用 RS-485 长距离链路讲清地电位差如何产生、为何共模范围有限的收发器会误码，以及何时该选宽共模器件或隔离型收发器。",
+      "url": "https://www.renesas.com/en/document/apn/an1980-ground-potential-differences-origin-and-remedies",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an1681",
+      "title": "AN1681: Grounding Techniques",
+      "titleZh": "接地技术",
+      "type": "应用手册",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "放大器"
+      ],
+      "level": "入门",
+      "why": "用同一个双运放电路的三种单层板布局，直观比较地走线、地平面和星型接地对环路与天线效应的影响，适合建立接地设计的底层直觉。",
+      "url": "https://www.renesas.com/en/document/apn/an1681-grounding-techniques",
+      "gated": false,
+      "gateNote": "",
+      "pick": 16,
+      "pickNote": "瑞萨用同一块运放电路对比三种接地布局，先建立回流路径与环路面积的直观判断。",
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an503",
+      "title": "Thermal Resistance and its Applications",
+      "titleZh": "热阻及其应用",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把热设计讲成可计算的电阻网络，区分结到壳、结到板与结到环境热阻，并说明铜厚、过孔和实铜层如何改变实际散热能力。",
+      "url": "https://www.renesas.com/en/document/apn/thermal-resistance-and-its-applications",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an7202",
+      "title": "Renesas RX and RA families Design Guide for Main Clock Circuits and Sub Clock Circuits Rev1.02",
+      "titleZh": "RX 与 RA 系列主时钟和副时钟电路设计指南",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖晶振选型、负载电容、驱动能力、负电阻与激励功率评估，并把起振验证和接地屏蔽落实到不同封装的 PCB 布局。",
+      "url": "https://www.renesas.com/en/document/apn/renesas-rx-and-ra-families-design-guide-main-clock-circuits-and-sub-clock-circuits-rev102",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an1411",
+      "title": "RX Family Hardware Design Guide Application Note Rev.1.11",
+      "titleZh": "RX 系列硬件设计指南",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "PCB Layout",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "把 MCU 板级设计拆成电源、VCL、复位、时钟、模拟输入和大电流信号几类，每类都给出噪声机理与可照做的布局图。",
+      "url": "https://www.renesas.com/en/document/apn/rx-family-hardware-design-guide-application-note-rev111",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an7087",
+      "title": "RA8 MCU Quick Design Guide",
+      "titleZh": "RA8 MCU 快速设计指南",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "PCB Layout",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "摘出 RA8 启动设计最关键的电源域、时钟、复位、启动模式和模拟/高速布局，适合先建 checklist 再查具体型号手册。",
+      "url": "https://www.renesas.com/en/document/apn/ra8-mcu-quick-design-guide",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an6669",
+      "title": "RZ/T2M, RZ/T2ME, RZ/T2L, RZ/N2L Group Hardware Design Guide",
+      "titleZh": "RZ/T2M、T2ME、T2L、N2L 系列硬件设计指南",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "接口",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把多电源轨时序、复位、时钟、Ethernet、USB 和高速接口放进同一套板级流程，适合复杂 MPU 的电源与布局协同设计。",
+      "url": "https://www.renesas.com/en/document/apn/rzt2m-rzt2me-rzt2l-rzn2l-group-hardware-design-guide",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r07an0054",
+      "title": "PCB Layout and Gate Drive Guidelines for Renesas Low-Voltage GaN Devices",
+      "titleZh": "瑞萨低压 GaN 器件的 PCB 布局与栅极驱动指南",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "从共源电感、栅极环路和功率环路解释 GaN 开关振铃、过冲与损耗，给出小环路布局、回流平面和寄生电感的测量方法。",
+      "url": "https://www.renesas.com/en/document/apn/pcb-layout-and-gate-drive-guidelines-renesas-low-voltage-gan-devices",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an535",
+      "title": "AN535: Design Considerations for a Data Acquisition System (DAS)",
+      "titleZh": "数据采集系统的设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "传感器",
+        "放大器",
+        "测试测量",
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "经典 DAS 架构指南，重点讲模块之间的接口：单端/差分、低电平传输、滤波位置、多路复用与采样率，适合传感器采集系统。",
+      "url": "https://www.renesas.com/en/document/apn/an535-design-considerations-data-acquisition-system-das",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an1213",
+      "title": "AN1213: Selecting the Optimal High-Speed Amplifier for Low-Noise Applications",
+      "titleZh": "为低噪声应用选择合适的高速放大器",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "比较电压反馈与电流反馈运放的拓扑、噪声和失真，把反馈电阻、输入电流噪声、增益带宽与 ADC 驱动需求放进同一套选型计算。",
+      "url": "https://www.renesas.com/en/document/apn/an1213-selecting-optimal-high-speed-amplifier-low-noise-applications",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an7419",
+      "title": "RZ/T2H and RZ/N2H Group Hardware Design Guide",
+      "titleZh": "RZ/T2H 与 RZ/N2H 系列硬件设计指南",
+      "type": "设计指南",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "接口",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "覆盖多路电源、复位、时钟、Ethernet、PCIe 和 USB2.0 的板级约束，尤其把高速差分阻抗、等长、回流和电源滤波串成完整流程。",
+      "url": "https://www.renesas.com/en/document/gde/rzt2h-and-rzn2h-group-hardware-design-guide",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an1684",
+      "title": "AN1684: Nonideality of Ground",
+      "titleZh": "地的非理想特性",
+      "type": "应用手册",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "从地导体非零阻抗出发，用运放布局解释回流电流如何形成噪声、串扰和辐射，并说明何时割地或引导回流反而更有效。",
+      "url": "https://www.renesas.com/en/document/apn/an1684-nonideality-ground",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an123",
+      "title": "AN-123: ESD Considerations in High Speed Circuits",
+      "titleZh": "高速电路的 ESD 设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "EMC与信号完整性",
+        "接口",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "系统讲 HBM、MM、CDM 与接口保护，覆盖连接器屏蔽、端接、TVS、光耦和布局间距，帮助把 ESD 从器件等级落实到板级。",
+      "url": "https://www.renesas.com/en/document/apn/123-esd-considerations-high-speed-circuits",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an116",
+      "title": "AN-116: Decoupling Double Density Components",
+      "titleZh": "高密度逻辑器件的去耦",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "用多电源地脚的高速逻辑器件说明芯片电容、短走线、完整电源地平面和分散电流路径如何共同降低同时开关噪声。",
+      "url": "https://www.renesas.com/en/document/apn/116-decoupling-double-density-components",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an150",
+      "title": "AN-150 Clock and Signal Distribution",
+      "titleZh": "时钟与信号分配",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从时钟缓冲器的驱动能力、偏斜、反射和端接讲起，落到去耦、地弹、内层布线和 EMI，是高速时钟树设计的实用指南。",
+      "url": "https://www.renesas.com/en/document/apn/150-clock-and-signal-distribution",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an5287",
+      "title": "Best Practices for Analog PCB Layout Using RA2A1 MCU",
+      "titleZh": "使用 RA2A1 MCU 的模拟 PCB 布局最佳实践",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "PCB Layout",
+        "数据转换",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把 ADC 精度、模拟/数字电源域、回流路径、器件分区和层叠放在一起讲，适合排查测量误差、地弹和数字噪声耦合。",
+      "url": "https://www.renesas.com/en/document/apn/best-practices-analog-pcb-layout-using-ra2a1-mcu",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "r01an3413",
+      "title": "RL78/G1H Guidelines for RF Board Design Rev.3.00",
+      "titleZh": "RL78/G1H RF 板设计指南",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕 sub-GHz RF 前端讲 50Ω 共面线、过孔地、局部地平面、晶振和电源去耦，方法可迁移到其他无线 MCU 板级设计。",
+      "url": "https://www.renesas.com/en/document/apn/rl78g1h-guidelines-rf-board-design-rev300",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "Renesas",
+      "id": "an519",
+      "title": "AN519 : Operational Amplifier Noise Prediction",
+      "titleZh": "运放噪声预测",
+      "type": "应用手册",
+      "topics": [
+        "放大器",
+        "测试测量",
+        "精密测量"
+      ],
+      "level": "深水区",
+      "why": "给出从运放电压/电流噪声和外电阻到总输出 RMS 噪声的完整计算流程，并讨论实测对比、数据获取和 popcorner 噪声。",
+      "url": "https://www.renesas.com/en/document/apn/an519-operational-amplifier-noise-prediction",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN1709",
+      "title": "EMC design guide for STM8, STM32 and legacy MCUs",
+      "titleZh": "STM8、STM32 及传统 MCU 的 EMC 设计指南",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从发射与抗扰两端拆解 MCU 系统 EMC，覆盖时钟沿、开关电流、PCB 回流、连接器与展频。读完能按源头、路径和接收端排序整改，不再盲目加滤波。",
+      "url": "https://www.st.com/resource/en/application_note/an1709-emc-design-guide-for-stm8-stm32-and-legacy-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN2834",
+      "title": "How to optimize the ADC accuracy in the STM32 MCUs",
+      "titleZh": "如何优化 STM32 MCU 中的 ADC 精度",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "测试测量",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "把 ADC 误差拆成器件本征、参考电压、输入源阻抗、PCB 寄生、温漂与 EMI 几类，并给出校准和布局手段。读完能建立误差预算，判断掉有效位究竟卡在哪一环。",
+      "url": "https://www.st.com/resource/en/application_note/an2834-how-to-optimize-the-adc-accuracy-in-the-stm32-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN2867",
+      "title": "Guidelines for oscillator design on STM8AF/AL/S and STM32 MCUs/MPUs",
+      "titleZh": "STM8AF/AL/S 与 STM32 MCU/MPU 的振荡器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕外部晶振的负载电容、驱动电平、起振余量、布线寄生与时钟质量给出计算和检查方法。读完能解释晶振偶发不起振、频率漂移或 EMC 尖峰，并知道先改哪里。",
+      "url": "https://www.st.com/resource/en/application_note/an2867-guidelines-for-oscillator-design-on-stm8afals-and-stm32-mcusmpus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN5036",
+      "title": "Guidelines for thermal management on STM32 MCUs and MPUs",
+      "titleZh": "STM32 MCU 与 MPU 的热管理指南",
+      "type": "设计指南",
+      "topics": [
+        "热与封装",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "把功耗估算、结温计算、PCB 铜面积、封装热阻和降额串成一套流程。读完能在原理图阶段选封装、在布局阶段铺热路径，并避免只看 datasheet 典型功耗。",
+      "url": "https://www.st.com/resource/en/application_note/an5036-guidelines-for-thermal-management-on-stm32-mcus-and-mpus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN5165",
+      "title": "How to develop RF hardware using STM32WB MCUs",
+      "titleZh": "使用 STM32WB MCU 开发 RF 硬件",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "无线性能常卡在供电、天线匹配和叠层。文档给出 2.4 GHz 前端、匹配网络、天线净空、地平面与测试方法，适合原型到量产排障。",
+      "url": "https://www.st.com/resource/en/application_note/an5165-how-to-develop-rf-hardware-using-stm32wb-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN5434",
+      "title": "Guidelines for onboard antenna reference designs for STM32WB/WBA MCUs",
+      "titleZh": "STM32WB/WBA MCU 板载天线参考设计指南",
+      "type": "Layout指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "板载天线不是画个蛇形线就行：净空、馈点、地平面、外壳距离、线缆和人体效应都会改变匹配。读完能按参考设计检查布局，并用网络分析仪和辐射测试定位失配。",
+      "url": "https://www.st.com/resource/en/application_note/an5434-guidelines-for-onboard-antenna-reference-designs-for-stm32wbwba-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN2653",
+      "title": "Operational amplifier stability compensation methods for capacitive loading applied to TS507",
+      "titleZh": "TS507 容性负载运放的稳定性补偿方法",
+      "type": "应用手册",
+      "topics": [
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "容性负载、线缆和 PCB 寄生会把运放环路推向振荡。文档用开环输出阻抗和反馈相位分析问题，并比较串联电阻、RC 反馈与补偿网络，读完能按实测闭环响应选方案。",
+      "url": "https://www.st.com/resource/ja/application_note/cd00176008.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN4312",
+      "title": "How to design surface sensors for touch sensing applications on STM32 MCUs",
+      "titleZh": "为 STM32 MCU 触摸感应应用设计表面传感器",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "触摸灵敏度、误触和 ESD 很依赖电极、覆盖层、走线与地填充。读完能设计传感器图形、估算寄生电容，并把噪声纳入 layout。",
+      "url": "https://www.st.com/resource/en/application_note/an4312-how-to-design-surface-sensors-for-touch-sensing-applications-on-stm32-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN5373",
+      "title": "Getting started with STM32U5 MCU hardware development",
+      "titleZh": "STM32U5 MCU 硬件设计入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "以 STM32U5 为例完整走一遍供电轨、时钟、复位、调试、启动引脚和低功耗设计，是理解现代 STM32 最小系统的入口。流程可迁移到其他 STM32 系列。",
+      "url": "https://www.st.com/resource/en/application_note/an5373-getting-started-with-stm32u5-mcu-hardware-development-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": 14,
+      "pickNote": "STM32U5 硬件开发入口：供电轨、时钟、复位、调试、启动引脚和低功耗设计走一遍，流程可迁移到其他 STM32 系列。",
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN4555",
+      "title": "Getting started with STM32L4 series MCU hardware development",
+      "titleZh": "STM32L4 系列 MCU 硬件设计入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "从开发板硬件实现讲清电源、时钟、复位、Boot 和调试接口，特别强调低功耗 MCU 的供电域与模拟输入注意事项。读完能独立检查 STM32 原理图的最小系统。",
+      "url": "https://www.st.com/resource/en/application_note/an4555-getting-started-with-stm32l4-series-mcu-hardware-development-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN5346",
+      "title": "STM32G4 ADC use tips and recommendations",
+      "titleZh": "STM32G4 ADC 使用技巧与建议",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "针对高分辨率、多通道和高速采样场景，讨论转换模式、触发、过采样、校准、注入组与 DMA 的配合。读完能把 ADC 外设用对，而不是只会轮询一个通道。",
+      "url": "https://www.st.com/resource/en/application_note/an5346-stm32g4-adc-use-tips-and-recommendations-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN6000",
+      "title": "How to build the discrete power supply for STM32N6 MCUs",
+      "titleZh": "为 STM32N6 MCU 构建分立电源",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以 STM32N6 多电源轨为例，讲 VDD、VDDA、USB、备份域的时序、去耦与功耗预算。读完能按上电时序设计电源树并处理低功耗供电保持。",
+      "url": "https://www.st.com/resource/en/application_note/an6000-how-to-build-the-discrete-power-supply-for-stm32n6-mcus-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "DM00548138",
+      "title": "Fundamentals of ESD protection at system level",
+      "titleZh": "系统级 ESD 防护基础",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "分立器件",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从 ESD 电流路径解释 TVS、RC 滤波、限流、钳位与 PCB 布局协同，并区分芯片级与系统级测试。读完能为外部端口选防护，避免只靠一颗 TVS。",
+      "url": "https://www.st.com/resource/en/application_note/dm00548138-fundamentals-of-esd-protection-at-system-level-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "TN1310",
+      "title": "FAQ ESD protection",
+      "titleZh": "ESD 防护常见问题",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "分立器件",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把 ESD 选型拆成钳位效率、信号透明性与系统集成，覆盖眼图、RF、RS485、地回流与串阻。读完能避免只看电压等级、忽略实际钳位与布局。",
+      "url": "https://www.st.com/resource/en/technical_note/tn1310-faq-esd-protection-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "TN1471",
+      "title": "FAQ automotive ESDCAN",
+      "titleZh": "汽车 ESDCAN 防护常见问题",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕 CAN/CAN-FD 总线解释 ISO 10605、容性选择、封装、温度和负载突降边界，帮助在保护收发器与终端元件的同时不破坏差分信号完整性。",
+      "url": "https://www.st.com/resource/en/technical_note/tn1471-faq-automotive-esdcan-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "TN1521",
+      "title": "FAQ USB-C PD",
+      "titleZh": "USB Type-C 与 PD 常见问题",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "区分 USB 数据协议、Type-C 连接器与 PD 供电，说明功率等级、CC 协商、线缆额定和端口保护。适合建立接口认知，再进入 AN4871 深读。",
+      "url": "https://www.st.com/resource/en/technical_note/tn1521-faq-usbc-pd-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "TA0324",
+      "title": "ESD protection improvement in cellular handsets",
+      "titleZh": "改进手机设备的 ESD 防护",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "用双钳位 TVS 分担 ESD 电流、降低残余电压，并比较单二极管、压敏电阻与集成封装在可靠性、体积和高速透明性上的差异，含放电与数据测试示例。",
+      "url": "https://www.st.com/resource/en/technical_article/ta0324-esd-protection-improvement-in-cellular-handsets-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "TA0325",
+      "title": "ESD protection with ultra-low capacitance for high bandwidth applications",
+      "titleZh": "面向高带宽应用的超低电容 ESD 防护",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "接口",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "讲清二极管阵列如何同时满足 ESD 钳位与低电容透明性，并用眼图、S21、上升沿和多线对称性测试量化高速链路损伤，避免保护器件本身成为瓶颈。",
+      "url": "https://www.st.com/resource/en/technical_article/ta0325-esd-protection-with-ultralow-capacitance-for-high-bandwidth-applications-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN1235",
+      "title": "IPAD 500 μm Flip Chip: package description and recommendations for use",
+      "titleZh": "500 μm 间距 IPAD Flip Chip：封装说明与使用建议",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "覆盖焊球结构、载带、PCB 焊盘、钢网、回流、返修与底填，把晶圆级封装的自对中和焊点可靠性转成可执行的 SMT 工艺参数。",
+      "url": "https://www.st.com/resource/en/application_note/an1235-ipad-500-m-flip-chip-package-description-and-recommendations-for-use-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN2689",
+      "title": "Protection of automotive electronics from electrical hazards, guidelines for design and component selection",
+      "titleZh": "汽车电子电气危害防护：设计与器件选型指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "EMC与信号完整性",
+        "电源",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "按 ISO 10605/7637 区分数据线与电源浪涌，讲 Transil/轨到轨拓扑、动态电阻、功耗与结温计算，并用 PCB 寄生说明布局对钳位的影响。",
+      "url": "https://www.st.com/resource/en/application_note/an2689-protection-of-automotive-electronics-from-electrical-hazards-guidelines-for-design-and-component-selection-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN316",
+      "title": "TVS clamping protection mode",
+      "titleZh": "TVS 钳位保护模式",
+      "type": "应用手册",
+      "topics": [
+        "分立器件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "从 VRM、VBR、VCL 与脉冲功率出发，给非重复和重复浪涌的峰值/平均功耗、温升降额与等效时长计算方法，可从被保护电路耐压反推 TVS 规格。",
+      "url": "https://www.st.com/resource/en/application_note/an316-tvs-clamping-protection-mode-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN4196",
+      "title": "Flip Chip package description and recommendations for use",
+      "titleZh": "Flip Chip 封装说明与使用建议",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "01005 Flip Chip 的焊盘、钢网、贴装精度、回流与防裂/ESD 指南，尺寸更小、对偏移和焊点裂纹更敏感，适合微型化产品的工艺评审。",
+      "url": "https://www.st.com/resource/en/application_note/an4196-flip-chip-package-description-and-recommendations-for-use-stmicroelectronics.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "ST",
+      "id": "AN4871",
+      "title": "USB Type-C® protection and filtering",
+      "titleZh": "USB Type-C 防护与滤波",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "PCB Layout",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "按 VBUS、CC 和高速差分链路分别讲 TVS、低电容 ESD、带宽计算、眼图与共模滤波，帮助在接口防护、EMC 和高速信号完整性之间做系统取舍。",
+      "url": "https://www.st.com/resource/en/application_note/an4871-usb-typec-protection-and-filtering-stmicroelectronics.pdf",
       "gated": false,
       "gateNote": "",
       "pick": null,

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>硬件设计文档索引 · TI / 安世半导体 / ADI</title>
+<title>硬件设计文档索引 · 多厂商</title>
 <style>
 :root{
   --bg:#f6f5f2;
@@ -44,7 +44,7 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .prog i{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
 
 /* ---------- vendor cards ---------- */
-.vinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 0}
+.vinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 0}
 .vcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 14px;position:relative;overflow:hidden}
 .vcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--vc)}
 .vcard h3{margin:0 0 2px;font-size:15px;font-weight:650;display:flex;align-items:baseline;gap:8px}
@@ -143,8 +143,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 
 <header class="top">
   <div class="wrap">
-    <h1>硬件设计文档索引<span class="tag">TI · NEXPERIA · ADI</span></h1>
-    <p class="sub">从三家官网里筛出来的设计指南、应用手册与工程方法论文献。剔掉了 datasheet、产品页和营销材料，只留"读完能改变你画板子方式"的那一类。</p>
+    <h1>硬件设计文档索引<span class="tag" id="vendor-tag"></span></h1>
+    <p class="sub">从 <span id="s-vendors">多家</span> 官网里筛出来的设计指南、应用手册与工程方法论文献。剔掉了 datasheet、产品页和营销材料，只留"读完能改变你画板子方式"的那一类。</p>
     <div class="hbar">
       <span><b id="s-docs">0</b> 篇文档</span>
       <span><b id="s-topics">0</b> 个方向</span>
@@ -158,7 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 </header>
 
 <section class="wrap cur" id="curated-sec">
-  <h2 id="curated-title">先读这 12 篇</h2>
+  <h2 id="curated-title">先读这 17 篇</h2>
   <div class="picks" id="picks"></div>
 </section>
 
@@ -200,6 +200,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   const DATA = JSON.parse(document.getElementById('doc-data').textContent);
   const DOCS = DATA.docs;
   const VENDORS = DATA.vendors;
+  const vendorLabel = VENDORS.map(v => v.vendor).join(' · ');
+  document.title = `硬件设计文档索引 · ${vendorLabel}`;
+  document.getElementById('vendor-tag').textContent = vendorLabel;
+  document.getElementById('s-vendors').textContent = `${VENDORS.length} 家`;
   const LEVELS = [['入门','l1'],['进阶','l2'],['深水区','l3']];
   const KEY = 'eeidx.read.v1';
 
@@ -250,7 +254,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   });
 
   // ---- 精选 ----
-  const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick).slice(0,14);
+  const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick);
   document.getElementById('picks').innerHTML = picks.map(d=>`
     <a class="pick" href="${d.hasDigest&&d.id?`viewer.html?id=${encodeURIComponent(d.id)}`:esc(d.url)}"${d.hasDigest&&d.id?'':' target="_blank" rel="noopener"'} style="--vc:${vc(d.vendor)}">
       <div class="t"><span class="r">${d.pick}</span><span>${esc(d.titleZh||d.title)}</span></div>

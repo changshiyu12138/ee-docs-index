@@ -1,0 +1,208 @@
+{
+  "vendor": "Renesas",
+  "vendorFull": "Renesas Electronics",
+  "site": "https://www.renesas.com",
+  "intro": "瑞萨文档以应用笔记、硬件/用户手册和设计指南为主，官方文档搜索与 MCP 可覆盖全部产品线。跨产品复用优先看 EMC、接地、隔离、时钟、电源与 PCB 布局方法，再查具体产品手册落实参数。",
+  "docs": [
+    {
+      "id": "r32an0008",
+      "title": "AHL EMC Design Considerations Application Note",
+      "titleZh": "AHL 系统的 EMC 设计考虑",
+      "type": "应用手册",
+      "topics": ["EMC与信号完整性", "汽车电子"],
+      "level": "进阶",
+      "why": "从汽车视频链路的辐射与抗扰度问题出发，把共模扼流圈、端接、去耦和线束滤波的作用讲清楚，帮助设计者判断 EMI 整改该改原理图、布局还是线束。",
+      "url": "https://www.renesas.com/en/document/apn/ahl-emc-design-considerations-application-note"
+    },
+    {
+      "id": "r16an0049",
+      "title": "Importance of Grounding in Battery Management Systems",
+      "titleZh": "电池管理系统中接地的重要性",
+      "type": "应用手册",
+      "topics": ["隔离", "电源", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "围绕 BMS 的测量准确性、安全性和地环路电流，解释何时必须隔离、何时可用替代方案，并给出评估板、适配器与整机连接的检查思路。",
+      "url": "https://www.renesas.com/en/document/apn/r16an0049eu-importance-grounding-battery-management-systems"
+    },
+    {
+      "id": "an1980",
+      "title": "AN1980: Ground Potential Differences: Origin and Remedies",
+      "titleZh": "地电位差：来源与补救措施",
+      "type": "应用手册",
+      "topics": ["接口", "隔离", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "用 RS-485 长距离链路讲清地电位差如何产生、为何共模范围有限的收发器会误码，以及何时该选宽共模器件或隔离型收发器。",
+      "url": "https://www.renesas.com/en/document/apn/an1980-ground-potential-differences-origin-and-remedies"
+    },
+    {
+      "id": "an1681",
+      "title": "AN1681: Grounding Techniques",
+      "titleZh": "接地技术",
+      "type": "应用手册",
+      "topics": ["PCB Layout", "EMC与信号完整性", "放大器"],
+      "level": "入门",
+      "why": "用同一个双运放电路的三种单层板布局，直观比较地走线、地平面和星型接地对环路与天线效应的影响，适合建立接地设计的底层直觉。",
+      "url": "https://www.renesas.com/en/document/apn/an1681-grounding-techniques"
+    },
+    {
+      "id": "an503",
+      "title": "Thermal Resistance and its Applications",
+      "titleZh": "热阻及其应用",
+      "type": "应用手册",
+      "topics": ["热与封装", "PCB Layout"],
+      "level": "进阶",
+      "why": "把热设计讲成可计算的电阻网络，区分结到壳、结到板与结到环境热阻，并说明铜厚、过孔和实铜层如何改变实际散热能力。",
+      "url": "https://www.renesas.com/en/document/apn/thermal-resistance-and-its-applications"
+    },
+    {
+      "id": "r01an7202",
+      "title": "Renesas RX and RA families Design Guide for Main Clock Circuits and Sub Clock Circuits Rev1.02",
+      "titleZh": "RX 与 RA 系列主时钟和副时钟电路设计指南",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "MCU与嵌入式", "PCB Layout", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "覆盖晶振选型、负载电容、驱动能力、负电阻与激励功率评估，并把起振验证和接地屏蔽落实到不同封装的 PCB 布局。",
+      "url": "https://www.renesas.com/en/document/apn/renesas-rx-and-ra-families-design-guide-main-clock-circuits-and-sub-clock-circuits-rev102"
+    },
+    {
+      "id": "r01an1411",
+      "title": "RX Family Hardware Design Guide Application Note Rev.1.11",
+      "titleZh": "RX 系列硬件设计指南",
+      "type": "应用手册",
+      "topics": ["MCU与嵌入式", "PCB Layout", "电源", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "把 MCU 板级设计拆成电源、VCL、复位、时钟、模拟输入和大电流信号几类，每类都给出噪声机理与可照做的布局图。",
+      "url": "https://www.renesas.com/en/document/apn/rx-family-hardware-design-guide-application-note-rev111"
+    },
+    {
+      "id": "r01an7087",
+      "title": "RA8 MCU Quick Design Guide",
+      "titleZh": "RA8 MCU 快速设计指南",
+      "type": "应用手册",
+      "topics": ["MCU与嵌入式", "电源", "PCB Layout", "接口"],
+      "level": "入门",
+      "why": "摘出 RA8 启动设计最关键的电源域、时钟、复位、启动模式和模拟/高速布局，适合先建 checklist 再查具体型号手册。",
+      "url": "https://www.renesas.com/en/document/apn/ra8-mcu-quick-design-guide"
+    },
+    {
+      "id": "r01an6669",
+      "title": "RZ/T2M, RZ/T2ME, RZ/T2L, RZ/N2L Group Hardware Design Guide",
+      "titleZh": "RZ/T2M、T2ME、T2L、N2L 系列硬件设计指南",
+      "type": "应用手册",
+      "topics": ["MCU与嵌入式", "电源", "接口", "PCB Layout"],
+      "level": "进阶",
+      "why": "把多电源轨时序、复位、时钟、Ethernet、USB 和高速接口放进同一套板级流程，适合复杂 MPU 的电源与布局协同设计。",
+      "url": "https://www.renesas.com/en/document/apn/rzt2m-rzt2me-rzt2l-rzn2l-group-hardware-design-guide"
+    },
+    {
+      "id": "r07an0054",
+      "title": "PCB Layout and Gate Drive Guidelines for Renesas Low-Voltage GaN Devices",
+      "titleZh": "瑞萨低压 GaN 器件的 PCB 布局与栅极驱动指南",
+      "type": "应用手册",
+      "topics": ["宽禁带", "电源", "PCB Layout", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "从共源电感、栅极环路和功率环路解释 GaN 开关振铃、过冲与损耗，给出小环路布局、回流平面和寄生电感的测量方法。",
+      "url": "https://www.renesas.com/en/document/apn/pcb-layout-and-gate-drive-guidelines-renesas-low-voltage-gan-devices"
+    },
+    {
+      "id": "an535",
+      "title": "AN535: Design Considerations for a Data Acquisition System (DAS)",
+      "titleZh": "数据采集系统的设计考虑",
+      "type": "应用手册",
+      "topics": ["数据转换", "传感器", "放大器", "测试测量", "隔离"],
+      "level": "进阶",
+      "why": "经典 DAS 架构指南，重点讲模块之间的接口：单端/差分、低电平传输、滤波位置、多路复用与采样率，适合传感器采集系统。",
+      "url": "https://www.renesas.com/en/document/apn/an535-design-considerations-data-acquisition-system-das"
+    },
+    {
+      "id": "an1213",
+      "title": "AN1213: Selecting the Optimal High-Speed Amplifier for Low-Noise Applications",
+      "titleZh": "为低噪声应用选择合适的高速放大器",
+      "type": "应用手册",
+      "topics": ["放大器", "数据转换", "测试测量"],
+      "level": "进阶",
+      "why": "比较电压反馈与电流反馈运放的拓扑、噪声和失真，把反馈电阻、输入电流噪声、增益带宽与 ADC 驱动需求放进同一套选型计算。",
+      "url": "https://www.renesas.com/en/document/apn/an1213-selecting-optimal-high-speed-amplifier-low-noise-applications"
+    },
+    {
+      "id": "r01an7419",
+      "title": "RZ/T2H and RZ/N2H Group Hardware Design Guide",
+      "titleZh": "RZ/T2H 与 RZ/N2H 系列硬件设计指南",
+      "type": "设计指南",
+      "topics": ["MCU与嵌入式", "电源", "接口", "PCB Layout"],
+      "level": "进阶",
+      "why": "覆盖多路电源、复位、时钟、Ethernet、PCIe 和 USB2.0 的板级约束，尤其把高速差分阻抗、等长、回流和电源滤波串成完整流程。",
+      "url": "https://www.renesas.com/en/document/gde/rzt2h-and-rzn2h-group-hardware-design-guide"
+    },
+    {
+      "id": "an1684",
+      "title": "AN1684: Nonideality of Ground",
+      "titleZh": "地的非理想特性",
+      "type": "应用手册",
+      "topics": ["EMC与信号完整性", "PCB Layout", "放大器"],
+      "level": "进阶",
+      "why": "从地导体非零阻抗出发，用运放布局解释回流电流如何形成噪声、串扰和辐射，并说明何时割地或引导回流反而更有效。",
+      "url": "https://www.renesas.com/en/document/apn/an1684-nonideality-ground"
+    },
+    {
+      "id": "an123",
+      "title": "AN-123: ESD Considerations in High Speed Circuits",
+      "titleZh": "高速电路的 ESD 设计考虑",
+      "type": "应用手册",
+      "topics": ["EMC与信号完整性", "接口", "PCB Layout"],
+      "level": "进阶",
+      "why": "系统讲 HBM、MM、CDM 与接口保护，覆盖连接器屏蔽、端接、TVS、光耦和布局间距，帮助把 ESD 从器件等级落实到板级。",
+      "url": "https://www.renesas.com/en/document/apn/123-esd-considerations-high-speed-circuits"
+    },
+    {
+      "id": "an116",
+      "title": "AN-116: Decoupling Double Density Components",
+      "titleZh": "高密度逻辑器件的去耦",
+      "type": "应用手册",
+      "topics": ["电源", "PCB Layout", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "用多电源地脚的高速逻辑器件说明芯片电容、短走线、完整电源地平面和分散电流路径如何共同降低同时开关噪声。",
+      "url": "https://www.renesas.com/en/document/apn/116-decoupling-double-density-components"
+    },
+    {
+      "id": "an150",
+      "title": "AN-150 Clock and Signal Distribution",
+      "titleZh": "时钟与信号分配",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "接口", "EMC与信号完整性", "PCB Layout"],
+      "level": "进阶",
+      "why": "从时钟缓冲器的驱动能力、偏斜、反射和端接讲起，落到去耦、地弹、内层布线和 EMI，是高速时钟树设计的实用指南。",
+      "url": "https://www.renesas.com/en/document/apn/150-clock-and-signal-distribution"
+    },
+    {
+      "id": "r01an5287",
+      "title": "Best Practices for Analog PCB Layout Using RA2A1 MCU",
+      "titleZh": "使用 RA2A1 MCU 的模拟 PCB 布局最佳实践",
+      "type": "应用手册",
+      "topics": ["MCU与嵌入式", "PCB Layout", "数据转换", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "把 ADC 精度、模拟/数字电源域、回流路径、器件分区和层叠放在一起讲，适合排查测量误差、地弹和数字噪声耦合。",
+      "url": "https://www.renesas.com/en/document/apn/best-practices-analog-pcb-layout-using-ra2a1-mcu"
+    },
+    {
+      "id": "r01an3413",
+      "title": "RL78/G1H Guidelines for RF Board Design Rev.3.00",
+      "titleZh": "RL78/G1H RF 板设计指南",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "PCB Layout", "电源", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "围绕 sub-GHz RF 前端讲 50Ω 共面线、过孔地、局部地平面、晶振和电源去耦，方法可迁移到其他无线 MCU 板级设计。",
+      "url": "https://www.renesas.com/en/document/apn/rl78g1h-guidelines-rf-board-design-rev300"
+    },
+    {
+      "id": "an519",
+      "title": "AN519 : Operational Amplifier Noise Prediction",
+      "titleZh": "运放噪声预测",
+      "type": "应用手册",
+      "topics": ["放大器", "测试测量", "精密测量"],
+      "level": "深水区",
+      "why": "给出从运放电压/电流噪声和外电阻到总输出 RMS 噪声的完整计算流程，并讨论实测对比、数据获取和 popcorner 噪声。",
+      "url": "https://www.renesas.com/en/document/apn/an519-operational-amplifier-noise-prediction"
+    }
+  ]
+}

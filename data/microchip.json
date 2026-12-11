@@ -1,0 +1,248 @@
+{
+  "vendor": "Microchip",
+  "vendorFull": "Microchip Technology",
+  "site": "https://www.microchip.com",
+  "intro": "Microchip 总索引 microchip.com/appnotes 收录 4221 篇应用笔记，覆盖 MCU、模拟、接口与电源。先看通用 PCB/EMC、单电源运放、ADC 采集和开关电源拓扑。",
+  "docs": [
+    {
+      "id": "AN-111",
+      "title": "AN-111 General PCB Design and Layout Guidelines",
+      "titleZh": "通用 PCB 设计与布局指南",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "EMC与信号完整性", "接口"],
+      "level": "进阶",
+      "why": "虽以 Micrel 10/100 以太网器件为例，却明确把规则推广到整块 PCB。读后可建立回流路径、连续地平面、差分对与屏蔽的布局检查框架。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN111-UNG.pdf"
+    },
+    {
+      "id": "AN-56",
+      "title": "High-Speed Design Guidelines",
+      "titleZh": "高速设计指南",
+      "type": "设计指南",
+      "topics": ["EMC与信号完整性", "PCB Layout", "时钟与射频"],
+      "level": "进阶",
+      "why": "从传输线、反射、端接和层叠结构讲高速布局，帮助判断何时必须做阻抗控制，以及时钟、总线和连接器走线为何会出问题。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/G53065.pdf"
+    },
+    {
+      "id": "AN2587",
+      "title": "EMI, EMC, EFT, and ESD Circuit Design Considerations for 32-bit MCUs",
+      "titleZh": "32 位 MCU 的 EMI、EMC、EFT 与 ESD 电路设计考虑",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "MCU与嵌入式", "PCB Layout"],
+      "level": "进阶",
+      "why": "把抗扰度问题落到 MCU 系统的电源、复位、时钟和 I/O 端口。读完可按噪声耦合路径逐项排查，而不是只靠加磁珠和 TVS 碰运气。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00002587A.pdf"
+    },
+    {
+      "id": "AN18.15",
+      "title": "PCB Design Guide for QFN and DQFN Packages",
+      "titleZh": "QFN 与 DQFN 封装的 PCB 设计指南",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "热与封装"],
+      "level": "进阶",
+      "why": "讲清底部裸露焊盘、过孔阵列、阻焊层和钢网开窗如何影响焊接与散热。做高密度板或返修不良时，可直接对照检查封装与焊盘设计。",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN18.15-PCB-Design-Guide-QFN-DQFN-Packages-00001843.pdf"
+    },
+    {
+      "id": "AN682",
+      "title": "Using Single Supply Operational Amplifiers in Embedded Systems",
+      "titleZh": "在嵌入式系统中使用单电源运算放大器",
+      "type": "应用手册",
+      "topics": ["放大器", "电源"],
+      "level": "入门",
+      "why": "单电源系统没有负电源，偏置、输入输出范围和增益设置都容易踩坑。本文给出一套可复用的运放接口设计方法，适合模拟前端入门。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00682D.pdf"
+    },
+    {
+      "id": "AN1177",
+      "title": "Op Amp Precision Design: DC Errors",
+      "titleZh": "运放精度设计：直流误差",
+      "type": "应用手册",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "把失调电压、偏置电流、有限开环增益和容差纳入误差预算，解释为什么仿真正确的精密放大电路实测总有系统性偏差。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/01177A.pdf"
+    },
+    {
+      "id": "AN884",
+      "title": "Driving Capacitive Loads with Op Amps",
+      "titleZh": "用运算放大器驱动容性负载",
+      "type": "应用手册",
+      "topics": ["放大器", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "容性负载会与运放输出阻抗形成额外极点，导致过冲或振荡。文章比较多种补偿与隔离方法，并给出稳定性判断和取舍依据。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/00884B.pdf"
+    },
+    {
+      "id": "DS21841B",
+      "title": "Analog-to-Digital Converter Design Guide",
+      "titleZh": "模数转换器设计指南",
+      "type": "设计指南",
+      "topics": ["数据转换", "测试测量", "精密测量"],
+      "level": "进阶",
+      "why": "从采样、量化、输入驱动到参考与去耦，串起 ADC 前端设计的完整链路。适合把 datasheet 参数转化为可测量的系统误差预算。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21841B.pdf"
+    },
+    {
+      "id": "DS00588B",
+      "title": "PICmicro™ Microcontroller Oscillator Design Guide",
+      "titleZh": "PICmicro 单片机振荡器设计指南",
+      "type": "设计指南",
+      "topics": ["时钟与射频", "MCU与嵌入式"],
+      "level": "进阶",
+      "why": "围绕 Pierce 振荡器讲负载电容、起振裕量、板级寄生和晶振选型。时钟复位、随机死机或通信误码问题，往往能从这份指南找到根因。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00588B.pdf"
+    },
+    {
+      "id": "AN1114",
+      "title": "Switch Mode Power Supply (SMPS) Topologies",
+      "titleZh": "开关电源拓扑",
+      "type": "应用手册",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "系统比较降压、升压、反激等常见拓扑的电压电流关系、器件应力和适用场景，是先建立电源架构判断力再进入公式设计的最佳入口。",
+      "url": "https://ww1.microchip.com/downloads/en/appnotes/01114A.pdf"
+    },
+    {
+      "id": "AN786",
+      "title": "Driving Power MOSFETs in High-Current, Switch Mode Regulators",
+      "titleZh": "在大电流开关稳压器中驱动功率 MOSFET",
+      "type": "应用手册",
+      "topics": ["电源", "分立器件"],
+      "level": "进阶",
+      "why": "MOSFET 数据手册只给静态参数，真实驱动还受栅极电荷、米勒效应和寄生电感影响。本文给出驱动能力、开关损耗与布局的工程折中。",
+      "url": "https://ww1.microchip.com/downloads/en/AppNotes/00786A.pdf"
+    },
+    {
+      "id": "AN857",
+      "title": "Brushless DC Motor Control Made Easy",
+      "titleZh": "无刷直流电机控制入门",
+      "type": "应用手册",
+      "topics": ["MCU与嵌入式", "电源", "传感器"],
+      "level": "进阶",
+      "why": "从换相逻辑、霍尔/无传感器位置检测到功率级驱动，给出 BLDC 控制的最小可用框架。适合把电机控制拆成可验证的软硬件模块。",
+      "url": "https://ww1.microchip.com/downloads/en/Appnotes/AN857-Brushless-DC-Motor-Control-00000857C.pdf"
+    },
+    {
+      "id": "doc4278",
+      "title": "Guidelines to Keep ADC Resolution within Specification",
+      "titleZh": "让 ADC 分辨率保持在规格范围内的设计准则",
+      "type": "应用手册",
+      "topics": ["数据转换", "精密测量", "测试测量"],
+      "level": "进阶",
+      "why": "ADC 标称位数不等于系统有效位数。文章从参考噪声、采样时钟、模拟输入和 PCB 回流入手，教你把丢位问题定位到具体误差源。",
+      "url": "https://ww1.microchip.com/downloads/en/appnotes/doc4278.pdf"
+    },
+    {
+      "id": "DS50003274",
+      "title": "Basic 16-Bit MCU Design and Troubleshooting Checklist",
+      "titleZh": "基础 16 位 MCU 设计与故障排查清单",
+      "type": "设计指南",
+      "topics": ["MCU与嵌入式", "测试测量"],
+      "level": "入门",
+      "why": "把电源、复位、时钟、编程和调试排成可执行清单。新板不启动或运行不稳定时，按顺序勾选能快速排除最低级但最常见的硬件问题。",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/SupportingCollateral/Basic-16-Bit-MCU-Design-and-Troubleshooting-Checklist-DS50003274.pdf"
+    },
+    {
+      "id": "DS00924B-01",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 1 – The Art Of Laying Out Two Layer Boards",
+      "titleZh": "混合信号布局直觉法（一）：双层板的布局艺术",
+      "type": "技术文章",
+      "topics": ["PCB Layout", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "从两层板的成本约束出发，讲自动布线、地平面与回流路径的取舍。读后会知道没有完整地平面时，哪些布局规则仍能保住模拟性能。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=3"
+    },
+    {
+      "id": "DS00924B-02",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 2 – Could It Be Possible That Analog Layout Differs From Digital Layout Techniques?",
+      "titleZh": "混合信号布局直觉法（二）：模拟布局真的不同于数字布局吗？",
+      "type": "技术文章",
+      "topics": ["PCB Layout", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "比较模拟与数字电路在去耦、电源地回路、器件摆放和寄生参数上的同与不同，帮助建立按噪声敏感度分区布局的判断框架。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=7"
+    },
+    {
+      "id": "DS00924B-03",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 3 – Where the Board and Component Parasitics Can Do the Most Damage",
+      "titleZh": "混合信号布局直觉法（三）：板级与器件寄生参数在哪里造成最大伤害",
+      "type": "技术文章",
+      "topics": ["PCB Layout", "EMC与信号完整性", "数据转换"],
+      "level": "进阶",
+      "why": "用 16 位 DAC 实例量化走线电容耦合，展示数字信号如何污染高阻模拟线。读后可迅速识别板上最危险的寄生耦合路径。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=10"
+    },
+    {
+      "id": "DS00924B-04",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 4 – Layout Techniques To Use As The ADC Accuracy And Resolution Increases",
+      "titleZh": "混合信号布局直觉法（四）：ADC 精度与分辨率提高后的布局技巧",
+      "type": "技术文章",
+      "topics": ["数据转换", "PCB Layout", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "分别讨论 SAR 与 Σ-Δ ADC 的电源、接地和数字回流布局，说明为什么高位宽转换器需要更严格地隔离数字反馈与模拟前端。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=13"
+    },
+    {
+      "id": "DS00924B-05",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 5 – The Trouble With Troubleshooting Your Layout Without The Right Tools",
+      "titleZh": "混合信号布局直觉法（五）：没有正确工具时如何排查布局问题",
+      "type": "技术文章",
+      "topics": ["数据转换", "测试测量", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "把时域、FFT 和直方图三种分析手段用于定位电源噪声、时钟串扰与运放过驱动，是布局整改从猜原因转向可证据排查的关键一篇。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=15"
+    },
+    {
+      "id": "DS00924B-06",
+      "title": "An Intuitive Approach To Mixed Signal Layout – Part 6 – Layout Tricks For A 12-Bit Sensing System",
+      "titleZh": "混合信号布局直觉法（六）：12 位传感系统的布局技巧",
+      "type": "技术文章",
+      "topics": ["数据转换", "精密测量", "PCB Layout"],
+      "level": "深水区",
+      "why": "以称重传感系统为例，从器件分区、地平面、电源走线到高阻输入逐项验证，展示如何用 ADC 码域直方图证明布局改动确实有效。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=17"
+    },
+    {
+      "id": "DS00924B-07",
+      "title": "Keeping Power Hungry Circuits Under Thermal Control",
+      "titleZh": "让高功耗电路保持热可控",
+      "type": "技术文章",
+      "topics": ["热与封装", "传感器", "电源"],
+      "level": "入门",
+      "why": "从风扇驱动、温度检测和风扇噪声三个维度讨论热管理，帮助判断单风扇系统该用独立控制器还是 MCU，并理解 PWM 调速的效率优势。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=21"
+    },
+    {
+      "id": "DS00924B-08",
+      "title": "Instrumentation Electronics At A Juncture",
+      "titleZh": "仪表放大电子学正处于转折点",
+      "type": "技术文章",
+      "topics": ["放大器", "传感器", "数据转换"],
+      "level": "进阶",
+      "why": "比较多路 PGA 与传统仪表放大器的系统取舍，说明如何用多路复用、数字相减和校准减少传感器信号链复杂度，同时保住共模抑制能力。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=23"
+    },
+    {
+      "id": "DS00924B-09",
+      "title": "Select The Right Operational Amplifier For Your Filtering Circuits",
+      "titleZh": "为滤波电路选择合适的运算放大器",
+      "type": "技术文章",
+      "topics": ["放大器", "数据转换", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "把有源低通滤波器的运放选择压缩为带宽、压摆率、共模范围和偏置电流四项指标，并给出 Sallen-Key 与多反馈拓扑的选型边界。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=25"
+    },
+    {
+      "id": "DS00924B-10",
+      "title": "Ease Into The Flexible CANbus Network",
+      "titleZh": "轻松进入灵活的 CAN 总线网络",
+      "type": "技术文章",
+      "topics": ["接口", "汽车电子", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "从分布式网络、报文仲裁和节点组成解释 CAN 为何适合实时控制，并说明控制器、收发器与 MCU 的职责边界，是通信硬件入门的好入口。",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00924B.pdf#page=27"
+    }
+  ]
+}

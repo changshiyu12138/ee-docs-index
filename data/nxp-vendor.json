@@ -1,0 +1,298 @@
+{
+  "vendor": "NXP",
+  "vendorFull": "NXP Semiconductors（恩智浦）",
+  "site": "https://www.nxp.com",
+  "intro": "NXP 文档以应用笔记和硬件设计指南为主，覆盖汽车 MCU、i.MX、NFC、电源与接口；RF 有官方通用技术索引。建议先看 AN10897、AN3962 和 AN1525。",
+  "docs": [
+    {
+      "id": "AN10897",
+      "title": "A guide to designing for ESD and EMC",
+      "titleZh": "ESD 与 EMC 设计指南",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "PCB Layout"],
+      "level": "进阶",
+      "why": "从系统级 ESD 脉冲与器件级 HBM/CDM 的区别讲起，解释放电电流在板上的路径、无源元件的高频响应，再把抑制措施落实到层叠、地平面、滤波、屏蔽和机壳搭接。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN10897.pdf"
+    },
+    {
+      "id": "AN3962",
+      "title": "PCB Layout Design Guide for Analog Applications",
+      "titleZh": "模拟应用 PCB 布局设计指南",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "EMC与信号完整性", "热与封装"],
+      "level": "进阶",
+      "why": "把模拟板的可制造性、层叠、器件布局、电源/地噪声隔离和热设计放在同一套规则里。适合在画原理图前确定板级约束，也适合板子做完后按清单排查可靠性问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3962.pdf"
+    },
+    {
+      "id": "AN4826",
+      "title": "Schematic and PCB Layout Guidelines for Digital Signal Controllers",
+      "titleZh": "数字信号控制器的原理图与 PCB 布局指南",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "电源", "MCU与嵌入式"],
+      "level": "进阶",
+      "why": "围绕 DSC 的电源去耦、JTAG、未用引脚、模拟输入和外部晶振给出具体规则。低阻抗供电路径、模拟地处理和 ADC 输入滤波的方法可直接迁移到 MCU 板。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN4826.pdf"
+    },
+    {
+      "id": "AN1525",
+      "title": "The ABCs of Signal-Conditioning Amplifier Design for Sensor Applications",
+      "titleZh": "传感器应用信号调理放大器设计入门",
+      "type": "应用手册",
+      "topics": ["传感器", "放大器", "数据转换"],
+      "level": "进阶",
+      "why": "用双运放和可选的第三级运放，推导传感器信号调理的增益、共模抑制与直流偏置调整。读完能自己把毫伏级差分传感器信号搬进 ADC 或运放的合适量程。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1525.pdf"
+    },
+    {
+      "id": "AN12082",
+      "title": "Capacitive Touch Sensor Design",
+      "titleZh": "电容触摸传感器设计",
+      "type": "设计指南",
+      "topics": ["传感器", "PCB Layout", "MCU与嵌入式"],
+      "level": "进阶",
+      "why": "从互电容模型、寄生电容、电极几何、材料厚度和面板贴合讲清触摸传感器怎么设计。适合解决触摸灵敏度不一致、误触发、面板间隙和防水表面带来的现场问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN12082.pdf"
+    },
+    {
+      "id": "AN12709",
+      "title": "NXP Touch Development Guide",
+      "titleZh": "NXP 触摸应用开发指南",
+      "type": "设计指南",
+      "topics": ["传感器", "MCU与嵌入式", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "把 TSI 触摸硬件、电极布局、屏蔽、噪声免疫、低功耗和水容忍度串成完整开发流程。适合从零做触摸面板，或已有设计在 EMC、湿手误触和功耗上反复踩坑时系统排查。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN12709.pdf"
+    },
+    {
+      "id": "AN1622",
+      "title": "EMC Considerations for Automotive Sensors",
+      "titleZh": "汽车传感器的 EMC 考虑",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "汽车电子", "传感器"],
+      "level": "进阶",
+      "why": "以汽车压力传感器为例，展示辐射抗扰度测试的场地、线束、场强、调制、极性和判据，并解释测试装置如何影响结果。适合建立可重复的 EMC 测试方法。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1622.pdf"
+    },
+    {
+      "id": "AN13202",
+      "title": "EMC Design Recommendation on i.MXRT Series",
+      "titleZh": "i.MXRT 系列 EMC 设计建议",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "MCU与嵌入式", "PCB Layout"],
+      "level": "进阶",
+      "why": "按噪声源、耦合路径、接收器拆解 EMC，再落到电源、去耦、晶振、复位、高速信号、屏蔽和回流路径。虽以 i.MXRT 为例，方法可迁移到其他 MCU 板卡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN13202.pdf"
+    },
+    {
+      "id": "AN3898",
+      "title": "PCB Layout Guidelines for MPC5674x Switch Mode Power Supply (SMPS)",
+      "titleZh": "MPC5674x 开关电源的 PCB 布局指南",
+      "type": "Layout指南",
+      "topics": ["电源", "PCB Layout", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "用集成 SMPS 实例讲清高 di/dt 回路、开关节点、输入/输出电容、电感和地平面怎么摆。核心结论对 buck、boost 和同步整流布局同样适用。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3898.pdf"
+    },
+    {
+      "id": "AN10418",
+      "title": "Level shifting I2C-bus buffers",
+      "titleZh": "I2C 总线电平移位缓冲器",
+      "type": "应用手册",
+      "topics": ["接口", "电源"],
+      "level": "进阶",
+      "why": "比较 NXP I2C 电平移位缓冲器的工作原理、上拉电阻、上升时间和总线电容限制。适合排查混合电压板卡中通信不稳、边沿过慢和上电时序问题。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN10418.pdf"
+    },
+    {
+      "id": "AN4092",
+      "title": "Design of an Electrically Isolated USB Interface",
+      "titleZh": "电气隔离 USB 接口设计",
+      "type": "设计指南",
+      "topics": ["隔离", "接口", "测试测量"],
+      "level": "进阶",
+      "why": "用完整实例讲清 USB 数字隔离、隔离 DC-DC 供电、地分割、电源切换与限流。做高压、电机或医疗调试接口时，可避免把危险地电位带回 PC。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN4092.pdf"
+    },
+    {
+      "id": "AN1107",
+      "title": "Understanding RF Data Sheet Parameters",
+      "titleZh": "读懂 RF 数据手册参数",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "测试测量", "分立器件"],
+      "level": "进阶",
+      "why": "逐类解释 RF 晶体管和模块的直流、功能、热、阻抗、噪声和线性指标，说明参数怎么测、为什么这样规定。做 RF 选型时可少踩隐含条件的坑。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1107.pdf"
+    },
+    {
+      "id": "AN1526",
+      "title": "RF Power Device Impedances: Practical Considerations",
+      "titleZh": "RF 功率器件阻抗的实用考虑",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "测试测量"],
+      "level": "深水区",
+      "why": "解释大信号等效输入/输出阻抗的物理意义、测量方法和随负载/偏置变化的规律，并用 load-pull 说明为什么数据手册上的匹配点不等于最优效率点。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1526.pdf"
+    },
+    {
+      "id": "AN721",
+      "title": "Impedance Matching Networks Applied to RF Power Transistors",
+      "titleZh": "RF 功率晶体管的阻抗匹配网络",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器"],
+      "level": "深水区",
+      "why": "从 RF 功率晶体管的输入输出阻抗出发，推导 L 型、三电抗匹配网络的元件值、Q、带宽和插入损耗。适合把 Smith 圆图上的匹配变成可计算的电路。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN721.pdf"
+    },
+    {
+      "id": "AN548A",
+      "title": "Microstrip Design Techniques for UHF Amplifiers",
+      "titleZh": "UHF 放大器的微带设计技术",
+      "type": "Layout指南",
+      "topics": ["时钟与射频", "PCB Layout", "放大器"],
+      "level": "深水区",
+      "why": "以一个 25 W UHF 放大器为例，讲微带线特性阻抗、有效波长、Smith 圆图匹配、器件接地和稳定性。适合从集总参数匹配过渡到射频 PCB 实体设计。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN548A.pdf"
+    },
+    {
+      "id": "AN139A",
+      "title": "Understanding Transistor Response Parameters",
+      "titleZh": "理解晶体管频率响应参数",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "测试测量"],
+      "level": "深水区",
+      "why": "把 hfe、hfb、fae、fab、fT、fmax 等高频参数的关系和换算讲清，并提供诺模图。适合读懂晶体管数据手册、比较不同器件的频率响应。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN139A.pdf"
+    },
+    {
+      "id": "AN1617",
+      "title": "Mounting Recommendations for Copper Tungsten Flanged Transistors",
+      "titleZh": "铜钨法兰晶体管的安装建议",
+      "type": "设计指南",
+      "topics": ["热与封装", "时钟与射频"],
+      "level": "进阶",
+      "why": "讲 CuW 法兰功率 RF 晶体管的散热器平面度、表面粗糙度、导热脂和两步拧紧扭矩。装配细节直接决定热阻、RF 接地和长期可靠性。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1617.pdf"
+    },
+    {
+      "id": "AN1696",
+      "title": "Broadband Intermodulation Performance Development Using the Rohde and Schwarz Vector Network Analyzer ZVR",
+      "titleZh": "用 R&S ZVR 矢量网络分析仪开发宽带互调性能",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "测试测量", "放大器"],
+      "level": "深水区",
+      "why": "用双音扫频系统同时测量增益、输入回损和 IMD，并给系统搭建与校准流程。适合把宽带线性度测试从反复调谐变成可重复的测量。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1696.pdf"
+    },
+    {
+      "id": "AN1907",
+      "title": "Solder Reflow Attach Method for High Power RF Devices in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 器件的回流焊安装方法",
+      "type": "设计指南",
+      "topics": ["热与封装", "PCB Layout", "时钟与射频"],
+      "level": "进阶",
+      "why": "讲 OMP 封装功率 RF 器件的回流焊安装，包括 carrier/pallet、PCB 开槽、焊盘、钢网和工艺窗口。适合同时追求热、电、RF 与装配可靠性。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1907.pdf"
+    },
+    {
+      "id": "AN1977",
+      "title": "Quiescent Current Control for the RF Integrated Circuit Device Family",
+      "titleZh": "RF 集成电路器件系列的静态电流控制",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "电源"],
+      "level": "进阶",
+      "why": "解释 RF IC 内置热跟踪电路如何用栅极电阻实现准恒流偏置，并定量分析电阻值对跟踪精度和栅极电压的影响。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1977.pdf"
+    },
+    {
+      "id": "AN1987",
+      "title": "Quiescent Current Control for the RF Integrated Circuit Device Family",
+      "titleZh": "RF 集成电路器件系列的静态电流控制（主动偏置）",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "电源"],
+      "level": "进阶",
+      "why": "在热跟踪原理上介绍主动偏置补偿和电流源控制策略，用 MHVIC915 说明各级静态电流怎么设、怎么验证。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN1987.pdf"
+    },
+    {
+      "id": "AN215A",
+      "title": "RF Small Signal Design Using Two-Port Parameters",
+      "titleZh": "用二端口参数设计 RF 小信号电路",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器"],
+      "level": "深水区",
+      "why": "用二端口参数系统求解小信号 RF 放大器的增益、稳定性和输入输出匹配，涵盖导纳、S 参数、反馈与中性化。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN215A.pdf"
+    },
+    {
+      "id": "AN267",
+      "title": "Matching Network Designs with Computer Solutions",
+      "titleZh": "用计算机求解匹配网络设计",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器"],
+      "level": "深水区",
+      "why": "给出四种计算机求解的匹配网络及适用条件，并强调 VHF/UHF 元件必须在工作频率实测。适合快速得到可实现的匹配元件值。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN267.pdf"
+    },
+    {
+      "id": "AN282A",
+      "title": "Systemizing RF Power Amplifier Design",
+      "titleZh": "系统化 RF 功率放大器设计",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "测试测量"],
+      "level": "深水区",
+      "why": "系统讲大信号输入/输出阻抗的定义、测试条件、数据格式和测量方法，说明为什么小信号参数不能直接用于功率放大器。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN282A.pdf"
+    },
+    {
+      "id": "AN3263",
+      "title": "Bolt Down Mounting Method for High Power RF Transistors and RFICs in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 晶体管与 RFIC 的螺栓安装方法",
+      "type": "设计指南",
+      "topics": ["热与封装", "PCB Layout", "时钟与射频"],
+      "level": "进阶",
+      "why": "讲 OMP 功率 RF 器件螺栓安装的 PCB 开槽、焊盘、散热器、扭矩和装配流程。适合无法回焊但仍需稳定热/电接地的高功率板卡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3263.pdf"
+    },
+    {
+      "id": "AN3789",
+      "title": "Clamping of High Power RF Transistors and RFICs in Over-Molded Plastic Packages",
+      "titleZh": "过模塑封装大功率 RF 晶体管与 RFIC 的夹紧安装",
+      "type": "设计指南",
+      "topics": ["热与封装", "PCB Layout", "时钟与射频"],
+      "level": "进阶",
+      "why": "讲 OMP 功率 RF 器件夹紧安装的夹具设计、界面材料、扭矩和工艺流程。适合在 reflow 与 bolt-down 之间做可制造性权衡。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN3789.pdf"
+    },
+    {
+      "id": "AN419",
+      "title": "UHF Amplifier Design Using Data Sheet Design Curves",
+      "titleZh": "使用数据手册设计曲线设计 UHF 放大器",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "PCB Layout"],
+      "level": "深水区",
+      "why": "直接使用数据手册设计曲线确定 UHF 放大器的输入/输出负载导纳、增益和稳定性，再完成 1 GHz 微带匹配实例。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN419.pdf"
+    },
+    {
+      "id": "AN923",
+      "title": "800 MHz Test Fixture Design",
+      "titleZh": "800 MHz 测试夹具设计",
+      "type": "设计指南",
+      "topics": ["时钟与射频", "测试测量"],
+      "level": "进阶",
+      "why": "以 800 MHz 功率放大器测试夹具为例，讲寄生电感、匹配电容、四分之一波长线和参考面校准。适合建立可重复的 RF 性能测试。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN923.pdf"
+    },
+    {
+      "id": "AN955",
+      "title": "A Cost Effective VHF Amplifier for Land Mobile Radios",
+      "titleZh": "用于陆地移动电台的低成本 VHF 放大器",
+      "type": "应用手册",
+      "topics": ["时钟与射频", "放大器", "PCB Layout"],
+      "level": "进阶",
+      "why": "用一个 30 W VHF 放大器实例讲史密斯圆图匹配、微带线、偏置、接地和散热。适合学习低成本宽带功率放大器的完整实现。",
+      "url": "https://www.nxp.com/docs/en/application-note/AN955.pdf"
+    }
+  ]
+}
