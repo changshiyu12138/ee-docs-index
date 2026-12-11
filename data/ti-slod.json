@@ -1,0 +1,17 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLOD006B",
+      "title": "Op Amps for Everyone Design Guide",
+      "titleZh": "运算放大器设计大全",
+      "type": "教材手册",
+      "topics": ["放大器"],
+      "level": "进阶",
+      "why": "从理想运放模型推到单电源偏置、反馈稳定性与噪声，再覆盖仪表放大器和传感器接口。读完能把器件参数转化为可计算的电路设计，而非照搬模板。",
+      "url": "https://e2echina.ti.com/cfs-filesystemfile/__key/communityserver-components-postattachments/00-00-04-59-46/op-amp-for-everyone.pdf"
+    }
+  ]
+}

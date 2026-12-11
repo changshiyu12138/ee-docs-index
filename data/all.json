@@ -2388,6 +2388,338 @@
     },
     {
       "vendor": "TI",
+      "id": "SLYT871",
+      "title": "Comparing discrete and integrated difference amplifiers",
+      "titleZh": "分立与集成差分放大器的比较",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "差分放大器用于电流、电压检测，但电阻匹配决定增益误差与共模抑制。本文用实测比较分立和集成方案，帮助在精度、体积与成本间选型。",
+      "url": "https://www.ti.com/lit/an/slyt871/slyt871.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT874",
+      "title": "Realizing 5G network potential through mMIMO and precise beamforming technology",
+      "titleZh": "通过大规模 MIMO 与精确波束成形释放 5G 网络潜力",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "5G Massive MIMO 的难点不只是天线数量，更是多通道相位同步。本文从波束成形原理讲到 sysref 与 NCO 对齐，适合射频前端与基带联调。",
+      "url": "https://www.ti.com/lit/an/slyt874/slyt874.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT875",
+      "title": "Selecting precision op amps as ADC drivers",
+      "titleZh": "为 ADC 驱动选择精密运算放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "ADC 驱动运放要同时满足建立、噪声、输出摆幅与容性负载稳定性。本文把这些指标放进误差预算，避免只按带宽或噪声密度选型。",
+      "url": "https://www.ti.com/lit/an/slyt875/slyt875.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT876",
+      "title": "Achieving nanosecond-level precision laser pulse control for lidar and ToF systems",
+      "titleZh": "为激光雷达与 ToF 系统实现纳秒级精密激光脉冲控制",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "放大器",
+        "分立器件"
+      ],
+      "level": "深水区",
+      "why": "激光雷达的测距误差直接受脉冲边沿、传播延迟和脉冲间漂移影响。本文给出驱动、偏置、阻尼与布局的联合设计方法，提升测距重复性。",
+      "url": "https://www.ti.com/lit/an/slyt876/slyt876.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT877",
+      "title": "A novel CCM-TCM multimode control method for totem-pole bridgeless PFC",
+      "titleZh": "图腾柱无桥 PFC 的新型 CCM-TCM 多模控制方法",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "宽禁带"
+      ],
+      "level": "深水区",
+      "why": "纯 CCM 功率密度高但轻载损耗大，纯 TCM 效率高却需多相交错。本文用按负载和交流相位切换的多模控制兼顾两者，并解决过零检测与平滑换模。",
+      "url": "https://www.ti.com/lit/an/slyt877/slyt877.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT878",
+      "title": "How to cut PLC output power dissipation in half using an adaptive supply",
+      "titleZh": "利用自适应电源将 PLC 输出功耗降低一半",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "PLC 多通道 4–20mA 输出的固定高压电源会带来显著热耗散。本文让供电随负载浮动，在保持输出精度的同时把通道损耗降低超过一半。",
+      "url": "https://www.ti.com/lit/an/slyt878/slyt878.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT879",
+      "title": "How integrated isolated bias modules improve power density and reliability",
+      "titleZh": "集成隔离偏置电源如何提升功率密度与可靠性",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "栅极驱动等隔离偏置电源常被变压器体积、EMI 与 CMTI 卡住。本文分析集成平面变压器模块如何缩小面积，并提高电气与环境抗扰能力。",
+      "url": "https://www.ti.com/lit/an/slyt879/slyt879.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT870",
+      "title": "A novel approach to narrowband matching high-speed RF ADCs",
+      "titleZh": "高速射频 ADC 窄带匹配的新方法",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "数据转换",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "宽带匹配不一定适合只采集中频带宽的系统。本文用巴伦回波损耗、ADC 输入模型与 RCL 网络，给出少仿真、可实测修正的窄带匹配流程。",
+      "url": "https://www.ti.com/lit/an/slyt870/slyt870.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT872",
+      "title": "Cascaded ideal diodes: Solving 48V EV power challenges",
+      "titleZh": "级联理想二极管：解决 48V 电动汽车电源挑战",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "分立器件"
+      ],
+      "level": "深水区",
+      "why": "48V 冗余供电的 ORing 要同时扛反接、负载突降和开关瞬态。本文用两只控制器与 MOSFET 级联均压，让传统 60V 器件也能安全用于 48V 系统。",
+      "url": "https://www.ti.com/lit/an/slyt872/slyt872.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT864",
+      "title": "Optimizing signal chain cost and accuracy for isolated current sensing in energy metering",
+      "titleZh": "优化电能计量隔离电流检测信号链的成本与精度",
+      "type": "技术文章",
+      "topics": [
+        "精密测量",
+        "数据转换",
+        "隔离"
+      ],
+      "level": "深水区",
+      "why": "低成本 PCB Rogowski 线圈输出仅微伏级，前端增益与 ADC 噪声决定计量达标与否。本文用实测判断何时可省外部放大级，兼顾成本、精度与隔离。",
+      "url": "https://www.ti.com/lit/an/slyt864/slyt864.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT867",
+      "title": "Choosing a position sensor in motor control",
+      "titleZh": "电机控制中的位置传感器选型",
+      "type": "选型指南",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "位置传感器既要服务 FOC 换相，也要满足速度、位置与功能安全。本文比较增量与绝对编码器及磁、感应技术，按延迟、精度、温度与诊断需求选型。",
+      "url": "https://www.ti.com.cn/lit/an/slyt867/slyt867.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT863",
+      "title": "Addressing the protection challenges of 48V AI servers using hot-swap controllers",
+      "titleZh": "用热插拔控制器应对 48V AI 服务器的保护挑战",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "深水区",
+      "why": "AI 服务器瞬态负载又快又猛，并联 MOSFET 热插拔易出现关断慢、误关断与谐振。本文给出快速下拉、栅极解耦和阻尼的实测改进方案。",
+      "url": "https://www.ti.com/lit/an/slyt863/slyt863.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT865",
+      "title": "How to limit PFC re-rush current",
+      "titleZh": "如何限制 PFC 的再涌流电流",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "PFC 交流跌落恢复时会出现远高于正常输入的再涌流。本文用直流侧固态继电器与 PTC 快速投切，并清理控制环积分器，满足 M-CRPS 限值。",
+      "url": "https://www.ti.com/lit/an/slyt865/slyt865.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT862",
+      "title": "Transient protection design for power switches to achieve robust, reliable power-path protection",
+      "titleZh": "功率开关的瞬态保护设计：实现稳健可靠的电源通路保护",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "分立器件",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "eFuse 快速切断大电流时，线束寄生电感会产生正负尖峰。本文从 TVS 与肖特基选型算到 PCB 布局，避免保护器件自身越过绝对最大额定值。",
+      "url": "https://www.ti.com/lit/an/slyt862/slyt862.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT866",
+      "title": "Sampling around Nyquist holes in high-speed converters",
+      "titleZh": "在高速转换器的奈奎斯特空洞周围采样",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "时钟与射频"
+      ],
+      "level": "深水区",
+      "why": "IF 采样能放宽抗混叠滤波并简化射频前端，但频率规划不当会把杂散落入信号带。本文结合抽取与 NCO，讲清如何避坑并保留动态范围。",
+      "url": "https://www.ti.com/lit/an/slyt866/slyt866.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT857",
+      "title": "Powering an offboard capacitive load in automotive zone-based power distribution systems",
+      "titleZh": "汽车区域式配电中为板外电容负载供电",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "ECU 输入电容可达毫法级，智能保险丝上电既要快又不能超过 SOA。本文比较压摆率、预充与自动 PWM 充电，给出利用线束电感的实用方法。",
+      "url": "https://www.ti.com/lit/an/slyt857/slyt857.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT858",
+      "title": "An overview on basic operational amplifier stability",
+      "titleZh": "基本运算放大器稳定性概述",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "相位裕度不能只看典型值，工艺与温度变化会把 45° 吃掉二十多度。本文用蒙特卡洛与仿真模型讲清余量、Riso 补偿和容性负载的即插即用方案。",
+      "url": "https://www.ti.com/lit/an/slyt858/slyt858.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLYT859",
+      "title": "Exploring fast frequency hopping in RF sampling data converters in test and measurement applications",
+      "titleZh": "探索射频采样数据转换器在测试测量应用中的快速跳频",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "多频段测试设备希望不改硬件就快速切换 NCO。本文比较 SPI、GPIO 与 FRI，并指出抽取滤波器冲洗时间才是跳频延迟的关键约束。",
+      "url": "https://www.ti.com/lit/an/slyt859/slyt859.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
       "id": "SLYT809",
       "title": "The pros and cons of spread-spectrum implementation methods in buck regulators",
       "titleZh": "Buck 变换器中展频（SSC）的实现方式与取舍",
@@ -3019,6 +3351,23 @@
       "level": "进阶",
       "why": "说明 D 类音频功放为何不能直接用常规音频分析仪测量：输出滤波器、测量带宽与 AES17 加权如何改变 THD+N 的读数。避免测出漂亮但失真的数据。",
       "url": "https://www.ti.com/lit/an/slaa114/slaa114.pdf",
+      "gated": false,
+      "gateNote": "",
+      "pick": null,
+      "hasDigest": true
+    },
+    {
+      "vendor": "TI",
+      "id": "SLOD006B",
+      "title": "Op Amps for Everyone Design Guide",
+      "titleZh": "运算放大器设计大全",
+      "type": "教材手册",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "从理想运放模型推到单电源偏置、反馈稳定性与噪声，再覆盖仪表放大器和传感器接口。读完能把器件参数转化为可计算的电路设计，而非照搬模板。",
+      "url": "https://e2echina.ti.com/cfs-filesystemfile/__key/communityserver-components-postattachments/00-00-04-59-46/op-amp-for-everyone.pdf",
       "gated": false,
       "gateNote": "",
       "pick": null,

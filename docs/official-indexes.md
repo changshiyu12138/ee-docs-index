@@ -34,9 +34,9 @@ TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不�
 
 抽取核对结果：
 
-- **58 篇文章**
+- **59 篇文章**
 - **17 个期号**，范围 **2021 Q2 ～ 2026 Q2**
-- 按年：2021 年 11 篇、2022 年 13 篇、2023 年 8 篇、2024 年 12 篇、2025 年 7 篇、2026 年 7 篇
+- 按年：2021 年 11 篇、2022 年 13 篇、2023 年 9 篇、2024 年 12 篇、2025 年 8 篇、2026 年 7 篇
 - 2023 Q4、2024 Q4 本来就没有刊期（已核对原始文本，不是抽取遗漏）
 
 **关键结论：SLYT778 只覆盖 2021 年以后的文章。** 我们此前收录的 SLYT782 / 786 / 790 / 795 / 798 等虽然编号落在 ADJ 区间，但发表时间在 2020 年及以前，本来就不在这份索引里。
@@ -53,15 +53,11 @@ TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不�
 
 ### 与 SLYT778 的精确对应
 
-目前能高置信度确认、且同时出现在 SLYT778 与我们索引中的有 **5 篇**：
+已完成 59 条官方索引的编号映射：**58 条 high 置信度，1 条无法确认编号**。已映射条目全部实际下载 PDF 并核对封面标题，URL 均验证为有效 PDF。
 
-- SLYT809 — The pros and cons of spread-spectrum implementation methods in buck regulators
-- SLYT812 — Active EMI filters to reduce size and cost of EMI filters in automotive systems
-- SLYT813 — How to prevent transformer saturation in push-pull converters
-- SLYT814 — Using voltage supervisors for rail monitoring in functional safety applications
-- SLYT815 — Clutter-free power supplies for RF converters in radar applications (Part 2)
+唯一未映射：2022 Q3《Extending the holdup time for a wide-input DC/DC converter》。候选 SLYT828、SLYT829、SLYT832 的 TI PDF/页面均返回 404，因此没有猜号。
 
-其余 SLYT778 条目需要进一步从 PDF 封面提取标题来做编号映射，不能凭编号区间猜。完整 58 条清单见 `data/slyt778-checklist.json`，映射工作见 `data/slyt778-map.json`（完成后）。
+完整映射见 `data/slyt778-map.json`；原始 58 条解析清单见 `data/slyt778-checklist.json`（该文件是早期解析产物，缺少 2025 Q2 的 SLYT867，以 map 文件为准）。
 
 ## 五、ADJ 编号区间实测
 
@@ -97,7 +93,15 @@ TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不�
 - 本轮精选 **8 篇**入库：SLAA013、SLAA036、SLAA068、SLAA114、SLAA172、SLAA426、SLAA672、SLAA691。
 - 剔除 4 篇边界项：SLAA822（具体 D 类功放 PBTL）、SLAA462（EM430 参考设计）、SLAA458（MSP430 血氧仪）、SLAA752（TSW 采集卡 MATLAB 工具文档）。
 
-## 八、下一步
+## 八、SLOD 系列补遗
+
+- 当前官方 sitemap 中 **SLOD 为 0 条**；SLOD001–SLOD200 的标准 TI URL 全部 404。
+- 历史可确认编号只有 **SLOD006**，修订版 SLOD006A / SLOD006B。
+- 实际可获取且值得收录的只有 **SLOD006B《Op Amps for Everyone Design Guide》**。
+- 因 www.ti.com 标准 URL 已失效，使用 TI 官方 E2E 中国镜像，实测 HTTP 206、`application/pdf`、2,061,665 字节。
+- SLOD 应标记为「单篇补遗」，不能用其他系列改名凑数。
+
+## 九、下一步
 
 1. 完成 SLYT778 剩余条目的编号映射，再决定是否追加高价值文章。
 2. 调研 SLOD（设计手册）系列；这是 TI 目前唯一尚未系统覆盖的主流系列。

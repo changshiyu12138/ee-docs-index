@@ -1,0 +1,535 @@
+{
+  "source": "SLYT778",
+  "total": 59,
+  "mapped": [
+    {
+      "issue": "2026 Q2",
+      "title": "Comparing discrete and integrated difference amplifiers",
+      "author": "Esteban Garcia, Jacob Nogaj",
+      "slytId": "SLYT871",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt871/slyt871.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "Realizing 5G network potential through mMIMO and precise beamforming technology",
+      "author": "Bhavesh Rathod",
+      "slytId": "SLYT874",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt874/slyt874.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "Selecting precision op amps as ADC drivers",
+      "author": "Soufiane Bendaoud",
+      "slytId": "SLYT875",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt875/slyt875.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "Achieving nanosecond-level precision laser pulse control for lidar and ToF systems",
+      "author": "Leaphar Castro, Anant Sinha",
+      "slytId": "SLYT876",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt876/slyt876.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "A novel CCM-TCM multimode control method for totem-pole bridgeless PFC",
+      "author": "Bosheng Sun",
+      "slytId": "SLYT877",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt877/slyt877.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "How to cut PLC output power dissipation in half using an adaptive supply",
+      "author": "Ahmed Noeman",
+      "slytId": "SLYT878",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt878/slyt878.pdf"
+    },
+    {
+      "issue": "2026 Q2",
+      "title": "How integrated isolated bias modules improve power density and reliability",
+      "author": "Mark Allen Esquillo, Carter Pollan",
+      "slytId": "SLYT879",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt879/slyt879.pdf"
+    },
+    {
+      "issue": "2025 Q4",
+      "title": "A novel approach to narrowband matching high-speed RF ADCs",
+      "author": "Rob Reeder",
+      "slytId": "SLYT870",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt870/slyt870.pdf"
+    },
+    {
+      "issue": "2025 Q4",
+      "title": "Cascaded ideal diodes: Solving 48V EV power challenges",
+      "author": "Shiven Dhir, Rakesh Panguloori",
+      "slytId": "SLYT872",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt872/slyt872.pdf"
+    },
+    {
+      "issue": "2025 Q2",
+      "title": "Optimizing signal chain cost and accuracy for isolated current sensing in energy metering",
+      "author": "Dr. Ralph Oberhuber",
+      "slytId": "SLYT864",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt864/slyt864.pdf"
+    },
+    {
+      "issue": "2025 Q2",
+      "title": "Choosing a position sensor in motor control",
+      "author": "",
+      "slytId": "SLYT867",
+      "confidence": "high",
+      "evidence": "TI official search result points to tij.co.jp/lit/pdf/slyt867; TI China PDF verified HTTP 200 application/pdf",
+      "url": "https://www.ti.com.cn/lit/an/slyt867/slyt867.pdf"
+    },
+    {
+      "issue": "2025 Q1",
+      "title": "Addressing the protection challenges of 48V AI servers using hot-swap controllers",
+      "author": "Avishek Pal, Rakesh Panguloori",
+      "slytId": "SLYT863",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt863/slyt863.pdf"
+    },
+    {
+      "issue": "2025 Q1",
+      "title": "How to limit PFC re-rush current",
+      "author": "Bosheng Sun",
+      "slytId": "SLYT865",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt865/slyt865.pdf"
+    },
+    {
+      "issue": "2025 Q1",
+      "title": "Transient protection design for power switches to achieve robust, reliable power-path protection",
+      "author": "Rakesh Panguloori, Kunal Goel",
+      "slytId": "SLYT862",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt862/slyt862.pdf"
+    },
+    {
+      "issue": "2025 Q1",
+      "title": "Sampling around Nyquist holes in high-speed converters",
+      "author": "Rob Reeder, Luke Allen, Chase Wood",
+      "slytId": "SLYT866",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt866/slyt866.pdf"
+    },
+    {
+      "issue": "2024 Q3",
+      "title": "Powering an offboard capacitive load in automotive zone-based power distribution systems",
+      "author": "Dilip Jain, Rakesh Panguloori",
+      "slytId": "SLYT857",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt857/slyt857.pdf"
+    },
+    {
+      "issue": "2024 Q3",
+      "title": "An overview on basic operational amplifier stability",
+      "author": "Jerry Madalvanos",
+      "slytId": "SLYT858",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt858/slyt858.pdf"
+    },
+    {
+      "issue": "2024 Q3",
+      "title": "Exploring fast frequency hopping in RF sampling data converters in test and measurement applications",
+      "author": "Chase Wood",
+      "slytId": "SLYT859",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt859/slyt859.pdf"
+    },
+    {
+      "issue": "2024 Q3",
+      "title": "The art of passive matching a high-speed ADC analog-input front end",
+      "author": "Rob Reeder, Luke Allen",
+      "slytId": "SLYT860",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt860/slyt860.pdf"
+    },
+    {
+      "issue": "2024 Q2",
+      "title": "Designing 4mA to 20mA loop-powered transmitters",
+      "author": "Ahmed Noeman",
+      "slytId": "SLYT847",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt847/slyt847.pdf"
+    },
+    {
+      "issue": "2024 Q2",
+      "title": "How anti-aliasing filter design techniques improve active RF converter front ends",
+      "author": "Rob Reeder",
+      "slytId": "SLYT853",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt853/slyt853.pdf"
+    },
+    {
+      "issue": "2024 Q2",
+      "title": "Impact of voltage reference noise on ADC ENOB and noise-free resolution",
+      "author": "Jackson Wightman, Shridhar More",
+      "slytId": "SLYT854",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt854/slyt854.pdf"
+    },
+    {
+      "issue": "2024 Q2",
+      "title": "How to use an ideal diode controller as a scalable input bypass switch in solar applications",
+      "author": "Yang Wu, Abhijeet Godbole, Dilip Jain",
+      "slytId": "SLYT855",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt855/slyt855.pdf"
+    },
+    {
+      "issue": "2024 Q1",
+      "title": "Fixed-frequency DCS-Control: Fast transient response with clock synchronization",
+      "author": "Chris Glaser",
+      "slytId": "SLYT846",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt846/slyt846.pdf"
+    },
+    {
+      "issue": "2024 Q1",
+      "title": "Redundant supply topologies for automotive applications using ideal diode controllers",
+      "author": "Abhijeet Godbole, Praveen GD",
+      "slytId": "SLYT848",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt848/slyt848.pdf"
+    },
+    {
+      "issue": "2024 Q1",
+      "title": "Low-EMI designs for isolated ADC signal-chain solutions",
+      "author": "Dr. Ralph Oberhuber",
+      "slytId": "SLYT849",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt849/slyt849.pdf"
+    },
+    {
+      "issue": "2024 Q1",
+      "title": "A novel charge-mode control algorithm for PFC",
+      "author": "Bosheng Sun",
+      "slytId": "SLYT850",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt850/slyt850.pdf"
+    },
+    {
+      "issue": "2023 Q2",
+      "title": "Comparing dual-supply discrete and integrated instrumentation amplifiers",
+      "author": "Peter Semig, Jacob Nogaj, Jerry Madalvanos",
+      "slytId": "SLYT840",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt840/slyt840.pdf"
+    },
+    {
+      "issue": "2023 Q2",
+      "title": "Optimize your application with a power path battery charger",
+      "author": "Charles Harthan",
+      "slytId": "SLYT842",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt842/slyt842.pdf"
+    },
+    {
+      "issue": "2023 Q3",
+      "title": "How the ADC noise figure impacts RF receiver designs",
+      "author": "Thomas Neu",
+      "slytId": "SLYT839",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt839/slyt839.pdf"
+    },
+    {
+      "issue": "2023 Q3",
+      "title": "Powering precision ADCs: Average versus transient current",
+      "author": "Luke Allen, Brian Lizon",
+      "slytId": "SLYT841",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt841/slyt841.pdf"
+    },
+    {
+      "issue": "2023 Q3",
+      "title": "Solving AC dropout recovery in a high-density GaN-optimized PFC converter",
+      "author": "Rakesh Panguloori, Kunal Goel",
+      "slytId": "SLYT844",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match after hyphen normalization; official cover author is Brent McDonald (archive author differs)",
+      "url": "https://www.ti.com/lit/an/slyt844/slyt844.pdf"
+    },
+    {
+      "issue": "2023 Q1",
+      "title": "Implementing an isolated USB 2.0 On-the-Go port",
+      "author": "Manasa Gadiyar and Anant Kamath",
+      "slytId": "SLYT834",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match after USB 2.0 spacing normalization",
+      "url": "https://www.ti.com/lit/an/slyt834/slyt834.pdf"
+    },
+    {
+      "issue": "2023 Q1",
+      "title": "Achieving high converter efficiency with an active clamp in a PSFB converter",
+      "author": "Sheng-Yang Yu, Benjamin Lough and LiehChung Yin",
+      "slytId": "SLYT835",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt835/slyt835.pdf"
+    },
+    {
+      "issue": "2023 Q1",
+      "title": "Building a multipatient contactless vital signs sensor for at-home use with mmWave radar sensors",
+      "author": "Greg Peake and Matthieu Chevrier",
+      "slytId": "SLYT836",
+      "confidence": "high",
+      "evidence": "TI PDF cover official evidence; archive title omits trailing words radar sensors",
+      "url": "https://www.ti.com/lit/an/slyt836/slyt836.pdf"
+    },
+    {
+      "issue": "2022 Q4",
+      "title": "Using a second stage filter to reduce voltage ripple",
+      "author": "Rich Nowakowski and Sarmad Abedin",
+      "slytId": "SLYT837",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt837/slyt837.pdf"
+    },
+    {
+      "issue": "2022 Q4",
+      "title": "Power factor correction using peak current-mode control",
+      "author": "Bosheng Sun",
+      "slytId": "SLYT838",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt838/slyt838.pdf"
+    },
+    {
+      "issue": "2022 Q3",
+      "title": "Addressing EMI conducted emissions challenges in electric vehicles with GaN-based OBCs",
+      "author": "Brent McDonald",
+      "slytId": "SLYT831",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt831/slyt831.pdf"
+    },
+    {
+      "issue": "2022 Q3",
+      "title": "Designing for high common-mode voltages in analog input modules",
+      "author": "Ahmed Noeman",
+      "slytId": "SLYT833",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt833/slyt833.pdf"
+    },
+    {
+      "issue": "2022 Q2",
+      "title": "Isolated voltage sensing in AC motor drives",
+      "author": "Alex Smith, Roland Bucksch and Martin Staebler",
+      "slytId": "SLYT827",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt827/slyt827.pdf"
+    },
+    {
+      "issue": "2022 Q2",
+      "title": "Improve power density with a baby boost converter in a PFC circuit",
+      "author": "Sheng-Yang Yu, Benjamin Genereaux and LiehChung Yin",
+      "slytId": "SLYT830",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt830/slyt830.pdf"
+    },
+    {
+      "issue": "2022 Q2",
+      "title": "Using Hall-effect sensors for contactless linear movement sensing",
+      "author": "Mekre Mesganaw",
+      "slytId": "SLYT826",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt826/slyt826.pdf"
+    },
+    {
+      "issue": "2022 Q1",
+      "title": "Protect against high-current faults using hybrid hot-swap architecture",
+      "author": "Rakesh Panguloori and Durga Praveen G",
+      "slytId": "SLYT825",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt825/slyt825.pdf"
+    },
+    {
+      "issue": "2022 Q1",
+      "title": "How to ensure the stability and performance of an active EMI filter",
+      "author": "Yongbin Chu and Yogesh Ramadass",
+      "slytId": "SLYT823",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt823/slyt823.pdf"
+    },
+    {
+      "issue": "2022 Q1",
+      "title": "How to implement an isolated USB 2.0 high-speed, Type-C DRP",
+      "author": "Anant Kamath and Manasa Gadiyar",
+      "slytId": "SLYT822",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match after hyphen/trademark-symbol normalization",
+      "url": "https://www.ti.com/lit/an/slyt822/slyt822.pdf"
+    },
+    {
+      "issue": "2022 Q1",
+      "title": "Selecting a multichannel ultra-low current measurement IC",
+      "author": "Eduardo Bartolome, Shriram Devi and Nagesh Surendranath",
+      "slytId": "SLYT821",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match after punctuation normalization",
+      "url": "https://www.ti.com/lit/an/slyt821/slyt821.pdf"
+    },
+    {
+      "issue": "2022 Q1",
+      "title": "Using isolated comparators for fault detection in electric motor drives",
+      "author": "Krunal Maniar",
+      "slytId": "SLYT820",
+      "confidence": "high",
+      "evidence": "TI PDF cover official evidence; archive has typo faulted for fault",
+      "url": "https://www.ti.com/lit/an/slyt820/slyt820.pdf"
+    },
+    {
+      "issue": "2021 Q4",
+      "title": "Going TVS-less in reverse-battery protection design",
+      "author": "Abhijeet Godbole and Dilip Jain",
+      "slytId": "SLYT818",
+      "confidence": "high",
+      "evidence": "TI PDF cover official evidence; title wording/capitalization differs from archive",
+      "url": "https://www.ti.com/lit/an/slyt818/slyt818.pdf"
+    },
+    {
+      "issue": "2021 Q4",
+      "title": "Ultra-fast USB battery charging with power dense switched-cap converters",
+      "author": "Jing Ye and Xiaohu Qin",
+      "slytId": "SLYT819",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt819/slyt819.pdf"
+    },
+    {
+      "issue": "2021 Q4",
+      "title": "Designing with small DC/DC converters: HotRod QFN vs. enhanced HotRod QFN packaging",
+      "author": "Rich Nowakowski and Simon Zhao",
+      "slytId": "SLYT816",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt816/slyt816.pdf"
+    },
+    {
+      "issue": "2021 Q4",
+      "title": "Optimizing input and output transient settling times in amplifier circuits",
+      "author": "Timothy Claycomb",
+      "slytId": "SLYT817",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt817/slyt817.pdf"
+    },
+    {
+      "issue": "2021 Q3",
+      "title": "Active EMI filters to reduce size and cost of EMI filters in automotive systems",
+      "author": "Yongbin Chu and Yogesh Ramadass",
+      "slytId": "SLYT812",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt812/slyt812.pdf"
+    },
+    {
+      "issue": "2021 Q3",
+      "title": "How to prevent transformer saturation in push-pull converters",
+      "author": "Anant Kamath",
+      "slytId": "SLYT813",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt813/slyt813.pdf"
+    },
+    {
+      "issue": "2021 Q3",
+      "title": "Using voltage supervisors for rail monitoring in functional safety applications",
+      "author": "Mathew Jacob",
+      "slytId": "SLYT814",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt814/slyt814.pdf"
+    },
+    {
+      "issue": "2021 Q3",
+      "title": "Clutter-free power supplies for RF converters in radar applications (Part 2)",
+      "author": "Rob Reeder and Neeraj Gill",
+      "slytId": "SLYT815",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt815/slyt815.pdf"
+    },
+    {
+      "issue": "2021 Q2",
+      "title": "The pros and cons of spread-spectrum implementation methods in buck regulators",
+      "author": "Sam Jaffe",
+      "slytId": "SLYT809",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt809/slyt809.pdf"
+    },
+    {
+      "issue": "2021 Q2",
+      "title": "Design considerations for isolated current sensing",
+      "author": "Alex Smith",
+      "slytId": "SLYT810",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt810/slyt810.pdf"
+    },
+    {
+      "issue": "2021 Q2",
+      "title": "Clutter-free power supplies for RF converters in radar applications (Part 1)",
+      "author": "Rob Reeder, Neeraj Gill",
+      "slytId": "SLYT811",
+      "confidence": "high",
+      "evidence": "PDF cover title exact match",
+      "url": "https://www.ti.com/lit/an/slyt811/slyt811.pdf"
+    }
+  ],
+  "unmapped": [
+    {
+      "issue": "2022 Q3",
+      "title": "Extending the holdup time for a wide-input DC/DC converter",
+      "reason": "No official SLYT PDF or TI page could be verified; candidate IDs SLYT828, SLYT829 and SLYT832 all return HTTP 404, so no number was guessed."
+    }
+  ]
+}

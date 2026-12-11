@@ -20,7 +20,8 @@ const files = fs.existsSync(DATA_DIR)
       f !== 'all.json' &&
       f !== 'curated.json' &&
       !f.startsWith('digest') &&
-      !f.includes('checklist')
+      !f.includes('checklist') &&
+      f !== 'slyt778-map.json'
     )
   : [];
 
