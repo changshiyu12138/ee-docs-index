@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026/12/10",
+  "builtAt": "2026/12/11",
   "vendors": [
     {
       "vendor": "TI",
@@ -271,7 +271,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -289,7 +289,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -326,7 +326,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -361,7 +361,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -379,7 +379,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -397,7 +397,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -414,7 +414,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -719,7 +719,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -755,7 +755,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "ADI",
@@ -2131,7 +2131,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2169,7 +2169,7 @@
       "gateNote": "需免费 myTI 账号登录后下载",
       "pick": 13,
       "pickNote": "当字典用而不是通读：遇到具体电路需求时翻进去找配方。要一个免费 myTI 账号才能下。",
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2368,7 +2368,7 @@
       "gateNote": "",
       "pick": 7,
       "pickNote": "板子上那点寄生电容怎么让运放振荡，以及补偿电容该放多大。",
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2404,7 +2404,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2422,7 +2422,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2440,7 +2440,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2457,7 +2457,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2474,7 +2474,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2491,7 +2491,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2508,7 +2508,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2525,7 +2525,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2615,7 +2615,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2632,7 +2632,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
@@ -2826,7 +2826,7 @@
       "gated": false,
       "gateNote": "",
       "pick": null,
-      "hasDigest": false
+      "hasDigest": true
     },
     {
       "vendor": "TI",
