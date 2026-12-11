@@ -1,0 +1,911 @@
+{
+  "vendor": "MPS",
+  "vendorFull": "Monolithic Power Systems",
+  "site": "https://www.monolithicpower.com",
+  "intro": "MPS 文档以可复用的电源设计方法见长，覆盖环路、电容与保护、布局、PFC、反激式和汽车电磁兼容，常附公式与实测曲线。建议从应用笔记总表进入，先读 AN058、AN122、AN072。",
+  "docs": [
+    {
+      "id": "MPS-AN236",
+      "title": "How MPS Fuel Gauges Work",
+      "titleZh": "MPS 电量计工作原理",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MPF42780/81 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/how-mps-fuel-gauges-work"
+    },
+    {
+      "id": "MPS-AN155",
+      "title": "Using a Microcontroller to Adjust the MP2759's Charging Current",
+      "titleZh": "用 MCU 调整 MP2759 充电电流",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP2759 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/using-a-microcontroller-to-adjust-the-mp2759-charging-current"
+    },
+    {
+      "id": "MPS-AN169",
+      "title": "MP2696A Power Bank Reference Design",
+      "titleZh": "MP2696A 移动电源参考设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP2696A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mp2696a-power-bank-reference-design"
+    },
+    {
+      "id": "MPS-AN193",
+      "title": "Selecting the MP2760’s BATFET",
+      "titleZh": "MP2760 BATFET 选型",
+      "type": "选型指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP2760 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/selecting-the-mp2760s-batfet"
+    },
+    {
+      "id": "MPS-AN201",
+      "title": "MP279x ADC Calibration Guide",
+      "titleZh": "MP279x ADC 校准指南",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP279-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mp279x-adc-calibration-guide"
+    },
+    {
+      "id": "MPS-AN215",
+      "title": "Functional Safety for BMS Solution: According to ISO 13849",
+      "titleZh": "符合 ISO 13849 的 BMS 功能安全方案",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP2797 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/functional-safety-for-bms-solution-according-to-iso-13849"
+    },
+    {
+      "id": "MPS-AN156",
+      "title": "Using a Microcontroller to Adjust the MP2659’s Charging Current",
+      "titleZh": "用 MCU 调整 MP2659 充电电流",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电池管理文档，围绕 MP2659 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/adjusting-charging-current-with-mcu/"
+    },
+    {
+      "id": "MPS-AN221",
+      "title": "Passing CISPR25-5 with the MPQ4323M-AEC1's Three EMC Filter Components",
+      "titleZh": "用 MPQ4323M-AEC1 的三个 EMC 滤波元件通过 CISPR25 Class 5",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用传导、单极、双锥与对数周期天线实测，解释热环路 MLCC 寄生电感如何影响 200 MHz–1 GHz 辐射，并比较三个与七个滤波元件的方案。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an221_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN183",
+      "title": "Designing an Isolated Gate Driver Power Supply with LLC Topology",
+      "titleZh": "用 LLC 拓扑设计隔离栅极驱动电源",
+      "type": "设计指南",
+      "topics": [
+        "隔离",
+        "电源",
+        "汽车电子"
+      ],
+      "level": "深水区",
+      "why": "针对 IGBT、Si 和 SiC 栅驱隔离电源，解释 LLC 如何利用漏感降低耦合电容，并给出变压器、谐振电容、整流管和爬电距离的完整设计流程。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an183_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN185",
+      "title": "MPQ5850: 36V, Smart Diode Controller with Reverse Protection, AEC-Q100",
+      "titleZh": "MPQ5850：36V 智能二极管控制器与反接保护",
+      "type": "应用手册",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的汽车电子文档，围绕 MPQ5850 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mpq5850-36v-smart-diode-controller-with-reverse-protection-aec-q100"
+    },
+    {
+      "id": "MPS-AN192",
+      "title": "Zero-Delay Pulse-Width Modulation Control (ZDPTM)",
+      "titleZh": "零延迟脉宽调制控制（ZDPTM）",
+      "type": "应用手册",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的汽车电子文档，围绕 MPQ4340, MPQ4371, etc. 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/zero-delay-pulse-width-modulation-control-zdptm"
+    },
+    {
+      "id": "MPS-AN191",
+      "title": "How to Adjust the MPQ7200’s LED Current Derating with an NTC",
+      "titleZh": "用 NTC 调整 MPQ7200 的 LED 电流热降额",
+      "type": "应用手册",
+      "topics": [
+        "汽车电子",
+        "热与封装",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以汽车前照灯为例，讲清如何用外部 NTC 检测 PCB 温度并设定 LED 电流降额起点，避免驱动器因共板发热而热关断。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an191_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN143",
+      "title": "MPQ6526/MPQ6524/MPQ6523 Open Load Detection",
+      "titleZh": "MPQ6526/MPQ6524/MPQ6523 开路检测",
+      "type": "应用手册",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的汽车电子文档，围绕 MPQ6526, MPQ6524, MPQ6523 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mpq6526-mpq6524-mpq6523-open-load-detection/"
+    },
+    {
+      "id": "MPS-AN175",
+      "title": "MPQ8875A – 36V, 5A, 4-Switch Synchronous Buck-Boost Converter",
+      "titleZh": "MPQ8875A：36V、5A 四开关同步升降压转换器",
+      "type": "应用手册",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的汽车电子文档，围绕 MPQ8875A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MPQ8875AGVE/document_id/9473/"
+    },
+    {
+      "id": "MPS-AN170",
+      "title": "Direct Junction Temperature Measurement of a DC Switching Power Supply",
+      "titleZh": "直接测量 DC 开关电源的结温",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "测试测量",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "利用 PG 引脚 MOSFET 体二极管的电压-温度特性直接读取结温，详细讨论校准、传感器贴装、热相机对比与 FMEA/HALT 用途。",
+      "url": "https://www.monolithicpower.com/en/an170-direct-junction-temperature-measurement-of-a-dc-switching-power-supply/"
+    },
+    {
+      "id": "MPS-AN103",
+      "title": "User Guide for the HR1200 I2C Kit and GUI",
+      "titleZh": "HR1200 I2C Kit 与 GUI 用户指南",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 HR1200 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an103-user-guide-for-the-hr1200-i2c-kit-and-gui/"
+    },
+    {
+      "id": "MPS-AN145",
+      "title": "Multi-Mode PFC + Current Mode LLC Controller",
+      "titleZh": "多模式 PFC 与电流模式 LLC 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 HR1211 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/multi-mode-pfc-current-mode-llc-controller/"
+    },
+    {
+      "id": "MPS-AN043",
+      "title": "Complete Guidelines for Designing Flyback Converters Using Variable Off-Time Controller HFC0300",
+      "titleZh": "用 HFC0300 变关断时间控制器设计反激转换器",
+      "type": "设计指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 HFC0300 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/flyback-converter-using-variable-off-time-controller-hfc0300"
+    },
+    {
+      "id": "MPS-AN056",
+      "title": "Flyback Converter Optimized for Operation under Peak Load within Short Time Period (Using HFC0300)",
+      "titleZh": "用 HFC0300 优化短时峰值负载反激转换器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 HFC0300 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN056_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN069",
+      "title": "Complete Guidelines for Designing Flyback Converter Using Fixed-Frequency Current Mode Controller HFC0400",
+      "titleZh": "用定频电流模式控制器 HFC0400 设计反激转换器的完整指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "深水区",
+      "why": "覆盖变压器、RCD 吸收、输出滤波、频率抖动、X 电容放电与轻载 Burst 模式，把反激式设计的效率、EMI 和保护串成完整流程。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an069_r1.0_1.pdf"
+    },
+    {
+      "id": "MPS-AN151",
+      "title": "Complete Guidelines for Designing Universal-Input LLC Resonant Controller Using HR1000A (90W Adaptor Used for Example)",
+      "titleZh": "用 HR1000A 设计宽输入 LLC 谐振控制器",
+      "type": "设计指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 HR1000A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an151_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN045",
+      "title": "Complete Guidelines for Designing Universal-Input Boundary-Conduction Mode Boost PFC Using MP44010",
+      "titleZh": "用 MP44010 设计宽输入、Boundary Conduction Mode Boost PFC 的完整指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "从功率级、ZCS、乘法器、OVP 一直讲到电压环补偿和 PF/THD 优化，并解释为何 PFC 电压环带宽通常不能超过 25 Hz。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an045_r1.2_1.pdf"
+    },
+    {
+      "id": "MPS-AN062",
+      "title": "Flyback Converter Design Made Easy Using the Primary-Side Regulator_MP020-5",
+      "titleZh": "用 MP020-5 原边稳压器简化反激转换器设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 MP020-5 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an062_r1.2_1.pdf"
+    },
+    {
+      "id": "MPS-AN077",
+      "title": "Using Synchronous Rectification Controller in Flyback Converter Design - using MP6902",
+      "titleZh": "用 MP6902 同步整流控制器设计反激转换器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的AC-DC 功率转换文档，围绕 MP6902 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an077_r1.1_1.pdf"
+    },
+    {
+      "id": "MPS-AN029-CLASS-D",
+      "title": "MP1720 2.7W Mono Class D Low-EMI High-Efficiency Audio Amplifier",
+      "titleZh": "MP1720 2.7W 单声道低 EMI 高效 D 类功放",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的D 类音频文档，围绕 MP1720 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN029_r0.1.pdf"
+    },
+    {
+      "id": "MPS-AN222",
+      "title": "MP5048 Design for Parallel Applications",
+      "titleZh": "MP5048 并联应用设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "说明多颗 MP5048 eFuse 并联时如何连接 CLREF、SS、IMON 和 TIMER，实现软启动同步、主动均流与一致保护，适合高电流插卡和背板供电。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an222_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN051",
+      "title": "Input Capacitor Selection Guide for MP2130",
+      "titleZh": "MP2130 输入电容选型指南",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "解释轻载、大输出电容关断时 Buck 为何变成 Boost 并抬升输入电压，进一步给出输入电容能量吸收计算，可用于排查软关断过压。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an051_r1.0_1.pdf"
+    },
+    {
+      "id": "MPS-AN071",
+      "title": "PCB Layout Design Guidelines for MP2932 and MP86884",
+      "titleZh": "MP2932 与 MP86884 高电流 VR 方案的 PCB Layout 指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "面向多相 Intelli-Phase 高电流设计，覆盖输入电容、BST、地连接、远程采样与热过孔，说明寄生电感如何直接变成尖峰和可靠性问题。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an071_r0.8_pcb_layout_design_guidelines_for_mp2932_and_mp86884.pdf"
+    },
+    {
+      "id": "MPS-AN072",
+      "title": "PCB Layout Design Guidelines for MPQ8632 and MPQ8636 Families",
+      "titleZh": "MPQ8632/MPQ8636 系列高电流集成 Buck 的 PCB Layout 指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "按封装逐类给出输入电容、AGND/PGND、反馈补偿和 BST 布局，强调底层电容、短环路与 Kelvin 接地，是集成 Buck 布板的实用检查表。",
+      "url": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_MPQ8632_and_MPQ8636_Families.pdf"
+    },
+    {
+      "id": "MPS-AN032",
+      "title": "Advanced Asynchronous Modulation",
+      "titleZh": "高级异步调制（AAM）",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的DC-DC 功率转换文档，围绕 NB637 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an032_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN065",
+      "title": "PCB Layout Design Guidelines for NB67x Series",
+      "titleZh": "NB67x 系列 PCB Layout 设计指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的DC-DC 功率转换文档，围绕 NB67-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_NB67xSeries.pdf"
+    },
+    {
+      "id": "MPS-AN095",
+      "title": "5A, 36V Synchronous Buck Converter in a 3x4mm Package Application Note",
+      "titleZh": "3×4mm 封装中的 5A、36V 同步 Buck 转换器",
+      "type": "应用手册",
+      "topics": [
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的DC-DC 功率转换文档，围绕 MPQ4470-X, MPQ4473-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an095_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN122",
+      "title": "Selecting a Boost Regulator and Its Inductor",
+      "titleZh": "升压稳压器与电感选型",
+      "type": "选型指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "纠正把升压芯片开关电流当作输出电流的常见误区，用峰值电感电流、纹波、效率与饱和约束串起控制器和电感选型。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an122_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN139",
+      "title": "MP5416 Optimizing Output Voltage Selection",
+      "titleZh": "MP5416 输出电压选择优化",
+      "type": "选型指南",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的DC-DC 功率转换文档，围绕 MP5416 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an139_r1.1_1.pdf"
+    },
+    {
+      "id": "MPS-AN029-LED",
+      "title": "High Frequency True PWM Dimming White LED Driver MP3304 and MP3305",
+      "titleZh": "MP3304/MP3305 高频 True PWM 调光白光 LED 驱动器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的显示背光电源文档，围绕 MP3304, MP3305 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an021_r1.0_1.pdf"
+    },
+    {
+      "id": "MPS-AN063",
+      "title": "Real LIPS Pure 2-stage CCCV Mode LED Driver",
+      "titleZh": "MP4653 Real LIPS 纯两级 CC/CV LED 驱动器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的显示背光电源文档，围绕 MP4653 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an063_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN046",
+      "title": "Boundary Mode Offline LED Driver Using MP4000",
+      "titleZh": "用 MP4000 设计边界模式离线 LED 驱动器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4000 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an046_r1.0_1.pdf"
+    },
+    {
+      "id": "MPS-AN039",
+      "title": "MP4020 Primary-Side Control, TRIAC-Dimmable, Offline LED Controller Application Note",
+      "titleZh": "MP4020 原边控制、TRIAC 调光离线 LED 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4020 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN039_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN059",
+      "title": "Primary-Side Control with Active PFC Offline LED Controller Application Note",
+      "titleZh": "MP4021A 原边控制与有源 PFC 离线 LED 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4021A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an059_r1.4_1.pdf"
+    },
+    {
+      "id": "MPS-AN055",
+      "title": "Application Note for a TRIAC-Dimmable, Offline LED Controller with Primary-Side Control and Active PFC",
+      "titleZh": "MP4030 原边控制、TRIAC 调光与有源 PFC 离线 LED 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4030 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an055_r1.1_1.pdf"
+    },
+    {
+      "id": "MPS-AN080",
+      "title": "Application Note for a TRIAC-Dimmable, Offline LED Controller with Primary-Side Control and Active PFC",
+      "titleZh": "MP4033 自适应调光、原边控制与有源 PFC 离线 LED 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4033 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN080_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN076",
+      "title": "Application Note for a High Performance, Offline LED Controller with Primary-Side Control and Active PFC",
+      "titleZh": "MP4026/MP4027 高性能原边控制与有源 PFC 离线 LED 控制器",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的LED 照明文档，围绕 MP4026, MP4027 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/mps_cms_document/a/n/an076_r1.0_1.pdf"
+    },
+    {
+      "id": "MPS-AN083",
+      "title": "Hot Swap Device MP5022A",
+      "titleZh": "MP5022A 热插拔器件设计笔记",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的eFuse 与负载开关文档，围绕 MP5022A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/Hot_Swap_Device_MP5022A.pdf"
+    },
+    {
+      "id": "MPS-AN245",
+      "title": "AN245 - Calibration of the MA600A",
+      "titleZh": "MA600A 校准",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的未分类文档，围绕 MA600A 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an245-calibration-of-the-ma600a"
+    },
+    {
+      "id": "MPS-AN216",
+      "title": "Brushless DC (BLDC) Motor Phase Undershoot",
+      "titleZh": "BLDC 电机相节点负向过冲",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP653-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an216-brushless-dc-bldc-motor-phase-undershoot"
+    },
+    {
+      "id": "MPS-AN189",
+      "title": "MP6602 Configuration",
+      "titleZh": "MP6602 配置",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6602 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP6602GV/document_id/10614/"
+    },
+    {
+      "id": "MPS-AN186",
+      "title": "Brushless DC (BLDC) Motor Connections",
+      "titleZh": "BLDC 电机接线",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 BLDC Motors 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/brushless-dc-bldc-motor-connections/"
+    },
+    {
+      "id": "MPS-AN135",
+      "title": "DC Motor System Input Capacitor Recommendations And Discharge Circuit of MPQ6526 and MPQ6527 Family",
+      "titleZh": "MPQ6526/MPQ6527 系列直流电机输入电容与放电电路",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MPQ6526-X, MPQ6527-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/dc-motor-system-input-capacitor-recommendations-and-discharge-circuit-og-mpq6526-and-mpq6527-family/"
+    },
+    {
+      "id": "MPS-AN131",
+      "title": "How to Set the Sensor Position Bias Angle",
+      "titleZh": "设置传感器位置偏置角",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6570 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/how-to-select-the-sensor-position-bias-angle/"
+    },
+    {
+      "id": "MPS-AN149",
+      "title": "Fan Driver ESD Enhance Solution",
+      "titleZh": "风扇驱动 ESD 增强方案",
+      "type": "应用手册",
+      "topics": [
+        "ESD与浪涌",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 Fan Drivers 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an149-fan-driver-esd-enhance-solution/"
+    },
+    {
+      "id": "MPS-AN163",
+      "title": "3-Phase Pre-Driver Protection Features",
+      "titleZh": "三相预驱动器保护功能",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP653-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/protection-functions-application-note/"
+    },
+    {
+      "id": "MPS-AN178",
+      "title": "MCS180x Family Current Sensor Transient Behavior while Exceeding Current Ratings",
+      "titleZh": "MCS180x 电流传感器超额定电流瞬态行为",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MCS180-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mcs180x-family-current-sensor-transient-behavior-while-exceeding-current-rating/"
+    },
+    {
+      "id": "MPS-AN152",
+      "title": "Driving Solenoids with The MPQ6610",
+      "titleZh": "用 MPQ6610 驱动电磁阀",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MPQ6610 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an152-driving-solenoids-with-the-mpq6610/"
+    },
+    {
+      "id": "MPS-AN110",
+      "title": "Replacing the Si9979 with the MP6532",
+      "titleZh": "用 MP6532 替代 Si9979",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6532 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN110_r1.1.pdf"
+    },
+    {
+      "id": "MPS-AN111",
+      "title": "Using the MP6530 Family of Pre-Drivers",
+      "titleZh": "MP6530 系列预驱动器使用指南",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6530-X 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN111_Using%20the%20MP6530%20family.pdf"
+    },
+    {
+      "id": "MPS-AN120",
+      "title": "Understanding MP6500 Current Control",
+      "titleZh": "理解 MP6500 电流控制",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6500 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN120_Understanding_MP6500.pdf"
+    },
+    {
+      "id": "MPS-AN132",
+      "title": "Input Capacitor and Over Voltage Protection Circuit Design",
+      "titleZh": "输入电容与过压保护电路设计",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从电机减速能量回灌出发，推导直流母线所需电容，并给出比较器加 MOSFET 的钳位泄放方案，适合工业电机与再生能量场景。",
+      "url": "https://media.monolithicpower.com/document/AN132_r1.1.pdf"
+    },
+    {
+      "id": "MPS-AN047",
+      "title": "Brushless DC Motor Fundamentals",
+      "titleZh": "无刷直流电机基础",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MP6505, MP6510 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/Brushless_DC_Motor_Fundamentals.pdf"
+    },
+    {
+      "id": "MPS-AN124",
+      "title": "Motor Driver PCB Layout Guidelines",
+      "titleZh": "电机驱动 PCB Layout 指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 Motor Driver Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/media/cms_document/category_documents/AN124_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN142",
+      "title": "Linearity in Side-shaft Configuration",
+      "titleZh": "侧轴安装的非线性",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an142-linearity-in-side-shaft-configuration-what-should-one-care-about"
+    },
+    {
+      "id": "MPS-AN-MAGALPHA1",
+      "title": "Using MagAlpha Device to Sense BLDC Rotor Position",
+      "titleZh": "用 MagAlpha 器件检测 BLDC 转子位置",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/using-magalpha-devices-to-sense-blcd-rotor-position/"
+    },
+    {
+      "id": "MPS-AN-MAGALPHA2",
+      "title": "Using MagAlpha in Off-Axis Mounting",
+      "titleZh": "MagAlpha 离轴安装",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/appnote_Using_MagAlpha_in_off-axis_mounting_rev1.1_SR.pdf"
+    },
+    {
+      "id": "MPS-AN-MAGALPHA3",
+      "title": "Using MagAlpha Devices to Replace Optical Encoders",
+      "titleZh": "用 MagAlpha 器件替代光学编码器",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/appnote_Using%20MagAlpha%20devices%20to%20replace%20optical%20encoders.pdf?_ga=2.4132662.744425640.1619042255-2032863201.1615423052&_gac=1.258446584.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB"
+    },
+    {
+      "id": "MPS-AN-MAGALPHA4",
+      "title": "The Right Magnet for the MagAlpha at the End of the Shaft",
+      "titleZh": "为 MagAlpha 轴端安装选择合适磁体",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/appnote_The%20right%20magnet%20for%20the%20MagAlpga%20at%20the%20end%20of%20the%20shaft%20rev1.2.pdf?_ga=2.28721210.744425640.1619042255-2032863201.1615423052&_gac=1.128489854.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB"
+    },
+    {
+      "id": "MPS-AN137",
+      "title": "Using the MagAlpha Serial Interface Advanced Features",
+      "titleZh": "MagAlpha 串行接口高级功能",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MagAlpha Sensor Family 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an137-using-the-magalpha-serial-interface-advanced-features/"
+    },
+    {
+      "id": "MPS-AN127",
+      "title": "MA102/MA3XX Rotor Direct Angle Sensing with a MagAlpha",
+      "titleZh": "用 MagAlpha 进行 MA102/MA3XX 转子直接角度检测",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的电机驱动与传感器文档，围绕 MA102, MA3XX 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/an127-ma102-ma3xx-rotor-direct-angle-sensing-with-a-magalpha/"
+    },
+    {
+      "id": "MPS-AN214",
+      "title": "MPSmart User Guide",
+      "titleZh": "MPSmart 用户指南",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的通用设计文档，围绕 MPSmart 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/en/mpsmart-user-guide"
+    },
+    {
+      "id": "MPS-AN058",
+      "title": "Designing a Stable COT Converter with Desired Load and Line Regulation",
+      "titleZh": "为 COT 转换器设计兼顾稳定性与负载/线性调整率的斜坡补偿",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "把 COT 稳定性、抖动和负载/线性调整率之间的斜坡补偿取舍讲透，并给出大 ESR 与陶瓷电容两类设计流程，适合调试开关电源环路。",
+      "url": "https://media.monolithicpower.com/document/Designing_a_Stable_COT_Converter_with_Desired_Load_and_Line_Regulation.pdf"
+    },
+    {
+      "id": "MPS-AN075",
+      "title": "Rework Process for TQFN Packages",
+      "titleZh": "TQFN 封装返修流程",
+      "type": "应用手册",
+      "topics": [
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的通用设计文档，围绕 Thin Quad Flat Packages 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/Rework_Process_for_TQFN_Packages.pdf"
+    },
+    {
+      "id": "MPS-AN034",
+      "title": "Test Rules of Power Measurement for AC-DC Products",
+      "titleZh": "AC-DC 产品功率测量测试规则",
+      "type": "应用手册",
+      "topics": [
+        "测试测量",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的通用设计文档，围绕 AC-DC Products 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN034_r0.1.pdf"
+    },
+    {
+      "id": "MPS-AN052",
+      "title": "The Method of Reducing No-load Power Consumption of Flyback Converters",
+      "titleZh": "降低反激转换器空载功耗的方法",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方索引收录的通用设计文档，围绕 Flyback Converters 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://media.monolithicpower.com/document/AN052_r1.0.pdf"
+    },
+    {
+      "id": "MPS-AN136",
+      "title": "COT Buck Loop Bandwidth and Load Step Response Comparison",
+      "titleZh": "COT Buck 环路带宽与负载阶跃响应比较",
+      "type": "应用手册",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "官方索引收录的通用设计文档，围绕 COT Buck Converters 的设计、配置或验证展开，便于查阅官方方法。",
+      "url": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP1497SGJ-Z/document_id/3984/"
+    }
+  ]
+}

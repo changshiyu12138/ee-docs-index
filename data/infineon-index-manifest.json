@@ -1,0 +1,724 @@
+{
+  "generatedAt": "2026-12-11",
+  "vendor": "Infineon",
+  "seedDocumentCount": 14,
+  "sources": [
+    {
+      "id": "psoc6",
+      "title": "PSoC™ 6 application notes",
+      "url": "https://documentation.infineon.com/psoc6/docs/qvm1650961668471",
+      "lastUpdated": "2025-10-30",
+      "entryCount": 26,
+      "parsedCount": 26,
+      "ingestedCount": 26,
+      "duplicateCount": 0,
+      "pdfCount": 19,
+      "htmlCount": 7,
+      "batchParseable": true,
+      "method": "Parse every HTML table row; keep official title and document link; verify final URL; use official HTML fallback when PDF is broken, mismatched, or gated."
+    },
+    {
+      "id": "psoc4",
+      "title": "PSoC™ 4 application notes",
+      "url": "https://documentation.infineon.com/psoc4/docs/udm1702048029520",
+      "lastUpdated": "2024-07-08",
+      "entryCount": 21,
+      "parsedCount": 21,
+      "ingestedCount": 20,
+      "duplicateCount": 1,
+      "pdfCount": 20,
+      "htmlCount": 1,
+      "batchParseable": true,
+      "method": "Parse every HTML table row; keep official title and document link; verify final URL; use official HTML fallback when PDF is broken, mismatched, or gated."
+    },
+    {
+      "id": "coolsic",
+      "title": "CoolSiC™ application notes",
+      "url": "https://documentation.infineon.com/atv-high-power/docs/ghn1762750305813",
+      "lastUpdated": "2026-04-06",
+      "entryCount": 2,
+      "parsedCount": 2,
+      "ingestedCount": 2,
+      "duplicateCount": 0,
+      "pdfCount": 0,
+      "htmlCount": 2,
+      "batchParseable": true,
+      "method": "Parse every HTML table row; keep official title and document link; verify final URL; use official HTML fallback when PDF is broken, mismatched, or gated."
+    }
+  ],
+  "totals": {
+    "sourceEntries": 49,
+    "uniqueIndexDocuments": 48,
+    "duplicateSourceEntries": 1,
+    "ingestedDocuments": 62,
+    "pendingDigest": 0,
+    "pdfUrls": 52,
+    "htmlUrls": 10
+  },
+  "urlVerification": {
+    "method": "tools/verify.mjs --inline",
+    "checkedAt": "2026-12-11",
+    "total": 62,
+    "pdf": 52,
+    "html": 10,
+    "allReachable": true,
+    "note": "All final URLs returned HTTP 200/206 with application/pdf or text/html; no login-gated final URLs remain."
+  },
+  "digestBatches": [
+    {
+      "file": "data/digest-infineon-1.json",
+      "ids": ["IFX-015", "IFX-016", "IFX-017", "IFX-018", "IFX-019", "IFX-020", "IFX-021", "IFX-022", "IFX-023", "IFX-024", "IFX-025", "IFX-026"],
+      "status": "completed"
+    },
+    {
+      "file": "data/digest-infineon-2.json",
+      "ids": ["IFX-027", "IFX-028", "IFX-029", "IFX-030", "IFX-031", "IFX-032", "IFX-033", "IFX-034", "IFX-035", "IFX-036", "IFX-037", "IFX-038"],
+      "status": "completed"
+    },
+    {
+      "file": "data/digest-infineon-3.json",
+      "ids": ["IFX-039", "IFX-040", "IFX-041", "IFX-042", "IFX-043", "IFX-044", "IFX-045", "IFX-046", "IFX-047", "IFX-048", "IFX-049", "IFX-050"],
+      "status": "completed"
+    },
+    {
+      "file": "data/digest-infineon-4.json",
+      "ids": ["IFX-051", "IFX-052", "IFX-053", "IFX-054", "IFX-055", "IFX-056", "IFX-057", "IFX-058", "IFX-059", "IFX-060", "IFX-061", "IFX-062"],
+      "status": "completed"
+    }
+  ],
+  "entries": [
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN228571 Getting started with PSOC™ 6 MCU on ModusToolbox™ software",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN228571_Getting_started_PSOC6_ModusToolbox-ApplicationNotes-v11_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d36de1f66d1",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/pvw1667470959605#pvw1667470959605",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/pvw1667470959605",
+      "urlType": "html",
+      "docId": "IFX-015",
+      "status": "ingested",
+      "note": "index PDF redirects to an unrelated programming specification; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN221774 Getting started with PSOC™ 6 MCU on PSOC™ Creator",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN221774_-_Getting_Started_with_PSOC_6_MCU_on_PSOC_Creator-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d357e356627",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/kno1667478869945#kno1667478869945",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/kno1667478869945",
+      "urlType": "html",
+      "docId": "IFX-016",
+      "status": "ingested",
+      "note": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN210781 Getting started with PSOC™ 6 MCU with Bluetooth® low energy connectivity on PSOC™ Creator",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN210781_Getting_Started_with_PSOC_6_MCU_with_Bluetooth_Low_Energy_(BLE)_Connectivity_on_PSOC_Creator-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d311f536528",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/rgu1667479746995#rgu1667479746995",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN210781_Getting_Started_with_PSOC_6_MCU_with_Bluetooth_Low_Energy_(BLE)_Connectivity_on_PSOC_Creator-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d311f536528",
+      "urlType": "pdf",
+      "docId": "IFX-017",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN239603 Getting started with PSOC™ 6 security",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-Getting_started_with_PSOC_6_security-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8e7ead30018ecf51920d49fb",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/rpz1713174452045#rpz1713174452045",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-Getting_started_with_PSOC_6_security-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8e7ead30018ecf51920d49fb",
+      "urlType": "pdf",
+      "docId": "IFX-018",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN228753 PSOC™ 6 MCU usage of Direct Memory Access (DMA)",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN228753_-_PSOC_TM_6_MCU_USAGE_OF_DIRECT_MEMORY_ACCESS_DMA-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3a322e672a",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/kmz1667480347498#kmz1667480347498",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/kmz1667480347498",
+      "urlType": "html",
+      "docId": "IFX-019",
+      "status": "ingested",
+      "note": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN233648 PSOC™ 6 MCU Modify CY8CPROTO-062-4343W board to work with an external flash memory",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN233648_PSOC_6_MCU_Modify_CY8CPROTO-062-4343W_board_to_work_with_an_external_flash_memory-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c81fb7ad201821c0d636e3bec",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/nvz1667480581390#nvz1667480581390",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN233648_PSOC_6_MCU_Modify_CY8CPROTO-062-4343W_board_to_work_with_an_external_flash_memory-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c81fb7ad201821c0d636e3bec",
+      "urlType": "pdf",
+      "docId": "IFX-020",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN228740 Usage of Quad SPI (QSPI)/Serial Memory Interface (SMIF) in PSOC™ 6 MCU",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN228740_-_PSOC_6_MCU_Guide_to_Using_Serial_Memory_Interface_QSPI-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3a06356717",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/jti1667480723906#jti1667480723906",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/jti1667480723906",
+      "urlType": "html",
+      "docId": "IFX-021",
+      "status": "ingested",
+      "note": "index PDF redirects to an unrelated programming specification; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN230938 PSOC™ 6 MCU low-power analog",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN230938_-_PSOC_6_MCU_Low-Power_Analog-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c7d710014017d7148bd630862",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/ygd1667471531390#ygd1667471531390",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN230938_-_PSOC_6_MCU_Low-Power_Analog-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c7d710014017d7148bd630862",
+      "urlType": "pdf",
+      "docId": "IFX-022",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN85951 PSOC™ 4 and PSOC™ 6 MCU CAPSENSE™ design guide",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN85951_-_PSOC_4_and_PSOC_6_MCU_CapSense_Design_Guide-ApplicationNotes-v73_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0723535d4661",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/epf1667481159393#epf1667481159393",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN85951_-_PSOC_4_and_PSOC_6_MCU_CapSense_Design_Guide-ApplicationNotes-v73_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0723535d4661",
+      "urlType": "pdf",
+      "docId": "IFX-023",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN219528 PSOC™ 6 MCU low-power modes and power reduction techniques",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN219528_-_PSOC_TM_6_MCU_LOW-POWER_MODES_AND_POWER_REDUCTION_TECHNIQUES-ApplicationNotes-v08_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31efdc659f",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/jql1667481395768#jql1667481395768",
+      "finalUrl": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an219528-psoc6-low-powermodes-powerreduction-applicationnotes-en.pdf",
+      "urlType": "pdf",
+      "docId": "IFX-024",
+      "status": "ingested",
+      "note": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN215656 PSOC™ 6 MCU dual-core system design",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN215656_PSOC_6_MCU_Dual-CPU_System_Design-ApplicationNotes-v13_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3180c4655f",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/yvt1667482437523#yvt1667482437523",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN215656_PSOC_6_MCU_Dual-CPU_System_Design-ApplicationNotes-v13_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3180c4655f",
+      "urlType": "pdf",
+      "docId": "IFX-025",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN215671 PSOC™ 6 MCU firmware design for BLE applications",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN215671_PSOC_6_MCU_Firmware_Design_for_BLE_Applications-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d35d7e2664e",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/jag1667482600571#jag1667482600571",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/jag1667482600571",
+      "urlType": "html",
+      "docId": "IFX-026",
+      "status": "ingested",
+      "note": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN217666 PSOC™ 6 MCU interrupts",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN217666_PSOC_6_MCU_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31e0dc6597",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/sfm1667482739165#sfm1667482739165",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN217666_PSOC_6_MCU_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31e0dc6597",
+      "urlType": "pdf",
+      "docId": "IFX-027",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN218241 PSOC™ 6 MCU hardware design considerations",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN218241_PSOC_6_MCU_Hardware_Design_Considerations-ApplicationNotes-v12_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d314a0f653f",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/kwz1667482930244#kwz1667482930244",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/kwz1667482930244",
+      "urlType": "html",
+      "docId": "IFX-028",
+      "status": "ingested",
+      "note": "index PDF request failed; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN219434 PSOC™ 6 MCU importing generated code into an IDE",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN219434_Importing_PSOC_Creator_Code_into_an_IDE_for_a_PSOC_6_Project-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31a8f86577",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/evv1667483064119#evv1667483064119",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN219434_Importing_PSOC_Creator_Code_into_an_IDE_for_a_PSOC_6_Project-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31a8f86577",
+      "urlType": "pdf",
+      "docId": "IFX-029",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN221111 PSOC™ 6 MCU designing a custom secured system",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN221111_-_PSOC_TM_6_MCU_DESIGNING_A_CUSTOM_SECURED_SYSTEM-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c821f389001828be1d8742d28",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/isi1667483210870#isi1667483210870",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN221111_-_PSOC_TM_6_MCU_DESIGNING_A_CUSTOM_SECURED_SYSTEM-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c821f389001828be1d8742d28",
+      "urlType": "pdf",
+      "docId": "IFX-030",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN213924 PSOC™ 6 MCU Device Firmware Update (DFU) software development kit guide",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN213924_PSOC_6_MCU_Device_Firmware_Update_Software_Development_Kit_Guide-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3171906557",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/hzt1667483412402#hzt1667483412402",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN213924_PSOC_6_MCU_Device_Firmware_Update_Software_Development_Kit_Guide-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3171906557",
+      "urlType": "pdf",
+      "docId": "IFX-031",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN235691 ModusToolbox™ & Friends",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN235691_-_MODUSTOOLBOX_TM_FRIENDS-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c82ce56640182f7628fb3709a",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/nks1667491588974#nks1667491588974",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN235691_-_MODUSTOOLBOX_TM_FRIENDS-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c82ce56640182f7628fb3709a",
+      "urlType": "pdf",
+      "docId": "IFX-032",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN235279 Performing ETM and ITM trace on PSOC™ 6 MCU",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN235279-PSOC6_ETM_ITM_trace-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcadfba632e",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/kof1667492125780#kof1667492125780",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN235279-PSOC6_ETM_ITM_trace-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcadfba632e",
+      "urlType": "pdf",
+      "docId": "IFX-033",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN235297 Creating a ModusToolbox™ 3.x BSP",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN235297-_Creating_a_ModusToolbox_TM_3-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcacc2f632b",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/pay1667492197015#pay1667492197015",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN235297-_Creating_a_ModusToolbox_TM_3-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcacc2f632b",
+      "urlType": "pdf",
+      "docId": "IFX-034",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN237138 Getting started with Matter over Wi-Fi on PSOC™ 6 MCUs in ModusToolbox™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN237138_-_GETTING_STARTED_WITH_MATTER_OVER_WI-FI_ON_PSOC_TM_6_MCUS_IN_MODUSTOOLBOX_TM-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c869190210187029c453e134c",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/elx1696308550629#elx1696308550629",
+      "finalUrl": "https://documentation.infineon.com/psoc6/docs/elx1696308550629",
+      "urlType": "html",
+      "docId": "IFX-035",
+      "status": "ingested",
+      "note": "index PDF path returns 404; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN237324 PSOC™ 64 RMA mode for field failure analysis",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN237324_-_PSOC_TM_64_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10b1789b213e",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/yom1696308432048#yom1696308432048",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN237324_-_PSOC_TM_64_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10b1789b213e",
+      "urlType": "pdf",
+      "docId": "IFX-036",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN238744 PSOC™ 61/62/63 RMA mode for field failure analysis",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-PSOC_61_62_63_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10a8cc911d31",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/xyn1696308514184#xyn1696308514184",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-PSOC_61_62_63_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10a8cc911d31",
+      "urlType": "pdf",
+      "docId": "IFX-037",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN239061 Getting started with PSOC™ 64 security",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-Getting_started_PSOC_64_security-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8c3de074018c8b7604153604",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/pud1713174332689#pud1713174332689",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-Getting_started_PSOC_64_security-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8c3de074018c8b7604153604",
+      "urlType": "pdf",
+      "docId": "IFX-038",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN237038 Getting started with PSOC™ 63 MCU & Bluetooth® LE on ModusToolbox™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN237038_Getting_started_with_PSOC_63_MCU_Bluetooth_LE_on_ModusToolbox-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c85ecb3470186732a89d6573b",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/moa1717991724927#moa1717991724927",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN237038_Getting_started_with_PSOC_63_MCU_Bluetooth_LE_on_ModusToolbox-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c85ecb3470186732a89d6573b",
+      "urlType": "pdf",
+      "docId": "IFX-039",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc6",
+      "sourceTitle": "AN240317 PSOC™ 6 IEC 60730 Class B and IEC 61508 SIL safety software library for ModusToolbox™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN240317-_PSOC6_IEC60730_ClassB_IEC61508_SIL_safety_SW-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c92416ca5019269e461ef64d4",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc6/docs/bru1727171411239#bru1727171411239",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN240317-_PSOC6_IEC60730_ClassB_IEC61508_SIL_safety_SW-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c92416ca5019269e461ef64d4",
+      "urlType": "pdf",
+      "docId": "IFX-040",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN79953 Getting started With PSoC™ 4",
+      "sourcePdfUrl": "https://www.infineon.com/AN79953",
+      "sourceHtmlUrl": "https://www.infineon.com/AN79953",
+      "finalUrl": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an79953-getting-started-psoc-4-mcu-applicationnotes-en.pdf",
+      "urlType": "pdf",
+      "docId": "IFX-041",
+      "status": "ingested",
+      "note": "normalize official short link to resolved PDF URL"
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN64846 Getting started with CAPSENSE™",
+      "sourcePdfUrl": "https://www.infineon.com/AN64846",
+      "sourceHtmlUrl": "https://www.infineon.com/AN64846",
+      "finalUrl": "https://www.infineon.com/document-promo/infineon-an64846-getting-started-with-capsense-applicationnotes-en_85c3f388-f891-4f06-83ec-c069bd67a6d2",
+      "urlType": "html",
+      "docId": "IFX-042",
+      "status": "ingested",
+      "note": "official short link resolves to HTML landing page"
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN90799 PSoC™ 4 Interrupts",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN90799_PSoC_4_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0734ea77584f",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN90799_PSoC_4_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0734ea77584f",
+      "urlType": "pdf",
+      "docId": "IFX-043",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN86439 PSoC™ 4 Using GPIO Pins",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN86439_PSoC_4_Using_GPIO_Pins-ApplicationNotes-v12_00-EN.PDF?fileId=8ac78c8c7cdc391c017d0734a8c45829",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN86439_PSoC_4_Using_GPIO_Pins-ApplicationNotes-v12_00-EN.PDF?fileId=8ac78c8c7cdc391c017d0734a8c45829",
+      "urlType": "pdf",
+      "docId": "IFX-044",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN236847 PSoC™ 4 IEC 60730 Class B and IEC 61508 SIL safety software library for ModusToolbox™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN236847_-_PSoC_4_IEC_60730_Class_B_and_IEC_61508_SIL_safety_software_library_for_ModusToolbox-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8b6555fe018bb0c7af2d027f",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an236847-psoc-4-mcu-iec-60730-class-b-and-iec-61508-sil-safety-software-library-for-modustoolbox-applicationnotes-en.pdf",
+      "urlType": "pdf",
+      "docId": "IFX-045",
+      "status": "ingested",
+      "note": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN236282 DFU MW ModusToolbox™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN236282_DFU_MW_ModusToolbox-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8929aa4d0189f4a839d350b8",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an236282-dfu-middleware-modustoolbox-applicationnotes-en.pdf",
+      "urlType": "pdf",
+      "docId": "IFX-046",
+      "status": "ingested",
+      "note": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN89610 PSoC™ Arm® Cortex® Code Optimization",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN89610_PSoC_Arm_Cortex_Code_Optimization-ApplicationNotes-v08_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0727614c4be9",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN89610_PSoC_Arm_Cortex_Code_Optimization-ApplicationNotes-v08_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0727614c4be9",
+      "urlType": "pdf",
+      "docId": "IFX-047",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN85951 PSoC™ 4 and PSoC™ 6 MCU CAPSENSE™ Design Guide",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN85951_-_PSoC_4_and_PSoC_6_MCU_CapSense_Design_Guide-ApplicationNotes-v71_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0723535d4661",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN85951_-_PSoC_4_and_PSoC_6_MCU_CapSense_Design_Guide-ApplicationNotes-v71_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0723535d4661",
+      "urlType": "pdf",
+      "docId": "IFX-023",
+      "status": "duplicate",
+      "note": "Same application note appears in multiple official indexes; ingested once."
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN92239 Proximity sensing with CAPSENSE™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN92239_-_Proximity_sensing_with_CAPSENSE-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07249aac4906",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN92239_-_Proximity_sensing_with_CAPSENSE-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07249aac4906",
+      "urlType": "pdf",
+      "docId": "IFX-048",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN234231 PSoC™ 4000T Lowest Power CAPSENSE™",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN234231_PSoC_4000T_Lowest_Power_CAPSENSE-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c8929aa4d0189f4a848e350bc",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN234231_PSoC_4000T_Lowest_Power_CAPSENSE-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c8929aa4d0189f4a848e350bc",
+      "urlType": "pdf",
+      "docId": "IFX-049",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN88619 PSoC™ 4 Hardware Design Considerations",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN88619_PSoC_4_Hardware_Design_Considerations-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0735c68558fd",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN88619_PSoC_4_Hardware_Design_Considerations-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0735c68558fd",
+      "urlType": "pdf",
+      "docId": "IFX-050",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN84858 PSoC™ 4 Programming Using an External Microcontroller (HSSP)",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN84858_PSoC4_Programming_Using_an_External_Microcontroller_(HSSP)-ApplicationNotes-v15_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07350eca5867",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN84858_PSoC4_Programming_Using_an_External_Microcontroller_(HSSP)-ApplicationNotes-v15_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07350eca5867",
+      "urlType": "pdf",
+      "docId": "IFX-051",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN91184 PSoC™ 4 BLE – Designing BLE Applications",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN91184_PSoC_4_BLE_Designing_BLE_Applications-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07363095595a",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN91184_PSoC_4_BLE_Designing_BLE_Applications-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07363095595a",
+      "urlType": "pdf",
+      "docId": "IFX-052",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN99209 PSoC™ 4 BLE and PRoC BLE: Bluetooth® LE 4.2 Features",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN99209_PSoC_4_BLE_and_PRoC_BLE_Bluetooth_LE_4.2_Features-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d24858f6289",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN99209_PSoC_4_BLE_and_PRoC_BLE_Bluetooth_LE_4.2_Features-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d24858f6289",
+      "urlType": "pdf",
+      "docId": "IFX-053",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN95089 PSoC™/PRoC BLE Crystal Oscillator Selection and Tuning Techniques",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN95089_PSoC_4_PRoC_BLE_Crystal_Oscillator_Selection_and_Tuning_Techniques-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ea85f628d",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN95089_PSoC_4_PRoC_BLE_Crystal_Oscillator_Selection_and_Tuning_Techniques-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ea85f628d",
+      "urlType": "pdf",
+      "docId": "IFX-054",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN97060 PSoC™ 4 BLE and PRoC BLE – Over-the-Air (OTA) Device Firmware Upgrade (DFU) Guide",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN97060_PSoC_4_BLE_and_PRoC_BLE_Over-The-Air_(OTA)_Device_Firmware_Upgrade_(DFU)_Guide-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0741cdd064de",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN97060_PSoC_4_BLE_and_PRoC_BLE_Over-The-Air_(OTA)_Device_Firmware_Upgrade_(DFU)_Guide-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0741cdd064de",
+      "urlType": "pdf",
+      "docId": "IFX-055",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN91267 Getting started with PSoC™ 4 CY8C4xxx-BL MCU with AIROC™ Bluetooth® LE",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN91267_Getting_started_with_PSoC_4_CY8C4xxx-BL_MCU_with_AIROC_Bluetooth_LE-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b06605f38",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN91267_Getting_started_with_PSoC_4_CY8C4xxx-BL_MCU_with_AIROC_Bluetooth_LE-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b06605f38",
+      "urlType": "pdf",
+      "docId": "IFX-056",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN91445 Antenna Design and RF Layout Guidelines",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN91445_Antenna_Design_and_RF_Layout_Guidelines-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073e054f6227",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN91445_Antenna_Design_and_RF_Layout_Guidelines-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073e054f6227",
+      "urlType": "pdf",
+      "docId": "IFX-057",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN91162 Creating a BLE Custom Profile",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN91162_Creating_a_BLE_Custom_Profile-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b31875f4a",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN91162_Creating_a_BLE_Custom_Profile-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b31875f4a",
+      "urlType": "pdf",
+      "docId": "IFX-058",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN96841 Getting Started with EZ-BLE Creator Modules",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN96841_GETTING_STARTED_WITH_EZ-BLE_CREATOR_MODULES-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ff52c637b",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN96841_GETTING_STARTED_WITH_EZ-BLE_CREATOR_MODULES-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ff52c637b",
+      "urlType": "pdf",
+      "docId": "IFX-059",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "psoc4",
+      "sourceTitle": "AN92584 Designing for Low Power and Estimating Battery Life for BLE Applications",
+      "sourcePdfUrl": "https://www.infineon.com/dgdl/Infineon-AN92584_Designing_for_Low_Power_and_Estimating_Battery_Life_for_BLE_Applications-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b4a805f56",
+      "sourceHtmlUrl": "https://documentation.infineon.com/psoc4/docs/[object%20Object]",
+      "finalUrl": "https://www.infineon.com/dgdl/Infineon-AN92584_Designing_for_Low_Power_and_Estimating_Battery_Life_for_BLE_Applications-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b4a805f56",
+      "urlType": "pdf",
+      "docId": "IFX-060",
+      "status": "ingested",
+      "note": ""
+    },
+    {
+      "source": "coolsic",
+      "sourceTitle": "Top side cooled 1200V CoolSiC™ MOSFETs in Q-DPAK package for automotive applications",
+      "sourcePdfUrl": "https://www.infineon.com/assets/row/public/documents/10/42/infineon-top-side-cooled-1200v-coolsic-mosfets-in-qdpak-for-automotive-applications-2024-december-applicationnotes-en.pdf",
+      "sourceHtmlUrl": "https://documentation.infineon.com/atv-high-power/docs/mhd1762749828600#mhd1762749828600",
+      "finalUrl": "https://documentation.infineon.com/atv-high-power/docs/mhd1762749828600",
+      "urlType": "html",
+      "docId": "IFX-061",
+      "status": "ingested",
+      "note": "index PDF is login-gated; use official HTML document"
+    },
+    {
+      "source": "coolsic",
+      "sourceTitle": "Z8F80405158 1200 V Gen1p CoolSiC™ MOSFETs in TO263-7 package for automotive applications",
+      "sourcePdfUrl": "https://www.infineon.com/row/public/documents/10/42/infineon-appnote-1200-v-gen1p-coolsic-mosfets-in-to263-7-package-for-automotive-applications-applicationnotes-en.pdf",
+      "sourceHtmlUrl": "https://documentation.infineon.com/atv-high-power/docs/clw1762749638070#clw1762749638070",
+      "finalUrl": "https://documentation.infineon.com/atv-high-power/docs/clw1762749638070",
+      "urlType": "html",
+      "docId": "IFX-062",
+      "status": "ingested",
+      "note": "index PDF is login-gated; use official HTML document"
+    }
+  ],
+  "linkFixes": [
+    {
+      "source": "psoc6",
+      "key": "AN228571",
+      "docId": "IFX-015",
+      "reason": "index PDF redirects to an unrelated programming specification; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN221774",
+      "docId": "IFX-016",
+      "reason": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN228753",
+      "docId": "IFX-019",
+      "reason": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN228740",
+      "docId": "IFX-021",
+      "reason": "index PDF redirects to an unrelated programming specification; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN219528",
+      "docId": "IFX-024",
+      "reason": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN215671",
+      "docId": "IFX-026",
+      "reason": "index PDF redirects to a code-example ZIP; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN218241",
+      "docId": "IFX-028",
+      "reason": "index PDF request failed; use official HTML document"
+    },
+    {
+      "source": "psoc6",
+      "key": "AN237138",
+      "docId": "IFX-035",
+      "reason": "index PDF path returns 404; use official HTML document"
+    },
+    {
+      "source": "psoc4",
+      "key": "AN79953",
+      "docId": "IFX-041",
+      "reason": "normalize official short link to resolved PDF URL"
+    },
+    {
+      "source": "psoc4",
+      "key": "AN64846",
+      "docId": "IFX-042",
+      "reason": "official short link resolves to HTML landing page"
+    },
+    {
+      "source": "psoc4",
+      "key": "AN236847",
+      "docId": "IFX-045",
+      "reason": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "psoc4",
+      "key": "AN236282",
+      "docId": "IFX-046",
+      "reason": "index PDF path returns 404; use official Document Finder PDF"
+    },
+    {
+      "source": "coolsic",
+      "key": "Top side cooled 1200V CoolSiC™ MOSFETs in Q-DPAK package for automotive applications",
+      "docId": "IFX-061",
+      "reason": "index PDF is login-gated; use official HTML document"
+    },
+    {
+      "source": "coolsic",
+      "key": "Z8F80405158 1200 V Gen1p CoolSiC™ MOSFETs in TO263-7 package for automotive applications",
+      "docId": "IFX-062",
+      "reason": "index PDF is login-gated; use official HTML document"
+    }
+  ],
+  "exclusions": [],
+  "notes": [
+    "The PSoC 6 index table contains 26 rows; the earlier count of 27 included a duplicate sidebar entry for AN237038.",
+    "The PSoC 4 index table contains 21 rows; the earlier count of 18 omitted short-link and grouped entries.",
+    "AN85951 appears in both PSoC 4 and PSoC 6 indexes and is ingested once.",
+    "All 49 source entries are technical application notes; no non-technical entries were excluded.",
+    "Digest content for the 48 new index documents is intentionally pending and will be written in separate digest-infineon-*.json batches."
+  ]
+}

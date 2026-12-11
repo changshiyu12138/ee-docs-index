@@ -1,0 +1,18 @@
+{
+  "vendor": "MPS",
+  "vendorFull": "Monolithic Power Systems",
+  "site": "https://www.monolithicpower.com",
+  "intro": "MPS 官方 Application Notes 总表，按电池、汽车、AC-DC、DC-DC、LED、电机与传感等分类，是电源设计笔记的系统入口。",
+  "docs": [
+    {
+      "id": "MPS-AN-INDEX",
+      "title": "Application Notes",
+      "titleZh": "MPS 官方应用笔记索引",
+      "type": "系列教程",
+      "topics": ["电源", "汽车电子", "传感器"],
+      "level": "入门",
+      "why": "官方表格列出 72 条应用笔记，包含编号、适用器件、分类与说明。适合按拓扑、保护、布局、EMC 或热问题整批检索。",
+      "url": "https://www.monolithicpower.com/en/design-tools/application-notes.html"
+    }
+  ]
+}

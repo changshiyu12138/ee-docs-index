@@ -1,0 +1,584 @@
+{
+  "vendor": "Wolfspeed",
+  "vendorFull": "Wolfspeed",
+  "site": "https://www.wolfspeed.com",
+  "intro": "Wolfspeed Knowledge Center 工程文档覆盖 SiC 栅极驱动、动态测量、PCB 寄生、热设计、EMI、拓扑与可靠性。建议从栅极驱动和测量入门，按布局、EMI、热与寿命评估深入。",
+  "docs": [
+    {
+      "id": "WOLF-001",
+      "title": "Gate Drivers and Gate Driving with SiC MOSFETs",
+      "titleZh": "SiC MOSFET 的栅极驱动器与驱动方法",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "分立器件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "系统讲清 SiC 栅极驱动的电压、电流能力、米勒箝位、负偏置、并联均流与退饱和保护，是把器件高速优势落到板级设计的关键入口。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/gate-drives-and-gate-driving-with-sic-mosfets/"
+    },
+    {
+      "id": "WOLF-002",
+      "title": "Understanding how to use ferrite beads in a SiC gate driver design",
+      "titleZh": "如何在 SiC 栅极驱动设计中使用磁珠",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "聚焦栅极回路里的高频振荡与阻尼，解释磁珠的阻抗特性、放置位置及其与驱动电阻、寄生参数的配合，适合排查开关振铃和误开通。",
+      "url": "https://assets.wolfspeed.com/uploads/2021/07/Understanding-How-to-Use-Ferrite-Beads-in-a-SiC-Gate-Driver-Design.pdf"
+    },
+    {
+      "id": "WOLF-003",
+      "title": "Dynamic Characterization & Measurement Methods for SiC Power Devices",
+      "titleZh": "SiC 功率器件的动态表征与测量方法",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "测试测量",
+        "MOSFET",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "从双脉冲测试到开关损耗、栅极电荷和动态参数测量，说明高速 SiC 波形对仪器、探头、夹具与去嵌的苛刻要求，避免用错误测试结果指导设计。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/dynamic-characterization-and-measurement-methods/"
+    },
+    {
+      "id": "WOLF-004",
+      "title": "PRD-03043 Measuring Switching and Conduction Losses in LTspice® Simulation Software",
+      "titleZh": "用 LTspice 测量开关与导通损耗",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "测试测量",
+        "电源",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "给出可复现的 LTspice 损耗提取流程，把开通、关断和导通损耗从波形中定量分离，便于与双脉冲实测对照并定位效率瓶颈。",
+      "url": "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_PRD-03043_Measuring_Switching_and_Conduction_Losses_in_LTspice_Simulation_Software.pdf"
+    },
+    {
+      "id": "WOLF-005",
+      "title": "PRD-06752: Discrete SiC MOSFETs PCB Layout Techniques",
+      "titleZh": "分立 SiC MOSFET 的 PCB 布局技术",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "PCB Layout",
+        "EMC与信号完整性",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "直接覆盖功率环路、开关节点、栅极回路和寄生参数，是投板前检查 SiC 布局的实用指南，可帮助减少过冲、振铃和耦合。",
+      "url": "https://assets.wolfspeed.com/uploads/2024/10/Wolfspeed_PRD-06752_PCB_Layout_Techniques_for_Discrete_SiC_MOSFETs_Application_Note.pdf"
+    },
+    {
+      "id": "WOLF-006",
+      "title": "Parasitic Modeling Software for SiC Power PCB Layouts",
+      "titleZh": "用于 SiC 功率 PCB 布局的寄生建模软件",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "PCB Layout",
+        "测试测量",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "用真实评估板展示如何提取并仿真 PCB 寄生电感和电容，并比较仿真与实测，对并联均流、振铃和布局迭代尤其有价值。",
+      "url": "https://assets.wolfspeed.com/uploads/2023/10/Wolfspeed_Parasitic_Modeling_Software_for_Silicon_Carbide_Power_PCB_Layouts.pdf"
+    },
+    {
+      "id": "WOLF-007",
+      "title": "Thermal Solutions for Surface Mount Power Devices",
+      "titleZh": "表面贴装功率器件的热解决方案",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "热与封装",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "从热阻、铜面积、过孔、散热焊盘和空气流动解释表面贴装器件的散热路径，帮助在功率密度与结温裕量之间做出可验证的折中。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/thermal-solutions-for-surface-mount-power-devices/"
+    },
+    {
+      "id": "WOLF-008",
+      "title": "PRD-08182 Designing with Wolfspeed Top Side Cooled Packages",
+      "titleZh": "采用 Wolfspeed 顶部散热封装进行设计",
+      "type": "设计指南",
+      "topics": [
+        "宽禁带",
+        "热与封装",
+        "PCB Layout",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "说明顶部散热封装如何把热流引到 PCB 上方，并讨论热界面材料、散热器和装配公差对热阻的影响，适合高功率密度模块与车载系统。",
+      "url": "https://assets.wolfspeed.com/uploads/2025/08/Wolfspeed_PRD-08182_Designing_with_Wolfspeed_Top_Side_Cooled_Packages_Application_Note.pdf"
+    },
+    {
+      "id": "WOLF-009",
+      "title": "PRD-07845: Power Module Baseplate Capacitance & Electromagnetic Compatibility",
+      "titleZh": "功率模块基板电容与电磁兼容性",
+      "type": "EMC指南",
+      "topics": [
+        "宽禁带",
+        "EMC与信号完整性",
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "把模块内部电容、散热基板与 EMI 联系起来，解释为什么模块布局会显著改变共模噪声路径，适合功率模块级 EMC 设计与整改。",
+      "url": "https://assets.wolfspeed.com/uploads/2023/09/Wolfspeed_PRD-07845_Power_Module_Electromagnetic_Compatibiity_Application_Note.pdf"
+    },
+    {
+      "id": "WOLF-010",
+      "title": "Silicon Carbide Enables PFC Evolution",
+      "titleZh": "碳化硅推动 PFC 拓扑演进",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "从拓扑演进角度解释 SiC 如何改变 PFC 设计，帮助理解桥式、图腾柱等高频方案的器件需求、损耗取舍和布局挑战。",
+      "url": "https://assets.wolfspeed.com/uploads/2021/01/filedownload_silicon-carbide-enables-pfc-evolution-download-1.pdf"
+    },
+    {
+      "id": "WOLF-011",
+      "title": "Modeling common topologies with Wolfspeed Silicon Carbide MOSFETs",
+      "titleZh": "使用 Wolfspeed SiC MOSFET 建模常见拓扑",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "围绕常见功率拓扑说明模型选择、参数设置和仿真验证流程，强调模型必须与测试条件一致，才能用于比较器件、拓扑和开关频率。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-common-topologies-with-wolfspeed-silicon-carbide-mosfets/"
+    },
+    {
+      "id": "WOLF-012",
+      "title": "SiC Power Module Reliability: Wolfspeed’s Power Cycling and Lifetime Modeling Approach",
+      "titleZh": "SiC 功率模块可靠性：Wolfspeed 的功率循环与寿命建模方法",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "热与封装",
+        "汽车电子",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "介绍功率循环测试、热机械应力与寿命模型的构建思路，帮助把任务剖面转化为寿命评估，理解模块封装和热界面材料的长期失效机制。",
+      "url": "https://assets.wolfspeed.com/uploads/2025/11/Wolfspeed_Power_Cycling_and_Lifetime_Modeling_Approach.pdf"
+    },
+    {
+      "id": "WOLF-013",
+      "title": "Care-Abouts and Proper Selection of Gate Drive Solutions for Silicon Carbide",
+      "titleZh": "SiC 栅极驱动方案的注意事项与正确选型",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "从驱动电流、隔离耐压、共模瞬态抗扰度、保护功能和封装布局比较驱动方案，帮助避免只按输出电流选型而忽略系统级风险。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/care-abouts-and-proper-selection-of-gate-drive-solutions-for-silicon-carbide/"
+    },
+    {
+      "id": "WOLF-014",
+      "title": "Decipher Data Sheets for SiC MOSFETs and Schottky Diodes",
+      "titleZh": "解读 SiC MOSFET 与肖特基二极管数据手册",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "分立器件",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "解释 SiC 数据手册中结温、导通电阻、栅极电荷、热阻和动态参数的定义与测试条件，训练读者把手册数字转化为真实工况下的设计边界。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/deciphering-data-sheets/"
+    },
+    {
+      "id": "WOLF-015",
+      "title": "How Wolfspeed Silicon Carbide Enables Offline Switching-Mode Power Supplies",
+      "titleZh": "Wolfspeed SiC 如何赋能离线开关电源",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "直接比较 SiC、Si 与 GaN 在离线电源中的效率、频率、成本和驱动难度，帮助在真实系统约束下选择半导体技术而非孤立比较器件参数。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-wolfspeed-silicon-carbide-enables-offline-switching-mode-power-supplies/"
+    },
+    {
+      "id": "WOLF-016",
+      "title": "Enhancing System Durability with Advanced Packaging for Silicon Carbide (SiC)",
+      "titleZh": "利用先进 SiC 封装提升系统耐久性",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "热与封装",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "从封装结构、热路径和热机械应力解释 SiC 模块如何承受长期温度循环，帮助评估先进封装对系统寿命和可靠性的实际价值。",
+      "url": "https://assets.wolfspeed.com/uploads/2025/11/Wolfspeed_Enhancing_System_Durability_with_Advanced_Packaging_for_Silicon_Carbide.pdf"
+    },
+    {
+      "id": "WOLF-017",
+      "title": "Analyzing Transient Behavior Using a Double Pulse Test Simulation in LTspice",
+      "titleZh": "用 LTspice 双脉冲测试仿真分析瞬态行为",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "测试测量",
+        "MOSFET",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "把双脉冲测试电路与 LTspice 瞬态仿真结合起来，说明如何通过波形对照分析过冲、振铃和开关能量，缩小硬件调试范围。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/analyzing-transient-behavior-using-a-double-pulse-test-simulation-in-ltspice/"
+    },
+    {
+      "id": "WOLF-018",
+      "title": "Silicon Carbide Device Modeling",
+      "titleZh": "碳化硅器件建模",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "讨论 SiC 器件模型的建模层次、参数提取与验证方法，帮助理解行为模型和物理模型各自的适用边界，避免把仿真精度当成模型精度的替代品。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-device-modeling/"
+    },
+    {
+      "id": "WOLF-019",
+      "title": "Maximize Efficiency in Isolated DC/DC Converters for EV Fast Charging Systems",
+      "titleZh": "最大化电动车快充系统中隔离 DC/DC 变换器效率",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "汽车电子",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕快充隔离 DC/DC 拓扑讨论器件选择、开关频率、损耗与散热，帮助在效率、功率密度和系统成本之间找到可实现的平衡。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/maximize-efficiency-in-isolated-dc-converters-for-ev-fast-charging-systems/"
+    },
+    {
+      "id": "WOLF-020",
+      "title": "Simulate Designing Industrial Motor Drives with SiC using SpeedFit® Design Simulator",
+      "titleZh": "使用 SpeedFit 仿真工具设计 SiC 工业电机驱动",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "展示如何用 SpeedFit 比较电机驱动中的器件、拓扑和工况，把效率、损耗与热评估前置，减少反复打样和人工计算。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-designing-industrial-motor-drives-with-sic-using-speedfit-design-simulator/"
+    },
+    {
+      "id": "WOLF-021",
+      "title": "Power modules: One shortcut to EMI compliance",
+      "titleZh": "功率模块：通往 EMI 合规的捷径",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "EMC与信号完整性",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "比较分立器件与功率模块在寄生电感、回路面积和布线一致性上的差异，说明模块化如何降低高频环路和 EMI 风险，同时指出仍需关注的布局问题。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/power-modules-one-shortcut-to-emi-compliance/"
+    },
+    {
+      "id": "WOLF-022",
+      "title": "Benefits and Tools For Designing with SiC in Industrial Motor Drives",
+      "titleZh": "SiC 工业电机驱动设计的收益与工具",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量",
+        "汽车电子"
+      ],
+      "level": "入门",
+      "why": "从系统收益、设计工具和评估流程说明 SiC 在工业电机驱动中的落地路径，适合建立从器件选型到仿真验证的入门框架。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/benefits-and-tools-for-designing-with-sic-in-industrial-motor-drives/"
+    },
+    {
+      "id": "WOLF-023",
+      "title": "How to Simulate Silicon Carbide Power Module Performance with LTspice",
+      "titleZh": "如何用 LTspice 仿真 SiC 功率模块性能",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "测试测量",
+        "电源",
+        "MOSFET"
+      ],
+      "level": "进阶",
+      "why": "以功率模块模型和 LTspice 为例说明仿真设置、波形观察和结果验证，帮助在制板前评估开关性能并定位驱动或寄生参数问题。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-to-simulate-silicon-carbide-power-module-performance-with-ltspice/"
+    },
+    {
+      "id": "WOLF-024",
+      "title": "Design Next-Generation Data Center Cooling Systems with Silicon Carbide",
+      "titleZh": "用碳化硅设计下一代数据中心冷却系统",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把 SiC 的效率与高频优势放到数据中心冷却供电场景中，讨论功率密度、热管理和系统可靠性之间的设计取舍。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-next-generation-data-center-cooling-systems-with-silicon-carbide/"
+    },
+    {
+      "id": "WOLF-025",
+      "title": "Designing with Silicon Carbide for High Efficiency Renewable Energy Systems",
+      "titleZh": "为高效可再生能源系统设计碳化硅方案",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕光伏、储能和电网侧功率变换讨论 SiC 的拓扑、驱动、布局与热设计，帮助把器件效率优势转化为系统级收益。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-for-high-efficiency-renewable-energy-systems/"
+    },
+    {
+      "id": "WOLF-026",
+      "title": "Optimizing Drive-Cycle Simulations for Automotive Applications",
+      "titleZh": "优化汽车应用中的行驶周期仿真",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "测试测量",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "讨论如何把真实行驶周期、器件损耗和热行为结合起来，提高汽车功率电子仿真可信度，为效率与寿命评估提供更可靠的输入。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/optimizing-drive-cycle-simulations-for-automotive-applications/"
+    },
+    {
+      "id": "WOLF-027",
+      "title": "Selecting Between Wolfspeed’s Design Tools",
+      "titleZh": "如何选择 Wolfspeed 设计工具",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "比较仿真、建模和评估工具各自适合解决的问题，帮助设计团队在概念设计、器件比较和详细验证阶段选择正确工具。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/selecting-between-wolfspeeds-design-tools/"
+    },
+    {
+      "id": "WOLF-028",
+      "title": "Designing with Silicon Carbide in Bidirectional On-Board Chargers",
+      "titleZh": "在双向车载充电机中设计碳化硅方案",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕双向 OBC 的功率拓扑、器件应力、驱动和保护展开，帮助理解充放电双向运行对 SiC 器件与布局提出的额外约束。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-bidirectional-on-board-chargers/"
+    },
+    {
+      "id": "WOLF-029",
+      "title": "Designing with Silicon Carbide in Unidirectional On-Board Chargers",
+      "titleZh": "在单向车载充电机中设计碳化硅方案",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "从单向 OBC 的拓扑、效率、热设计和 EMI 约束说明 SiC 器件如何落地，适合比较不同功率等级下的器件与布局方案。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-unidirectional-on-board-chargers/"
+    },
+    {
+      "id": "WOLF-030",
+      "title": "Speed Up Silicon Carbide Adoption with Useful Power Module Reference Designs",
+      "titleZh": "用功率模块参考设计加速碳化硅设计落地",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "PCB Layout",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "介绍如何利用功率模块参考设计缩短 SiC 方案开发周期，并指出参考设计在驱动、布局、热和测试方面需要按实际系统重新校核。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/speed-up-silicon-carbide-adoption-with-useful-power-module-reference-designs/"
+    },
+    {
+      "id": "WOLF-031",
+      "title": "Designing with Silicon Carbide (SiC) in Electric Vehicle DC Fast Chargers",
+      "titleZh": "在电动车直流快充中设计碳化硅方案",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把 SiC 器件放到快充拓扑、母线、驱动和散热系统中讨论，帮助理解高功率密度快充对器件、布局和可靠性的综合要求。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-sic-in-electric-vehicle-dc-fast-chargers/"
+    },
+    {
+      "id": "WOLF-032",
+      "title": "Effective Measurement of SiC Signals",
+      "titleZh": "SiC 信号的有效测量",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "测试测量",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "针对 SiC 高压、高 dv/dt 和高 di/dt 信号，讨论测量点、接地、探头带宽与共模路径，帮助工程师判断波形异常来自器件还是测试系统。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/effective-measurement-of-sic-signals/"
+    },
+    {
+      "id": "WOLF-033",
+      "title": "6.6kW High Power Density Bi-directional EV On-Board Charger",
+      "titleZh": "6.6 kW 高功率密度双向电动车载充电机",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "以 6.6 kW 双向 OBC 为案例，展示 SiC 器件在高功率密度设计中的拓扑、布局、热管理和驱动实现，适合作为系统设计参考。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/6-6kw-high-power-density-bi-directional-ev-on-board-charger/"
+    },
+    {
+      "id": "WOLF-034",
+      "title": "Silicon Carbide Enables Off-Line Switching Mode Power Supplies",
+      "titleZh": "碳化硅赋能离线开关模式电源",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "解释 SiC 如何改善离线 SMPS 的效率、开关频率和功率密度，并讨论驱动、EMI 和热设计对器件优势兑现的影响。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-enables-off-line-switching-mode-power-supplies/"
+    },
+    {
+      "id": "WOLF-035",
+      "title": "SiC Boosts Double-Conversion UPS Efficiency, Power Density",
+      "titleZh": "SiC 提升双转换 UPS 效率与功率密度",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕双转换 UPS 讨论 SiC 对效率、体积和散热的影响，帮助理解在高可靠性电源系统中如何平衡性能、成本与热设计。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/sic-boosts-double-conversion-ups-efficiency-power-density/"
+    },
+    {
+      "id": "WOLF-036",
+      "title": "Application of SiC MOSFETs in 6.6kW High-Frequency High-Power-Density Power Converter",
+      "titleZh": "SiC MOSFET 在 6.6 kW 高频高功率密度变换器中的应用",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "以具体高功率密度变换器为例说明 SiC 器件的驱动、布局、损耗和热实现，适合对照实际项目评估高频设计的可行性与风险。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/application-of-sic-mosfets-in-6-6kw-high-frequency-high-power-density-power-converter/"
+    },
+    {
+      "id": "WOLF-037",
+      "title": "Design Considerations for Silicon Carbide Power",
+      "titleZh": "碳化硅功率设计要点",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "覆盖 SiC 与 Si/GaN 的比较、导通损耗、热设计和有效开关频率等系统取舍，帮助建立从器件参数到整机效率的设计框架。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-considerations-for-silicon-carbide-power/"
+    },
+    {
+      "id": "WOLF-038",
+      "title": "Simulate Solar Energy Systems with SpeedFit® Design Simulator",
+      "titleZh": "使用 SpeedFit 仿真太阳能系统",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "展示如何用 SpeedFit 比较太阳能功率变换中的器件和工况，把效率、损耗与系统约束纳入早期仿真，减少方案筛选成本。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-solar-energy-systems-with-speedfit-design-simulator/"
+    },
+    {
+      "id": "WOLF-039",
+      "title": "Modeling with SpeedFit®",
+      "titleZh": "使用 SpeedFit 进行建模",
+      "type": "技术文章",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "说明 SpeedFit 的建模流程和适用场景，帮助设计者用仿真快速比较器件与拓扑，并明确仿真结果需要实测验证的边界。",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-with-speedfit/"
+    }
+  ]
+}

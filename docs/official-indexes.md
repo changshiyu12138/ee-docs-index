@@ -9,9 +9,18 @@
 | 厂商 | 篇数 | 主要构成 |
 |---|---|---|
 | TI | 161 | SLYT 123、SLAA 9、SLYY 6、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
-| Nexperia | 47 | AN9xxxx 器件级设计指南、AN5xxxx 应用设计笔记、AN11xxx 早期应用笔记 |
+| Nexperia | 226 | 原有 47 篇 + Documentation Center 缺口 175 篇 + 2 篇手册种子 + 2 个官方索引页 |
 | ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
-| **合计** | **260** | 全部有中文精读 |
+| ST | 23 | 基础应用笔记与 ESD Documentation 专题 |
+| NXP | 29 | General Device Technology Application Notes 官方表与基础文档 |
+| Renesas | 20 | 官方 Document Search / MCP 硬件方法论专题 |
+| Microchip | 24 | 基础文档与 Analog and Interface Guide Volume 1 章节 |
+| Infineon | 65 | PSoC 6 / PSoC 4 / CoolSiC 官方索引全量 + 功率种子 + 索引页 |
+| onsemi | 33 | System Solution Guides 32 篇 + 索引页 |
+| Wolfspeed | 40 | Knowledge Center 工程文档 36 篇 + 官方 PDF + 索引页 |
+| ROHM | 46 | Tech Web 索引 31 篇 + 专题文章 + 索引页 |
+| MPS | 73 | Application Notes 72 篇 + 索引页 |
+| **合计** | **792** | 全部有中文精读 |
 
 ## 二、TI 的系列构成
 
@@ -103,9 +112,41 @@ TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不�
 - 因 www.ti.com 标准 URL 已失效，使用 TI 官方 E2E 中国镜像，实测 HTTP 206、`application/pdf`、2,061,665 字节。
 - SLOD 应标记为「单篇补遗」，不能用其他系列改名凑数。
 
-## 九、当前结论
+## 十、新增厂商与 Nexperia 全量索引（2026-12-11）
+
+本轮把收录策略从“每家挑 10–15 篇”改为“按官方索引全量覆盖”。每家索引本身也作为一条文档收录，方便直接回到官方总表。
+
+| 厂商 | 官方索引来源 | 索引规模 | 最终收录 |
+|---|---|---|---|
+| Infineon | PSoC 6 application notes / PSoC 4 application notes / CoolSiC application notes | 26 + 21 + 2 = 49 条来源条目 | 48 篇唯一索引文档（AN85951 跨表重复一次）+ 14 篇种子 + 3 个索引页 = 65 |
+| onsemi | System Solution Guides 官方索引页与 6 个分类页 | 32 条 | 32 篇 SSG + 1 个索引页 = 33 |
+| Wolfspeed | Knowledge Center 官方索引页与 sitemap | 128 条 | 保留 36 篇工程文档，剔除 92 篇 webinar/营销/新闻；加 3 篇官方 PDF 与 1 个索引页 = 40 |
+| ROHM | Tech Web Download Technical Documents | 31 条 | 31 篇索引文档 + 14 篇专题文章 + 1 个索引页 = 46 |
+| MPS | Application Notes 官方总表 | 72 条 | 72 篇应用笔记 + 1 个索引页 = 73 |
+| Nexperia | Documentation Center REST 索引 + IAN 精选索引 | REST 222 条（去重 220）；IAN 13 条 | 47 篇基线覆盖 46 条 REST 条目；176 个缺口中 175 条唯一新增、1 条映射到既有手册；加 2 篇手册种子与 2 个索引页，Nexperia 合计 226 |
+
+### 关键取舍
+
+- **Wolfspeed**：128 条 Knowledge Center 条目不全是技术文档，因此按官方类型保留 36 篇工程文档，其余 92 条在 manifest 中记录剔除原因。
+- **MPS**：AN029 在官方表中对应两个不同器件条目，使用 `MPS-AN029-CLASS-D` 与 `MPS-AN029-LED` 区分；AN245 分类为空，如实记录。
+- **Nexperia**：NXP-IDX-134 与既有 NXP-HB-MOSFET-GAN 是同一 PDF，按 URL 去重并在 manifest 标记 `duplicateOf`，不重复入库。
+- **onsemi**：32 篇 SSG 完整版需登录或接受许可，主 URL 标记 `gated=true`，同时保留官方 Preview PDF。
+
+### Manifest
+
+每家索引的来源、条目总数、分类、逐条映射、验证状态与剔除原因都保存在：
+
+- `data/infineon-index-manifest.json`
+- `data/onsemi-index-manifest.json`
+- `data/wolfspeed-index-manifest.json`
+- `data/rohm-index-manifest.json`
+- `data/mps-index-manifest.json`
+- `data/nxp-index-manifest.json`
+
+## 十一、当前结论
 
 - **TI**：SLYT778 的 59 条官方条目已尽可能映射到编号，58 条入库，1 条确实找不到官方编号；SLAA 与 SLOD 也已完成精选/补遗。
 - **ADI**：MT 系列和官方手册章节已基本覆盖。
-- **安世**：IAN 精选 13/13 内容已覆盖。
+- **安世**：IAN 精选 13/13 内容已覆盖；Documentation Center 的 176 个缺口也全部有归宿。
+- **新增五家**：Infineon、onsemi、Wolfspeed、ROHM、MPS 均按官方索引全量入库，非技术条目只在 manifest 中记录，不混入学习索引。
 - 后续可选方向：SLVU、SBOA、TIDR/TIDA；这些不属于当前「官方精选索引」主线。

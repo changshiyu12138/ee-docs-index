@@ -1,0 +1,595 @@
+{
+  "vendor": "onsemi",
+  "vendorFull": "onsemi",
+  "site": "https://www.onsemi.com",
+  "intro": "onsemi 的官方文档以应用笔记、设计手册和 System Solution Guide 为主，强于功率转换、汽车电子与传感系统。本批按官方 SSG 索引全量收录 32 篇；建议先建立拓扑、选型、驱动保护、热与 EMC 框架，再下钻器件资料。",
+  "docs": [
+    {
+      "id": "ONS-SSG8201",
+      "title": "On Board Charger (OBC)",
+      "titleZh": "车载充电机（OBC）设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "隔离",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把 PFC、隔离 DC-DC、高压电池架构和车规要求放在同一蓝图中，适合规划高密度车载充电平台并处理热与 EMC 问题。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8201-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8201-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8219",
+      "title": "Traction Inverter",
+      "titleZh": "电动汽车牵引逆变器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "宽禁带",
+        "MOSFET",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "围绕电驱 DC-AC 功率级讨论 SiC/IGBT、栅极驱动、隔离保护、热布局与电磁兼容，是高压车规功率电子设计的实用入口。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8219-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8219-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8223",
+      "title": "Zonal Architecture",
+      "titleZh": "汽车区域架构设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "接口",
+        "隔离",
+        "EMC与信号完整性",
+        "逻辑与电平转换"
+      ],
+      "level": "进阶",
+      "why": "用区域供电与通信替代传统跨车布线，帮助理解长距离线缆、网络冗余、隔离保护与电磁兼容的系统设计。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8223-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8223-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8230",
+      "title": "EV Auxiliary Systems",
+      "titleZh": "电动汽车辅助系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖热管理、舒适、安全与车身电子等非牵引负载，帮助理解低压供电、能量管理与整车效率之间的协同。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8230-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8230-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8218",
+      "title": "Advanced Driver Assistance Systems (ADAS)",
+      "titleZh": "高级驾驶辅助系统（ADAS）设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "传感器",
+        "接口",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把感知、监控与自动辅助放到统一架构中，帮助平衡算力、数据带宽、供电、热与功能安全需求。并覆盖传感器融合与实时数据通路。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8218-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8218-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8220",
+      "title": "Advanced Front and Rear LED Lighting",
+      "titleZh": "先进汽车前后 LED 照明设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "分立器件",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕自适应照明、矩阵 LED 与车规驱动，帮助平衡光学、电流控制、热管理、电磁兼容和功能安全需求。并覆盖整车故障诊断与灯态策略。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8220-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8220-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8205",
+      "title": "48V-12V DC-DC Converter",
+      "titleZh": "48V-12V 车载 DC-DC 变换器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "隔离",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "连接高低压车载电压域，帮助理解双向能量流、隔离保护、EMC 与紧凑型功率布局。并兼顾车载浪涌与功能安全。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8205-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8205-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8217",
+      "title": "48V Powernet Trends",
+      "titleZh": "48V 车载电网架构趋势指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "解释 48V 电网如何以更少线缆和更低损耗支持高功率负载，适合建立整车电气架构演进框架。并说明线束、配电与损耗的权衡。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8217-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8217-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8212",
+      "title": "48V Starter Generator",
+      "titleZh": "48V 起动发电机设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "MOSFET",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "覆盖启停、能量回收与电动助推，帮助理解轻混动力中功率变换、驱动和热管理的协同。并兼顾起动冲击与回收能量。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8212-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8212-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8232",
+      "title": "Industrial Welding",
+      "titleZh": "工业焊接电源系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "分立器件",
+        "EMC与信号完整性",
+        "热与封装",
+        "ESD与浪涌"
+      ],
+      "level": "进阶",
+      "why": "面向高效功率转换、智能控制与焊接保护，帮助理解工业电源在恶劣工况下的可靠性和热设计。并覆盖恶劣工况下的保护策略。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8232-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8232-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8231",
+      "title": "Drone Power and Communication",
+      "titleZh": "无人机供电与通信设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "接口",
+        "传感器",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "覆盖电池能量、电机供电、通信与关键电子保护，适合学习高集成无人机平台的供电和 EMC 设计。并兼顾续航、通信与安装空间。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8231-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8231-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8225",
+      "title": "Drone Sensing",
+      "titleZh": "无人机传感系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "结合成像、深度感知与低功耗，帮助理解导航、避障和巡检任务中的传感与数据处理协同。并覆盖多传感器同步与数据融合。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8225-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8225-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8216",
+      "title": "Industrial Motor Drive",
+      "titleZh": "工业电机驱动系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "分立器件",
+        "MOSFET",
+        "电源",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "比较常见电机与功率拓扑，覆盖栅极驱动、保护、电机线缆与散热，是把器件知识落到工业驱动板上的捷径。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8216-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8216-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8211",
+      "title": "Machine Vision",
+      "titleZh": "机器视觉系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖高分辨率感知、高速采集与 AI 处理，帮助规划工业检测中的图像链、供电和实时接口。并兼顾照明、触发与实时性。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8211-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8211-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8210",
+      "title": "Smart and Mobile Robotics",
+      "titleZh": "智能与移动机器人设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源",
+        "MOSFET",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把电池、传感、电机控制和通信整合到移动机器人中，帮助理解安全协作与高可靠供电。并覆盖导航、避障与安全协作。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8210-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8210-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8213",
+      "title": "Small Electric Vehicles",
+      "titleZh": "小型电动车系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "MOSFET",
+        "电源",
+        "ESD与浪涌",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "面向叉车、拖车和紧凑型作业平台，帮助平衡电机控制、配电、保护与整车安全。并覆盖电池、充电与整车保护。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8213-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8213-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8227",
+      "title": "Green Hydrogen Electrolyzer",
+      "titleZh": "绿氢电解槽系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "测试测量",
+        "热与封装"
+      ],
+      "level": "深水区",
+      "why": "围绕高效功率转换、传感与控制，帮助理解电解槽电源的可扩展性、可靠性与热管理。并覆盖控制响应与长期运行。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8227-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8227-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8214",
+      "title": "Solid-State Circuit Breaker",
+      "titleZh": "固态断路器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "分立器件",
+        "宽禁带",
+        "ESD与浪涌",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "用半导体开关实现无电弧、快速分断与远程监测，帮助建立交流和高压直流系统的保护架构及故障时序。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8214-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8214-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8208",
+      "title": "Battery Energy Storage System",
+      "titleZh": "电池储能系统（BESS）设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "从双向变流、AC/DC 耦合到电网支撑，适合理解储能功率级、控制可靠性与热管理如何在并网和离网模式下协同。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8208-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8208-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8204",
+      "title": "Solar Inverter",
+      "titleZh": "光伏逆变器系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖住宅、工商业与电站级光伏架构，帮助理解功率级选型、并网可靠性、高功率密度热管理与电磁兼容之间的系统取舍。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8204-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8204-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8202",
+      "title": "Switched-Mode Power Supply (SMPS)",
+      "titleZh": "开关电源（SMPS）系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "从 PFC 到谐振拓扑串联 SiC/GaN 选型、功率密度、热设计与布局，适合建立覆盖器件、磁件和整机的开关电源设计流程。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8202-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8202-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8207",
+      "title": "Ultra Fast EV Charger",
+      "titleZh": "超快电动汽车充电桩设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "利用 SiC、可扩展架构与高效冷却提升功率密度，适合规划下一代大功率充电平台。并覆盖充电协议与电网侧约束。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8207-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8207-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8233",
+      "title": "Telecom Base Stations",
+      "titleZh": "电信基站系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "面向 5G 及未来基站，帮助优化能量效率、供电分配与高密度射频设备的散热。并覆盖射频供电压降与动态负载。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8233-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8233-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8209",
+      "title": "Uninterruptible Power Supply (UPS)",
+      "titleZh": "不间断电源（UPS）设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖关键任务备份电源，帮助理解不同功率级拓扑、损耗、冷却与系统可靠性。并覆盖切换时序与关键负载保护。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8209-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8209-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8226",
+      "title": "AI Data Center",
+      "titleZh": "AI 数据中心供电系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "宽禁带",
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "追踪从电网到 GPU 的供电路径，讨论 Si/SiC/GaN、机架密度、母排与散热，适合高功率密度计算平台设计。并覆盖动态响应与供电可靠性设计。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8226-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8226-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8224",
+      "title": "E-bike and E-scooter",
+      "titleZh": "电动自行车与电动滑板车设计指南",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "MOSFET",
+        "电源",
+        "ESD与浪涌",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "覆盖电机架构、电池与能量回收、栅极驱动和低压转换，适合紧凑型轻型电动车的安全、热与成本设计。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8224-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8224-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8203",
+      "title": "Heat Pumps",
+      "titleZh": "热泵系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "传感器",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把变频压缩机、风机水泵、传感与控制放在同一能效框架中，适合学习电气效率、热管理与整车可靠性的联合优化。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8203-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8203-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8221",
+      "title": "Security and Portable Cameras",
+      "titleZh": "安防与便携式摄像头设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "电源",
+        "接口",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "从低照度、HDR、常开监控到电池供电成像，适合理解图像传感、供电时序、热与紧凑布局的协同设计。并覆盖休眠唤醒与数据接口设计。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8221-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8221-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8229",
+      "title": "Medical Wearables",
+      "titleZh": "医疗可穿戴设备设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "结合低功耗传感、无线连接与电池管理，帮助学习紧凑医疗设备的续航、可靠性与热设计。并兼顾续航、佩戴舒适与数据隐私。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8229-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8229-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8228",
+      "title": "Augmented and Virtual Reality Headset",
+      "titleZh": "增强与虚拟现实头显设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕高性能成像、深度感知与低延迟，帮助平衡追踪精度、沉浸感和头显功耗。并覆盖显示、追踪与散热协同。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8228-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8228-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8215",
+      "title": "Battery-powered Tools",
+      "titleZh": "电池供电工具设计指南",
+      "type": "设计指南",
+      "topics": [
+        "MOSFET",
+        "电源",
+        "ESD与浪涌",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "聚焦电机控制与电源管理，帮助理解无绳工具中 MOSFET、栅极驱动、续航与紧凑散热。并兼顾电池续航与紧凑散热。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8215-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8215-pd-d.pdf"
+    },
+    {
+      "id": "ONS-SSG8222",
+      "title": "USB-C Battery Charger",
+      "titleZh": "USB-C 电池充电器设计指南",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "接口",
+        "热与封装",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "整合 USB PD 控制、功率转换与紧凑热设计，适合规划适配器、充电宝和嵌入式充电系统。并涵盖协议协商、保护与便携布局。",
+      "url": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8222-d.pdf",
+      "gated": true,
+      "gateNote": "完整版需 onsemi 账号登录或接受许可；未登录会跳转到官方技术文档页。已另存可免费打开的 Preview PDF。",
+      "previewUrl": "https://www.onsemi.com/download/system-solution-guide/pdf/ssg8222-pd-d.pdf"
+    }
+  ]
+}

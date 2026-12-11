@@ -1,0 +1,18 @@
+{
+  "vendor": "onsemi",
+  "vendorFull": "onsemi",
+  "site": "https://www.onsemi.com",
+  "intro": "onsemi System Solution Guides 官方索引页，按汽车、工业、能源基础设施、计算通信、智慧楼宇与消费应用分类，是整机级设计指南的总入口。",
+  "docs": [
+    {
+      "id": "ONS-SSG-INDEX",
+      "title": "System Solution Guides",
+      "titleZh": "onsemi 系统设计指南官方索引",
+      "type": "系列教程",
+      "topics": ["电源", "汽车电子", "接口", "传感器"],
+      "level": "入门",
+      "why": "官方把 32 份系统设计指南按应用场景分类，每份包含架构、器件选型、驱动保护、热与 EMC 建议。适合先确定系统方案，再下钻具体应用笔记。",
+      "url": "https://www.onsemi.com/design/system-solution-guides"
+    }
+  ]
+}

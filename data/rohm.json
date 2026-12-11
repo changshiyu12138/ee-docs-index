@@ -1,0 +1,458 @@
+{
+  "vendor": "ROHM",
+  "vendorFull": "ROHM Semiconductor",
+  "site": "https://www.rohm.com",
+  "intro": "ROHM 的文档体系以 Tech Web 的 Learn/Know-how 文章和 DC-DC 设计支持页为核心，强项是电源电路、MOSFET 损耗与 SOA、噪声对策、PCB 布局和热设计。建议先从 DC-DC Power Supply Circuit Design Guide 建立选型与设计流程，再按项目问题进入 Tech Web 专题；部分专题还提供可下载手册。",
+  "docs": [
+    {
+      "id": "ROHM-DCDC-GUIDE",
+      "title": "DC-DC Power Supply Circuit Design Guide",
+      "titleZh": "DC-DC 电源电路设计指南",
+      "type": "设计指南",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "把拓扑选择、应用框图、参考设计、仿真模型和应用笔记串成完整入口，适合在项目初期确定方案并找到后续设计与评估资源。",
+      "url": "https://www.rohm.com/dcdc-support"
+    },
+    {
+      "id": "ROHM-DCDC-7CIRCUITS",
+      "title": "Seven Representative Power Supply Circuits: From Low-noise to Boost Specs",
+      "titleZh": "七类代表性电源电路：从低噪声到升压规格",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "用线性稳压、Buck、同步整流、Boost、Flyback、Forward 和逆变器覆盖常见方案，帮助按噪声、效率、隔离与功率等级做第一轮架构选择。",
+      "url": "https://techweb.rohm.com/product/power-ic/dcdc/20486/"
+    },
+    {
+      "id": "ROHM-DCDC-PCB-LAYOUT",
+      "title": "The Importance of PCB Layout Design",
+      "titleZh": "PCB 布局设计的重要性",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "电源", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "指出开关电源原型中的尖峰、振荡、稳压恶化和异常工作常源于布局，适合把回流路径与噪声问题前置到原理图和 PCB 评审。",
+      "url": "https://techweb.rohm.com/product/power-ic/dcdc/8967/"
+    },
+    {
+      "id": "ROHM-EMC-CORNER-NOISE",
+      "title": "Noise countermeasures: corner wiring, conducted noise, radiated noise",
+      "titleZh": "噪声对策：转角走线、传导噪声与辐射噪声",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "PCB Layout", "电源"],
+      "level": "进阶",
+      "why": "把转角阻抗、传导发射和辐射噪声分开处理，给出 45°/圆弧走线、磁珠与 π 型滤波、输入电容位置及开关沿控制等可执行措施。",
+      "url": "https://techweb.rohm.com/product/power-ic/dcdc/5670/"
+    },
+    {
+      "id": "ROHM-EMC-COMMON-MODE",
+      "title": "Dealing with Noise Using Common Mode Filters",
+      "titleZh": "使用共模滤波器处理噪声",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "电源"],
+      "level": "进阶",
+      "why": "从双线绕组的磁通抵消解释共模抑制原理，并区分信号线与电源线滤波器，帮助判断何时还需额外的差模滤波。",
+      "url": "https://techweb.rohm.com/product/circuit-design/nowisee/8184/"
+    },
+    {
+      "id": "ROHM-EMC-CAPACITOR-NOISE",
+      "title": "Measures to Address Noise Using Capacitors",
+      "titleZh": "使用电容器抑制噪声",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "电源"],
+      "level": "进阶",
+      "why": "强调去噪电容应按目标频率下的阻抗特性选择，而不是只看容量；用 200 MHz 振铃示例说明如何用电容把噪声电压压低。",
+      "url": "https://techweb.rohm.com/product/circuit-design/nowisee/7586/"
+    },
+    {
+      "id": "ROHM-MOSFET-RDSON",
+      "title": "MOSFET On-Resistance (RDS(on))",
+      "titleZh": "MOSFET 导通电阻（RDS(on)）",
+      "type": "技术文章",
+      "topics": ["MOSFET", "分立器件", "热与封装"],
+      "level": "进阶",
+      "why": "从 VGS、ID、TJ 和脉冲占空比出发计算导通损耗，并提醒低 RDS(on) 可能伴随更大 Qg，选型必须同时评估导通与开关损耗。",
+      "url": "https://techweb.rohm.com/product/transistors-diodes/transistors/23724/"
+    },
+    {
+      "id": "ROHM-MOSFET-THERMAL",
+      "title": "MOSFET Thermal Resistance and Power Dissipation: Packages Capable of Back-Surface Heat Dissipation",
+      "titleZh": "MOSFET 热阻与功耗：可背面散热的封装",
+      "type": "技术文章",
+      "topics": ["MOSFET", "热与封装", "PCB Layout"],
+      "level": "进阶",
+      "why": "解释 θJA、θJC 与功耗条件的对应关系，提醒 datasheet 热阻依赖测试板和环境，实际设计必须结合铜面积、板厚和层数重新核算。",
+      "url": "https://techweb.rohm.com/product/transistors-diodes/transistors/8955/"
+    },
+    {
+      "id": "ROHM-MOSFET-SOA-CHECK",
+      "title": "Confirmation that Operation is within the SOA (Safe Operating Area)",
+      "titleZh": "确认工作点在 SOA（安全工作区）内",
+      "type": "技术文章",
+      "topics": ["MOSFET", "分立器件", "热与封装"],
+      "level": "进阶",
+      "why": "把实测电压电流波形、脉冲宽度、平均功耗和热降额纳入 SOA 检查，避免只看 25°C 单脉冲曲线就判定功率器件安全。",
+      "url": "https://techweb.rohm.com/product/transistors-diodes/transistors/6789/"
+    },
+    {
+      "id": "ROHM-MOSFET-SOA-FAIL",
+      "title": "About SOA （Safe Operating Area） Destruction",
+      "titleZh": "SOA（安全工作区）失效机理",
+      "type": "技术文章",
+      "topics": ["MOSFET", "分立器件", "热与封装"],
+      "level": "深水区",
+      "why": "把 SOA 边界拆成导通电阻、脉冲电流、热限制、二次击穿和 VDSS 五区，适合分析开关瞬态、短路或雪崩条件下的 MOSFET 失效风险。",
+      "url": "https://techweb.rohm.com/product/transistors-diodes/transistors/10339/"
+    },
+    {
+      "id": "ROHM-BJT-BASICS",
+      "title": "Bipolar Junction Transistor (BJT) Basics: Operation and Applications (NPN & PNP)",
+      "titleZh": "双极结型晶体管（BJT）基础：工作原理与应用（NPN 与 PNP）",
+      "type": "技术文章",
+      "topics": ["双极晶体管", "分立器件"],
+      "level": "入门",
+      "why": "从截止、放大、饱和区讲到三种组态和 NPN/PNP 驱动差异，并强调 hFE 离散性、VCE(sat) 与实际基极驱动条件，适合补齐 BJT 设计基础。",
+      "url": "https://techweb.rohm.com/product/transistors-diodes/transistors/27319/"
+    },
+    {
+      "id": "ROHM-SENSOR-CURRENT",
+      "title": "＜Current Sensor＞",
+      "titleZh": "电流传感器",
+      "type": "技术文章",
+      "topics": ["传感器", "测试测量"],
+      "level": "入门",
+      "why": "比较分流电阻、带磁芯霍尔和无磁芯霍尔等电流检测方法的损耗、体积与精度取舍，并引入 MI 元件实现低损耗非接触测量。",
+      "url": "https://techweb.rohm.com/product/sensor/sensor-device/23741/"
+    },
+    {
+      "id": "ROHM-THERMAL-JEDEC",
+      "title": "Thermal Resistance Data: JEDEC Standards, Thermal Resistance Measurement Environments, and Circuit Boards",
+      "titleZh": "热阻数据：JEDEC 标准、热阻测量环境与电路板",
+      "type": "技术文章",
+      "topics": ["热与封装", "测试测量"],
+      "level": "进阶",
+      "why": "说明 θJA 等热阻数据背后的 JEDEC 环境与测试板条件，帮助工程师判断何时能直接比较、何时必须按实际 PCB 和散热环境修正。",
+      "url": "https://techweb.rohm.com/product/circuit-design/thermal-design/9617/"
+    },
+    {
+      "id": "ROHM-THERMAL-THETA-PSI",
+      "title": "Thermal Resistance Data: θJA and ΨJT in Estimation of TJ: Part 1",
+      "titleZh": "热阻数据：用 θJA 与 ΨJT 估算 TJ（第 1 部分）",
+      "type": "技术文章",
+      "topics": ["热与封装", "测试测量"],
+      "level": "深水区",
+      "why": "解释高密度装配中 θJA 难以直接代表实际结温，提出测量封装顶部中心温度 TT 后用 ΨJT 估算 TJ 的更实用路径。",
+      "url": "https://techweb.rohm.com/product/circuit-design/thermal-design/11860/"
+    },
+    {
+      "id": "ROHM-HB-017",
+      "title": "Linear Regulator Basics",
+      "titleZh": "线性稳压器基础",
+      "type": "应用手册",
+      "topics": ["电源", "热与封装"],
+      "level": "入门",
+      "why": "从工作原理、电路分类、特性、优缺点到效率与热计算，建立线性稳压器的完整基础，适合在低噪声模拟供电和电源树设计中快速上手。",
+      "url": "https://pages.rohm.com/Tech_download17_En.html"
+    },
+    {
+      "id": "ROHM-HB-015",
+      "title": "Switching Regulator Basics",
+      "titleZh": "开关稳压器基础",
+      "type": "应用手册",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "系统介绍降压开关稳压器的原理与功能，并比较线性稳压、同步/二极管整流、控制方式和辅助功能，适合建立开关电源的通用知识框架。",
+      "url": "https://pages.rohm.com/Tech_download15_En.html"
+    },
+    {
+      "id": "ROHM-HB-030",
+      "title": "Characteristics and Evaluation Method of Switching Regulators",
+      "titleZh": "开关稳压器的特性与评估方法",
+      "type": "应用手册",
+      "topics": ["电源", "测试测量"],
+      "level": "进阶",
+      "why": "把开关稳压器 datasheet 阅读、关键特性理解和评估方法结合起来，帮助设计者从“电路能工作”推进到可量化优化效率、负载瞬态和稳定性。",
+      "url": "https://pages.rohm.com/Tech_download30_En.html"
+    },
+    {
+      "id": "ROHM-HB-016",
+      "title": "Step-Down DC-DC Converter Examination of Losses",
+      "titleZh": "降压 DC-DC 变换器损耗分析",
+      "type": "应用手册",
+      "topics": ["电源", "热与封装"],
+      "level": "进阶",
+      "why": "逐项拆解同步整流降压变换器的导通、开关和热损耗，给出损耗方程与热计算示例，适合做效率预算、器件选型和散热验证。",
+      "url": "https://pages.rohm.com/Tech_download16_En.html"
+    },
+    {
+      "id": "ROHM-HB-018",
+      "title": "DC-DC Buck Converter PCB Layout Basics",
+      "titleZh": "DC-DC Buck 变换器 PCB 布局基础",
+      "type": "Layout指南",
+      "topics": ["电源", "PCB Layout", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "用原理和实例说明 Buck 变换器布局对稳定性、噪声和开关行为的影响，帮助在画板前识别输入电容、开关节点和回流路径的关键约束。",
+      "url": "https://pages.rohm.com/Tech_download18_En.html"
+    },
+    {
+      "id": "ROHM-HB-020",
+      "title": "Switching Power Supply Basic of EMC and Noise Countermeasures",
+      "titleZh": "开关电源 EMC 与噪声对策基础",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性", "电源"],
+      "level": "进阶",
+      "why": "从噪声基础出发，系统讲解电容和电感在开关电源中的应用，适合建立传导/辐射噪声、滤波和布局整改的统一思路。",
+      "url": "https://pages.rohm.com/Tech_download20_En.html"
+    },
+    {
+      "id": "ROHM-HB-034",
+      "title": "Elementary EMC for Circuit Designers Working on EMC Issues",
+      "titleZh": "面向电路设计工程师的 EMC 基础",
+      "type": "EMC指南",
+      "topics": ["EMC与信号完整性"],
+      "level": "入门",
+      "why": "把半导体器件、产品规范和电路/板级设计三个视角联系起来，适合刚接触 EMC 的工程师建立从芯片到整机测试的整体认识。",
+      "url": "https://pages.rohm.com/Tech_download34_En.html"
+    },
+    {
+      "id": "ROHM-HB-046",
+      "title": "DC Circuit Fundamentals",
+      "titleZh": "直流电路基础",
+      "type": "教材手册",
+      "topics": ["测试测量"],
+      "level": "入门",
+      "why": "汇总直流电路基本定律、分析方法和电路行为，并突出推导与设计直觉，适合补齐节点、回路、戴维南和等效变换等基础。",
+      "url": "https://pages.rohm.com/Tech_download46_En.html"
+    },
+    {
+      "id": "ROHM-HB-045",
+      "title": "AC Circuit Fundamentals",
+      "titleZh": "交流电路基础",
+      "type": "教材手册",
+      "topics": ["测试测量", "电源"],
+      "level": "入门",
+      "why": "覆盖电抗、阻抗、谐振、功率和功率因数等 AC 概念，适合为滤波、电源、电机和信号路径分析建立统一的相量与频域基础。",
+      "url": "https://pages.rohm.com/Tech_download45_En.html"
+    },
+    {
+      "id": "ROHM-HB-038",
+      "title": "Thermal Design of Semiconductor Components in Electronics",
+      "titleZh": "电子设备中半导体元件的热设计",
+      "type": "应用手册",
+      "topics": ["热与封装"],
+      "level": "进阶",
+      "why": "面向 IC 和晶体管解释热设计基本方法，把功耗、热阻、PCB 散热和温升评估串起来，适合在原理图和布局阶段规避热风险。",
+      "url": "https://pages.rohm.com/Tech_download38_En.html"
+    },
+    {
+      "id": "ROHM-HB-044",
+      "title": "Transmission Waveform Simulation on Printed Circuit Boards Using MATLAB and ChatGPT",
+      "titleZh": "使用 MATLAB 与 ChatGPT 进行 PCB 传输波形仿真",
+      "type": "技术文章",
+      "topics": ["EMC与信号完整性", "PCB Layout"],
+      "level": "深水区",
+      "why": "介绍基于走线损耗特性的 Gbps 级 PCB 链路波形退化预测方法，适合在打样前评估插损、反射和信号完整性风险。",
+      "url": "https://pages.rohm.com/Tech_download44_En.html"
+    },
+    {
+      "id": "ROHM-HB-019",
+      "title": "Basics of AC-DC Converter and Design Procedures",
+      "titleZh": "AC-DC 变换器基础与设计流程",
+      "type": "应用手册",
+      "topics": ["电源"],
+      "level": "入门",
+      "why": "面向初学者介绍 AC-DC 转换原理、常见变换方法和完整设计流程，并指出各阶段的关键问题，适合从市电输入搭建电源设计框架。",
+      "url": "https://pages.rohm.com/Tech_download19_En.html"
+    },
+    {
+      "id": "ROHM-HB-031",
+      "title": "Isolated Flyback Converters: Performance Evaluation and Checkpoints",
+      "titleZh": "隔离反激变换器：性能评估与检查要点",
+      "type": "应用手册",
+      "topics": ["电源", "隔离", "测试测量"],
+      "level": "进阶",
+      "why": "用实测数据讲解隔离反激 AC-DC 变换器的性能评估方法和检查要点，适合在效率、应力、噪声和稳定性测试中快速定位问题。",
+      "url": "https://pages.rohm.com/Tech_download31_En.html"
+    },
+    {
+      "id": "ROHM-HB-002",
+      "title": "Methods of Designing PWM Flyback Converter",
+      "titleZh": "PWM 反激变换器设计方法",
+      "type": "应用手册",
+      "topics": ["电源"],
+      "level": "进阶",
+      "why": "围绕使用电源 IC 的反激变换器给出设计方法，帮助把拓扑原理落实到磁件、占空比、器件应力和外围参数选择。",
+      "url": "https://pages.rohm.com/Tech_download02_En.html"
+    },
+    {
+      "id": "ROHM-HB-011",
+      "title": "Methods of Designing Non-isolated PWM Flyback Converter",
+      "titleZh": "非隔离 PWM 反激变换器设计方法",
+      "type": "应用手册",
+      "topics": ["电源"],
+      "level": "进阶",
+      "why": "以 AC-DC 变换器 IC 实现非隔离降压为例延续反激设计方法，适合理解反激拓扑在非隔离场景中的连接、工作过程和设计变化。",
+      "url": "https://pages.rohm.com/Tech_download11_En.html"
+    },
+    {
+      "id": "ROHM-HB-008",
+      "title": "Silicon Carbide Power Devices Understanding & Application Examples Utilizing the Merits",
+      "titleZh": "碳化硅功率器件：特性理解与应用案例",
+      "type": "应用手册",
+      "topics": ["宽禁带", "电源", "MOSFET"],
+      "level": "进阶",
+      "why": "介绍 SiC 的基本物性、SiC 二极管和 MOSFET 的使用方法及发挥优势的应用案例，适合评估宽禁带器件在效率、体积和频率上的收益。",
+      "url": "https://pages.rohm.com/Tech_download08_En.html"
+    },
+    {
+      "id": "ROHM-HB-035",
+      "title": "Basics of SiC Power Devices",
+      "titleZh": "SiC 功率器件基础",
+      "type": "应用手册",
+      "topics": ["宽禁带", "MOSFET", "分立器件"],
+      "level": "入门",
+      "why": "比较 SiC 与 Si 的特性，讲解 SiC 肖特基二极管和 MOSFET 的差异、用法及模块优势，适合建立宽禁带功率器件的系统基础。",
+      "url": "https://pages.rohm.com/Tech_download35_En.html"
+    },
+    {
+      "id": "ROHM-HB-009",
+      "title": "Silicon Power Devices Application Examples Utilizing the Merits",
+      "titleZh": "硅功率器件特性发挥与应用案例",
+      "type": "应用手册",
+      "topics": ["分立器件", "MOSFET", "电源"],
+      "level": "进阶",
+      "why": "围绕硅功率器件的最新特性和选型方法展开，并用应用案例说明二极管与 MOSFET 如何影响电源效率和系统性能。",
+      "url": "https://pages.rohm.com/Tech_download09_En.html"
+    },
+    {
+      "id": "ROHM-HB-036",
+      "title": "Transistors & Diodes Basics and Selection",
+      "titleZh": "晶体管与二极管基础及选型",
+      "type": "应用手册",
+      "topics": ["分立器件", "MOSFET", "双极晶体管"],
+      "level": "入门",
+      "why": "聚焦电源应用中的硅二极管和晶体管，讲解基本特性、选型流程和决策方法，适合把器件参数翻译成实际电路中的安全与性能选择。",
+      "url": "https://pages.rohm.com/Tech_download36_En.html"
+    },
+    {
+      "id": "ROHM-HB-037",
+      "title": "Basics of IGBTs",
+      "titleZh": "IGBT 基础",
+      "type": "应用手册",
+      "topics": ["分立器件", "电源"],
+      "level": "入门",
+      "why": "介绍 IGBT 的结构、工作原理、适用范围以及与其他功率器件的比较，适合在电机驱动和中大功率变换器中建立选型直觉。",
+      "url": "https://pages.rohm.com/Tech_download37_En.html"
+    },
+    {
+      "id": "ROHM-HB-033",
+      "title": "Basics of Brushed DC Motors and Drive Methods",
+      "titleZh": "有刷直流电机基础与驱动方法",
+      "type": "教材手册",
+      "topics": ["电源", "分立器件"],
+      "level": "入门",
+      "why": "讲解有刷直流电机的结构、原理、特性和驱动方法，适合把电机电气参数与 H 桥、PWM 和电流控制联系起来。",
+      "url": "https://pages.rohm.com/Tech_download33_En.html"
+    },
+    {
+      "id": "ROHM-HB-039",
+      "title": "Basics of Stepping Motors and Driving Methods",
+      "titleZh": "步进电机基础与驱动方法",
+      "type": "教材手册",
+      "topics": ["电源", "分立器件"],
+      "level": "入门",
+      "why": "介绍步进电机的结构、原理、特性和驱动方式，适合理解步距角、保持转矩、励磁顺序与驱动电路之间的关系。",
+      "url": "https://pages.rohm.com/Tech_download39_En.html"
+    },
+    {
+      "id": "ROHM-HB-040",
+      "title": "Basics of 3-Phase Full-Wave Brushless DC Motors and Driving Methods",
+      "titleZh": "三相全波无刷直流电机基础与驱动方法",
+      "type": "教材手册",
+      "topics": ["电源", "分立器件"],
+      "level": "入门",
+      "why": "讲解三相无刷直流电机的结构、原理、位置检测和驱动方法，适合为六步换相、反电动势和功率级设计建立基础。",
+      "url": "https://pages.rohm.com/Tech_download40_En.html"
+    },
+    {
+      "id": "ROHM-HB-032",
+      "title": "Overview of Motors and Motor Driving",
+      "titleZh": "电机与电机驱动概览",
+      "type": "应用手册",
+      "topics": ["电源", "分立器件"],
+      "level": "入门",
+      "why": "汇总电机类型、结构和驱动系统，并给出不同领域的电机驱动概览，适合在项目早期选择电机拓扑和驱动方案。",
+      "url": "https://pages.rohm.com/Tech_download32_En.html"
+    },
+    {
+      "id": "ROHM-HB-043",
+      "title": "Resistor Design Basics Every Engineer Should Know",
+      "titleZh": "每位工程师都应掌握的电阻设计基础",
+      "type": "应用手册",
+      "topics": ["测试测量", "分立器件"],
+      "level": "入门",
+      "why": "面向限流、分压和电流检测介绍电阻结构、关键额定值、TCR 和可靠性，帮助把电阻从“通用元件”变成可计算的设计对象。",
+      "url": "https://pages.rohm.com/Tech_download43_En.html"
+    },
+    {
+      "id": "ROHM-HB-041",
+      "title": "LED Application Note",
+      "titleZh": "LED 应用笔记",
+      "type": "应用手册",
+      "topics": ["热与封装", "ESD与浪涌"],
+      "level": "进阶",
+      "why": "汇总 LED 结构、特性数据阅读、静电损伤和热阻等使用注意事项，适合在驱动、布局和装配阶段提升 LED 可靠性。",
+      "url": "https://pages.rohm.com/Tech_download41_En.html"
+    },
+    {
+      "id": "ROHM-HB-042",
+      "title": "Laser Diodes Guide: Device",
+      "titleZh": "激光二极管指南：器件",
+      "type": "应用手册",
+      "topics": ["测试测量", "热与封装"],
+      "level": "进阶",
+      "why": "讲解激光二极管的基本特性、封装结构和特性参数阅读，并给出驱动电路与产品线概览，适合建立激光器设计的安全与热设计意识。",
+      "url": "https://pages.rohm.com/Tech_download42_En.html"
+    },
+    {
+      "id": "ROHM-HB-050",
+      "title": "How to Derive Transfer Functions: Basic Equations Quick Reference",
+      "titleZh": "传递函数推导：基本公式快速参考",
+      "type": "应用手册",
+      "topics": ["电源", "放大器"],
+      "level": "深水区",
+      "why": "从 RC 低通和基本方程讲到 DC-DC 控制、状态空间平均、次谐波振荡与斜率补偿，适合把环路稳定性分析落到可推导的模型上。",
+      "url": "https://pages.rohm.com/Tech_download50_En.html"
+    },
+    {
+      "id": "ROHM-HB-052",
+      "title": "How Semiconductors Work ― From Silicon Wafers to the PN Junction ―",
+      "titleZh": "半导体如何工作——从硅晶圆到 PN 结",
+      "type": "教材手册",
+      "topics": ["分立器件", "MOSFET", "双极晶体管"],
+      "level": "入门",
+      "why": "从硅原料、晶圆、掺杂到 PN 结和整流行为串起半导体物理链条，适合建立器件工作原理背后的材料与载流子直觉。",
+      "url": "https://pages.rohm.com/Tech_download52_En.html"
+    },
+    {
+      "id": "ROHM-HB-053",
+      "title": "Comparison of D/A Converter Architectures",
+      "titleZh": "D/A 转换器架构比较",
+      "type": "应用手册",
+      "topics": ["数据转换"],
+      "level": "进阶",
+      "why": "比较电阻、电容、电流源和过采样等 D/A 实现方式，并覆盖译码、二进制和温梯度码架构，适合按精度、速度和毛刺做选型。",
+      "url": "https://pages.rohm.com/Tech_download53_En.html"
+    },
+    {
+      "id": "ROHM-HB-054",
+      "title": "Photointerrupter Basics and Circuit Design",
+      "titleZh": "光电断续器基础与电路设计",
+      "type": "应用手册",
+      "topics": ["传感器", "测试测量"],
+      "level": "进阶",
+      "why": "从红外 LED 与光电晶体管原理讲到集电极/发射极输出电路、封装安装和负载电阻计算，适合把光电器件真正用到旋转与位置检测。",
+      "url": "https://pages.rohm.com/Tech_download54_En.html"
+    }
+  ]
+}

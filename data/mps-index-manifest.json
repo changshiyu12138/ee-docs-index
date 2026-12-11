@@ -1,0 +1,1312 @@
+{
+  "source": "https://www.monolithicpower.com/en/design-tools/application-notes.html",
+  "sourceTitle": "Application Notes",
+  "parsedAt": "2026-12-11T11:25:00+08:00",
+  "totalEntries": 72,
+  "batchParseable": true,
+  "parser": "Browser DOM table extraction: category / App Note # / Part Number / Description / link",
+  "categories": {
+    "Battery Management": 7,
+    "Automotive": 8,
+    "AC to DC Power Conversion": 9,
+    "Class-D Audio": 1,
+    "DC-DC Power Conversion": 9,
+    "Display Blacklighting Power": 2,
+    "LED Lighting & Illumination": 6,
+    "E-Fuse & Load Switches": 1,
+    "(uncategorized)": 1,
+    "Motor Drivers & Sensors": 22,
+    "Generic": 6
+  },
+  "verificationSummary": {
+    "total": 72,
+    "verified": 72,
+    "pending": 0
+  },
+  "notes": [
+    "AN029 appears twice in the official index with different documents; both are retained with unique IDs.",
+    "AN245 has a blank source category; preserved as empty.",
+    "AN055 and AN080 share the same official index title but refer to different devices and URLs; both are retained."
+  ],
+  "entries": [
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN236",
+      "partNumber": "MPF42780/81",
+      "title": "How MPS Fuel Gauges Work",
+      "indexUrl": "https://www.monolithicpower.com/en/how-mps-fuel-gauges-work",
+      "id": "MPS-AN236",
+      "canonicalUrl": "https://www.monolithicpower.com/en/how-mps-fuel-gauges-work",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/how-mps-fuel-gauges-work",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN236 - How MPS Fuel Gauges Work"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an236_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN155",
+      "partNumber": "MP2759",
+      "title": "Using a Microcontroller to Adjust the MP2759's Charging Current",
+      "indexUrl": "https://www.monolithicpower.com/en/using-a-microcontroller-to-adjust-the-mp2759-charging-current",
+      "id": "MPS-AN155",
+      "canonicalUrl": "https://www.monolithicpower.com/en/using-a-microcontroller-to-adjust-the-mp2759-charging-current",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/using-a-microcontroller-to-adjust-the-mp2759-charging-current",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN155 - Using a Microcontroller to Adjust the MP2759's Charging Current"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an155_r1.0_final.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN169",
+      "partNumber": "MP2696A",
+      "title": "MP2696A Power Bank Reference Design",
+      "indexUrl": "https://www.monolithicpower.com/en/mp2696a-power-bank-reference-design",
+      "id": "MPS-AN169",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mp2696a-power-bank-reference-design",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mp2696a-power-bank-reference-design",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN169 - MP2696A Power Bank Reference Design"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an169_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN193",
+      "partNumber": "MP2760",
+      "title": "Selecting the MP2760’s BATFET",
+      "indexUrl": "https://www.monolithicpower.com/en/selecting-the-mp2760s-batfet",
+      "id": "MPS-AN193",
+      "canonicalUrl": "https://www.monolithicpower.com/en/selecting-the-mp2760s-batfet",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/selecting-the-mp2760s-batfet",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN193 - Selecting the MP2760’s BATFET"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an193_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN201",
+      "partNumber": "MP279-X",
+      "title": "MP279x ADC Calibration Guide",
+      "indexUrl": "https://www.monolithicpower.com/en/mp279x-adc-calibration-guide",
+      "id": "MPS-AN201",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mp279x-adc-calibration-guide",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mp279x-adc-calibration-guide",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN201 - MP279x ADC Calibration Guide"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an201_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN215",
+      "partNumber": "MP2797",
+      "title": "Functional Safety for BMS Solution: According to ISO 13849",
+      "indexUrl": "https://www.monolithicpower.com/en/functional-safety-for-bms-solution-according-to-iso-13849",
+      "id": "MPS-AN215",
+      "canonicalUrl": "https://www.monolithicpower.com/en/functional-safety-for-bms-solution-according-to-iso-13849",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/functional-safety-for-bms-solution-according-to-iso-13849",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN215 - Functional Safety Concept for BMS Solution: According to ISO 13849"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an215_r1.1.pdf"
+    },
+    {
+      "sourceCategory": "Battery Management",
+      "sourceAppNote": "AN156",
+      "partNumber": "MP2659",
+      "title": "Using a Microcontroller to Adjust the MP2659’s Charging Current",
+      "indexUrl": "https://www.monolithicpower.com/en/adjusting-charging-current-with-mcu/",
+      "id": "MPS-AN156",
+      "canonicalUrl": "https://www.monolithicpower.com/en/adjusting-charging-current-with-mcu/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/adjusting-charging-current-with-mcu",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN156 - Using a Microcontroller to Adjust the MP2659’s Charging Current"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an156_r1.0_1.pdf"
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN221",
+      "partNumber": "MPQ4323M-AEC1",
+      "title": "Passing CISPR25-5 with the MPQ4323M-AEC1's Three EMC Filter Components",
+      "indexUrl": "https://www.monolithicpower.com/en/passing-cispr25-5-with-the-mpq4323m-aec1s-three-emc-filter-components",
+      "id": "MPS-AN221",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an221_r1.0.pdf",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an221_r1.0.pdf",
+        "method": "tools/verify.mjs + official HTML download link"
+      }
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN183",
+      "partNumber": "MPQ18913",
+      "title": "Designing an Isolated Gate Driver Power Supply with LLC Topology",
+      "indexUrl": "https://www.monolithicpower.com/en/an183-designing-an-isolated-gate-driver-power-supply-with-llc-topology",
+      "id": "MPS-AN183",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an183_r1.0.pdf",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an183_r1.0.pdf",
+        "method": "tools/verify.mjs + official HTML download link"
+      }
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN185",
+      "partNumber": "MPQ5850",
+      "title": "MPQ5850: 36V, Smart Diode Controller with Reverse Protection, AEC-Q100",
+      "indexUrl": "https://www.monolithicpower.com/en/mpq5850-36v-smart-diode-controller-with-reverse-protection-aec-q100",
+      "id": "MPS-AN185",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mpq5850-36v-smart-diode-controller-with-reverse-protection-aec-q100",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mpq5850-36v-smart-diode-controller-with-reverse-protection-aec-q100",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN185 - MPQ5850: 36V, Smart Diode Controller with Reverse Protection, AEC-Q100"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an185_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN192",
+      "partNumber": "MPQ4340, MPQ4371, etc.",
+      "title": "Zero-Delay Pulse-Width Modulation Control (ZDPTM)",
+      "indexUrl": "https://www.monolithicpower.com/en/zero-delay-pulse-width-modulation-control-zdptm",
+      "id": "MPS-AN192",
+      "canonicalUrl": "https://www.monolithicpower.com/en/zero-delay-pulse-width-modulation-control-zdptm",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/zero-delay-pulse-width-modulation-control-zdptm",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN192 - Zero-Delay Pulse-Width Modulation Control (ZDPTM)"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an192_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN191",
+      "partNumber": "MPQ7200",
+      "title": "How to Adjust the MPQ7200's LED Current Derating with an NTC",
+      "indexUrl": "https://www.monolithicpower.com/en/how-to-adjust-the-mpq7200-led-current-derating-with-an-ntc",
+      "id": "MPS-AN191",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an191_r1.0.pdf",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an191_r1.0.pdf",
+        "method": "tools/verify.mjs + official HTML download link"
+      }
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN143",
+      "partNumber": "MPQ6526, MPQ6524, MPQ6523",
+      "title": "MPQ6526/MPQ6524/MPQ6523 Open Load Detection",
+      "indexUrl": "https://www.monolithicpower.com/en/mpq6526-mpq6524-mpq6523-open-load-detection/",
+      "id": "MPS-AN143",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mpq6526-mpq6524-mpq6523-open-load-detection/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mpq6526-mpq6524-mpq6523-open-load-detection",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN143 - MPQ6526/MPQ6524/MPQ6523 Open Load Detection"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an143_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN175",
+      "partNumber": "MPQ8875A",
+      "title": "MPQ8875A – 36V, 5A, 4-Switch Synchronous Buck-Boost Converter",
+      "indexUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MPQ8875AGVE/document_id/9473/",
+      "id": "MPS-AN175",
+      "canonicalUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MPQ8875AGVE/document_id/9473/",
+      "indexUrlKind": "documentview",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MPQ8875AGVE/document_id/9473/",
+        "method": "browser CDP Page.getFrameTree"
+      }
+    },
+    {
+      "sourceCategory": "Automotive",
+      "sourceAppNote": "AN170",
+      "partNumber": "MPQ4572",
+      "title": "Direct Junction Temperature Measurement of a DC Switching Power Supply",
+      "indexUrl": "https://www.monolithicpower.com/en/an170-direct-junction-temperature-measurement-of-a-dc-switching-power-supply/",
+      "id": "MPS-AN170",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an170-direct-junction-temperature-measurement-of-a-dc-switching-power-supply/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an170-direct-junction-temperature-measurement-of-a-dc-switching-power-supply/",
+        "method": "browser official HTML full text"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN103",
+      "partNumber": "HR1200",
+      "title": "User Guide for the HR1200 I2C Kit and GUI",
+      "indexUrl": "https://www.monolithicpower.com/en/an103-user-guide-for-the-hr1200-i2c-kit-and-gui/",
+      "id": "MPS-AN103",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an103-user-guide-for-the-hr1200-i2c-kit-and-gui/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an103-user-guide-for-the-hr1200-i2c-kit-and-gui",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN103 - User Guide for the HR1200 I2C Kit and GUI"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an103_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN145",
+      "partNumber": "HR1211",
+      "title": "Multi-Mode PFC + Current Mode LLC Controller",
+      "indexUrl": "https://www.monolithicpower.com/en/multi-mode-pfc-current-mode-llc-controller/",
+      "id": "MPS-AN145",
+      "canonicalUrl": "https://www.monolithicpower.com/en/multi-mode-pfc-current-mode-llc-controller/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/multi-mode-pfc-current-mode-llc-controller",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN145 - Multi-Mode PFC + Current Mode LLC Controller"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an145_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN043",
+      "partNumber": "HFC0300",
+      "title": "Complete Guidelines for Designing Flyback Converters Using Variable Off-Time Controller HFC0300",
+      "indexUrl": "https://www.monolithicpower.com/en/flyback-converter-using-variable-off-time-controller-hfc0300",
+      "id": "MPS-AN043",
+      "canonicalUrl": "https://www.monolithicpower.com/en/flyback-converter-using-variable-off-time-controller-hfc0300",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/flyback-converter-using-variable-off-time-controller-hfc0300",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN043 - Flyback Converter Using Variable Off-Time Controller: HFC0300"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an043_hfc0300.pdf"
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN056",
+      "partNumber": "HFC0300",
+      "title": "Flyback Converter Optimized for Operation under Peak Load within Short Time Period (Using HFC0300)",
+      "indexUrl": "https://media.monolithicpower.com/document/AN056_r1.0.pdf",
+      "id": "MPS-AN056",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN056_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/document/AN056_r1.0.pdf",
+        "method": "browser CDP Page.getFrameTree"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN069",
+      "partNumber": "HFC0400",
+      "title": "Complete Guidelines for Designing Flyback Converter Using Fixed-Frequency Current Mode Controller HFC0400",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an069_r1.0_1.pdf",
+      "id": "MPS-AN069",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an069_r1.0_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an069_r1.0_1.pdf",
+        "method": "tools/verify.mjs (prior retry)"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN151",
+      "partNumber": "HR1000A",
+      "title": "Complete Guidelines for Designing Universal-Input LLC Resonant Controller Using HR1000A (90W Adaptor Used for Example)",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an151_r1.0.pdf",
+      "id": "MPS-AN151",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an151_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an151_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN045",
+      "partNumber": "MP44010",
+      "title": "Complete Guidelines for Designing Universal-Input Boundary-Conduction Mode Boost PFC Using MP44010",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an045_r1.2_1.pdf",
+      "id": "MPS-AN045",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an045_r1.2_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an045_r1.2_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN062",
+      "partNumber": "MP020-5",
+      "title": "Flyback Converter Design Made Easy Using the Primary-Side Regulator_MP020-5",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an062_r1.2_1.pdf",
+      "id": "MPS-AN062",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an062_r1.2_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an062_r1.2_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "AC to DC Power Conversion",
+      "sourceAppNote": "AN077",
+      "partNumber": "MP6902",
+      "title": "Using Synchronous Rectification Controller in Flyback Converter Design - using MP6902",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an077_r1.1_1.pdf",
+      "id": "MPS-AN077",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an077_r1.1_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an077_r1.1_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Class-D Audio",
+      "sourceAppNote": "AN029",
+      "partNumber": "MP1720",
+      "title": "MP1720 2.7W Mono Class D Low-EMI High-Efficiency Audio Amplifier",
+      "indexUrl": "https://media.monolithicpower.com/document/AN029_r0.1.pdf",
+      "id": "MPS-AN029-CLASS-D",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN029_r0.1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN029_r0.1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN222",
+      "partNumber": "MP5048",
+      "title": "MP5048 Design for Parallel Applications",
+      "indexUrl": "https://www.monolithicpower.com/en/mp5048-design-for-parallel-applications",
+      "id": "MPS-AN222",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an222_r1.0.pdf",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an222_r1.0.pdf",
+        "method": "tools/verify.mjs + official HTML download link"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN051",
+      "partNumber": "MP2130",
+      "title": "Input Capacitor Selection Guide for MP2130",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an051_r1.0_1.pdf",
+      "id": "MPS-AN051",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an051_r1.0_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an051_r1.0_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN071",
+      "partNumber": "MP2932, MP86884",
+      "title": "PCB Layout Design Guidelines for MP2932 and MP86884",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an071_r0.8_pcb_layout_design_guidelines_for_mp2932_and_mp86884.pdf",
+      "id": "MPS-AN071",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an071_r0.8_pcb_layout_design_guidelines_for_mp2932_and_mp86884.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an071_r0.8_pcb_layout_design_guidelines_for_mp2932_and_mp86884.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN072",
+      "partNumber": "MPQ8632-X, MPQ8636-X",
+      "title": "PCB Layout Design Guidelines for MPQ8632 and MPQ8636 Families",
+      "indexUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_MPQ8632_and_MPQ8636_Families.pdf",
+      "id": "MPS-AN072",
+      "canonicalUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_MPQ8632_and_MPQ8636_Families.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_MPQ8632_and_MPQ8636_Families.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN032",
+      "partNumber": "NB637",
+      "title": "Advanced Asynchronous Modulation",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an032_r1.0.pdf",
+      "id": "MPS-AN032",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an032_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an032_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN065",
+      "partNumber": "NB67-X",
+      "title": "PCB Layout Design Guidelines for NB67x Series",
+      "indexUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_NB67xSeries.pdf",
+      "id": "MPS-AN065",
+      "canonicalUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_NB67xSeries.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/PCB_Layout_Design_Guidelines_for_NB67xSeries.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN095",
+      "partNumber": "MPQ4470-X, MPQ4473-X",
+      "title": "5A, 36V Synchronous Buck Converter in a 3x4mm Package Application Note",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an095_r1.0.pdf",
+      "id": "MPS-AN095",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an095_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an095_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN122",
+      "partNumber": "MP3422",
+      "title": "Selecting a Boost Regulator and Its Inductor",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an122_r1.0.pdf",
+      "id": "MPS-AN122",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an122_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an122_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "DC-DC Power Conversion",
+      "sourceAppNote": "AN139",
+      "partNumber": "MP5416",
+      "title": "MP5416 Optimizing Output Voltage Selection",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an139_r1.1_1.pdf",
+      "id": "MPS-AN139",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an139_r1.1_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an139_r1.1_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Display Blacklighting Power",
+      "sourceAppNote": "AN029",
+      "partNumber": "MP3304, MP3305",
+      "title": "High Frequency True PWM Dimming White LED Driver MP3304 and MP3305",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an021_r1.0_1.pdf",
+      "id": "MPS-AN029-LED",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an021_r1.0_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an021_r1.0_1.pdf",
+        "method": "tools/verify.mjs"
+      },
+      "note": "Official index repeats AN029; PDF filename is AN021. Kept as a separate entry with a unique ID."
+    },
+    {
+      "sourceCategory": "Display Blacklighting Power",
+      "sourceAppNote": "AN063",
+      "partNumber": "MP4653",
+      "title": "Real LIPS Pure 2-stage CCCV Mode LED Driver",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an063_r1.0.pdf",
+      "id": "MPS-AN063",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an063_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an063_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN046",
+      "partNumber": "MP4000",
+      "title": "Boundary Mode Offline LED Driver Using MP4000",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an046_r1.0_1.pdf",
+      "id": "MPS-AN046",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an046_r1.0_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an046_r1.0_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN039",
+      "partNumber": "MP4020",
+      "title": "MP4020 Primary-Side Control, TRIAC-Dimmable, Offline LED Controller Application Note",
+      "indexUrl": "https://media.monolithicpower.com/document/AN039_r1.0.pdf",
+      "id": "MPS-AN039",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN039_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN039_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN059",
+      "partNumber": "MP4021A",
+      "title": "Primary-Side Control with Active PFC Offline LED Controller Application Note",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an059_r1.4_1.pdf",
+      "id": "MPS-AN059",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an059_r1.4_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an059_r1.4_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN055",
+      "partNumber": "MP4030",
+      "title": "Application Note for a TRIAC-Dimmable, Offline LED Controller with Primary-Side Control and Active PFC",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an055_r1.1_1.pdf",
+      "id": "MPS-AN055",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an055_r1.1_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an055_r1.1_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN080",
+      "partNumber": "MP4033",
+      "title": "Application Note for a TRIAC-Dimmable, Offline LED Controller with Primary-Side Control and Active PFC",
+      "indexUrl": "https://media.monolithicpower.com/document/AN080_r1.0.pdf",
+      "id": "MPS-AN080",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN080_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN080_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "LED Lighting & Illumination",
+      "sourceAppNote": "AN076",
+      "partNumber": "MP4026, MP4027",
+      "title": "Application Note for a High Performance, Offline LED Controller with Primary-Side Control and Active PFC",
+      "indexUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an076_r1.0_1.pdf",
+      "id": "MPS-AN076",
+      "canonicalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an076_r1.0_1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an076_r1.0_1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "E-Fuse & Load Switches",
+      "sourceAppNote": "AN083",
+      "partNumber": "MP5022A",
+      "title": "Hot Swap Device MP5022A",
+      "indexUrl": "https://media.monolithicpower.com/document/Hot_Swap_Device_MP5022A.pdf",
+      "id": "MPS-AN083",
+      "canonicalUrl": "https://media.monolithicpower.com/document/Hot_Swap_Device_MP5022A.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/Hot_Swap_Device_MP5022A.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "",
+      "sourceAppNote": "AN245",
+      "partNumber": "MA600A",
+      "title": "AN245 - Calibration of the MA600A",
+      "indexUrl": "https://www.monolithicpower.com/en/an245-calibration-of-the-ma600a",
+      "id": "MPS-AN245",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an245-calibration-of-the-ma600a",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an245-calibration-of-the-ma600a",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN245 - Calibration of the MA600A"
+      },
+      "note": "Official index leaves the category cell blank; preserved as empty.",
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an245_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN216",
+      "partNumber": "MP653-X",
+      "title": "Brushless DC (BLDC) Motor Phase Undershoot",
+      "indexUrl": "https://www.monolithicpower.com/en/an216-brushless-dc-bldc-motor-phase-undershoot",
+      "id": "MPS-AN216",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an216-brushless-dc-bldc-motor-phase-undershoot",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an216-brushless-dc-bldc-motor-phase-undershoot",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN216 - Brushless DC (BLDC) Motor Phase Undershoot"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an216_1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN189",
+      "partNumber": "MP6602",
+      "title": "MP6602 Configuration",
+      "indexUrl": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP6602GV/document_id/10614/",
+      "id": "MPS-AN189",
+      "canonicalUrl": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP6602GV/document_id/10614/",
+      "indexUrlKind": "documentview",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP6602GV/document_id/10614/",
+        "method": "browser CDP Page.getFrameTree"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN186",
+      "partNumber": "BLDC Motors",
+      "title": "Brushless DC (BLDC) Motor Connections",
+      "indexUrl": "https://www.monolithicpower.com/en/brushless-dc-bldc-motor-connections/",
+      "id": "MPS-AN186",
+      "canonicalUrl": "https://www.monolithicpower.com/en/brushless-dc-bldc-motor-connections/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/brushless-dc-bldc-motor-connections",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN186 - Brushless DC (BLDC) Motor Connections"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an186_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN135",
+      "partNumber": "MPQ6526-X, MPQ6527-X",
+      "title": "DC Motor System Input Capacitor Recommendations And Discharge Circuit of MPQ6526 and MPQ6527 Family",
+      "indexUrl": "https://www.monolithicpower.com/en/dc-motor-system-input-capacitor-recommendations-and-discharge-circuit-og-mpq6526-and-mpq6527-family/",
+      "id": "MPS-AN135",
+      "canonicalUrl": "https://www.monolithicpower.com/en/dc-motor-system-input-capacitor-recommendations-and-discharge-circuit-og-mpq6526-and-mpq6527-family/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/dc-motor-system-input-capacitor-recommendations-and-discharge-circuit-og-mpq6526-and-mpq6527-family",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN135 - DC Motor System Input Capacitor Recommendations And Discharge Circuit of MPQ6526 and MPQ6527 Family"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an135_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN131",
+      "partNumber": "MP6570",
+      "title": "How to Set the Sensor Position Bias Angle",
+      "indexUrl": "https://www.monolithicpower.com/en/how-to-select-the-sensor-position-bias-angle/",
+      "id": "MPS-AN131",
+      "canonicalUrl": "https://www.monolithicpower.com/en/how-to-select-the-sensor-position-bias-angle/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/how-to-select-the-sensor-position-bias-angle",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN131 - How to Set the Sensor Position Bias Angle"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an131_r1.0_no-links.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN149",
+      "partNumber": "Fan Drivers",
+      "title": "Fan Driver ESD Enhance Solution",
+      "indexUrl": "https://www.monolithicpower.com/en/an149-fan-driver-esd-enhance-solution/",
+      "id": "MPS-AN149",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an149-fan-driver-esd-enhance-solution/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an149-fan-driver-esd-enhance-solution",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN149 - Fan Driver ESD Enhance Solution"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an149_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN163",
+      "partNumber": "MP653-X",
+      "title": "3-Phase Pre-Driver Protection Features",
+      "indexUrl": "https://www.monolithicpower.com/en/protection-functions-application-note/",
+      "id": "MPS-AN163",
+      "canonicalUrl": "https://www.monolithicpower.com/en/protection-functions-application-note/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/protection-functions-application-note",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN163 - Protection Functions Application Note"
+      },
+      "officialPdfUrl": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP6528/document_id/9440/"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN178",
+      "partNumber": "MCS180-X",
+      "title": "MCS180x Family Current Sensor Transient Behavior while Exceeding Current Ratings",
+      "indexUrl": "https://www.monolithicpower.com/en/mcs180x-family-current-sensor-transient-behavior-while-exceeding-current-rating/",
+      "id": "MPS-AN178",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mcs180x-family-current-sensor-transient-behavior-while-exceeding-current-rating/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mcs180x-family-current-sensor-transient-behavior-while-exceeding-current-rating",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN178 - MCS180x Family Current Sensor Transient Behavior while Exceeding Current Ratings"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an178_r1.1_final.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN152",
+      "partNumber": "MPQ6610",
+      "title": "Driving Solenoids with The MPQ6610",
+      "indexUrl": "https://www.monolithicpower.com/en/an152-driving-solenoids-with-the-mpq6610/",
+      "id": "MPS-AN152",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an152-driving-solenoids-with-the-mpq6610/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an152-driving-solenoids-with-the-mpq6610",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN152 - Driving Solenoids with The MPQ6610"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an152_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN110",
+      "partNumber": "MP6532",
+      "title": "Replacing the Si9979 with the MP6532",
+      "indexUrl": "https://media.monolithicpower.com/document/AN110_r1.1.pdf",
+      "id": "MPS-AN110",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN110_r1.1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN110_r1.1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN111",
+      "partNumber": "MP6530-X",
+      "title": "Using the MP6530 Family of Pre-Drivers",
+      "indexUrl": "https://media.monolithicpower.com/document/AN111_Using%20the%20MP6530%20family.pdf",
+      "id": "MPS-AN111",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN111_Using%20the%20MP6530%20family.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN111_Using%20the%20MP6530%20family.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN120",
+      "partNumber": "MP6500",
+      "title": "Understanding MP6500 Current Control",
+      "indexUrl": "https://media.monolithicpower.com/document/AN120_Understanding_MP6500.pdf",
+      "id": "MPS-AN120",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN120_Understanding_MP6500.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN120_Understanding_MP6500.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN132",
+      "partNumber": "Input Capacitors",
+      "title": "Input Capacitor and Over Voltage Protection Circuit Design",
+      "indexUrl": "https://media.monolithicpower.com/document/AN132_r1.1.pdf",
+      "id": "MPS-AN132",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN132_r1.1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN132_r1.1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN047",
+      "partNumber": "MP6505, MP6510",
+      "title": "Brushless DC Motor Fundamentals",
+      "indexUrl": "https://media.monolithicpower.com/document/Brushless_DC_Motor_Fundamentals.pdf",
+      "id": "MPS-AN047",
+      "canonicalUrl": "https://media.monolithicpower.com/document/Brushless_DC_Motor_Fundamentals.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/Brushless_DC_Motor_Fundamentals.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN124",
+      "partNumber": "Motor Driver Family",
+      "title": "Motor Driver PCB Layout Guidelines",
+      "indexUrl": "https://www.monolithicpower.com/pub/media/cms_document/category_documents/AN124_r1.0.pdf",
+      "id": "MPS-AN124",
+      "canonicalUrl": "https://www.monolithicpower.com/media/cms_document/category_documents/AN124_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/media/cms_document/category_documents/AN124_r1.0.pdf",
+        "method": "browser CDP Page.getFrameTree after redirect"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN142",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "Linearity in Side-shaft Configuration",
+      "indexUrl": "https://www.monolithicpower.com/en/an141-linearity-in-side-shaft-configuration-what-should-one-care-about/",
+      "id": "MPS-AN142",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an142-linearity-in-side-shaft-configuration-what-should-one-care-about",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an142-linearity-in-side-shaft-configuration-what-should-one-care-about",
+        "method": "browser DOM navigation after redirect",
+        "titleEvidence": "AN142 - Linearity in side-shaft configuration: what should one care about?"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN MagAlpha1",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "Using MagAlpha Device to Sense BLDC Rotor Position",
+      "indexUrl": "https://www.monolithicpower.com/en/using-magalpha-devices-to-sense-blcd-rotor-position/",
+      "id": "MPS-AN-MAGALPHA1",
+      "canonicalUrl": "https://www.monolithicpower.com/en/using-magalpha-devices-to-sense-blcd-rotor-position/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/using-magalpha-devices-to-sense-blcd-rotor-position",
+        "method": "browser DOM navigation",
+        "titleEvidence": "Using MagAlpha™ Devices to Sense BLDC Rotor Position"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/document/appnote_Using%20MagAlpha%20devices%20to%20sense%20BLDC%20rotor%20position_rev1.0.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN MagAlpha2",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "Using MagAlpha in Off-Axis Mounting",
+      "indexUrl": "https://media.monolithicpower.com/document/appnote_Using_MagAlpha_in_off-axis_mounting_rev1.1_SR.pdf",
+      "id": "MPS-AN-MAGALPHA2",
+      "canonicalUrl": "https://media.monolithicpower.com/document/appnote_Using_MagAlpha_in_off-axis_mounting_rev1.1_SR.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/appnote_Using_MagAlpha_in_off-axis_mounting_rev1.1_SR.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN MagAlpha3",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "Using MagAlpha Devices to Replace Optical Encoders",
+      "indexUrl": "https://media.monolithicpower.com/document/appnote_Using%20MagAlpha%20devices%20to%20replace%20optical%20encoders.pdf?_ga=2.4132662.744425640.1619042255-2032863201.1615423052&_gac=1.258446584.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+      "id": "MPS-AN-MAGALPHA3",
+      "canonicalUrl": "https://media.monolithicpower.com/document/appnote_Using%20MagAlpha%20devices%20to%20replace%20optical%20encoders.pdf?_ga=2.4132662.744425640.1619042255-2032863201.1615423052&_gac=1.258446584.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/appnote_Using%20MagAlpha%20devices%20to%20replace%20optical%20encoders.pdf?_ga=2.4132662.744425640.1619042255-2032863201.1615423052&_gac=1.258446584.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN MagAlpha4",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "The Right Magnet for the MagAlpha at the End of the Shaft",
+      "indexUrl": "https://media.monolithicpower.com/document/appnote_The%20right%20magnet%20for%20the%20MagAlpga%20at%20the%20end%20of%20the%20shaft%20rev1.2.pdf?_ga=2.28721210.744425640.1619042255-2032863201.1615423052&_gac=1.128489854.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+      "id": "MPS-AN-MAGALPHA4",
+      "canonicalUrl": "https://media.monolithicpower.com/document/appnote_The%20right%20magnet%20for%20the%20MagAlpga%20at%20the%20end%20of%20the%20shaft%20rev1.2.pdf?_ga=2.28721210.744425640.1619042255-2032863201.1615423052&_gac=1.128489854.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/appnote_The%20right%20magnet%20for%20the%20MagAlpga%20at%20the%20end%20of%20the%20shaft%20rev1.2.pdf?_ga=2.28721210.744425640.1619042255-2032863201.1615423052&_gac=1.128489854.1616801831.Cj0KCQiAyoeCBhCTARIsAOfpKxhcgQbDOaUShX4koeHWAH-TOb4-5tI7CiyMthh1u5TAbJ4Hm1rnF8waAu2KEALw_wcB",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN137",
+      "partNumber": "MagAlpha Sensor Family",
+      "title": "Using the MagAlpha Serial Interface Advanced Features",
+      "indexUrl": "https://www.monolithicpower.com/en/an137-using-the-magalpha-serial-interface-advanced-features/",
+      "id": "MPS-AN137",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an137-using-the-magalpha-serial-interface-advanced-features/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an137-using-the-magalpha-serial-interface-advanced-features",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN137 - Using the MagAlpha Serial Interface Advanced Features"
+      },
+      "officialPdfUrl": "https://www.monolithicpower.com/pub/media/document/AN137_Using_the_MagAlpha_Serial_Interface_Advanced_Features.pdf"
+    },
+    {
+      "sourceCategory": "Motor Drivers & Sensors",
+      "sourceAppNote": "AN127",
+      "partNumber": "MA102, MA3XX",
+      "title": "MA102/MA3XX Rotor Direct Angle Sensing with a MagAlpha",
+      "indexUrl": "https://www.monolithicpower.com/en/an127-ma102-ma3xx-rotor-direct-angle-sensing-with-a-magalpha/",
+      "id": "MPS-AN127",
+      "canonicalUrl": "https://www.monolithicpower.com/en/an127-ma102-ma3xx-rotor-direct-angle-sensing-with-a-magalpha/",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/an127-ma102-ma3xx-rotor-direct-angle-sensing-with-a-magalpha",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN127 - MA102/MA3XX - Rotor Direct Angle Sensing with a MagAlpha"
+      },
+      "officialPdfUrl": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MA102/document_id/3954"
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN214",
+      "partNumber": "MPSmart",
+      "title": "MPSmart User Guide",
+      "indexUrl": "https://www.monolithicpower.com/en/mpsmart-user-guide",
+      "id": "MPS-AN214",
+      "canonicalUrl": "https://www.monolithicpower.com/en/mpsmart-user-guide",
+      "indexUrlKind": "html",
+      "verification": {
+        "status": "verified",
+        "contentType": "text/html",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/en/mpsmart-user-guide",
+        "method": "browser DOM navigation",
+        "titleEvidence": "AN214 - MPSmart User Guide"
+      },
+      "officialPdfUrl": "https://media.monolithicpower.com/mps_cms_document/a/n/an214_r1.0.pdf"
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN058",
+      "partNumber": "COT Converters",
+      "title": "Designing a Stable COT Converter with Desired Load and Line Regulation",
+      "indexUrl": "https://media.monolithicpower.com/document/Designing_a_Stable_COT_Converter_with_Desired_Load_and_Line_Regulation.pdf",
+      "id": "MPS-AN058",
+      "canonicalUrl": "https://media.monolithicpower.com/document/Designing_a_Stable_COT_Converter_with_Desired_Load_and_Line_Regulation.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/Designing_a_Stable_COT_Converter_with_Desired_Load_and_Line_Regulation.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN075",
+      "partNumber": "Thin Quad Flat Packages",
+      "title": "Rework Process for TQFN Packages",
+      "indexUrl": "https://media.monolithicpower.com/document/Rework_Process_for_TQFN_Packages.pdf",
+      "id": "MPS-AN075",
+      "canonicalUrl": "https://media.monolithicpower.com/document/Rework_Process_for_TQFN_Packages.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/Rework_Process_for_TQFN_Packages.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN034",
+      "partNumber": "AC-DC Products",
+      "title": "Test Rules of Power Measurement for AC-DC Products",
+      "indexUrl": "https://media.monolithicpower.com/document/AN034_r0.1.pdf",
+      "id": "MPS-AN034",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN034_r0.1.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN034_r0.1.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN052",
+      "partNumber": "Flyback Converters",
+      "title": "The Method of Reducing No-load Power Consumption of Flyback Converters",
+      "indexUrl": "https://media.monolithicpower.com/document/AN052_r1.0.pdf",
+      "id": "MPS-AN052",
+      "canonicalUrl": "https://media.monolithicpower.com/document/AN052_r1.0.pdf",
+      "indexUrlKind": "pdf",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 206,
+        "finalUrl": "https://media.monolithicpower.com/document/AN052_r1.0.pdf",
+        "method": "tools/verify.mjs"
+      }
+    },
+    {
+      "sourceCategory": "Generic",
+      "sourceAppNote": "AN136",
+      "partNumber": "COT Buck Converters",
+      "title": "COT Buck Loop Bandwidth and Load Step Response Comparison",
+      "indexUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP1497SGJ-Z/document_id/3984/",
+      "id": "MPS-AN136",
+      "canonicalUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP1497SGJ-Z/document_id/3984/",
+      "indexUrlKind": "documentview",
+      "verification": {
+        "status": "verified",
+        "contentType": "application/pdf",
+        "httpStatus": 200,
+        "finalUrl": "https://www.monolithicpower.com/documentview/productdocument/index/version/2/document_type/Application%20Note/lang/en/sku/MP1497SGJ-Z/document_id/3984/",
+        "method": "browser CDP Page.getFrameTree"
+      }
+    }
+  ]
+}

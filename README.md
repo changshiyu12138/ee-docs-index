@@ -1,8 +1,8 @@
-# 硬件设计文档索引 · TI / 安世半导体 / ADI / ST / NXP / Renesas / Microchip
+# 硬件设计文档索引 · 多厂商官方技术文档
 
 **在线访问：<https://changshiyu12138.github.io/ee-docs-index/>**
 
-一份从 TI、Nexperia（安世半导体）、ADI、ST、NXP、Renesas、Microchip 七家官网里筛出来的技术文档索引，做成一个可以直接打开的网页。
+一份从 TI、Nexperia（安世半导体）、ADI、ST、NXP、Renesas、Microchip、Infineon、onsemi、Wolfspeed、ROHM、MPS 十二家官网里筛出来的技术文档索引，做成一个可以直接打开的网页。
 
 本地打开方式：双击 `index.html`。不需要服务器、不需要联网（除了点文档链接时）。
 
@@ -27,33 +27,44 @@
 | 厂商 | 篇数 | 主要构成 |
 |---|---:|---|
 | TI | 161 | SLYT 123、SLAA 9、SLYY 6、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
-| Nexperia | 47 | AN9xxxx 器件级设计指南、AN5xxxx 应用设计笔记、AN11xxx 早期应用笔记 |
+| Nexperia | 226 | 原有 47 篇 + 官方 Documentation Center 缺口 175 篇 + 2 篇手册种子 + 2 个官方索引页 |
 | ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
 | ST | 23 | MCU、模拟与功率基础应用笔记，加 ESD Documentation 专题 10 篇 |
 | NXP | 29 | 原有通用硬件文档，加 General Device Technology Application Notes 官方表 18 条（4 条重叠） |
 | Renesas | 20 | 官方 Document Search / MCP 检索出的跨产品硬件方法论专题集合 |
 | Microchip | 24 | 原有通用硬件文档，加 Analog and Interface Guide Volume 1 目录 10 篇 |
-| **合计** | **356** | **20 个技术方向** |
+| Infineon | 65 | PSoC 6 / PSoC 4 / CoolSiC 官方应用笔记索引全量 + 功率器件种子 + 3 个索引页 |
+| onsemi | 33 | System Solution Guides 官方索引 32 篇 + 索引页 |
+| Wolfspeed | 40 | Knowledge Center 128 条中保留的 36 篇工程文档 + 3 篇官方 PDF + 索引页 |
+| ROHM | 46 | Tech Web 官方下载索引 31 篇 + 14 篇专题文章 + 索引页 |
+| MPS | 73 | Application Notes 官方索引 72 篇 + 索引页 |
+| **合计** | **792** | **20 个技术方向** |
 
-其中 **4 篇需要厂商账号登录**才能下载（TI 的电子书类），卡片上标了「🔒 需登录」，页面顶部也统计了数量。登录是免费的，注册一下即可——这类文档本身质量很高，值得。
+其中 **36 篇需要厂商账号登录或接受许可**才能下载完整版（TI 电子书 4 篇、onsemi SSG 32 篇），卡片上标了「🔒 需登录」。onsemi 已额外保留可免费打开的 Preview PDF。
 
 ## 官方索引来源说明
 
-原有 TI、Nexperia、ADI 的索引对照见 [官方索引说明](docs/official-indexes.md)。本轮新增四家的来源与取舍如下：
+原有 TI、Nexperia、ADI 的索引对照见 [官方索引说明](docs/official-indexes.md)。本轮新增厂商的来源与取舍如下：
 
 - **ST**：没有统一精选索引，采用官方 **ESD protection - Documentation** 专题集合，纳入其中 10 篇技术文档。详见 [ST 官方索引来源](docs/st-index-source.md)。
 - **NXP**：采用官方 **General Device Technology Application Notes** 表格，18/18 全部收录。详见 [NXP 官方索引来源](docs/nxp-index-source.md)。
 - **Renesas**：没有统一精选索引，采用官方 **Document Search / MCP `search_documents`** 构建跨产品硬件方法论专题集合，共 20 篇。详见 [Renesas 官方索引来源](docs/renesas-index-source.md)。
 - **Microchip**：采用官方 **Analog and Interface Guide – Volume 1（DS00924B）** 目录，10/10 全部收录。详见 [Microchip 官方索引来源](docs/microchip-index-source.md)。
+- **Infineon**：PSoC 6 26 条、PSoC 4 21 条、CoolSiC 2 条官方应用笔记表全量解析，去重后 48 篇。
+- **onsemi**：System Solution Guides 官方索引 32/32 全量收录。
+- **Wolfspeed**：Knowledge Center 128 条中保留 36 篇工程文档，其余 92 条在 manifest 记录剔除原因。
+- **ROHM**：Tech Web 官方 Download Technical Documents 31/31 全量收录。
+- **MPS**：Application Notes 官方总表 72/72 全量收录。
+- **Nexperia**：Documentation Center REST 索引 222 条，176 个缺口全部有归宿；IAN 精选 13/13 已覆盖。
 
 ## 链接可信度
 
 索引里每一条链接都经过**实际请求验证**，不是凭记忆或搜索摘要写的：
 
-- 原有 260 条都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
-- 本轮新增 96 条已集成；官方重点清单的复验结果为 ST 23/23、NXP General Device Technology 18/18、Renesas 20/20、Microchip Analog and Interface Guide 10/10，均返回 `200` 或 `206` 且 `Content-Type: application/pdf`；NXP 与 Microchip 的其余基础条目作为已校验数据保留。
-- 那 4 篇需登录的，验证结果是「302 跳转到 login.ti.com」——这恰好证明**文档存在且只是被登录墙挡住**，不是死链。不存在的编号会返回 404。
-- 英文标题优先从 PDF 自身的元数据里读取；元数据不可靠时（如老文档显示 `Introduction`），再核对 PDF 封面/正文。需登录的 4 篇读不到 PDF，标题通过多个独立来源交叉确认。
+- 全部 792 条都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
+- TI 的 4 篇电子书验证结果为「302 跳转到 login.ti.com」；onsemi 的 32 篇 SSG 完整版需登录，已保留可免费打开的 Preview PDF。
+- 英文标题优先从 PDF 自身的元数据读取；元数据不可靠时再核对 PDF 封面/正文或官方页面标题。
+- 各厂商官方索引的条目总数、保留/剔除原因与逐条映射保存在 `data/*-index-manifest.json`。
 - 验证脚本保留在 `tools/` 里，文档更新后可以重跑。
 
 ## 网页功能
@@ -67,12 +78,12 @@
 
 ### 中文精读页（二级界面）
 
-点任意卡片的标题，进入 `viewer.html` 阅读页。**356 篇全部覆盖**，每篇包含：
+点任意卡片的标题，进入 `viewer.html` 阅读页。**792 篇全部覆盖**，每篇包含：
 
 - **这篇讲什么** —— 文档到底在解决什么问题
-- **关键结论** —— 3～5 条能直接拿去用的判断（全站合计 1623 条）
-- **术语对照** —— 这篇里的英文术语 → 中文（全站合计 1475 条）
-- **怎么读** —— 时间有限时先看哪几节（全站合计 1068 步）
+- **关键结论** —— 3～5 条能直接拿去用的判断（全站合计 3529 条）
+- **术语对照** —— 这篇里的英文术语 → 中文（全站合计 3206 条）
+- **怎么读** —— 时间有限时先看哪几节（全站合计 2226 步）
 - 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
 
 ## 目录结构
@@ -91,21 +102,23 @@ ee-docs-index/
 │   ├── ti-adj-*.json    ADJ 期刊文章补全批次
 │   ├── ti-slaa.json     SLAA 应用报告精选
 │   ├── ti-slod.json     SLOD 设计手册补遗
+│   ├── infineon*.json   Infineon 官方索引与文档
+│   ├── onsemi*.json     onsemi SSG 索引与文档
+│   ├── wolfspeed*.json  Wolfspeed Knowledge Center 索引与文档
+│   ├── rohm*.json       ROHM Tech Web 索引与文档
+│   ├── mps*.json        MPS Application Notes 索引与文档
 │   ├── nxp.json         安世数据（主）
 │   ├── nxp-extra.json   安世数据（补）
+│   ├── nxp-handbooks.json 安世官方文档中心缺口全量
+│   ├── nxp-index.json   安世官方索引页
 │   ├── nxp-vendor.json   NXP 官方通用技术表与原有条目
 │   ├── st.json           ST 基础应用笔记与 ESD 专题
 │   ├── renesas.json      Renesas 硬件方法论专题集合
 │   ├── microchip.json    Microchip 基础文档与 Analog/Interface Guide 章节
 │   ├── adi-mt.json      ADI 的 MT 系列教程
 │   ├── adi.json         ADI 其他文档
-│   ├── digest-adi.json   中文精读（ADI 部分）
-│   ├── digest-txn.json   中文精读（TI / 安世部分）
-│   ├── digest-a1..a16.json 中文精读（其余批次）
-│   ├── digest-st.json    中文精读（ST）
-│   ├── digest-nxp.json   中文精读（NXP）
-│   ├── digest-renesas.json 中文精读（Renesas）
-│   ├── digest-microchip.json 中文精读（Microchip）
+│   ├── digest-*.json    中文精读（按厂商/批次）
+│   ├── *-index-manifest.json 官方索引来源、条目与覆盖映射
 │   ├── slyt778-checklist.json SLYT778 早期解析清单
 │   ├── slyt778-map.json SLYT778 官方索引→编号映射（权威版）
 │   ├── curated.json     「先读这 17 篇」的选择与短评
@@ -167,8 +180,9 @@ node tools/pdfinfo.mjs urls.txt
 ## 已知限制
 
 - **原版 PDF 无法内嵌**：部分厂商（如 TI、ADI、安世）设置了 `X-Frame-Options` 或 `Content-Security-Policy: frame-ancestors`，禁止第三方页面嵌入；TI 和 ADI 也不返回 `Access-Control-Allow-Origin`，浏览器拿不到 PDF 字节流，所以没法用 PDF.js 自己渲染、再叠加译文并同步滚动。原文只能在新标签页打开，中文部分以「精读」形式提供。
-- **精读不是全文翻译**：356 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
+- **精读不是全文翻译**：792 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
 - **TI 的登录墙**：Circuit Cookbook、LDO Basics 这类电子书需要免费 myTI 账号，点开会先跳到登录页，登录后自动回到文档。卡片上有「🔒 需登录」标记，页面顶部统计了总数。
+- **onsemi 的完整版门控**：32 篇 System Solution Guide 完整版需登录或接受许可；索引同时保留官方 Preview PDF，阅读页提供「打开预览 PDF」按钮。
 - **ADI**：《Linear Circuit Design Handbook》《Op Amp Applications Handbook》官网只提供分章 PDF，且部分用子集字体，机读不出章节名，所以只收了能确认标题的章节。
 - **安世**：官网对脚本抓取有 WAF 拦截，但**用浏览器打开完全正常**，链接本身没问题。
 - **Microchip 合集章节**：Analog and Interface Guide Volume 1 的 10 篇文章共享同一个 PDF，URL 用 `#page=` 区分；构建去重会保留这些片段。

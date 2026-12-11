@@ -1,0 +1,38 @@
+{
+  "vendor": "Infineon",
+  "vendorFull": "Infineon Technologies",
+  "site": "https://www.infineon.com",
+  "intro": "英飞凌官方应用笔记索引页，覆盖 PSoC 6、PSoC 4 与 CoolSiC 产品平台；适合按平台查全部应用笔记，再进入具体文档。",
+  "docs": [
+    {
+      "id": "IFX-INDEX-PSOC6",
+      "title": "PSoC 6 application notes",
+      "titleZh": "PSoC 6 官方应用笔记索引",
+      "type": "系列教程",
+      "topics": ["MCU与嵌入式", "接口"],
+      "level": "入门",
+      "why": "官方表格列出 PSoC 6 平台全部应用笔记，每条带标题、HTML 说明与 PDF 入口。适合按外设、连接、安全或低功耗需求整批查资料。",
+      "url": "https://documentation.infineon.com/psoc6/docs/qvm1650961668471"
+    },
+    {
+      "id": "IFX-INDEX-PSOC4",
+      "title": "PSoC 4 application notes",
+      "titleZh": "PSoC 4 官方应用笔记索引",
+      "type": "系列教程",
+      "topics": ["MCU与嵌入式", "接口"],
+      "level": "入门",
+      "why": "PSoC 4 平台的官方应用笔记总表，覆盖 GPIO、定时器、ADC、BLE、CapSense 与低功耗等主题，适合从平台需求反查文档。",
+      "url": "https://documentation.infineon.com/psoc4/docs/udm1702048029520"
+    },
+    {
+      "id": "IFX-INDEX-COOLSIC",
+      "title": "CoolSiC application notes",
+      "titleZh": "CoolSiC 官方应用笔记索引",
+      "type": "系列教程",
+      "topics": ["宽禁带", "MOSFET", "电源"],
+      "level": "进阶",
+      "why": "CoolSiC 功率器件平台的官方应用笔记入口，数量不多但集中在 SiC 驱动、布局与系统设计，适合作为宽禁带文档导航。",
+      "url": "https://documentation.infineon.com/atv-high-power/docs/ghn1762750305813"
+    }
+  ]
+}

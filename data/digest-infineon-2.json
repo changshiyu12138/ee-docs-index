@@ -1,0 +1,254 @@
+{
+  "IFX-027": {
+    "summary": "文档解释 PSoC 6 的中断架构、NVIC/WIC 工作机制，以及 PSoC Creator、ModusToolbox 和 PDL 的配置方法，并进一步讨论中断延迟、代码优化和调试。适合从“能触发”做到“低延迟、可嵌套、可唤醒”的工程实现。",
+    "points": [
+      "CM4 与 CM0+ 各有 NVIC，负责使能、优先级和嵌套中断",
+      "WIC 在 CPU 进入睡眠或深睡时保持有效，可用于低功耗唤醒",
+      "ISR 应尽量短，及时清除外设标志并把重任务交给主循环",
+      "中断优先级和分组需要结合实时性、外设速率和双核分工规划",
+      "延迟来源包括入口开销、抢占、共享资源等待和外设响应"
+    ],
+    "glossary": [
+      { "en": "NVIC", "zh": "嵌套向量中断控制器" },
+      { "en": "WIC (wakeup interrupt controller)", "zh": "唤醒中断控制器" },
+      { "en": "ISR", "zh": "中断服务程序" },
+      { "en": "exception", "zh": "CPU 异常事件" }
+    ],
+    "howto": [
+      "先读 NVIC/WIC 架构，确认中断目标核心和唤醒路径",
+      "再按工具章节配置触发、优先级和 ISR",
+      "最后用延迟与调试章节检查实时性和标志清除"
+    ]
+  },
+  "IFX-028": {
+    "summary": "这是 PSoC 6 硬件设计的核心指南，覆盖封装、电源域、Buck 元件、时钟、复位、I/O、编程调试、模拟模块、CAPSENSE 和 BLE 天线。它把原理图器件选择与软件配置放在同一套硬件约束下。",
+    "points": [
+      "封装选择要同时考虑引脚数、板尺寸、PCB 规则、散热和机械稳定性",
+      "PSoC 6 支持 1.7–3.6 V 单电源，但模拟、数字和射频电源域需分别处理",
+      "文档推荐片内 Buck 使用 2.2 µH 电感且 DCR 低于 0.2 Ω，并按核心电压选择输出电容",
+      "时钟、复位和调试端口必须与软件配置一致，否则会出现启动或下载问题",
+      "BLE 天线、CAPSENSE 和模拟走线需要独立规划，不能沿用普通数字 I/O 布局"
+    ],
+    "glossary": [
+      { "en": "VCCD", "zh": "数字核心电源引脚" },
+      { "en": "VBUCK", "zh": "片内降压转换器输出" },
+      { "en": "SWD", "zh": "串行调试接口" },
+      { "en": "BLE antenna", "zh": "蓝牙低功耗天线" }
+    ],
+    "howto": [
+      "先读封装与电源章节，确定原理图骨架",
+      "再读时钟、复位、I/O 和调试接口，完成最小系统",
+      "最后按模拟、CAPSENSE 和天线章节检查 PCB 布局"
+    ]
+  },
+  "IFX-029": {
+    "summary": "文档说明如何把 PSoC Creator 生成的 PSoC 6 代码导入第三方 IDE，发挥硬件配置工具与既有软件流程各自优势。内容涉及 PDL 的 IDE 中立性、导出方式、后处理和双核工程组织。",
+    "points": [
+      "PDL 提供 IDE 中立的 API，生成代码可作为第三方工具的硬件初始化基础",
+      "PSoC Creator 负责引脚、时钟、中断和外设配置，第三方 IDE 可专注应用开发",
+      "不同导出路径在文件组织、后处理和调试脚本上存在差异",
+      "cymcuelftool 等后处理步骤可能影响最终镜像，需要纳入构建流程",
+      "双核代码导入后仍要明确 CM0+/CM4 的镜像、启动和链接关系"
+    ],
+    "glossary": [
+      { "en": "IDE", "zh": "集成开发环境" },
+      { "en": "PDL", "zh": "外设驱动库" },
+      { "en": "cymcuelftool", "zh": "PSoC 镜像后处理工具" },
+      { "en": "generated source", "zh": "工具生成的初始化代码" }
+    ],
+    "howto": [
+      "先比较 PSoC Creator 与 ModusToolbox 的工作流",
+      "再选择导出方式并导入目标 IDE",
+      "最后完成后处理、构建和双核调试脚本配置"
+    ]
+  },
+  "IFX-030": {
+    "summary": "这篇进阶文档从安全需求评估出发，讲解 PSoC 62/63 的启动流程、信任链、密钥对、镜像签名和应用执行，并配套安全应用模板。它把安全从“加个加密库”变成覆盖资产、密钥、启动和更新的系统设计。",
+    "points": [
+      "项目开始应先明确要保护的资产、攻击面和信任边界",
+      "PSoC 62/63 提供较灵活的安全配置，PSoC 64 则采用更固定的安全架构",
+      "信任链决定哪些软件块被验证，密钥对决定签名与验证关系",
+      "MCUboot、DFU 和双核模板可作为安全应用的工程起点",
+      "文档不覆盖侧信道攻击，真实产品还需单独评估实现与测试风险"
+    ],
+    "glossary": [
+      { "en": "Chain of Trust (CoT)", "zh": "信任链" },
+      { "en": "public/private key pair", "zh": "公私钥对" },
+      { "en": "MCUboot", "zh": "安全启动与更新引导程序" },
+      { "en": "side-channel attack", "zh": "侧信道攻击" }
+    ],
+    "howto": [
+      "先做安全需求与资产分析",
+      "再读启动、信任链和镜像签名流程",
+      "最后基于 CE234992 模板整合启动、DFU 和双核应用"
+    ]
+  },
+  "IFX-031": {
+    "summary": "文档介绍 PSoC 6 设备固件更新 SDK，覆盖 DFU 基本概念、主机/目标模型、API、Flash 更新流程和多种引导加载示例。它特别区分 DFU 与上电启动，适合设计可现场升级的嵌入式产品。",
+    "points": [
+      "DFU 解决现场固件更新，不能与 MCU 上电启动流程混为一谈",
+      "系统由提供镜像的主机和执行 Flash 更新的目标组成",
+      "SDK 覆盖 UART、I2C、SPI 和 BLE 等传输通道",
+      "引导程序、应用镜像和 Flash 分区需要统一规划",
+      "更新过程应结合校验、恢复和异常掉电策略设计"
+    ],
+    "glossary": [
+      { "en": "DFU (device firmware update)", "zh": "设备固件更新" },
+      { "en": "bootloader", "zh": "引导加载程序" },
+      { "en": "host / target", "zh": "更新主机 / 目标器件" },
+      { "en": "firmware image", "zh": "固件镜像" }
+    ],
+    "howto": [
+      "先读 DFU 与启动的区别及主机目标模型",
+      "再按传输通道选择 SDK 示例并规划 Flash 分区",
+      "最后验证镜像传输、校验和升级失败恢复"
+    ]
+  },
+  "IFX-032": {
+    "summary": "这篇文档面向 Infineon 合作伙伴，说明如何把代码示例、中间件和 BSP 接入 ModusToolbox 生态。它覆盖伙伴资格、内容类型、仓库组织和授权方式，适合理解平台化软件供应链的边界。",
+    "points": [
+      "ModusToolbox & Friends 通过伙伴网络扩展平台软件能力",
+      "伙伴保留自身软件许可和商业模式，不被平台统一授权",
+      "可贡献内容主要包括代码示例、中间件和 BSP",
+      "代码示例、BSP 与库依赖通过 Git 仓库和清单组织",
+      "接入前应明确版本、依赖、质量和使用许可"
+    ],
+    "glossary": [
+      { "en": "BSP", "zh": "板级支持包" },
+      { "en": "middleware", "zh": "中间件" },
+      { "en": "code example", "zh": "代码示例" },
+      { "en": "manifest", "zh": "依赖清单文件" }
+    ],
+    "howto": [
+      "先读伙伴计划和三类软件内容",
+      "再确定仓库、依赖和许可组织方式",
+      "最后按平台工具完成打包、验证和发布"
+    ]
+  },
+  "IFX-033": {
+    "summary": "文档介绍 PSoC 6 的 ETM 指令跟踪和 ITM 仪表跟踪，包括 Arm trace 架构、软硬件需求、ModusToolbox 配置以及导出到 IAR/Keil 的流程。适合做性能分析、时序调试和低干扰问题定位。",
+    "points": [
+      "ETM 记录指令执行，ITM 输出软件和硬件仪表数据",
+      "trace 架构由 source、sink 和 link 组成，需要完整配置",
+      "时间戳和周期计数可用于函数级性能分析",
+      "相比断点或打印，trace 对程序流干扰更小",
+      "第三方 IDE 的调试脚本和跟踪端口配置是落地关键"
+    ],
+    "glossary": [
+      { "en": "ETM", "zh": "嵌入式跟踪宏单元" },
+      { "en": "ITM", "zh": "仪表跟踪宏单元" },
+      { "en": "trace sink", "zh": "跟踪数据存储或输出单元" },
+      { "en": "SWO", "zh": "串行线输出" }
+    ],
+    "howto": [
+      "先读 trace 架构，区分 ETM 与 ITM 数据",
+      "再在 ModusToolbox 中启用跟踪并配置硬件",
+      "最后导出到 IAR/Keil 完成采集和性能分析"
+    ]
+  },
+  "IFX-034": {
+    "summary": "文档讲解如何用 BSP Assistant 为自定义 Infineon 板卡创建 ModusToolbox 3.x BSP，覆盖 BSP 结构、依赖、PDL/HAL 和迁移注意事项。适合把评估板示例迁移到自己的硬件。",
+    "points": [
+      "BSP 是描述目标板硬件、软件和依赖的文件集合",
+      "BSP Assistant 提供 GUI 和 CLI 两种创建与管理方式",
+      "自定义 BSP 通过 .mtbx 等依赖文件锁定所需库",
+      "PDL 提供低层外设 API，HAL 提供跨系列高层接口",
+      "ModusToolbox 3.x 应用不能简单回退到旧版本，迁移需重新验证"
+    ],
+    "glossary": [
+      { "en": "BSP (board support package)", "zh": "板级支持包" },
+      { "en": "BSP Assistant", "zh": "BSP 创建与管理工具" },
+      { "en": ".mtbx", "zh": "BSP 依赖描述文件" },
+      { "en": "HAL", "zh": "硬件抽象层" }
+    ],
+    "howto": [
+      "先读 BSP 结构和硬件/软件边界",
+      "再用 BSP Assistant 创建或修改目标板 BSP",
+      "最后检查依赖、PDL/HAL 配置和版本兼容性"
+    ]
+  },
+  "IFX-035": {
+    "summary": "文档以 PSoC 6 与 CYW43xxx 的 Matter 门锁为例，介绍 Matter 的 IP 基础、节点/Fabric 模型、配网流程和 ModusToolbox 开发方法。适合把 Wi-Fi MCU 接入跨生态智能家居系统。",
+    "points": [
+      "Matter 基于 IPv6，可运行在 Wi-Fi、Thread 或以太网上",
+      "BLE 和 NFC 常用于新设备入网，控制数据走 IP 网络",
+      "Node、Fabric、Commissioner 和 Commissioning 是系统建模的核心概念",
+      "本地 IP 通信降低对云到云链路的依赖，提高互操作性",
+      "门锁示例把协议栈、凭证、设备模型和硬件功能连成完整产品流程"
+    ],
+    "glossary": [
+      { "en": "Matter", "zh": "智能家居互操作协议" },
+      { "en": "Fabric", "zh": "共享信任根的节点集合" },
+      { "en": "Commissioning", "zh": "设备入网与凭证分配过程" },
+      { "en": "Node", "zh": "可寻址的 Matter 实体" }
+    ],
+    "howto": [
+      "先读 Matter 分层、节点和 Fabric 模型",
+      "再按门锁示例配置 Wi-Fi、入网和设备模型",
+      "最后验证多生态控制、凭证和本地通信"
+    ]
+  },
+  "IFX-036": {
+    "summary": "文档说明如何把 PSoC 64 切换到 RMA 生命周期，涵盖 SECURE_CLAIMED 前置条件、RMA policy、敏感数据擦除和绑定 DIE_ID 的 JWT。RMA 转变不可逆，必须在寄回分析前完成策略验证。",
+    "points": [
+      "TransitionToRMA 只在 SECURE_CLAIMED 阶段有效",
+      "生命周期由 eFuse 一次性编程位控制，转变不可逆",
+      "RMA policy 要预先定义密钥和需要擦除的敏感 Flash 区域",
+      "签名 JWT 与器件 DIE_ID 绑定，不能用于其他器件",
+      "进入 RMA 后用户代码不再执行，等待 OpenRMA 系统调用"
+    ],
+    "glossary": [
+      { "en": "RMA", "zh": "退货授权与失效分析流程" },
+      { "en": "JWT", "zh": "JSON Web Token" },
+      { "en": "DIE_ID", "zh": "芯片唯一标识" },
+      { "en": "SYS-AP", "zh": "系统访问端口" }
+    ],
+    "howto": [
+      "先读生命周期和 RMA policy，确认不可逆边界",
+      "再配置敏感区域擦除和 JWT 生成",
+      "最后按应用或 SYS-AP 路径执行 TransitionToRMA 并验证 OpenRMA"
+    ]
+  },
+  "IFX-037": {
+    "summary": "文档面向 PSoC 61/62/63，介绍生成 RMA 证书、读取器件唯一 ID、执行 TransitionToRMA 和 OpenRMA 的完整流程。与 PSoC 64 相比，它使用 RMA 证书并允许在 SECURE 或 SECURE_WITH_DEBUG 阶段发起。",
+    "points": [
+      "TransitionToRMA 在 SECURE 或 SECURE_WITH_DEBUG 阶段有效",
+      "RMA 证书基于器件唯一 ID 和密钥对生成，必须与设备匹配",
+      "进入 RMA 前需先擦除敏感代码和数据",
+      "可通过现有应用或专用镜像读取 ID 并调用特殊命令",
+      "RMA 后不执行用户 Flash，OpenRMA 需要同一证书"
+    ],
+    "glossary": [
+      { "en": "RMA certificate", "zh": "退货授权证书" },
+      { "en": "SFlash", "zh": "安全闪存" },
+      { "en": "OpenRMA", "zh": "打开 RMA 模式的系统调用" },
+      { "en": "unique device ID", "zh": "器件唯一标识" }
+    ],
+    "howto": [
+      "先读生命周期和证书前置条件",
+      "再生成证书并读取器件唯一 ID",
+      "最后执行 TransitionToRMA/OpenRMA 并确认敏感数据已擦除"
+    ]
+  },
+  "IFX-038": {
+    "summary": "文档以 PSoC 64 的 Blinky 安全示例为入口，讲解不可变 ROM 启动、M0+ 安全引导程序验证 M4 应用、密钥与策略注入以及镜像签名。它展示了从 provisioning 到安全启动执行的完整链路。",
+    "points": [
+      "PSoC 64 的 M0+ 运行安全引导程序，M4 运行用户应用",
+      "工厂不可变启动代码先验证 Infineon 引导程序，再验证用户镜像",
+      "设备必须先注入密钥、策略和证书，才能运行签名固件",
+      "P-256 ECC 密钥对用于镜像签名与验证",
+      "签名验证失败时设备应拒绝启动，而不是回退到未验证代码"
+    ],
+    "glossary": [
+      { "en": "Root of Trust (RoT)", "zh": "信任根" },
+      { "en": "provisioning", "zh": "安全资产注入" },
+      { "en": "JWT", "zh": "JSON Web Token" },
+      { "en": "policy", "zh": "设备安全策略" }
+    ],
+    "howto": [
+      "先读安全启动链和 M0+/M4 分工",
+      "再按工具指南生成密钥、策略和签名镜像",
+      "最后完成 provisioning、编程与 Blinky 启动验证"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "vendor": "Nexperia",
+  "vendorFull": "Nexperia（安世半导体）",
+  "site": "https://www.nexperia.com",
+  "intro": "Nexperia 官方文档中心与 IAN 精选索引，覆盖应用笔记、用户手册、白皮书及交互式应用笔记。",
+  "docs": [
+    {
+      "id": "NXP-DOC-INDEX",
+      "title": "Documentation Center",
+      "titleZh": "Nexperia 官方文档中心索引",
+      "type": "系列教程",
+      "topics": ["分立器件", "MOSFET", "ESD与浪涌"],
+      "level": "入门",
+      "why": "官方文档中心汇总应用笔记、用户手册与白皮书，可按类型、分类和语言筛选。适合查 ESD、MOSFET、BJT、二极管与逻辑器件的官方资料。",
+      "url": "https://www.nexperia.com/documentation-center.html?searchSubcategory=application_note_user_manual_paper"
+    },
+    {
+      "id": "NXP-IAN-INDEX",
+      "title": "Interactive Application Notes",
+      "titleZh": "Nexperia IAN 交互式应用笔记精选索引",
+      "type": "系列教程",
+      "topics": ["汽车电子", "电源管理", "MOSFET"],
+      "level": "入门",
+      "why": "官方精选的 13 篇交互式应用笔记，覆盖汽车电源、LED、电磁阀、电机、MOSFET 与电热模型，适合作为入门与方案评估的导航。",
+      "url": "https://www.nexperia.com/applications/interactive-app-notes/application-notes"
+    }
+  ]
+}

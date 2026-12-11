@@ -1,0 +1,182 @@
+{
+  "IFX-INDEX-PSOC6": {
+    "summary": "这是 PSoC 6 平台应用笔记的官方总表，按文档编号列出全部笔记，并提供 HTML 说明与 PDF 下载。它的价值不是某一篇技术结论，而是让你按平台、外设或功能需求系统查资料，避免漏掉官方已有方案。",
+    "points": [
+      "索引覆盖 PSoC 6 平台全部应用笔记，条目会随平台更新",
+      "每条同时提供 HTML 与 PDF，HTML 适合快速浏览，PDF 适合归档",
+      "应按外设、连接、安全、低功耗等需求整批检索，而不是只搜单颗芯片",
+      "与 PSoC 4、CoolSiC 索引分开，查资料时要先确认产品平台"
+    ],
+    "glossary": [
+      { "en": "application note index", "zh": "应用笔记索引" },
+      { "en": "PSoC 6", "zh": "PSoC 6 微控制器平台" },
+      { "en": "HTML documentation", "zh": "HTML 在线文档" },
+      { "en": "PDF download", "zh": "PDF 下载" }
+    ],
+    "howto": [
+      "先按自己要做的功能在索引中找关键词，如 DMA、BLE、CapSense",
+      "先读 HTML 说明判断是否适用，再下载 PDF 精读",
+      "把常用笔记编号加入项目资料清单，方便后续复查"
+    ]
+  },
+  "IFX-INDEX-PSOC4": {
+    "summary": "PSoC 4 平台的官方应用笔记总表，覆盖 GPIO、定时器、ADC、蓝牙、CapSense 与低功耗等主题。适合从平台需求反查官方实现，而不是从零设计每个外设。",
+    "points": [
+      "索引条目与 PSoC 4 硬件外设和软件组件直接对应",
+      "HTML 与 PDF 双格式，便于快速评估与深入阅读",
+      "部分笔记与 PSoC 6 重复，查重后可复用原理",
+      "平台专用笔记需结合具体器件手册确认寄存器与外设能力"
+    ],
+    "glossary": [
+      { "en": "PSoC 4", "zh": "PSoC 4 微控制器平台" },
+      { "en": "CapSense", "zh": "电容式触摸感应" },
+      { "en": "BLE", "zh": "低功耗蓝牙" },
+      { "en": "low-power design", "zh": "低功耗设计" }
+    ],
+    "howto": [
+      "先确定自己使用的 PSoC 4 器件与外设组合",
+      "用索引按功能找笔记，再对照器件手册",
+      "与 PSoC 6 索引交叉阅读，可迁移许多通用设计方法"
+    ]
+  },
+  "IFX-INDEX-COOLSIC": {
+    "summary": "CoolSiC 官方应用笔记入口，数量不多但集中在 SiC 功率器件的驱动、布局与系统设计。适合作为宽禁带功率电子的导航页，再进入具体应用笔记。",
+    "points": [
+      "索引只覆盖 CoolSiC 平台，不代表 Infineon 全部功率文档",
+      "条目以 HTML 文档为主，适合在线查阅",
+      "SiC 驱动与布局经验不能直接照搬硅 MOSFET",
+      "应结合具体器件 datasheet 确认栅压、热阻与驱动条件"
+    ],
+    "glossary": [
+      { "en": "CoolSiC", "zh": "英飞凌 CoolSiC 碳化硅器件平台" },
+      { "en": "SiC MOSFET", "zh": "碳化硅 MOSFET" },
+      { "en": "gate drive", "zh": "栅极驱动" },
+      { "en": "PCB layout", "zh": "PCB 布局" }
+    ],
+    "howto": [
+      "先按驱动、布局或系统设计主题浏览索引",
+      "再对照具体 SiC 器件的 datasheet",
+      "与 IFX-003/004/011 等 GaN/SiC 设计指南配合阅读"
+    ]
+  },
+  "ONS-SSG-INDEX": {
+    "summary": "onsemi System Solution Guides 的官方总索引，按汽车、工业、能源基础设施、计算通信、智慧楼宇与消费应用分类。每份 SSG 都从系统架构讲到器件选型、驱动保护、热与 EMC。",
+    "points": [
+      "32 份指南覆盖整车、电驱、充电、光伏、储能、电机、照明、摄像与 AI 数据中心等场景",
+      "SSG 是系统级入口，适合先建立整机框图再下钻器件资料",
+      "完整版通常需要账号或许可，预览 PDF 可先评估内容",
+      "不同指南中的器件推荐会随时间更新，落地前要核对当前型号"
+    ],
+    "glossary": [
+      { "en": "System Solution Guide (SSG)", "zh": "系统设计指南" },
+      { "en": "system architecture", "zh": "系统架构" },
+      { "en": "full version", "zh": "完整版" },
+      { "en": "preview PDF", "zh": "预览版 PDF" }
+    ],
+    "howto": [
+      "先按应用场景选一份最接近的 SSG",
+      "读系统框图与功率级，再按 BOM 查具体器件",
+      "完整版需登录时可先看预览，确认值得读再申请"
+    ]
+  },
+  "WOLF-KC-INDEX": {
+    "summary": "Wolfspeed Knowledge Center 的官方总入口，包含 SiC 器件设计、栅极驱动、PCB 布局、热设计、EMI、仿真与可靠性等技术文章和白皮书，也混有 webinar、新闻和营销内容。",
+    "points": [
+      "官方 sitemap 中约有 128 个英文条目，但并非全部都是技术文档",
+      "学习时应优先筛选技术文章、白皮书与应用笔记",
+      "索引适合按主题发现资料，具体结论仍要回到正文与器件手册",
+      "Webinar 和 thought leadership 可作为补充，但不应替代设计文档"
+    ],
+    "glossary": [
+      { "en": "Knowledge Center", "zh": "技术知识中心" },
+      { "en": "white paper", "zh": "白皮书" },
+      { "en": "application note", "zh": "应用笔记" },
+      { "en": "webinar", "zh": "网络研讨会" }
+    ],
+    "howto": [
+      "先按 SiC、gate drive、layout、thermal、EMI 等主题筛选",
+      "优先读技术文章和白皮书，再读具体产品文档",
+      "遇到营销或新闻条目可直接跳过，manifest 中已记录分类"
+    ]
+  },
+  "ROHM-DOC-INDEX": {
+    "summary": "ROHM Tech Web 的官方技术文档下载索引，按电源、EMC、传感器、热设计、元器件与通用电路设计分类。每个条目进入官方下载页，可获取手册或专题资料。",
+    "points": [
+      "索引包含 31 个官方技术文档条目，分类清晰",
+      "下载页可能需要填写简单信息，不是所有条目都有直接 PDF",
+      "Tech Web 文章与下载手册互补，前者讲专题，后者成体系",
+      "文档中的器件示例需结合当前 ROHM 产品手册核对"
+    ],
+    "glossary": [
+      { "en": "Tech Web", "zh": "ROHM 技术知识网站" },
+      { "en": "technical document", "zh": "技术文档" },
+      { "en": "download page", "zh": "下载页" },
+      { "en": "circuit design", "zh": "电路设计" }
+    ],
+    "howto": [
+      "先按电源、EMC 或热设计分类找手册",
+      "进入官方下载页获取资料后，再结合 Tech Web 专题文章",
+      "把常用手册加入项目资料库，避免每次重新检索"
+    ]
+  },
+  "MPS-AN-INDEX": {
+    "summary": "MPS 官方 Application Notes 总表，按电池、汽车、AC-DC、DC-DC、LED、电机与传感等分类，列出编号、适用器件、说明与链接。是系统查找 MPS 电源设计笔记的最高效入口。",
+    "points": [
+      "官方索引共 72 条记录，覆盖拓扑、控制、布局、保护、EMC 与热设计",
+      "AN029 在官方表中出现两个不同器件条目，应按器件而非编号区分",
+      "索引标题和分类可直接用于初筛，具体参数仍需读正文",
+      "应用笔记通常围绕 MPS 器件展开，但方法可迁移到同类设计"
+    ],
+    "glossary": [
+      { "en": "Application Note (AN)", "zh": "应用笔记" },
+      { "en": "part number", "zh": "器件型号" },
+      { "en": "topology", "zh": "拓扑" },
+      { "en": "design example", "zh": "设计实例" }
+    ],
+    "howto": [
+      "先按分类找自己的电源类型，再按器件或功能筛选",
+      "读笔记时优先看设计流程、公式与测试条件",
+      "遇到编号冲突时，用标题和器件型号区分"
+    ]
+  },
+  "NXP-DOC-INDEX": {
+    "summary": "Nexperia 官方文档中心，汇总应用笔记、用户手册与白皮书，可按类型、分类和语言筛选。是查 ESD、MOSFET、BJT、二极管、逻辑器件与汽车电子资料的总入口。",
+    "points": [
+      "官方 REST 索引约 222 条，去重后约 220 个名称",
+      "内容分为应用笔记、用户手册与白皮书，学习时应优先应用笔记和手册",
+      "部分文档有多个语言版本，英文通常是主版本",
+      "索引会更新，重要设计应记录文档编号与版本"
+    ],
+    "glossary": [
+      { "en": "Documentation Center", "zh": "文档中心" },
+      { "en": "user manual", "zh": "用户手册" },
+      { "en": "white paper", "zh": "白皮书" },
+      { "en": "application note", "zh": "应用笔记" }
+    ],
+    "howto": [
+      "先按文档类型与产品类别筛选",
+      "应用笔记适合学方法，用户手册适合查器件细节",
+      "把编号与版本加入项目 BOM 资料清单"
+    ]
+  },
+  "NXP-IAN-INDEX": {
+    "summary": "Nexperia 官方精选的 13 篇交互式应用笔记，覆盖汽车电源、LED、电磁阀、电机、MOSFET 与电热模型。交互式呈现适合快速理解电路与测试过程。",
+    "points": [
+      "IAN 是官方精选入口，数量少但覆盖典型应用",
+      "IAN50012 对应 AN90034 电热模型，不是 AN50012",
+      "交互式页面适合快速浏览，详细设计仍应结合 PDF 与 datasheet",
+      "13 篇内容均已在本索引中覆盖"
+    ],
+    "glossary": [
+      { "en": "Interactive Application Note (IAN)", "zh": "交互式应用笔记" },
+      { "en": "interactive document", "zh": "交互式文档" },
+      { "en": "electrothermal model", "zh": "电热模型" },
+      { "en": "application note", "zh": "应用笔记" }
+    ],
+    "howto": [
+      "先按汽车电源、电机或 MOSFET 主题选一篇",
+      "用交互页快速理解电路，再打开对应 PDF 精读",
+      "把 IAN 当作入门导航，而不是替代完整应用笔记"
+    ]
+  }
+}

@@ -142,6 +142,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
   html += '<div class="actions" style="--vc:' + vc(doc.vendor) + '">'
         + '<a class="btn" href="' + esc(doc.url) + '" target="_blank" rel="noopener">'
         + (doc.gated ? '登录后下载英文原版 ↗' : '打开英文原版 PDF ↗') + '</a>'
+        + (doc.previewUrl ? '<a class="btn" style="background:#4a4f5a" href="' + esc(doc.previewUrl) + '" target="_blank" rel="noopener">打开预览 PDF ↗</a>' : '')
         + '<label class="done"><input type="checkbox" id="rd" ' + (isRead?'checked':'') + '> 标记为已读</label>'
         + '</div>';
   html += '<p class="hint">厂商禁止跨域嵌入 PDF，所以原文在新标签页打开，这里只放中文精读。</p>';

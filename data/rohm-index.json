@@ -1,0 +1,18 @@
+{
+  "vendor": "ROHM",
+  "vendorFull": "ROHM Semiconductor",
+  "site": "https://www.rohm.com",
+  "intro": "ROHM Tech Web 官方技术文档下载索引，按电源、EMC、传感器、热设计、元器件与通用电路设计分类。",
+  "docs": [
+    {
+      "id": "ROHM-DOC-INDEX",
+      "title": "Download Technical Documents",
+      "titleZh": "ROHM Tech Web 官方技术文档索引",
+      "type": "系列教程",
+      "topics": ["电源", "EMC与信号完整性", "热与封装", "分立器件"],
+      "level": "入门",
+      "why": "官方把 31 份技术手册与专题资料按类别整理，每条进入官方下载页。适合按设计问题查手册，再结合 Tech Web 文章阅读。",
+      "url": "https://techweb.rohm.com/downloads/"
+    }
+  ]
+}

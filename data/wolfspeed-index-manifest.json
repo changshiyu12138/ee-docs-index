@@ -1,0 +1,2477 @@
+{
+  "source": {
+    "knowledgeCenter": "https://www.wolfspeed.com/knowledge-center/",
+    "sitemap": "https://www.wolfspeed.com/sitemap/sitemap-0.xml",
+    "method": "Official sitemap canonical URLs + per-article Gatsby page-data; official articleTypes collected from related-node metadata, with content/slug fallback where unavailable."
+  },
+  "total": 128,
+  "kept": 36,
+  "excluded": 92,
+  "counts": {
+    "keep": 36,
+    "exclude": 92,
+    "unresolvedType": 94
+  },
+  "entries": [
+    {
+      "slug": "powermakers-how-wolfspeeds-fayetteville-team-turns-silicon-carbide-expertise-into-customer-momentum",
+      "title": "PowerMakers: How Wolfspeed’s Fayetteville Team Turns Silicon Carbide Expertise into Customer Momentum",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/powermakers-how-wolfspeeds-fayetteville-team-turns-silicon-carbide-expertise-into-customer-momentum/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "PowerMakers",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "accelerating-industrial-e-mobility",
+      "title": "Accelerating Industrial E-mobility ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/accelerating-industrial-e-mobility/",
+      "officialType": "Case Study",
+      "decision": "exclude",
+      "reason": "official type: Case Study",
+      "topics": [
+        "Industrial E-Mobility",
+        "OBC & DC/DC Converters",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "More EV users are looking to gain the most of their batteries by leveraging the expanding charging networks around them – either to power their home, a local grid, another vehicle, or receive power from any of these loads via a bi-directional charger. This concept, aptly named Vehicle-to-Everything (V2X), is one way Stercom is enabling more accessible and efficient charging technologies with Wolfspeed Silicon Carbide.",
+      "error": ""
+    },
+    {
+      "slug": "amperesand-case-study",
+      "title": "A New Foundation for Critical Power Conversion",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/amperesand-case-study/",
+      "officialType": "Case Study",
+      "decision": "exclude",
+      "reason": "official type: Case Study",
+      "topics": [
+        "Power Modules",
+        "Solid-State Transformers"
+      ],
+      "cardCopy": "As AI scales, a greater lens is on the upstream power sources that are expected to keep up with rapidly expanding data center deployments. Amperesand is helping build the cornerstone of tomorrow’s grid by developing highly reliable, medium voltage (MV) SiC-based solid state transformers. Read more to learn how Amperesand and Wolfspeed partnered to make it happen. ",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeeds-300-mm-silicon-carbide-technology-as-a-materials-foundation-for-next-generation-ai-and-hpc-advanced-packaging",
+      "title": "Wolfspeed’s 300 mm Silicon Carbide Technology as a Materials Foundation for Next-Generation AI and HPC Advanced Packaging",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeeds-300-mm-silicon-carbide-technology-as-a-materials-foundation-for-next-generation-ai-and-hpc-advanced-packaging/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Artificial Intelligence",
+        "Powerful Perspectives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "powering-ai-with-reliable-silicon-carbide-based-solid-state-transformers",
+      "title": "Answering the call: Powering AI with reliable silicon carbide-based solid-state transformers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/powering-ai-with-reliable-silicon-carbide-based-solid-state-transformers/",
+      "officialType": "White Paper",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Artificial Intelligence",
+        "Solid-State Transformers"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "five-qualities-to-look-for-in-a-power-electronics-partner",
+      "title": "Five Qualities to Look for in a Power Electronics Partner",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/five-qualities-to-look-for-in-a-power-electronics-partner/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "Powerful Perspectives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "how-high-voltage-silicon-carbide-is-redefining-critical-power",
+      "title": "Beyond Silicon’s Limits: How High‑Voltage Silicon Carbide is Redefining Critical Power",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-high-voltage-silicon-carbide-is-redefining-critical-power/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "Artificial Intelligence",
+        "Powerful Perspectives",
+        "Silicon Carbide",
+        "Solid-State Transformers"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "engineering-for-outcomes-three-ways-wolfspeed-gen-5-achieves-real-world-performance",
+      "title": "Engineering for Outcomes: Three Ways Wolfspeed Gen 5 Achieves Real-World Performance",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/engineering-for-outcomes-three-ways-wolfspeed-gen-5-achieves-real-world-performance/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "Design Resources",
+        "Enterprise Power Supply",
+        "OBC & DC/DC Converters",
+        "Powerful Perspectives",
+        "Powertrain Inverters"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "designed-to-last-even-in-the-harshest-environments",
+      "title": "Designed to Last, Even in the Harshest Environments",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designed-to-last-even-in-the-harshest-environments/",
+      "officialType": "White Paper",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Aerospace & Defense",
+        "Design Resources",
+        "Durability"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "automation-in-action-how-teamwork-at-mvf-is-powering-quality-at-scale",
+      "title": "Automation in Action: How Teamwork at MVF is Powering Quality at Scale ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/automation-in-action-how-teamwork-at-mvf-is-powering-quality-at-scale/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "PowerMakers",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "designing-with-top-side-cooled-tsc-silicon-carbide-power-devices",
+      "title": "Designing with Top Side Cooled (TSC) Silicon Carbide Power Devices ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-top-side-cooled-tsc-silicon-carbide-power-devices/",
+      "officialType": "Technical Articles",
+      "decision": "keep",
+      "reason": "official type: Technical Articles.",
+      "topics": [
+        "Artificial Intelligence",
+        "Automotive",
+        "Design Resources",
+        "Industrial E-Mobility",
+        "MOSFETs"
+      ],
+      "cardCopy": "Improve thermal management and conserve power with Wolfspeed’s New TSC MOSFETs and Schottky diodes.",
+      "error": ""
+    },
+    {
+      "slug": "enhancing-system-durability-with-advanced-packaging-for-silicon-carbide",
+      "title": "Enhancing System Durability with Advanced Packaging for Silicon Carbide (SiC)",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/enhancing-system-durability-with-advanced-packaging-for-silicon-carbide/",
+      "officialType": "White Paper",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Durability",
+        "Technology & Design Resources"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "driving-the-next-era-of-electrification-wolfspeeds-nimble-customer-centric-approach",
+      "title": "Driving the Next Era of Electrification: Wolfspeed’s Nimble, Customer-Centric Approach",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/driving-the-next-era-of-electrification-wolfspeeds-nimble-customer-centric-approach/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "PowerMakers",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "driven-by-partnerships-turning-automotive-challenges-into-breakthroughs",
+      "title": "Driven by Partnerships: Turning Automotive Challenges into Breakthroughs ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/driven-by-partnerships-turning-automotive-challenges-into-breakthroughs/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "PowerMakers",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "the-power-of-reclaiming-technology-leadership",
+      "title": "The Power of Reclaiming Technology Leadership",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/the-power-of-reclaiming-technology-leadership/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Powerful Perspectives"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "sic-power-module-reliability-wolfspeed-power-cycling-and-lifetime-modeling-approach",
+      "title": "SiC Power Module Reliability: Wolfspeed’s Power Cycling and Lifetime Modeling Approach",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/sic-power-module-reliability-wolfspeed-power-cycling-and-lifetime-modeling-approach/",
+      "officialType": "White Paper",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Aerospace & Defense",
+        "Design Resources",
+        "Durability",
+        "Power Modules"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "add-miles-and-years-of-performance-to-your-next-800-v-ev-traction-inverter-platform",
+      "title": "Add Miles and Years of Performance to Your Next 800-V EV Traction Inverter Platform",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/add-miles-and-years-of-performance-to-your-next-800-v-ev-traction-inverter-platform/",
+      "officialType": "Blog",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Powertrain Inverters"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "inspiration-to-beat-hesitation-5-reasons-silicon-carbide-is-an-unstoppable-force",
+      "title": "Inspiration to Beat Hesitation: 5 Reasons Silicon Carbide is an Unstoppable Force",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/inspiration-to-beat-hesitation-5-reasons-silicon-carbide-is-an-unstoppable-force/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Powerful Perspectives"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "powering-progress-solving-complex-challenges-with-innovation-ai-and-purpose",
+      "title": "Powering Progress: Solving Complex Challenges with Innovation, AI and Purpose",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/powering-progress-solving-complex-challenges-with-innovation-ai-and-purpose/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "PowerMakers"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "breaking-the-mold-redefining-whats-possible-through-product-engineering",
+      "title": "Breaking the Mold: Redefining What’s Possible Through Product Engineering  ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/breaking-the-mold-redefining-whats-possible-through-product-engineering/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "PowerMakers"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "rooted-in-reliability-preventing-failures-and-building-trust",
+      "title": "Rooted in Reliability:  Preventing Failures and Building Trust ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/rooted-in-reliability-preventing-failures-and-building-trust/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "PowerMakers"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "maximizing-performance-of-1500-v-dc-bus-applications-with-the-2300-v-sic-modules",
+      "title": "Maximizing Performance of 1500 V DC Bus Applications with the 2300 V SiC Modules",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/maximizing-performance-of-1500-v-dc-bus-applications-with-the-2300-v-sic-modules/",
+      "officialType": "Webinars",
+      "decision": "exclude",
+      "reason": "official type: Webinars",
+      "topics": [
+        "Design Resources",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Power Modules",
+        "Renewable Energy",
+        "Solar - Commercial Applications",
+        "Solar - Residential Applications",
+        "Solar - Utility-Scale Applications"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "partnering-for-maximum-impact",
+      "title": "Partnering for Maximum Impact: An Interview with Ty McNutt, Director, Power Applications & Business Development, I&E, Wolfspeed",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/partnering-for-maximum-impact/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Powerful Perspectives"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "reimagine-auxiliary-power-supply-system-durability-cost-with-wolfspeed-1700v-mosfet-technology",
+      "title": "Reimagine Auxiliary Power Supply System Durability & Cost with Wolfspeed’s New 1700 V MOSFET Technology",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/reimagine-auxiliary-power-supply-system-durability-cost-with-wolfspeed-1700v-mosfet-technology/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Auxiliary Power Supplies",
+        "Fast Charging",
+        "MOSFETs",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "practical-tools-for-designing-with-silicon-carbide-in-industrial-motor-drives",
+      "title": "Practical Tools for Designing with Silicon Carbide in Industrial Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/practical-tools-for-designing-with-silicon-carbide-in-industrial-motor-drives/",
+      "officialType": "Blog",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Design Resources",
+        "Heat Pumps & Air Conditioning",
+        "Industrial",
+        "Industrial Motor Drives",
+        "MOSFETs",
+        "Power Modules",
+        "Servo Drives",
+        "SpeedFit Design Simulator",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Simplify, accelerate and de-risk the design process when designing industrial motor drives with silicon carbide and easily access IE4 and IE5 efficiency standards. ",
+      "error": ""
+    },
+    {
+      "slug": "gen-4-silicon-carbide-technology-redefining-performance-and-durability-in-high-power-applications",
+      "title": "Gen 4 Silicon Carbide Technology: Redefining Performance and Durability in High-Power Applications",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/gen-4-silicon-carbide-technology-redefining-performance-and-durability-in-high-power-applications/",
+      "officialType": "White Paper",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Artificial Intelligence",
+        "Automotive",
+        "Design Resources",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "Heat Pumps & Air Conditioning",
+        "Industrial",
+        "Industrial E-Mobility",
+        "Industrial Motor Drives",
+        "Medical / Scientific Equipment",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Power Supply",
+        "Powertrain Inverters",
+        "Railway",
+        "Renewable Energy",
+        "Servo Drives",
+        "Smart Grid Applications",
+        "Solar - Commercial Applications",
+        "Solar - Residential Applications",
+        "Solar - Utility-Scale Applications",
+        "Test & Production Equipment",
+        "Wind Inverters"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "waves-of-innovation-partnering-to-electrify-marine-mobility",
+      "title": "Waves of Innovation: Partnering to Electrify Marine Mobility",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/waves-of-innovation-partnering-to-electrify-marine-mobility/",
+      "officialType": "Thought Leadership",
+      "decision": "exclude",
+      "reason": "official type: Thought Leadership",
+      "topics": [
+        "Aerospace & Defense",
+        "Industrial E-Mobility",
+        "Powerful Perspectives"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "how-wolfspeed-power-modules-are-revolutionizing-3-phase-industrial-low-voltage-motor-drives",
+      "title": "How Wolfspeed Power Modules are Revolutionizing 3-Phase Industrial Low Voltage Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-wolfspeed-power-modules-are-revolutionizing-3-phase-industrial-low-voltage-motor-drives/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Industrial",
+        "Industrial Motor Drives",
+        "MOSFETs",
+        "Motors & Motion",
+        "Power Modules",
+        "Servo Drives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "revolutionizing-power-electronics-with-silicon-carbide-to-pioneer-sustainable-solutions",
+      "title": "Revolutionizing Power Electronics with Silicon Carbide to Pioneer Sustainable Solutions",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/revolutionizing-power-electronics-with-silicon-carbide-to-pioneer-sustainable-solutions/",
+      "officialType": "White Paper",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Renewable Energy"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "two-engineers-one-speedval-kit-unlock-the-power-of-silicon-carbide-in-industrial-motor-drives-with-speedval-kit",
+      "title": "Two Engineers, One SpeedVal™ Kit: Unlock the power of silicon carbide in Industrial Motor Drives with SpeedVal Kit",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/two-engineers-one-speedval-kit-unlock-the-power-of-silicon-carbide-in-industrial-motor-drives-with-speedval-kit/",
+      "officialType": "Webinars",
+      "decision": "exclude",
+      "reason": "official type: Webinars",
+      "topics": [
+        "Design Resources",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "Servo Drives",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Accelerate and de-risk the silicon carbide design process for three-phase industrial motor drives and meet leading efficiency standards with the SpeedVal™ Kit Three-Phase Motherboard.",
+      "error": ""
+    },
+    {
+      "slug": "keeping-the-lights-on-with-wolfspeed-sic",
+      "title": "Keeping the Lights on with Wolfspeed SiC: EPC flips the switch on modular, reliable grid-scale energy storage",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/keeping-the-lights-on-with-wolfspeed-sic/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Applications",
+        "Energy Storage Systems"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "beat-the-heat-this-summer-with-wolfspeed-sic-in-residential-commercial-air-conditioners-and-heat-pumps",
+      "title": "Beat the Heat This Summer with Wolfspeed SiC in Residential & Commercial Air Conditioners and Heat Pumps ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/beat-the-heat-this-summer-with-wolfspeed-sic-in-residential-commercial-air-conditioners-and-heat-pumps/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Design Resources",
+        "Heat Pumps & Air Conditioning",
+        "MOSFETs",
+        "Power Modules",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Silicon carbide is revolutionizing the heat pump and air conditioning industry by delivering unprecedented efficiency, enhanced durability, and superior performance in the most challenging of environments.",
+      "error": ""
+    },
+    {
+      "slug": "unboxing-the-25-kw-three-phase-inverter-reference-design",
+      "title": "Unboxing the 25 kW Three-Phase Inverter Reference Design",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/unboxing-the-25-kw-three-phase-inverter-reference-design/",
+      "officialType": "Videos",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Design Resources",
+        "Energy Storage Systems",
+        "Industrial Motor Drives",
+        "Power Modules",
+        "Smart Grid Applications",
+        "Solar - Commercial Applications"
+      ],
+      "cardCopy": "Join Wolfspeed Applications Engineer Chris New as he unboxes the 25 kW three-phase inverter reference design and demonstrates how to get started evaluating power electronic system performance right out of the box.",
+      "error": ""
+    },
+    {
+      "slug": "analyzing-transient-behavior-using-a-double-pulse-test-simulation-in-ltspice",
+      "title": "Analyzing Transient Behavior Using a Double Pulse Test Simulation in LTspice",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/analyzing-transient-behavior-using-a-double-pulse-test-simulation-in-ltspice/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Power Modules"
+      ],
+      "cardCopy": "See how Wolfspeed LTspice models can make designing with silicon carbide in power electronics systems more efficient, cost-effective, and accurate. Get started optimizing your system design, without the need for physical samples or test kits. ",
+      "error": ""
+    },
+    {
+      "slug": "care-abouts-and-proper-selection-of-gate-drive-solutions-for-silicon-carbide",
+      "title": "Care Abouts and Proper Selection of Gate Drive Solutions for Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/care-abouts-and-proper-selection-of-gate-drive-solutions-for-silicon-carbide/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Explore some of silicon carbide’s unique gate drive requirements, potential Wolfspeed solutions, and trade-offs to each. ",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-device-modeling",
+      "title": "Silicon Carbide Device Modeling",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-device-modeling/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Learn how designers new to silicon carbide can leverage Wolfspeed’s design support tools to generate models that solve system design challenges. During this session learn which Wolfspeed design tools are best suited to your application.",
+      "error": ""
+    },
+    {
+      "slug": "maximize-efficiency-in-isolated-dc-converters-for-ev-fast-charging-systems",
+      "title": "Maximize Efficiency in Isolated DC/DC Converters for EV Fast Charging Systems",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/maximize-efficiency-in-isolated-dc-converters-for-ev-fast-charging-systems/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Design Resources",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Power Modules"
+      ],
+      "cardCopy": "Designing with Silicon Carbide (SiC) for Electric Vehicle DC Fast Chargers.",
+      "error": ""
+    },
+    {
+      "slug": "simulate-designing-industrial-motor-drives-with-sic-using-speedfit-design-simulator",
+      "title": "Simulate Designing Industrial Motor Drives with SiC using SpeedFit® Design Simulator",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-designing-industrial-motor-drives-with-sic-using-speedfit-design-simulator/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "MOSFETs",
+        "Power Modules",
+        "Schottky Diodes",
+        "Servo Drives",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Use the SpeedFit® Design Simulator to design smaller and quieter industrial motor drive systems including industrial low voltage motor drives, servo drives, and compressors for heat pumps and air conditioners. ",
+      "error": ""
+    },
+    {
+      "slug": "power-modules-one-shortcut-to-emi-compliance",
+      "title": "Power modules: One shortcut to EMI compliance ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/power-modules-one-shortcut-to-emi-compliance/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Power Modules"
+      ],
+      "cardCopy": "The design and geometry of power modules enable EMI modeling which empowers designers to predict and understand their system’s EMI behavior early in the design process. ",
+      "error": ""
+    },
+    {
+      "slug": "benefits-and-tools-for-designing-with-sic-in-industrial-motor-drives",
+      "title": "Benefits and Tools For Designing with SiC in Industrial Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/benefits-and-tools-for-designing-with-sic-in-industrial-motor-drives/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Increasingly stringent efficiency regulations are driving increased adoption of silicon carbide in industrial motor drives. Learn how Wolfspeed’s new reference designs can simplify the transition from silicon to silicon carbide.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-wolfpack-power-module-press-in-process",
+      "title": "Wolfspeed WolfPACK® Power Module Press-In Process",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-wolfpack-power-module-press-in-process/",
+      "officialType": "Videos",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "Industrial",
+        "Industrial E-Mobility",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "Power Modules",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives",
+        "Silicon Carbide",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "In this video, we’ll walk you through the press-in and press-out process for Wolfspeed WolfPACK® silicon carbide power modules, which are available with and without pre-applied thermal interface material (TIM).",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-and-sinexcel-deliver-silicon-carbide-to-power-quality-solutions",
+      "title": "Wolfspeed modules enable Sinexcel to shrink power quality solutions by 50% and improve peak efficiency to 99%",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-and-sinexcel-deliver-silicon-carbide-to-power-quality-solutions/",
+      "officialType": "Case Study",
+      "decision": "exclude",
+      "reason": "official type: Case Study",
+      "topics": [
+        "Enterprise Power Supply",
+        "Industrial",
+        "Power Modules",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Wolfspeed is working with Shenzhen Sinexcel Electric Co., a global leading supplier of energy internet core power equipment and solutions, to supply Wolfspeed WolfPACK® silicon carbide power modules for next generation Active Power Filter (APF) and Static Var Generator (SVG) of Power Quality Solutions.",
+      "error": ""
+    },
+    {
+      "slug": "how-to-simulate-silicon-carbide-power-module-performance-with-ltspice",
+      "title": "How to Simulate Silicon Carbide Power Module Performance with LTspice",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-to-simulate-silicon-carbide-power-module-performance-with-ltspice/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Power Modules",
+        "Power Supply",
+        "Schottky Diodes",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Learn how to install and begin using Wolfspeed’s newest LTSpice models for our silicon carbide power modules. ",
+      "error": ""
+    },
+    {
+      "slug": "benefits-of-designing-with-wolfspeed-silicon-carbide-in-low-voltage-motor-drives",
+      "title": "Benefits of Designing with Wolfspeed Silicon Carbide in Low Voltage Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/benefits-of-designing-with-wolfspeed-silicon-carbide-in-low-voltage-motor-drives/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "Industrial",
+        "Industrial E-Mobility",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "Power Modules",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Wolfspeed evaluates SiC in industrial low voltage motor drives at three different power levels to evaluate efficiency improvements, and compares improvements realized when smaller heat sinks are combined with SiC. ",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-sic-transforms-solar-energy-infrastructure",
+      "title": "Wolfspeed SiC Transforms Solar Energy Infrastructure",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-sic-transforms-solar-energy-infrastructure/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "MOSFETs",
+        "Schottky Diodes",
+        "Solar - Commercial Applications",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Using Wolfspeed silicon carbide 650 V and 1200 V MOSFETs and Schottky diodes in residential, commercial, and industrial solar inverters and MPPT boosts enables up to 70% reduction in overall system losses while significantly reducing system size, weight and cost. ",
+      "error": ""
+    },
+    {
+      "slug": "whats-under-the-hood",
+      "title": "What’s Under the Hood?",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/whats-under-the-hood/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Automotive",
+        "Silicon Carbide",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Shine a light under the hoods of today's most advanced EVs and learn about the technology pushing the EV revolution ahead of the curve with Wolfspeed's \"What's Under the Hood?\" eBook that is designed to educate, inform and inspire electric vehicle designers and drivers. ",
+      "error": ""
+    },
+    {
+      "slug": "design-next-generation-data-center-cooling-systems-with-silicon-carbide",
+      "title": "Design Next-Generation Data Center Cooling Systems with Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-next-generation-data-center-cooling-systems-with-silicon-carbide/",
+      "officialType": "Technical Articles",
+      "decision": "keep",
+      "reason": "official type: Technical Articles.",
+      "topics": [
+        "Design Resources",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "MOSFETs",
+        "Motors & Motion",
+        "Power Modules",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Data center cooling systems account for 20-45% of power consumed by data centers. The efficiency of these cooling systems can be improved with silicon carbide leading to up to 50% reduction in system losses. ",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-speedval-kit-expands-control-options-with-nxp-cards",
+      "title": "Wolfspeed SpeedVal™ Kit Expands Control Options With NXP Cards",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-speedval-kit-expands-control-options-with-nxp-cards/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Wolfspeed SpeedVal Kit™ expands control options with NXP’s HVP-56F83783 high-voltage development card, featuring NXP’s 32-bit digital signal controllers.",
+      "error": ""
+    },
+    {
+      "slug": "virtual-seminar",
+      "title": "Virtual Seminar",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/virtual-seminar/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Energy Storage Systems",
+        "Power Modules",
+        "Silicon Carbide",
+        "Solar - Commercial Applications",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Created with the design engineer in mind, Wolfspeed’s Virtual Seminar will cover a variety of topics from capacitance ratios to selecting optimal topologies with SpeedFit.",
+      "error": ""
+    },
+    {
+      "slug": "designing-with-silicon-carbide-for-high-efficiency-renewable-energy-systems",
+      "title": "Designing with Silicon Carbide for High Efficiency Renewable Energy Systems",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-for-high-efficiency-renewable-energy-systems/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Energy Storage Systems",
+        "Renewable Energy",
+        "Silicon Carbide",
+        "Solar - Commercial Applications"
+      ],
+      "cardCopy": "Silicon Carbide-based systems have a bright future by addressing the needs of solar power and energy storage systems, enabling higher efficiency and power density needed to meet today’s standards and green energy goals.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-powering-the-silicon-carbide-ecosystem",
+      "title": "In The Studio | Powering the Silicon Carbide Ecosystem",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-powering-the-silicon-carbide-ecosystem/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Silicon Carbide"
+      ],
+      "cardCopy": "A global provider of technology products, services and solutions,  Arrow Electronics is uniquely positioned to support customers in the transition to Silicon Carbide. Join Aiden Mitchell, Sr. VP of Global Marketing & Engineering, and Guy Moxey as they explore the rapidly growing global race toward electrifying everything.",
+      "error": ""
+    },
+    {
+      "slug": "new-wolfspeed-wolfpack-full-bridge-modules-are-engineered-for-isolated-dc-dc-converters",
+      "title": "New Wolfspeed WolfPACK® Full-Bridge Modules are Engineered for Isolated DC-DC Converters",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/new-wolfspeed-wolfpack-full-bridge-modules-are-engineered-for-isolated-dc-dc-converters/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Energy Storage Systems",
+        "Fuel Cell DC/DC Converters",
+        "Industrial",
+        "Power Modules",
+        "Power Supply",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "WolfPACK® Full-Bridge Modules are Engineered for Isolated DC-DC Converters. Uses for applications such as EV Chargers, Industrial Power Supplies, Energy Storage Systems, Grid Infrastructure, Induction Heating, and others",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeeds-silicon-carbide-mosfets-addresses-high-power-application-needs",
+      "title": "Wolfspeed’s Silicon Carbide MOSFETs Address High-Power Application Needs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeeds-silicon-carbide-mosfets-addresses-high-power-application-needs/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Industrial",
+        "Industrial Motor Drives",
+        "MOSFETs",
+        "Railway",
+        "Silicon Carbide",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "Wolfspeed’s new 3300 V Bare Die MOSFET provides the system benefits of Silicon Carbide while maintaining expected reliability and ruggedness needed for today’s medium-voltage, high-power systems such as rail traction and industrial motor drives.  ",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-grows-to-meet-supply-challenge-and-launches-high-performance-gen-3-die",
+      "title": "Wolfspeed Grows to Meet Supply Challenge and Launches High Performance Gen 3+ Die",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-grows-to-meet-supply-challenge-and-launches-high-performance-gen-3-die/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Wolfspeed launches automotive 750 V E-Series Bare Die Silicon Carbide MOSFET. The product is automotive qualified with high blocking voltage and low Rds(on), enabling low conduction losses and highest figures of merit in the most demanding applications, such as electric vehicle powertrain and solid-state circuit breakers.",
+      "error": ""
+    },
+    {
+      "slug": "speedval-kit-ecosystem-simplifies-silicon-carbide-part-evaluation-and-cuts-design-time",
+      "title": "SpeedVal™ Kit Ecosystem Simplifies Silicon Carbide Part Evaluation and Cuts Design Time",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/speedval-kit-ecosystem-simplifies-silicon-carbide-part-evaluation-and-cuts-design-time/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "MOSFETs",
+        "Silicon Carbide",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "The SpeedVal™ Kit platform utilizes a strong network of partners and products to affect an industry-wide journey toward Silicon Carbide adoption.  Learn more about this ecosystem and the power design support available from Wolfspeed, Arrow and other industry leading suppliers. ",
+      "error": ""
+    },
+    {
+      "slug": "speedval-kit-videos",
+      "title": "SpeedVal™ Kit Modular Evaluation Platform Videos",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/speedval-kit-videos/",
+      "officialType": "Blog",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "Industrial",
+        "Powertrain Inverters",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Watch videos highlighting SpeedVal™ Kit, the industry’s first SiC Modular Evaluation Platform. Unbox the system, learn how to quickly and easily swap components and run common tests, and more.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-gan-and-silicon-carbide-meeting-new-efficiency-standards-in-the-green-revolution",
+      "title": "In The Studio: GaN and Silicon Carbide | Meeting New Efficiency Standards In The Green Revolution",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-gan-and-silicon-carbide-meeting-new-efficiency-standards-in-the-green-revolution/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Industrial",
+        "Industrial E-Mobility",
+        "Renewable Energy",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "As energy efficiency standards increase, high-voltage Silicon Carbide and low-voltage GaN are replacing traditional silicon, enabling cooler, lighter, and more powerful electronics. Join Guy Moxey and Alex Lidow, EPC CEO and Co-founder, and explore how Wolfspeed and EPC technologies complement one another in the race towards a more sustainable future.  ",
+      "error": ""
+    },
+    {
+      "slug": "whats-under-the-hood-onboard-chargers-filling-up-the-electric-ride",
+      "title": "What’s Under the Hood? Onboard Chargers: Filling Up The Electric Ride",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/whats-under-the-hood-onboard-chargers-filling-up-the-electric-ride/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Automotive",
+        "OBC & DC/DC Converters",
+        "Under the Hood"
+      ],
+      "cardCopy": "The OBC charges the high-voltage DC battery pack from an infrastructure power grid. OBCs are responsible for three main functions: Power conversion, communication, and Li-ion charging profile.",
+      "error": ""
+    },
+    {
+      "slug": "whats-under-the-hood-ev-chargers-a-tale-of-standards-and-many-connectors",
+      "title": "What’s Under the Hood? EV Chargers: A Tale of Standards and Many Connectors",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/whats-under-the-hood-ev-chargers-a-tale-of-standards-and-many-connectors/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "no official engineering type and no strong engineering signal.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Power Supply",
+        "Schottky Diodes",
+        "Under the Hood"
+      ],
+      "cardCopy": "Explore the various standard charging power levels within EVs, the types of EV charger plugs used globally, and the types and standards of communication between vehicle and charger and the charger and the grid.  ",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-decarbonization-of-technologies",
+      "title": "In The Studio: Decarbonization of Technologies",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-decarbonization-of-technologies/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "MOSFETs",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Climate change is accelerating the decarbonization of  technology, especially technology supporting mobility. Join Guy Moxey and Ralf Higgelke, Technical Editor with WEKA Fachmedien, as they explore the changes occurring in the European automotive scene, and the Silicon Carbide technological advances driving them. ",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-how-epc-and-wolfspeed-are-changing-the-way-we-live-for-the-better",
+      "title": "In The Studio: How EPC and Wolfspeed are Changing the Way We Live… For the Better",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-how-epc-and-wolfspeed-are-changing-the-way-we-live-for-the-better/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Industrial",
+        "Industrial E-Mobility",
+        "Renewable Energy",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Continue the conversation with Guy Moxey and EPC CEO and Co-Founder Alex Lidow as they explore how GaN and Wolfspeed Silicon Carbide are changing the way we live, and where the future of these technologies could take us.",
+      "error": ""
+    },
+    {
+      "slug": "whats-under-the-hood-dc-fast-chargers-delivering-rapid-top-ups-for-evs",
+      "title": "What’s Under the Hood? DC Fast Chargers: Delivering Rapid Top-Ups for EVs ",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/whats-under-the-hood-dc-fast-chargers-delivering-rapid-top-ups-for-evs/",
+      "officialType": "Blog",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "Under the Hood"
+      ],
+      "cardCopy": "There are two ways to charge an EV – Via a Level 1 or 2 AC on-board charger (OBC) overnight at home, or via a DC fast charger (DCFC). DCFCs can reduce charge times down to 15-45 min for an 80% top-up. ",
+      "error": ""
+    },
+    {
+      "slug": "optimizing-drive-cycle-simulations-for-automotive-applications",
+      "title": "Optimizing Drive-Cycle Simulations for Automotive Applications",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/optimizing-drive-cycle-simulations-for-automotive-applications/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive"
+      ],
+      "cardCopy": "The EAB450M12XM3 is an automotive-qualified SiC power module that can be used in EV charging and on-board power conversion, and provides higher efficiency and reliability over traditional silicon.",
+      "error": ""
+    },
+    {
+      "slug": "the-industrys-most-versatile-modular-evaluation-platform-is-the-starting-point-for-all-silicon-carbide-designs",
+      "title": "The Industry’s Most Versatile Modular Evaluation Platform is the Starting Point for All Silicon Carbide Designs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/the-industrys-most-versatile-modular-evaluation-platform-is-the-starting-point-for-all-silicon-carbide-designs/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "SpeedVal Kit"
+      ],
+      "cardCopy": "Join us for this webinar as we demonstrate how the SpeedVal Kit® is going to revolutionize the Silicon Carbide evaluation experience. We’ll cover the benefits of this modular approach and key technical challenges, allowing you to make the transition to your own design with confidence.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-challenges-and-solutions-in-scaling-up-silicon-carbide-production",
+      "title": "In The Studio: Challenges and Solutions in Scaling Up Silicon Carbide Production",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-challenges-and-solutions-in-scaling-up-silicon-carbide-production/",
+      "officialType": "Videos",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Enterprise Power Supply",
+        "Fast Charging",
+        "Heat Pumps & Air Conditioning",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Silicon Carbide raises the bar for what the world’s innovators can achieve, but there are unique challenges to producing it in high volume. Join Guy Moxey and Cengiz Balkas, Wolfspeed Materials Senior VP & GM, for a look at how Wolfspeed’s first-hand experience has made us an industry leader in the production of high-quality Silicon Carbide. ",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-decarbonizing-everything",
+      "title": "In The Studio:  The Electrification of Everything",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-decarbonizing-everything/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Enterprise Power Supply",
+        "Fast Charging",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "New energy efficiency standards are accelerating the global adoption of Silicon Carbide. Join Guy Moxey and Rick Madormo, Wolfspeed VP of Global Sales & Marketing, as they examine the growing demand for Silicon Carbide, the forces driving the transition, and the ways Wolfspeed is powering the future. ",
+      "error": ""
+    },
+    {
+      "slug": "the-batteries-that-power-evs",
+      "title": "The Batteries that Power EVs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/the-batteries-that-power-evs/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Automotive",
+        "Silicon Carbide",
+        "Under the Hood"
+      ],
+      "cardCopy": "This chapter of Wolfspeed’s What’s Under the Hood series shines the light on the powerhouse of BEVs — the battery pack — to reveal cell characteristics, battery chemistries, and architectures, as well as hazards, protections, and control.",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-pulls-green-alternatives-into-virtuous-cycle",
+      "title": "Silicon Carbide Pulls Green Alternatives into Virtuous Cycle",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-pulls-green-alternatives-into-virtuous-cycle/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Energy Storage Systems",
+        "MOSFETs",
+        "Power Modules",
+        "Renewable Energy",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "Smart Grid Applications",
+        "Solar - Commercial Applications",
+        "Wind Inverters"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-driving-the-future-of-e-mobility",
+      "title": "In The Studio: Driving the Future of E-Mobility",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-driving-the-future-of-e-mobility/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "Industrial E-Mobility",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Powertrain Inverters",
+        "Schottky Diodes",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Guy Moxey and Naser Abu Daqqa, Power I.D., discuss how SiC is driving the e-mobility movement from energy capture, to storage and distribution, creating a complete ecosystem of solutions for every driver and vehicle.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-welcome-to-the-mohawk-valley-fab-first-largest-only",
+      "title": "In The Studio: Welcome to the Mohawk Valley Fab",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-welcome-to-the-mohawk-valley-fab-first-largest-only/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Enterprise Power Supply",
+        "Fast Charging",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Wolfspeed is driving the power industry’s transition to Silicon Carbide with the world’s only 200mm Silicon Carbide fabrication facility. Join Guy Moxey and Rex Felton, Wolfspeed Senior VP of Global Operations, to learn how the Mohawk Valley Fab will power the Silicon Carbide revolution and meet the global need.",
+      "error": ""
+    },
+    {
+      "slug": "whats-under-the-hood-ev-architectures-inverters",
+      "title": "What’s Under the Hood? EV Architectures & Inverters",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/whats-under-the-hood-ev-architectures-inverters/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Powertrain Inverters",
+        "Renewable Energy",
+        "Silicon Carbide",
+        "Under the Hood"
+      ],
+      "cardCopy": "Explore architectures for EV powertrain electrification and the two key components for the EV drivetrain, the types and placements of electric motors, and Silicon Carbide-based inverters and their switching schemes.",
+      "error": ""
+    },
+    {
+      "slug": "selecting-between-wolfspeeds-design-tools",
+      "title": "Selecting Between Wolfspeed’s Design Tools",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/selecting-between-wolfspeeds-design-tools/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "sun-to-wheels-powering-a-renewable-future-with-silicon-carbide",
+      "title": "Sun to Wheels: Powering a Renewable Future with Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/sun-to-wheels-powering-a-renewable-future-with-silicon-carbide/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Renewable Energy",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "Solar - Commercial Applications"
+      ],
+      "cardCopy": "Countries are powering down fossil-fuel energy generation in favor of renewables. By simply swapping out traditional silicon semiconductor technology for Silicon Carbide, systems can realize improvements in efficiency. ",
+      "error": ""
+    },
+    {
+      "slug": "webinar-optimizing-drive-cycle-simulations-for-automotive-applications",
+      "title": "Optimizing Drive Cycle Simulations For Automotive Applications",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/webinar-optimizing-drive-cycle-simulations-for-automotive-applications/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Power Modules"
+      ],
+      "cardCopy": "Wolfspeed automotive qualified products are optimized for the traction inverter market. Discover strategies and best practices for simulating inverters and automotive drive cycles during this webinar.",
+      "error": ""
+    },
+    {
+      "slug": "designing-with-silicon-carbide-in-bidirectional-on-board-chargers",
+      "title": "Designing with Silicon Carbide in Bidirectional On-Board Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-bidirectional-on-board-chargers/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "how-wolfspeeds-module-portfolio-serves-the-entire-power-continuum",
+      "title": "How Wolfspeed’s Module Portfolio Serves the Entire Power Continuum",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-wolfspeeds-module-portfolio-serves-the-entire-power-continuum/",
+      "officialType": "Technical Articles",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Renewable Energy",
+        "Silicon Carbide",
+        "Smart Grid Applications",
+        "Solar - Commercial Applications",
+        "Uninterruptible Power Supplies",
+        "Wind Inverters"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "designing-with-silicon-carbide-in-unidirectional-on-board-chargers",
+      "title": "Designing with Silicon Carbide in Unidirectional On-Board Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-unidirectional-on-board-chargers/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Schottky Diodes",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Wolfspeed Silicon Carbide MOSFETs address many power design challenges by providing devices with low on-resistance, very low output capacitance, and low source inductance for a perfect blend of low switching losses and low conduction losses. Read on to learn how these advantages are applied in higher-power unidirectional OBCs.",
+      "error": ""
+    },
+    {
+      "slug": "introducing-eab450m12xm3-wolfspeeds-first-automotive-qualified-silicon-carbide-power-module",
+      "title": "Introducing EAB450M12XM3: Wolfspeed’s first Automotive-Qualified Silicon Carbide Power Module",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/introducing-eab450m12xm3-wolfspeeds-first-automotive-qualified-silicon-carbide-power-module/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "650-v-silicon-carbide-mosfets-extend-wolfspeeds-aec-q101-qualified-e3m-range",
+      "title": "650 V Silicon Carbide MOSFETs Extend Wolfspeed’s AEC-Q101 Qualified E3M Range",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/650-v-silicon-carbide-mosfets-extend-wolfspeeds-aec-q101-qualified-e3m-range/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Introducing Wolfspeed E-Series (E3M) Silicon Carbide 650 V 60mΩ MOSFETs. Fully automotive qualified, PPAP-capable, and humidity-resistant MOSFETs delivering the highest power density in its class for unsurpassed efficiency.",
+      "error": ""
+    },
+    {
+      "slug": "innovation-through-collaboration-introducing-the-wolfspeed-power-applications-forum",
+      "title": "Innovation Through Collaboration: Introducing the Wolfspeed Power Applications Forum",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/innovation-through-collaboration-introducing-the-wolfspeed-power-applications-forum/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Schottky Diodes",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "The new Wolfspeed Power Applications forum allows you to connect directly with Silicon Carbide applications engineers.  Join our community and participate in technical dialogue that will help you advance your design.  Access our knowledge base, ask technical questions in a community forum or reach us through private chat.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-silicon-carbide-vs-gan-vs-silicon",
+      "title": "In The Studio: Silicon Carbide vs GaN vs Silicon",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-silicon-carbide-vs-gan-vs-silicon/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Silicon Carbide, GaN, and silicon all have their place, but how do you know which is the best fit for your power system? Guy Moxey and special guest John Palmour, CTO and Co-Founder of Wolfspeed, take up this debate in the first edition of In the Studio. Join them as they discuss the merits and tradeoffs of Silicon Carbide vs GaN vs silicon. ",
+      "error": ""
+    },
+    {
+      "slug": "new-sbd-mosfet-packages-slash-size-increase-power-density",
+      "title": "New SBD & MOSFET Packages Slash Size, Increase Power Density",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/new-sbd-mosfet-packages-slash-size-increase-power-density/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Enterprise Power Supply",
+        "MOSFETs",
+        "Power Supply",
+        "Schottky Diodes"
+      ],
+      "cardCopy": "Introducing the Wolfspeed QFN 8x8 Schottky Diodes and TO-Leadless (TOLL) MOSFETs with a compact footprint enabling high efficiency and high power density in the most demanding server and data center applications. ",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-the-history-transition-and-trends-of-silicon-carbide",
+      "title": "In The Studio: The History, Transition and Trends of Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-the-history-transition-and-trends-of-silicon-carbide/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Fast Charging",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Renewable Energy"
+      ],
+      "cardCopy": "Join Wolfspeed’s Guy Moxey and special guest Bodo Arlt, founder of Bodo’s Power Systems, at PCIM as they discuss the history of silicon, the big milestones bringing us to today’s breakthrough markets enabled by Silicon Carbide, and the future being all about wide bandgap semiconductors.  ",
+      "error": ""
+    },
+    {
+      "slug": "finding-the-right-technology-to-solve-the-datacenter-power-challenge",
+      "title": "Finding the Right Technology to Solve the Datacenter Power Challenge",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/finding-the-right-technology-to-solve-the-datacenter-power-challenge/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Enterprise Power Supply",
+        "Industrial",
+        "MOSFETs",
+        "Power Supply",
+        "Silicon Carbide",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "Datacenters consume close to one percent of global electricity, a number that is only expected to grow. While increasing renewable energy contribution is a step in the right direction, global standards for energy efficiency is another area of focus that targets nearly 40 percent of datacenter operational costs due to energy consumption by servers and their cooling systems.  Wolfspeed’s new 3.6 kW totem-pole PFC reference design is aimed at solving the datacenter and server power supply challenge by offering flexibility with high efficiency, lower cost, while meeting global efficiency standards.",
+      "error": ""
+    },
+    {
+      "slug": "in-the-studio-energy-efficiency-renewables-ev-and-beyond",
+      "title": "In The Studio: Energy Efficiency | Renewables, EV and Beyond",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/in-the-studio-energy-efficiency-renewables-ev-and-beyond/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Enterprise Power Supply",
+        "Fast Charging",
+        "Heat Pumps & Air Conditioning",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "OBC & DC/DC Converters",
+        "Power Supply",
+        "Renewable Energy",
+        "Servo Drives"
+      ],
+      "cardCopy": "Guy Moxey and special guest Maurizio Di Paolo Emilio, Editor-in-Chief of Power Electronic News and EEWeb, discuss cutting-edge applications powered by Silicon Carbide.  Take a walk through the advantages of high-powered devices and explore the emerging systems enabled by Silicon Carbide.  ",
+      "error": ""
+    },
+    {
+      "slug": "speed-up-silicon-carbide-adoption-with-useful-power-module-reference-designs",
+      "title": "Speed Up Silicon Carbide Adoption with Useful Power Module Reference Designs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/speed-up-silicon-carbide-adoption-with-useful-power-module-reference-designs/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Industrial",
+        "Industrial Motor Drives",
+        "Motors & Motion",
+        "Power Modules",
+        "Power Supply"
+      ],
+      "cardCopy": "Join Jonathan Hayes of Wolfspeed, as he discusses modern designs demanding power needs in applications such as EV and traction drives, energy storage systems and DC fast chargers.  Wolfspeed Silicon Carbide meets these strict performance requirements and offers reference designs that serve as building blocks to accelerate the design pipeline. ",
+      "error": ""
+    },
+    {
+      "slug": "designing-with-silicon-carbide-sic-in-electric-vehicle-dc-fast-chargers",
+      "title": "Designing with Silicon Carbide (SiC) in Electric Vehicle DC Fast Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-sic-in-electric-vehicle-dc-fast-chargers/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "simplifying-global-equipment-designs-by-utilizing-silicon-carbide",
+      "title": "Simplifying Global Equipment Designs by Utilizing Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simplifying-global-equipment-designs-by-utilizing-silicon-carbide/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Enterprise Power Supply",
+        "MOSFETs",
+        "Power Supply",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-now-offers-ecad-symbols-footprints-and-3d-models",
+      "title": "Wolfspeed Now Offers ECAD Symbols, Footprints, and 3D Models",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-now-offers-ecad-symbols-footprints-and-3d-models/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "how-wolfspeed-silicon-carbide-enables-offline-switching-mode-power-supplies",
+      "title": "How Wolfspeed Silicon Carbide Enables Offline Switching-Mode Power Supplies",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-wolfspeed-silicon-carbide-enables-offline-switching-mode-power-supplies/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Enterprise Power Supply",
+        "Industrial",
+        "Power Supply",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Considering an offline PFC to today's 80+ highest efficiency standards or a 3 phase bidirectional grid tied active front end; maybe looking at a dc-dc switching at 1Mhz or debating going discrete or module. This whitepaper will walk through relevant SiC based system architectures to achieve such designs – all achieving higher efficiency, higher power density and lower system cost. 500W to 100kW we will consider it all with topology examples, results and design considerations. ",
+      "error": ""
+    },
+    {
+      "slug": "the-future-of-mid-voltage-mid-power",
+      "title": "In The Studio: The Future of Mid Voltage | Mid Power",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/the-future-of-mid-voltage-mid-power/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [],
+      "cardCopy": "From industrial power supplies to motor drives, Silicon Carbide has been embraced for 650 V, 900 V, 1200 V and 1700 V applications, but what's next? Join Wolfspeed’s Guy Moxey and special guest John Palmour, CTO and Co-Founder of Wolfspeed, in the next episode of In The Studio as they discuss emerging opportunities for Mid-voltage power systems.",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-meets-power-v2g-demands-in-ev-fast-charger-market",
+      "title": "Silicon Carbide Meets Power V2G Demands in EV Fast-Charger Market",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-meets-power-v2g-demands-in-ev-fast-charger-market/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "MOSFETs",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "This paper explores how Silicon Carbide (SiC) technology continues to be a leading solution for power and vehicle-to-grid (V2G) demands in the fast growing fast-charger market. V2G is gradually developing as companies innovate compelling business models for powerful energy storage systems (ESS) on wheels. While solar power and stationary ESS will certainly have an important place in the electrified future, V2G is being looked at for dealing with load peaks.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-silicon-carbide-scale-and-scalability-enabling-fast-dc-charging",
+      "title": "Wolfspeed Silicon Carbide Scale and Scalability Enabling Fast DC Charging",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-silicon-carbide-scale-and-scalability-enabling-fast-dc-charging/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Fast Charging"
+      ],
+      "cardCopy": "If you’re looking to design fast and efficient EV fast chargers or power blocks for charger stations, Wolfspeed has a solution for you. This presentation will analyze Silicon Carbide power devices for the on-board charger and the drive train. Address the growing demand for fast charging the vehicles, harnessing and processing the energy to charge from renewable sources and storing the energy more efficiently with Silicon Carbide. ",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-enabling-end-systems-whats-next",
+      "title": "In The Studio: Silicon Carbide Enabling End Systems – what’s next?",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-enabling-end-systems-whats-next/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Silicon Carbide"
+      ],
+      "cardCopy": "The silicon IGBT has been an industry staple for years. Why transition to Silicon Carbide now? As mass electrification drives the need for cost-effective economies of scale, how do improvements in efficiency and power density play into consideration? Listen to Wolfspeed’s Guy Moxey talk to CTO and Co-Founder John Palmour as they discuss how Silicon Carbide is enabling end systems of the future. ",
+      "error": ""
+    },
+    {
+      "slug": "webinar-silicon-carbide-toll-mosfets-enable-high-efficiency-and-high-power-density-in-3-6-kw-totem-pole-pfc",
+      "title": "Silicon Carbide TOLL MOSFETs Enable High Efficiency and High Power Density in 3.6-kW Totem-Pole PFC",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/webinar-silicon-carbide-toll-mosfets-enable-high-efficiency-and-high-power-density-in-3-6-kw-totem-pole-pfc/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Design Resources",
+        "Enterprise Power Supply",
+        "MOSFETs",
+        "Power Supply",
+        "Silicon Carbide",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "Switch-mode power supplies continue to demand high efficiency and high power density, especially in server and data center applications, due to stringent efficiency requirements.  During this presentation we will analyze Silicon Carbide devices and magnetic material selections and introduce Wolfspeed’s C3M Silicon Carbide To-Leadless MOSFETs (coming soon) and 3.6kW Bridgeless Totem-Pole PFC reference design, offering a cost effective thermal interface and the enablement of peak efficiency in high power applications.",
+      "error": ""
+    },
+    {
+      "slug": "webinar-silicon-carbide-discrete-mosfets-push-higher-power-in-ev-fast-charging",
+      "title": "Silicon Carbide Discrete MOSFETs Push Higher Power in EV Fast Charging",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/webinar-silicon-carbide-discrete-mosfets-push-higher-power-in-ev-fast-charging/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Fast Charging"
+      ],
+      "cardCopy": "The emergence of Wide Bandgap (WBG) semiconductors like Silicon Carbide (SiC) allow better pairing of power devices for the fast charging application. This presentation will analyze practical design considerations when selecting the topologies and power device with a focus on designing with discrete SiC MOSFETs beyond 25kW.",
+      "error": ""
+    },
+    {
+      "slug": "deciphering-data-sheets",
+      "title": "Deciphering Data Sheets",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/deciphering-data-sheets/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Schottky Diodes"
+      ],
+      "cardCopy": "Datasheets are technical instruction manuals for electronic components, and the information they contain helps you select the right part for your design. But datasheets vary between component types and manufacturers, which can lead to significant misunderstandings. This whitepaper will take you through a typical Wolfspeed datasheet and explain the meaning of its specs and sections.",
+      "error": ""
+    },
+    {
+      "slug": "using-parasitic-modeling-software-to-understand-and-optimize-silicon-carbide-power-pcb-layouts",
+      "title": "Using Parasitic Modeling Software to Understand and Optimize Silicon Carbide Power PCB Layouts",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/using-parasitic-modeling-software-to-understand-and-optimize-silicon-carbide-power-pcb-layouts/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs"
+      ],
+      "cardCopy": "Achieve high-performing designs using Wolfspeed Silicon Carbide (SiC) MOSFETs.  This article will discuss how to use parasitic modeling software, in partnership with Keysight Technologies tools, to optimize Silicon Carbide Power PCB Layouts.",
+      "error": ""
+    },
+    {
+      "slug": "modeling-with-speedfit",
+      "title": "Modeling with SpeedFit®",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-with-speedfit/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Design Resources",
+        "Industrial",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Renewable Energy",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Whitepaper about Wolfspeed’s SpeedFit® Design Simulator, a powerful online simulator that allows designers to quickly evaluate different power conversion topologies and Silicon Carbide (SiC) devices.  The platform is best utilized early in a design cycle to analyze design tradeoffs between different topologies, estimate semiconductor losses and junction temperatures, as well as identifying the best Silicon Carbide (SiC) MOSFETs and Silicon Carbide (SiC) diodes to use in a given design. \r\n",
+      "error": ""
+    },
+    {
+      "slug": "dynamic-characterization-and-measurement-methods",
+      "title": "Dynamic Characterization and Measurement Methods",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/dynamic-characterization-and-measurement-methods/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Industrial",
+        "MOSFETs",
+        "Power Modules",
+        "Renewable Energy"
+      ],
+      "cardCopy": "This whitepaper is for engineers looking to improve their test methodology for high-speed Silicon Carbide (SiC) power devices.  A clamped inductive load (CIL) test is a simple, low-cost evaluation tool that enables design engineers to quickly gain insight into the dynamic switching behavior of Wolfspeed’s SiC MOSFETs.  From a comprehensive understanding of basic circuit fundamentals to SiC-specific guidelines, this whitepaper will explore the CIL test as a valuable investigative tool to introduce or optimize the performance of Wolfspeed power modules. This session will serve as an introduction to double pulse testing and instrumentation recommendations for SiC.  Learn comparisons between unipolar and bipolar gate driving, active Miller clamping, gate resistor selection using RBSOA, and how to use best-practice power and gate signal layouts to optimize SiC’s dynamic performance.",
+      "error": ""
+    },
+    {
+      "slug": "gate-drives-and-gate-driving-with-sic-mosfets",
+      "title": "Gate Drives and Gate Driving with SiC MOSFETs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/gate-drives-and-gate-driving-with-sic-mosfets/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "MOSFETs"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "selecting-the-right-semiconductor-technology-for-high-power-designs",
+      "title": "Selecting the Right Semiconductor Technology for High Power Designs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/selecting-the-right-semiconductor-technology-for-high-power-designs/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Industrial",
+        "Renewable Energy",
+        "Silicon Carbide",
+        "Smart Grid Applications"
+      ],
+      "cardCopy": "Join Anuj Narain with Wolfspeed as he compares SiC vs GaN vs Si and learn practical design considerations when selecting semiconductor materials for a variety of high power applications.",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-modules-unlock-higher-power-density-in-motor-drives",
+      "title": "Silicon Carbide Modules Unlock Higher Power Density in Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-modules-unlock-higher-power-density-in-motor-drives/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Industrial",
+        "Power Modules",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "The traction drive is where nearly all of an EVs energy is put to use.  This paper presents a three-phase dual inverter reference design from Wolfspeed and reveals how Silicon Carbide (SiC) power modules provide a solution designed to enable next-generation EV traction.",
+      "error": ""
+    },
+    {
+      "slug": "medium-power-applications-are-the-sweet-spot-for-wolfspeed-wolfpack-power-modules",
+      "title": "Medium power applications are the sweet spot for Wolfspeed WolfPACK® power modules",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/medium-power-applications-are-the-sweet-spot-for-wolfspeed-wolfpack-power-modules/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Industrial",
+        "Industrial Motor Drives",
+        "Power Modules"
+      ],
+      "cardCopy": "This article features Wolfspeed’s new WolfPACK power module family, the culmination of decades of investment in Silicon Carbide research and development, coupled with a baseplate-less design to give OEMs and design engineers the most choice to support use cases across a broad array of industry segments.",
+      "error": ""
+    },
+    {
+      "slug": "advantages-of-sic-over-si-for-unidirectional-on-board-chargers",
+      "title": "Advantages of SiC over Si for Unidirectional On-Board Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/advantages-of-sic-over-si-for-unidirectional-on-board-chargers/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Silicon Carbide",
+        "Smart Grid Applications"
+      ],
+      "cardCopy": "This article is part of a two-part series that discusses the design considerations of OBC systems and the advantages that SiC has over Si in such designs. The practical advantages of implementing SiC over Si for OBCs are detailed in a head-to-head comparison of Si and SiC based OBC designs with a cost and system benefit breakdown. ",
+      "error": ""
+    },
+    {
+      "slug": "effective-measurement-of-sic-signals",
+      "title": "Effective Measurement of SiC Signals",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/effective-measurement-of-sic-signals/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Powertrain Inverters",
+        "Silicon Carbide",
+        "Smart Grid Applications"
+      ],
+      "cardCopy": "Silicon Carbide technology surpasses Silicon IGBT applications for high power systems, with WolfPACK® family of modules that increase system reliability and lower BOM and maintenance costs.  This article will focus on methods for measuring SiC-related signals and recommend associated equipment while demonstrating examples with the CAB011MI2FM3 half-bridge power module. ",
+      "error": ""
+    },
+    {
+      "slug": "6-6kw-high-power-density-bi-directional-ev-on-board-charger",
+      "title": "6.6kW High Power Density Bi-directional EV On-Board Charger",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/6-6kw-high-power-density-bi-directional-ev-on-board-charger/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "MOSFETs",
+        "OBC & DC/DC Converters"
+      ],
+      "cardCopy": "This paper presents a SiC MOSFET-based 6.6 kW bi-directional Electric Vehicle (EV) on-board charger (OBC), with high efficiency and high power density. A digital controlled prototype with a switching frequency of 67kHz for CCM totem pole PFC, and 150kHz-300kHz for a CLLC resonant converter is demonstrated with 54W/in3 power density exceeding 96.5% in peak efficiency.",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-enables-off-line-switching-mode-power-supplies",
+      "title": "Silicon Carbide Enables Off-Line Switching Mode Power Supplies",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-enables-off-line-switching-mode-power-supplies/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Industrial",
+        "MOSFETs",
+        "Power Modules",
+        "Schottky Diodes",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Considering an offline PFC to today's 80+ highest efficiency standards or a  3 phase bidirectional grid tied active front end; maybe looking at a dc-dc switching at 1Mhz or debating going discrete or module. This seminar will walk through relevant sic based system architectures to achieve such designs – all achieving higher efficiency, higher power density and lower system cost. 500W to 100kW we will consider it all with topology examples, results and design considerations.",
+      "error": ""
+    },
+    {
+      "slug": "thermal-solutions-for-surface-mount-power-devices",
+      "title": "Thermal Solutions for Surface Mount Power Devices",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/thermal-solutions-for-surface-mount-power-devices/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "MOSFETs",
+        "OBC & DC/DC Converters"
+      ],
+      "cardCopy": "The first part of the paper presents a PCB thermal vias design recommendations for surface mount (SMT) power device for relatively low power applications. Simulation is conducted to compare different thermal vias arrays. The second part of the paper introduce an innovative ceramic-embedded Alumina Nitride (AlN) FR4 PCB solution for surface mount power devices in high power applications. ",
+      "error": ""
+    },
+    {
+      "slug": "webinar-streamline-next-gen-ev-fast-charger-designs-with-wolfspeed-power-modules",
+      "title": "Streamline Next-Gen EV Fast Charger Designs with Wolfspeed Power Modules",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/webinar-streamline-next-gen-ev-fast-charger-designs-with-wolfspeed-power-modules/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Industrial",
+        "Power Modules"
+      ],
+      "cardCopy": "Interested in designing efficient electric vehicle fast chargers or power blocks for charging stations? Join On-Demand the Wolfspeed webinar with Brett Sparkman as he explores the design considerations needed to incorporate Wolfspeed’s power module families into several emerging electric vehicle architectures.",
+      "error": ""
+    },
+    {
+      "slug": "why-choose-sic-over-si-for-your-next-bidirectional-on-board-charger-design",
+      "title": "Why Choose SiC over Si for Your Next Bidirectional On-Board Charger Design?",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/why-choose-sic-over-si-for-your-next-bidirectional-on-board-charger-design/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Design Resources",
+        "MOSFETs",
+        "OBC & DC/DC Converters",
+        "Schottky Diodes"
+      ],
+      "cardCopy": "Silicon (Si)-based power electronics have long dominated the power electronics industry for their technological maturity and relative ease of accessibility. The silicon carbide (SiC) substrate, however, has gained traction of late due to its major intrinsic advantages, which align well with recent industry trends.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-sic-makes-gospower-chinas-pioneer-in-titanium-class-crps",
+      "title": "Wolfspeed Silicon Carbide Makes Gospower China’s Pioneer in Titanium-class CRPS",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-sic-makes-gospower-chinas-pioneer-in-titanium-class-crps/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Energy Storage Systems",
+        "Industrial",
+        "Renewable Energy",
+        "Schottky Diodes",
+        "Silicon Carbide",
+        "Smart Grid Applications"
+      ],
+      "cardCopy": "Silicon Carbide helps Gospower design CRPS models and meet the demand for higher power and higher efficiency, while keeping costs down.  Gospower turned to Wolfspeed for their experience and expertise in WBG devices and SiC MOSFETs product reliability.  Learn more about Gospower’s journey and how Wolfspeed partnered with them in this process.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-wolfpack-power-module-platform-accelerating-fast-charger-development",
+      "title": "Wolfspeed WolfPACK® Power Module Platform: Accelerating Fast-Charger Development",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-wolfpack-power-module-platform-accelerating-fast-charger-development/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Industrial",
+        "Power Modules"
+      ],
+      "cardCopy": "The Wolfspeed WolfPACK®power module platform simplifies the design of converter power stages, reducing development time and cost. This white paper highlights the high-level design of a 60 kW DC fast charger and shows example topologies which can be implemented to realize the system. ",
+      "error": ""
+    },
+    {
+      "slug": "sic-boosts-double-conversion-ups-efficiency-power-density",
+      "title": "SiC Boosts Double-Conversion UPS Efficiency, Power Density",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/sic-boosts-double-conversion-ups-efficiency-power-density/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Silicon Carbide",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "Designing a UPS solution that is reliable, efficient, and cost-effective is a key consideration for commercial setups like data centers. Today, there is a choice of component technologies available for designing a typical double-conversion UPS system. When compared to Silicon IGBT counterparts, SiC power modules can be used in deliver compelling benefits.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-1200v-sic-mosfets-enable-bidirectional-charging-for-200v-to-800v-ev-batteries",
+      "title": "Wolfspeed 1200V SiC MOSFETs Enable Bidirectional Charging for 200V to 800V EV Batteries",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-1200v-sic-mosfets-enable-bidirectional-charging-for-200v-to-800v-ev-batteries/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Industrial",
+        "MOSFETs",
+        "OBC & DC/DC Converters"
+      ],
+      "cardCopy": "Wolfspeed introduces its latest reference design; a 22kW EV charger design which provides a fast and efficient on-board charging or a power block for fast charging stations. This design uses our latest 1200V MOSFETs capable of charging the latest 800V battery systems or legacy battery systems down to 200V. Its simple topology enables bidirectionality allowing vehicles to be an AC power source. Not an EV designer? Sections of this design can be used in UPS, ESS, Solar or high frequency applications.",
+      "error": ""
+    },
+    {
+      "slug": "application-of-sic-mosfets-in-6-6kw-high-frequency-high-power-density-power-converter",
+      "title": "Application of SiC MOSFETs in 6.6kW High-Frequency High-Power-Density Power Converter",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/application-of-sic-mosfets-in-6-6kw-high-frequency-high-power-density-power-converter/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "MOSFETs",
+        "OBC & DC/DC Converters"
+      ],
+      "cardCopy": "This paper presents the application of Silicon Carbide (SiC) devices in a high-frequency LLC resonant DC/DC converter. With high switching frequencies, the leakage inductance of the LLC transformer can be used as the resonant inductor, resulting in 50% reduction in volume and weight, and 30% decrease in power loss of the magnetic components at 500 kHz and 6.6 kW/400 V output.",
+      "error": ""
+    },
+    {
+      "slug": "enabling-system-upgrades-with-sic-technology-using-industry-standard-base-plate-less-packaging",
+      "title": "Enabling System upgrades with Silicon Carbide technology using industry standard base-plate-less packaging",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/enabling-system-upgrades-with-sic-technology-using-industry-standard-base-plate-less-packaging/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Fast Charging",
+        "Fuel Cell DC/DC Converters",
+        "Industrial",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Powertrain Inverters",
+        "Silicon Carbide",
+        "Smart Grid Applications"
+      ],
+      "cardCopy": "This article explores the new Wolfspeed WolfPACK family of SiC baseplate-less power modules and shows how this versatile and scalable module approach allows for quick-turn upgrades of current Si designs and reduced time to market.",
+      "error": ""
+    },
+    {
+      "slug": "what-industries-and-applications-can-benefit-from-wolfspeed-wolfpack-modules",
+      "title": "What industries and applications can benefit from Wolfspeed WolfPACK® modules?",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/what-industries-and-applications-can-benefit-from-wolfspeed-wolfpack-modules/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "Fast Charging",
+        "Industrial",
+        "Power Modules",
+        "Renewable Energy"
+      ],
+      "cardCopy": "The Wolfspeed WolfPACK® modules are easy to scale and provide higher ampacity as compared to the same topology with multiple discreet devices. These modules come with all SiC components and are available in a range of different device configurations, including half-bridge and six-pack topologies",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-wolfpack-modules-applications-and-market-overview",
+      "title": "Wolfspeed WolfPACK® modules – Applications and Market Overview",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-wolfpack-modules-applications-and-market-overview/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "Enterprise Power Supply",
+        "Fast Charging",
+        "Industrial",
+        "OBC & DC/DC Converters",
+        "Power Modules",
+        "Power Supply",
+        "Renewable Energy",
+        "Solar - Commercial Applications",
+        "Solar - Residential Applications",
+        "Solar - Utility-Scale Applications"
+      ],
+      "cardCopy": "The design engineers who are foreseeing the trends in EV infrastructure, renewable energy and power storage have already started adopting advanced power electronics to create fast and efficient designs. These modules can be a perfect choice for all such requirements and more.",
+      "error": ""
+    },
+    {
+      "slug": "the-system-design-advantages-of-pressfit-pins",
+      "title": "The System Design Advantages of Press-Fit Pins",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/the-system-design-advantages-of-pressfit-pins/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "OBC & DC/DC Converters",
+        "Power Modules"
+      ],
+      "cardCopy": "When connecting one circuit to another, designers can choose from a wide range of connection methods, all of which have their own advantages and disadvantages. This blog dives deep into the various interconnect technologies.",
+      "error": ""
+    },
+    {
+      "slug": "design-considerations-for-silicon-carbide-power",
+      "title": "Design Considerations for Silicon Carbide Power",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-considerations-for-silicon-carbide-power/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Motors & Motion",
+        "Silicon Carbide",
+        "Solar - Commercial Applications"
+      ],
+      "cardCopy": "Silicon carbide (SiC) is a well-established device technology with clear advantages over silicon (Si) technologies. However, when replacing Si devices with SiC or designing anew with the latter, engineers must consider the different characteristics, capabilities, and advantages of SiC to ensure success.",
+      "error": ""
+    },
+    {
+      "slug": "wolfspeed-xm3-power-module-family",
+      "title": "Wolfspeed XM3 Power Module Family",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/wolfspeed-xm3-power-module-family/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Automotive",
+        "Motors & Motion",
+        "Power Modules",
+        "Uninterruptible Power Supplies"
+      ],
+      "cardCopy": "The XM3 is a perfect fit for demanding applications such as electric vehicle chargers, UPS, and traction drives.",
+      "error": ""
+    },
+    {
+      "slug": "simulate-solar-energy-systems-with-speedfit-design-simulator",
+      "title": "Simulate Solar Energy Systems with SpeedFit® Design Simulator",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-solar-energy-systems-with-speedfit-design-simulator/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Power Modules",
+        "Schottky Diodes",
+        "Solar - Commercial Applications",
+        "SpeedFit Design Simulator"
+      ],
+      "cardCopy": "Use the SpeedFit® Design Simulator to simulate a solar MPPT Boost Converter and see how you can achieve high efficiency and power density in solar systems even under elevated temperatures.  ",
+      "error": ""
+    },
+    {
+      "slug": "understanding-how-to-use-ferrite-beads-in-a-sic-gate-driver-design",
+      "title": "Understanding how to use ferrite beads in a SiC gate driver design",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/understanding-how-to-use-ferrite-beads-in-a-sic-gate-driver-design/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "While ferrite beads themselves can be relatively simple in their design, their applicational design considerations can range in complexity. From power supply filtering and noise suppression on PCBs to common-mode chokes on multiconductor cabling, ferrite beads offer EMC solutions to a wide range of applications.",
+      "error": ""
+    },
+    {
+      "slug": "modeling-common-topologies-with-wolfspeed-silicon-carbide-mosfets",
+      "title": "Modeling common topologies with Wolfspeed Silicon Carbide MOSFETs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-common-topologies-with-wolfspeed-silicon-carbide-mosfets/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Design Resources",
+        "MOSFETs",
+        "Silicon Carbide"
+      ],
+      "cardCopy": "Silicon Carbide now has optimized tools and models available from various suppliers, and standard modeling mitigations can be applied. While there are differences between tools like LTSpice, PLECS, and Wolfspeed’s SpeedFit® 2.0 Design Simulator, tips from Wolfspeed’s Power experts will help achieve simulation accuracy with SiC.",
+      "error": ""
+    },
+    {
+      "slug": "driving-industrial-e-mobility-with-silicon-carbide-semiconductors",
+      "title": "Driving Industrial E-Mobility With Silicon Carbide Semiconductors",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/driving-industrial-e-mobility-with-silicon-carbide-semiconductors/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "manual review: product/company/application marketing, blog/video or non-design-document content.",
+      "topics": [
+        "Applications",
+        "Design Resources",
+        "Industrial E-Mobility",
+        "MOSFETs",
+        "Power Modules",
+        "Railway",
+        "Schottky Diodes"
+      ],
+      "cardCopy": "",
+      "error": ""
+    },
+    {
+      "slug": "silicon-carbide-enables-pfc-evolution",
+      "title": "Silicon Carbide Enables PFC Evolution",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-enables-pfc-evolution/",
+      "officialType": "unresolved",
+      "decision": "keep",
+      "reason": "no official type in related-node map; engineering keywords in official title/content.",
+      "topics": [
+        "Automotive",
+        "Energy Storage Systems",
+        "MOSFETs",
+        "Silicon Carbide",
+        "Solar - Commercial Applications"
+      ],
+      "cardCopy": "In most switch-mode power supplies today, the boost converter is used after the diode bridge as active PFC that switches several orders of magnitude higher than the line frequency so that smaller inductors and capacitors can be used. Depending on the application, replacing a silicon-based diode with a SiC diode in the active PFC stage can increase efficiency by two to three percentage points.",
+      "error": ""
+    },
+    {
+      "slug": "new-sic-power-modules-deliver-greater-power-densities-in-smaller-packages-than-si-igbts",
+      "title": "New SiC Power Modules Deliver Greater Power Densities in Smaller Packages Than Si IGBTs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/new-sic-power-modules-deliver-greater-power-densities-in-smaller-packages-than-si-igbts/",
+      "officialType": "unresolved",
+      "decision": "exclude",
+      "reason": "slug indicates webinar/thought leadership/news/product/marketing.",
+      "topics": [
+        "Industrial",
+        "Power Modules"
+      ],
+      "cardCopy": "With the shift toward electrical power for a wide range of applications, including power generation, energy storage, and transportation, comes the need to build higher performance electrical conversion and control systems to fuel the future of electric-powered systems. To do so, there is a greater demand for more compact, higher power density, and high temperature operating power modules.",
+      "error": ""
+    }
+  ],
+  "classificationNote": "Official type where available; manual engineering-document review removed product/company/application marketing, blogs and videos.",
+  "mergedDocs": 39,
+  "mergedPdf": 9,
+  "mergedHtml": 30,
+  "seedDocs": 15,
+  "newDocs": 24,
+  "urlVerification": {
+    "verifiedAt": "2026-12-11T03:53:27.599Z",
+    "total": 39,
+    "pdf": 9,
+    "html": 30,
+    "allHttp200": true
+  },
+  "mergedEntries": [
+    {
+      "id": "WOLF-001",
+      "title": "Gate Drivers and Gate Driving with SiC MOSFETs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/gate-drives-and-gate-driving-with-sic-mosfets/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-002",
+      "title": "Understanding how to use ferrite beads in a SiC gate driver design",
+      "url": "https://assets.wolfspeed.com/uploads/2021/07/Understanding-How-to-Use-Ferrite-Beads-in-a-SiC-Gate-Driver-Design.pdf",
+      "titleSource": "official article H1 (PDF metadata empty/slug)",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-003",
+      "title": "Dynamic Characterization & Measurement Methods for SiC Power Devices",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/dynamic-characterization-and-measurement-methods/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-004",
+      "title": "PRD-03043 Measuring Switching and Conduction Losses in LTspice® Simulation Software",
+      "url": "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_PRD-03043_Measuring_Switching_and_Conduction_Losses_in_LTspice_Simulation_Software.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-005",
+      "title": "PRD-06752: Discrete SiC MOSFETs PCB Layout Techniques",
+      "url": "https://assets.wolfspeed.com/uploads/2024/10/Wolfspeed_PRD-06752_PCB_Layout_Techniques_for_Discrete_SiC_MOSFETs_Application_Note.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-006",
+      "title": "Parasitic Modeling Software for SiC Power PCB Layouts",
+      "url": "https://assets.wolfspeed.com/uploads/2023/10/Wolfspeed_Parasitic_Modeling_Software_for_Silicon_Carbide_Power_PCB_Layouts.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-007",
+      "title": "Thermal Solutions for Surface Mount Power Devices",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/thermal-solutions-for-surface-mount-power-devices/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-008",
+      "title": "PRD-08182 Designing with Wolfspeed Top Side Cooled Packages",
+      "url": "https://assets.wolfspeed.com/uploads/2025/08/Wolfspeed_PRD-08182_Designing_with_Wolfspeed_Top_Side_Cooled_Packages_Application_Note.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-009",
+      "title": "PRD-07845: Power Module Baseplate Capacitance & Electromagnetic Compatibility",
+      "url": "https://assets.wolfspeed.com/uploads/2023/09/Wolfspeed_PRD-07845_Power_Module_Electromagnetic_Compatibiity_Application_Note.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-010",
+      "title": "Silicon Carbide Enables PFC Evolution",
+      "url": "https://assets.wolfspeed.com/uploads/2021/01/filedownload_silicon-carbide-enables-pfc-evolution-download-1.pdf",
+      "titleSource": "official article H1 (PDF metadata empty/slug)",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-011",
+      "title": "Modeling common topologies with Wolfspeed Silicon Carbide MOSFETs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-common-topologies-with-wolfspeed-silicon-carbide-mosfets/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-012",
+      "title": "SiC Power Module Reliability: Wolfspeed’s Power Cycling and Lifetime Modeling Approach",
+      "url": "https://assets.wolfspeed.com/uploads/2025/11/Wolfspeed_Power_Cycling_and_Lifetime_Modeling_Approach.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-013",
+      "title": "Care-Abouts and Proper Selection of Gate Drive Solutions for Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/care-abouts-and-proper-selection-of-gate-drive-solutions-for-silicon-carbide/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-014",
+      "title": "Decipher Data Sheets for SiC MOSFETs and Schottky Diodes",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/deciphering-data-sheets/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-015",
+      "title": "How Wolfspeed Silicon Carbide Enables Offline Switching-Mode Power Supplies",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-wolfspeed-silicon-carbide-enables-offline-switching-mode-power-supplies/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-016",
+      "title": "Enhancing System Durability with Advanced Packaging for Silicon Carbide (SiC)",
+      "url": "https://assets.wolfspeed.com/uploads/2025/11/Wolfspeed_Enhancing_System_Durability_with_Advanced_Packaging_for_Silicon_Carbide.pdf",
+      "titleSource": "PDF /Title metadata",
+      "urlStatus": "HTTP 200",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "WOLF-017",
+      "title": "Analyzing Transient Behavior Using a Double Pulse Test Simulation in LTspice",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/analyzing-transient-behavior-using-a-double-pulse-test-simulation-in-ltspice/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-018",
+      "title": "Silicon Carbide Device Modeling",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-device-modeling/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-019",
+      "title": "Maximize Efficiency in Isolated DC/DC Converters for EV Fast Charging Systems",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/maximize-efficiency-in-isolated-dc-converters-for-ev-fast-charging-systems/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-020",
+      "title": "Simulate Designing Industrial Motor Drives with SiC using SpeedFit® Design Simulator",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-designing-industrial-motor-drives-with-sic-using-speedfit-design-simulator/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-021",
+      "title": "Power modules: One shortcut to EMI compliance",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/power-modules-one-shortcut-to-emi-compliance/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-022",
+      "title": "Benefits and Tools For Designing with SiC in Industrial Motor Drives",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/benefits-and-tools-for-designing-with-sic-in-industrial-motor-drives/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-023",
+      "title": "How to Simulate Silicon Carbide Power Module Performance with LTspice",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/how-to-simulate-silicon-carbide-power-module-performance-with-ltspice/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-024",
+      "title": "Design Next-Generation Data Center Cooling Systems with Silicon Carbide",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-next-generation-data-center-cooling-systems-with-silicon-carbide/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-025",
+      "title": "Designing with Silicon Carbide for High Efficiency Renewable Energy Systems",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-for-high-efficiency-renewable-energy-systems/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-026",
+      "title": "Optimizing Drive-Cycle Simulations for Automotive Applications",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/optimizing-drive-cycle-simulations-for-automotive-applications/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-027",
+      "title": "Selecting Between Wolfspeed’s Design Tools",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/selecting-between-wolfspeeds-design-tools/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-028",
+      "title": "Designing with Silicon Carbide in Bidirectional On-Board Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-bidirectional-on-board-chargers/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-029",
+      "title": "Designing with Silicon Carbide in Unidirectional On-Board Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-in-unidirectional-on-board-chargers/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-030",
+      "title": "Speed Up Silicon Carbide Adoption with Useful Power Module Reference Designs",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/speed-up-silicon-carbide-adoption-with-useful-power-module-reference-designs/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-031",
+      "title": "Designing with Silicon Carbide (SiC) in Electric Vehicle DC Fast Chargers",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/designing-with-silicon-carbide-sic-in-electric-vehicle-dc-fast-chargers/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-032",
+      "title": "Effective Measurement of SiC Signals",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/effective-measurement-of-sic-signals/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-033",
+      "title": "6.6kW High Power Density Bi-directional EV On-Board Charger",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/6-6kw-high-power-density-bi-directional-ev-on-board-charger/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-034",
+      "title": "Silicon Carbide Enables Off-Line Switching Mode Power Supplies",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/silicon-carbide-enables-off-line-switching-mode-power-supplies/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-035",
+      "title": "SiC Boosts Double-Conversion UPS Efficiency, Power Density",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/sic-boosts-double-conversion-ups-efficiency-power-density/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-036",
+      "title": "Application of SiC MOSFETs in 6.6kW High-Frequency High-Power-Density Power Converter",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/application-of-sic-mosfets-in-6-6kw-high-frequency-high-power-density-power-converter/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-037",
+      "title": "Design Considerations for Silicon Carbide Power",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/design-considerations-for-silicon-carbide-power/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-038",
+      "title": "Simulate Solar Energy Systems with SpeedFit® Design Simulator",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/simulate-solar-energy-systems-with-speedfit-design-simulator/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    },
+    {
+      "id": "WOLF-039",
+      "title": "Modeling with SpeedFit®",
+      "url": "https://www.wolfspeed.com/knowledge-center/article/modeling-with-speedfit/",
+      "titleSource": "official page title/H1",
+      "urlStatus": "HTTP 200",
+      "contentType": "text/html"
+    }
+  ],
+  "digestCoverage": {
+    "covered": 39,
+    "total": 39,
+    "files": [
+      "data/digest-wolfspeed.json",
+      "data/digest-wolfspeed-1.json",
+      "data/digest-wolfspeed-2.json"
+    ]
+  }
+}

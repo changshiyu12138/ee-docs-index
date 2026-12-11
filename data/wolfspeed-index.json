@@ -1,0 +1,18 @@
+{
+  "vendor": "Wolfspeed",
+  "vendorFull": "Wolfspeed",
+  "site": "https://www.wolfspeed.com",
+  "intro": "Wolfspeed Knowledge Center 官方索引页，汇总 SiC 器件、栅极驱动、布局、热设计、EMI、仿真与可靠性等技术文章和白皮书。",
+  "docs": [
+    {
+      "id": "WOLF-KC-INDEX",
+      "title": "Wolfspeed Knowledge Center",
+      "titleZh": "Wolfspeed 技术知识中心官方索引",
+      "type": "系列教程",
+      "topics": ["宽禁带", "MOSFET", "电源", "PCB Layout"],
+      "level": "入门",
+      "why": "官方技术文章与白皮书的总入口，可按主题筛选 SiC 设计资料。索引中混有 webinar 和营销内容，学习时应优先看技术文章、白皮书与应用笔记。",
+      "url": "https://www.wolfspeed.com/knowledge-center/"
+    }
+  ]
+}

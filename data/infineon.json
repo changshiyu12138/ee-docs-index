@@ -1,0 +1,813 @@
+{
+  "vendor": "Infineon",
+  "vendorFull": "Infineon Technologies",
+  "site": "https://www.infineon.com",
+  "intro": "英飞凌文档以应用笔记、设计指南和白皮书为主，覆盖功率半导体从器件物理、栅驱、布局散热到 EMC。入口推荐官方 Document Finder，先读栅驱、CoolGaN 布局和 IGBT 手册。",
+  "docs": [
+    {
+      "id": "IFX-001",
+      "title": "Gate drive for power MOSFETs in switching applications",
+      "titleZh": "开关应用中功率 MOSFET 的栅极驱动",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "分立器件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "从 MOSFET 栅输入结构讲到栅压、栅荷、驱动电路和高侧驱动，适合建立栅极驱动的完整直觉，再把驱动电阻、峰值电流和开关损耗串起来。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-gate-drive-for-power-mosfets-in-switchtin-applications-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-002",
+      "title": "PCB layout guidelines for MOSFET gate driver",
+      "titleZh": "MOSFET 栅极驱动器的 PCB 布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "PCB Layout",
+        "MOSFET",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "针对 2EDN/1EDN 栅驱动器，具体讲地平面、旁路电容、栅走线、输入 RC 和供电电阻，是把驱动 IC 原理图落到可靠 PCB 的直接检查表。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-gatedriver-mosfet-pcb-layout-guidelines-for-mosfet-gatedriver-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-003",
+      "title": "Gate-drive design guide for Infineon high-voltage CoolGaN™ Transistors",
+      "titleZh": "英飞凌高压 CoolGaN 晶体管的栅极驱动设计指南",
+      "type": "设计指南",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "说明增强型 GaN 的 2DEG 维持电流、驱动架构与寄生参数权衡，并给出分步设计流程和实例，避免直接照搬硅 MOSFET 的驱动经验。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-gate-drive-design-guide-for-infineon-high-voltage-coolgan-transistors-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-004",
+      "title": "Optimizing PCB layout for CoolGaN™ power transistors in SMPS applications",
+      "titleZh": "优化开关电源中 CoolGaN 功率晶体管的 PCB 布局",
+      "type": "Layout指南",
+      "topics": [
+        "宽禁带",
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "深水区",
+      "why": "把高频半桥换流回路、部分电感、封装电感和栅驱布局放在一起分析，帮助设计者在损耗、振铃、EMI 与散热之间做可落地的取舍。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-coolgan-high-voltage-power-transistors-for-pcb-layout-optimization-applicationnote-en.pdf"
+    },
+    {
+      "id": "IFX-005",
+      "title": "CoolGaN™ totem-pole PFC design guide and power loss modeling",
+      "titleZh": "CoolGaN 图腾柱 PFC 设计指南与功率损耗建模",
+      "type": "设计指南",
+      "topics": [
+        "宽禁带",
+        "电源",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "覆盖图腾柱 PFC 的拓扑收益、电感与 GaN 损耗计算、控制器和 2500 W 实例，适合把拓扑选型、损耗预算和实验结果相互核对。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-design-guide-gallium-nitride-coolgan-totem-pole-pfc-power-loss-modeling-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-006",
+      "title": "Discrete IGBT Datasheet Explanation",
+      "titleZh": "分立 IGBT 数据手册参数解读",
+      "type": "应用手册",
+      "topics": [
+        "双极晶体管",
+        "分立器件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "系统解释分立 IGBT 数据手册的最大额定值、静态与动态参数、曲线和测试条件，能避免把手册值直接当成应用工况值。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-discrete-igbt-datasheet-explanation-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-007",
+      "title": "Characterization of IGBTs",
+      "titleZh": "IGBT 特性表征与工程应用",
+      "type": "应用手册",
+      "topics": [
+        "双极晶体管",
+        "测试测量",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕栅驱阻抗、开关轨迹、SOA、导通与开关损耗、热设计及并联展开，是把 IGBT 手册参数转化为电路设计判断的实用指南。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-characterization-of-igbts-an-en.pdf"
+    },
+    {
+      "id": "IFX-008",
+      "title": "Industrial IGBT Modules: Explanation of Technical Information",
+      "titleZh": "工业 IGBT 模块技术信息解读",
+      "type": "应用手册",
+      "topics": [
+        "双极晶体管",
+        "热与封装",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "面向模块级设计，解释型号与标签、IGBT/二极管参数、SOA、热与机械信息，帮助把芯片级数据转换到模块选型和系统验证。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-an2011-05-igbt-modules-explanation-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-009",
+      "title": "Linear Mode Operation and Safe Operating Diagram of Power MOSFETs",
+      "titleZh": "功率 MOSFET 的线性工作与安全安全工作区",
+      "type": "应用手册",
+      "topics": [
+        "MOSFET",
+        "分立器件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "专门讨论 MOSFET 线性区功耗、SOA 限制线和选型方法，纠正只看 RDS(on) 的习惯，对电池保护、放电和限流电路尤其有价值。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-linear-mode-operation-safe-operation-diagram-mosfets-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-010",
+      "title": "Basic design consideration and layout recommendations for EMC robustness",
+      "titleZh": "EMC 鲁棒性的基础设计考虑与布局建议",
+      "type": "EMC指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "以 TLE480x 电感式传感器为例，分别处理抗扰与发射问题，并给出滤波、接地、转子隔离和电容屏蔽等措施，适合建立 EMC 整改顺序。",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-basic-design-consideration-and-layout-recommendations-for-emc-robustness-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-011",
+      "title": "Gate driving techniques for paralleling discrete SiC MOSFETs",
+      "titleZh": "分立 SiC MOSFET 并联的栅极驱动技术",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "MOSFET",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "专门分析并联 CoolSiC 的共模/差模振荡、开关损耗不均衡和栅电阻配置，并给出 Ri/Rc 选择方法，对高功率 SiC 并联设计很有价值。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-an110312-gate-driving-techniques-for-paralleling-discrete-sic-mosfets-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-012",
+      "title": "EMI design considerations for PSOC™ Automotive 4",
+      "titleZh": "PSOC Automotive 4 系统的 EMI 设计考虑",
+      "type": "EMC指南",
+      "topics": [
+        "汽车电子",
+        "EMC与信号完整性",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "从 EMI/EMC 基础、耦合路径、辐射与传导发射/抗扰一直讲到测试和设计实例，是把汽车 MCU 硬件设计前置到 EMC 验证的系统指南。",
+      "url": "https://www.infineon.com/assets/row/public/documents/10/42/infineon-emi-design-considerations-for-psoc-tmautomotive-4-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-013",
+      "title": "Mounting Considerations for International Rectifier's Power Semiconductor Packages",
+      "titleZh": "国际整流器功率半导体封装的安装注意事项",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "分立器件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用接触热阻、螺钉扭矩、夹持力和热界面材料把封装安装与散热直接联系起来，适合排查温升高、热漂移和机械应力导致的可靠性问题。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-an-1012-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-014",
+      "title": "Power system topology selection",
+      "titleZh": "电力系统拓扑选型",
+      "type": "选型指南",
+      "topics": [
+        "电源",
+        "宽禁带"
+      ],
+      "level": "入门",
+      "why": "按工业 SMPS、EV 充电、光伏、家电、机器人和照明等应用比较拓扑、功率等级、效率与器件技术，适合在电路设计前收敛方案空间。",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/66/infineon-power-system-topology-selection-productselectionguide-en.pdf"
+    },
+    {
+      "id": "IFX-015",
+      "title": "AN228571 Getting started with PSOC™ 6 MCU on ModusToolbox™ software",
+      "titleZh": "PSoC 6 MCU 的 ModusToolbox 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/psoc6/docs/pvw1667470959605"
+    },
+    {
+      "id": "IFX-016",
+      "title": "AN221774 Getting started with PSOC™ 6 MCU on PSOC™ Creator",
+      "titleZh": "PSoC 6 MCU 的 PSoC Creator 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/psoc6/docs/kno1667478869945"
+    },
+    {
+      "id": "IFX-017",
+      "title": "AN210781 Getting started with PSOC™ 6 MCU with Bluetooth® low energy connectivity on PSOC™ Creator",
+      "titleZh": "带 Bluetooth LE 的 PSoC 6 MCU 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN210781_Getting_Started_with_PSOC_6_MCU_with_Bluetooth_Low_Energy_(BLE)_Connectivity_on_PSOC_Creator-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d311f536528"
+    },
+    {
+      "id": "IFX-018",
+      "title": "AN239603 Getting started with PSOC™ 6 security",
+      "titleZh": "PSoC 6 安全快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 安全快速入门”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-Getting_started_with_PSOC_6_security-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8e7ead30018ecf51920d49fb"
+    },
+    {
+      "id": "IFX-019",
+      "title": "AN228753 PSOC™ 6 MCU usage of Direct Memory Access (DMA)",
+      "titleZh": "PSoC 6 MCU 的 DMA 使用",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 的 DMA 使用”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://documentation.infineon.com/psoc6/docs/kmz1667480347498"
+    },
+    {
+      "id": "IFX-020",
+      "title": "AN233648 PSOC™ 6 MCU Modify CY8CPROTO-062-4343W board to work with an external flash memory",
+      "titleZh": "修改 PSoC 6 评估板以使用外部闪存",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“修改 PSoC 6 评估板以使用外部闪存”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN233648_PSOC_6_MCU_Modify_CY8CPROTO-062-4343W_board_to_work_with_an_external_flash_memory-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c81fb7ad201821c0d636e3bec"
+    },
+    {
+      "id": "IFX-021",
+      "title": "AN228740 Usage of Quad SPI (QSPI)/Serial Memory Interface (SMIF) in PSOC™ 6 MCU",
+      "titleZh": "PSoC 6 MCU 的 QSPI/SMIF 串行存储器使用",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/psoc6/docs/jti1667480723906"
+    },
+    {
+      "id": "IFX-022",
+      "title": "AN230938 PSOC™ 6 MCU low-power analog",
+      "titleZh": "PSoC 6 MCU 低功耗模拟设计",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 低功耗模拟设计”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN230938_-_PSOC_6_MCU_Low-Power_Analog-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c7d710014017d7148bd630862"
+    },
+    {
+      "id": "IFX-023",
+      "title": "AN85951 PSOC™ 4 and PSOC™ 6 MCU CAPSENSE™ design guide",
+      "titleZh": "PSoC 4 与 PSoC 6 MCU 的 CAPSENSE 设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN85951_-_PSOC_4_and_PSOC_6_MCU_CapSense_Design_Guide-ApplicationNotes-v73_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0723535d4661"
+    },
+    {
+      "id": "IFX-024",
+      "title": "AN219528 PSOC™ 6 MCU low-power modes and power reduction techniques",
+      "titleZh": "PSoC 6 MCU 低功耗模式与降功耗技术",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 低功耗模式与降功耗技术”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an219528-psoc6-low-powermodes-powerreduction-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-025",
+      "title": "AN215656 PSOC™ 6 MCU dual-core system design",
+      "titleZh": "PSoC 6 MCU 双核系统设计",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 双核系统设计”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN215656_PSOC_6_MCU_Dual-CPU_System_Design-ApplicationNotes-v13_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3180c4655f"
+    },
+    {
+      "id": "IFX-026",
+      "title": "AN215671 PSOC™ 6 MCU firmware design for BLE applications",
+      "titleZh": "PSoC 6 MCU 的 BLE 固件设计",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 的 BLE 固件设计”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://documentation.infineon.com/psoc6/docs/jag1667482600571"
+    },
+    {
+      "id": "IFX-027",
+      "title": "AN217666 PSOC™ 6 MCU interrupts",
+      "titleZh": "PSoC 6 MCU 中断",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 中断”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN217666_PSOC_6_MCU_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31e0dc6597"
+    },
+    {
+      "id": "IFX-028",
+      "title": "AN218241 PSOC™ 6 MCU hardware design considerations",
+      "titleZh": "PSoC 6 MCU 硬件设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "PCB Layout",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 硬件设计考虑”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://documentation.infineon.com/psoc6/docs/kwz1667482930244"
+    },
+    {
+      "id": "IFX-029",
+      "title": "AN219434 PSOC™ 6 MCU importing generated code into an IDE",
+      "titleZh": "将 PSoC 6 生成代码导入 IDE",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，围绕“将 PSoC 6 生成代码导入 IDE”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN219434_Importing_PSOC_Creator_Code_into_an_IDE_for_a_PSOC_6_Project-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d31a8f86577"
+    },
+    {
+      "id": "IFX-030",
+      "title": "AN221111 PSOC™ 6 MCU designing a custom secured system",
+      "titleZh": "PSoC 6 MCU 自定义安全系统设计",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 6 MCU 自定义安全系统设计”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN221111_-_PSOC_TM_6_MCU_DESIGNING_A_CUSTOM_SECURED_SYSTEM-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c821f389001828be1d8742d28"
+    },
+    {
+      "id": "IFX-031",
+      "title": "AN213924 PSOC™ 6 MCU Device Firmware Update (DFU) software development kit guide",
+      "titleZh": "PSoC 6 MCU 设备固件更新 SDK 指南",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN213924_PSOC_6_MCU_Device_Firmware_Update_Software_Development_Kit_Guide-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d3171906557"
+    },
+    {
+      "id": "IFX-032",
+      "title": "AN235691 ModusToolbox™ & Friends",
+      "titleZh": "ModusToolbox 与伙伴工具",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，围绕“ModusToolbox 与伙伴工具”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN235691_-_MODUSTOOLBOX_TM_FRIENDS-ApplicationNotes-v03_00-EN.pdf?fileId=8ac78c8c82ce56640182f7628fb3709a"
+    },
+    {
+      "id": "IFX-033",
+      "title": "AN235279 Performing ETM and ITM trace on PSOC™ 6 MCU",
+      "titleZh": "在 PSoC 6 MCU 上使用 ETM 与 ITM 跟踪",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN235279-PSOC6_ETM_ITM_trace-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcadfba632e"
+    },
+    {
+      "id": "IFX-034",
+      "title": "AN235297 Creating a ModusToolbox™ 3.x BSP",
+      "titleZh": "创建 ModusToolbox 3.x BSP",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“创建 ModusToolbox 3.x BSP”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN235297-_Creating_a_ModusToolbox_TM_3-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8412f8d301841dcacc2f632b"
+    },
+    {
+      "id": "IFX-035",
+      "title": "AN237138 Getting started with Matter over Wi-Fi on PSOC™ 6 MCUs in ModusToolbox™",
+      "titleZh": "在 PSoC 6 MCU 上使用 Matter over Wi-Fi 的快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/psoc6/docs/elx1696308550629"
+    },
+    {
+      "id": "IFX-036",
+      "title": "AN237324 PSOC™ 64 RMA mode for field failure analysis",
+      "titleZh": "PSoC 64 RMA 模式与现场失效分析",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 64 RMA 模式与现场失效分析”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN237324_-_PSOC_TM_64_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10b1789b213e"
+    },
+    {
+      "id": "IFX-037",
+      "title": "AN238744 PSOC™ 61/62/63 RMA mode for field failure analysis",
+      "titleZh": "PSoC 61/62/63 RMA 模式与现场失效分析",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-PSOC_61_62_63_RMA_mode_for_field_failure_analysis-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c8afe5bd0018b10a8cc911d31"
+    },
+    {
+      "id": "IFX-038",
+      "title": "AN239061 Getting started with PSOC™ 64 security",
+      "titleZh": "PSoC 64 安全快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，围绕“PSoC 64 安全快速入门”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-Getting_started_PSOC_64_security-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c8c3de074018c8b7604153604"
+    },
+    {
+      "id": "IFX-039",
+      "title": "AN237038 Getting started with PSOC™ 63 MCU & Bluetooth® LE on ModusToolbox™",
+      "titleZh": "PSoC 63 MCU 与 Bluetooth LE 的 ModusToolbox 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN237038_Getting_started_with_PSOC_63_MCU_Bluetooth_LE_on_ModusToolbox-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c85ecb3470186732a89d6573b"
+    },
+    {
+      "id": "IFX-040",
+      "title": "AN240317 PSOC™ 6 IEC 60730 Class B and IEC 61508 SIL safety software library for ModusToolbox™",
+      "titleZh": "PSoC 6 IEC 60730 B 类与 IEC 61508 SIL 安全软件库",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 6 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN240317-_PSOC6_IEC60730_ClassB_IEC61508_SIL_safety_SW-ApplicationNotes-v01_00-EN.pdf?fileId=8ac78c8c92416ca5019269e461ef64d4"
+    },
+    {
+      "id": "IFX-041",
+      "title": "AN79953 Getting started With PSoC™ 4",
+      "titleZh": "PSoC 4 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC 4 快速入门”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an79953-getting-started-psoc-4-mcu-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-042",
+      "title": "AN64846 Getting started with CAPSENSE™",
+      "titleZh": "CAPSENSE 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "传感器"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“CAPSENSE 快速入门”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/document-promo/infineon-an64846-getting-started-with-capsense-applicationnotes-en_85c3f388-f891-4f06-83ec-c069bd67a6d2"
+    },
+    {
+      "id": "IFX-043",
+      "title": "AN90799 PSoC™ 4 Interrupts",
+      "titleZh": "PSoC 4 中断",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC 4 中断”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN90799_PSoC_4_Interrupts-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0734ea77584f"
+    },
+    {
+      "id": "IFX-044",
+      "title": "AN86439 PSoC™ 4 Using GPIO Pins",
+      "titleZh": "PSoC 4 GPIO 引脚使用",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC 4 GPIO 引脚使用”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN86439_PSoC_4_Using_GPIO_Pins-ApplicationNotes-v12_00-EN.PDF?fileId=8ac78c8c7cdc391c017d0734a8c45829"
+    },
+    {
+      "id": "IFX-045",
+      "title": "AN236847 PSoC™ 4 IEC 60730 Class B and IEC 61508 SIL safety software library for ModusToolbox™",
+      "titleZh": "PSoC 4 IEC 60730 B 类与 IEC 61508 SIL 安全软件库",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an236847-psoc-4-mcu-iec-60730-class-b-and-iec-61508-sil-safety-software-library-for-modustoolbox-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-046",
+      "title": "AN236282 DFU MW ModusToolbox™",
+      "titleZh": "ModusToolbox 的设备固件更新中间件",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，围绕“ModusToolbox 的设备固件更新中间件”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/42/infineon-an236282-dfu-middleware-modustoolbox-applicationnotes-en.pdf"
+    },
+    {
+      "id": "IFX-047",
+      "title": "AN89610 PSoC™ Arm® Cortex® Code Optimization",
+      "titleZh": "PSoC Arm Cortex 代码优化",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC Arm Cortex 代码优化”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN89610_PSoC_Arm_Cortex_Code_Optimization-ApplicationNotes-v08_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0727614c4be9"
+    },
+    {
+      "id": "IFX-048",
+      "title": "AN92239 Proximity sensing with CAPSENSE™",
+      "titleZh": "使用 CAPSENSE 进行接近感应",
+      "type": "应用手册",
+      "topics": [
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，围绕“使用 CAPSENSE 进行接近感应”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN92239_-_Proximity_sensing_with_CAPSENSE-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07249aac4906"
+    },
+    {
+      "id": "IFX-049",
+      "title": "AN234231 PSoC™ 4000T Lowest Power CAPSENSE™",
+      "titleZh": "PSoC 4000T 最低功耗 CAPSENSE",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN234231_PSoC_4000T_Lowest_Power_CAPSENSE-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c8929aa4d0189f4a848e350bc"
+    },
+    {
+      "id": "IFX-050",
+      "title": "AN88619 PSoC™ 4 Hardware Design Considerations",
+      "titleZh": "PSoC 4 硬件设计考虑",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "PCB Layout",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC 4 硬件设计考虑”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN88619_PSoC_4_Hardware_Design_Considerations-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0735c68558fd"
+    },
+    {
+      "id": "IFX-051",
+      "title": "AN84858 PSoC™ 4 Programming Using an External Microcontroller (HSSP)",
+      "titleZh": "使用外部微控制器对 PSoC 4 编程（HSSP）",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN84858_PSoC4_Programming_Using_an_External_Microcontroller_(HSSP)-ApplicationNotes-v15_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07350eca5867"
+    },
+    {
+      "id": "IFX-052",
+      "title": "AN91184 PSoC™ 4 BLE – Designing BLE Applications",
+      "titleZh": "PSoC 4 BLE 应用设计",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“PSoC 4 BLE 应用设计”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN91184_PSoC_4_BLE_Designing_BLE_Applications-ApplicationNotes-v07_00-EN.pdf?fileId=8ac78c8c7cdc391c017d07363095595a"
+    },
+    {
+      "id": "IFX-053",
+      "title": "AN99209 PSoC™ 4 BLE and PRoC BLE: Bluetooth® LE 4.2 Features",
+      "titleZh": "PSoC 4 BLE 与 PRoC BLE 的 Bluetooth LE 4.2 特性",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN99209_PSoC_4_BLE_and_PRoC_BLE_Bluetooth_LE_4.2_Features-ApplicationNotes-v02_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0d24858f6289"
+    },
+    {
+      "id": "IFX-054",
+      "title": "AN95089 PSoC™/PRoC BLE Crystal Oscillator Selection and Tuning Techniques",
+      "titleZh": "PSoC/PRoC BLE 晶体振荡器选择与调谐",
+      "type": "应用手册",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN95089_PSoC_4_PRoC_BLE_Crystal_Oscillator_Selection_and_Tuning_Techniques-ApplicationNotes-v06_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ea85f628d"
+    },
+    {
+      "id": "IFX-055",
+      "title": "AN97060 PSoC™ 4 BLE and PRoC BLE – Over-the-Air (OTA) Device Firmware Upgrade (DFU) Guide",
+      "titleZh": "PSoC 4 BLE 与 PRoC BLE 的 OTA 固件升级指南",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN97060_PSoC_4_BLE_and_PRoC_BLE_Over-The-Air_(OTA)_Device_Firmware_Upgrade_(DFU)_Guide-ApplicationNotes-v04_00-EN.pdf?fileId=8ac78c8c7cdc391c017d0741cdd064de"
+    },
+    {
+      "id": "IFX-056",
+      "title": "AN91267 Getting started with PSoC™ 4 CY8C4xxx-BL MCU with AIROC™ Bluetooth® LE",
+      "titleZh": "PSoC 4 CY8C4xxx-BL 与 AIROC Bluetooth LE 快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN91267_Getting_started_with_PSoC_4_CY8C4xxx-BL_MCU_with_AIROC_Bluetooth_LE-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b06605f38"
+    },
+    {
+      "id": "IFX-057",
+      "title": "AN91445 Antenna Design and RF Layout Guidelines",
+      "titleZh": "天线设计与 RF 布局指南",
+      "type": "Layout指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "官方 PSoC 4 应用笔记，围绕“天线设计与 RF 布局指南”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN91445_Antenna_Design_and_RF_Layout_Guidelines-ApplicationNotes-v09_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073e054f6227"
+    },
+    {
+      "id": "IFX-058",
+      "title": "AN91162 Creating a BLE Custom Profile",
+      "titleZh": "创建 BLE 自定义配置文件",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，围绕“创建 BLE 自定义配置文件”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN91162_Creating_a_BLE_Custom_Profile-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b31875f4a"
+    },
+    {
+      "id": "IFX-059",
+      "title": "AN96841 Getting Started with EZ-BLE Creator Modules",
+      "titleZh": "EZ-BLE Creator 模块快速入门",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方 PSoC 4 应用笔记，围绕“EZ-BLE Creator 模块快速入门”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN96841_GETTING_STARTED_WITH_EZ-BLE_CREATOR_MODULES-ApplicationNotes-v10_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073ff52c637b"
+    },
+    {
+      "id": "IFX-060",
+      "title": "AN92584 Designing for Low Power and Estimating Battery Life for BLE Applications",
+      "titleZh": "BLE 应用的低功耗设计与电池寿命估算",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方 PSoC 4 应用笔记，围绕“BLE 应用的低功耗设计与电池寿命估算”给出实现步骤、配置方法与工程注意事项，适合把平台特性落到可验证的软硬件设计。",
+      "url": "https://www.infineon.com/dgdl/Infineon-AN92584_Designing_for_Low_Power_and_Estimating_Battery_Life_for_BLE_Applications-ApplicationNotes-v05_00-EN.pdf?fileId=8ac78c8c7cdc391c017d073b4a805f56"
+    },
+    {
+      "id": "IFX-061",
+      "title": "Top side cooled 1200V CoolSiC™ MOSFETs in Q-DPAK package for automotive applications",
+      "titleZh": "用于汽车应用的 Q-DPAK 封装 1200 V 顶部散热 CoolSiC MOSFET",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方 CoolSiC 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/atv-high-power/docs/mhd1762749828600"
+    },
+    {
+      "id": "IFX-062",
+      "title": "Z8F80405158 1200 V Gen1p CoolSiC™ MOSFETs in TO263-7 package for automotive applications",
+      "titleZh": "用于汽车应用的 TO263-7 封装 1200 V Gen1p CoolSiC MOSFET",
+      "type": "应用手册",
+      "topics": [
+        "宽禁带",
+        "汽车电子",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "官方 CoolSiC 应用笔记，聚焦该主题提供实现步骤、配置方法与工程注意事项，便于工程落地和验证。",
+      "url": "https://documentation.infineon.com/atv-high-power/docs/clw1762749638070"
+    }
+  ]
+}

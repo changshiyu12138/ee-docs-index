@@ -13,9 +13,14 @@ const COLORS = {
   ST: '#c2410c',
   NXP: '#6d28d9',
   Renesas: '#2f855a',
-  Microchip: '#a16207'
+  Microchip: '#a16207',
+  Infineon: '#5b2c83',
+  onsemi: '#e36c0a',
+  Wolfspeed: '#4b5563',
+  ROHM: '#c81e1e',
+  MPS: '#0b5cab'
 };
-const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip'];
+const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS'];
 
 // URL 去重时保留 #page= 等文档内定位片段；同一 PDF 的不同章节仍是不同文档。
 function docKey(url) {
@@ -34,10 +39,12 @@ function docKey(url) {
 const files = fs.existsSync(DATA_DIR)
   ? fs.readdirSync(DATA_DIR).filter(f =>
       f.endsWith('.json') &&
+      !f.startsWith('.') &&
       f !== 'all.json' &&
       f !== 'curated.json' &&
       !f.startsWith('digest') &&
       !f.includes('checklist') &&
+      !f.endsWith('-index-manifest.json') &&
       f !== 'slyt778-map.json'
     )
   : [];
@@ -45,11 +52,17 @@ const files = fs.existsSync(DATA_DIR)
 const vendors = [];
 const docs = [];
 const seen = new Set();
+const ignoredIds = new Set();
 const vIndex = new Map(); // vendor -> vendors[] 中的引用
 
 for (const f of files) {
   const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
   if (!raw.docs || !raw.docs.length) { console.warn(`! ${f} 没有 docs`); continue; }
+  if (!ORDER.includes(raw.vendor)) {
+    for (const d of raw.docs) if (d.id) ignoredIds.add(d.id);
+    console.warn(`- 跳过未启用厂商 ${raw.vendor} (${f})`);
+    continue;
+  }
   if (!vIndex.has(raw.vendor)) {
     const v = {
       vendor: raw.vendor,
@@ -81,6 +94,7 @@ for (const f of files) {
       url: d.url,
       gated: !!d.gated,
       gateNote: d.gateNote || '',
+      previewUrl: d.previewUrl || '',
       pick: null
     });
     kept++;
@@ -122,7 +136,7 @@ for (const d of docs) {
   if (d.id && digest[d.id]) { d.digest = digest[d.id]; withDigest++; }
 }
 const usedIds = new Set(docs.map(d => d.id));
-const orphan = Object.keys(digest).filter(k => !usedIds.has(k));
+const orphan = Object.keys(digest).filter(k => !usedIds.has(k) && !ignoredIds.has(k));
 console.log(`精读覆盖 ${withDigest} / ${docs.length} 篇（来自 ${digestFiles.join('、')}）`);
 if (orphan.length) console.warn(`! 精读里这些编号没有对应文档: ${orphan.join(', ')}`);
 
