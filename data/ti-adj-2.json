@@ -1,0 +1,187 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYT779",
+      "title": "How an auxless PSR-flyback converter can increase PLC reliability and density",
+      "titleZh": "无辅助绕组的原边反馈反激如何提升 PLC 的可靠性与功率密度",
+      "type": "技术文章",
+      "topics": ["电源", "隔离"],
+      "level": "进阶",
+      "why": "工业 PLC 的隔离电源最怕辅助绕组开路失效。原边反馈省掉辅助绕组和光耦，靠变压器原边波形估算输出，可靠性提升明显，代价是输出精度略降。",
+      "url": "https://www.ti.com/lit/an/slyt779/slyt779.pdf"
+    },
+    {
+      "id": "SLYT780",
+      "title": "Implementing STO functionality w/ diagnostic and monitoring for ind. motor drive",
+      "titleZh": "工业电机驱动中 STO 安全转矩关断的实现与诊断监测",
+      "type": "技术文章",
+      "topics": ["电源", "隔离"],
+      "level": "深水区",
+      "why": "STO 是电机驱动最常用的安全功能，要求切断转矩而不切断动力电源。这篇讲清双通道冗余、诊断覆盖与失效安全的具体电路实现。",
+      "url": "https://www.ti.com/lit/an/slyt780/slyt780.pdf"
+    },
+    {
+      "id": "SLYT783",
+      "title": "Precision signal conditioning for safety-enabled AIMs in factory automation",
+      "titleZh": "工厂自动化中带安全功能的模拟输入模块精密信号调理",
+      "type": "技术文章",
+      "topics": ["放大器", "精密测量"],
+      "level": "深水区",
+      "why": "安全型模拟输入模块要同时满足精度与诊断要求：既要测准 4-20mA，又要能自检通路是否失效。讲清了精度预算与诊断电路的共存设计。",
+      "url": "https://www.ti.com/lit/an/slyt783/slyt783.pdf"
+    },
+    {
+      "id": "SLYT784",
+      "title": "A small-footprint PoE solution for machine-vision cameras and sensors",
+      "titleZh": "机器视觉相机与传感器的小体积 PoE 供电方案",
+      "type": "技术文章",
+      "topics": ["电源", "接口"],
+      "level": "进阶",
+      "why": "PoE 受电端要在极小面积内完成检测、分级、浪涌保护与 DC-DC。这篇给出紧凑方案的取舍，适合空间受限的工业相机设计。",
+      "url": "https://www.ti.com/lit/an/slyt784/slyt784.pdf"
+    },
+    {
+      "id": "SLYT785",
+      "title": "How to improve PFC light-load efficiency",
+      "titleZh": "如何改善 PFC 的轻载效率",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "进阶",
+      "why": "PFC 在轻载时效率掉得厉害，因为固定损耗占比上升。这篇讲突发模式、相位削减、开关频率调整几种手段的效果与代价。",
+      "url": "https://www.ti.com/lit/an/slyt785/slyt785.pdf"
+    },
+    {
+      "id": "SLYT787",
+      "title": "Designing PoE switching supplies for input power sharing and with power limiting",
+      "titleZh": "为输入功率共享与限功率设计 PoE 开关电源",
+      "type": "技术文章",
+      "topics": ["电源", "接口"],
+      "level": "进阶",
+      "why": "多端口 PoE 设备的总功率受限于 PSE 供电能力，需要动态分配。这篇讲功率共享的控制策略与限功率实现方式。",
+      "url": "https://www.ti.com/lit/an/slyt787/slyt787.pdf"
+    },
+    {
+      "id": "SLYT788",
+      "title": "How to simplify AFE filtering via high-speed ADCs with internal digital filters",
+      "titleZh": "用带内部数字滤波器的高速 ADC 简化模拟前端滤波",
+      "type": "技术文章",
+      "topics": ["数据转换", "放大器"],
+      "level": "进阶",
+      "why": "数字滤波器放在 ADC 内部后，模拟前端的抗混叠要求可以放宽，节省体积与成本。这篇讲清什么条件下能放宽、放宽多少。",
+      "url": "https://www.ti.com/lit/an/slyt788/slyt788.pdf"
+    },
+    {
+      "id": "SLYT792",
+      "title": "Enabling precision delta-sigma ADCs in functional safety applications",
+      "titleZh": "在功能安全应用中用好精密 Σ-Δ ADC",
+      "type": "技术文章",
+      "topics": ["数据转换", "精密测量"],
+      "level": "深水区",
+      "why": "Σ-Δ ADC 的连续采样特性让诊断设计不同于 SAR：如何检测通路开路、参考失效、内部滤波器故障。安全相关测量的实用指南。",
+      "url": "https://www.ti.com/lit/an/slyt792/slyt792.pdf"
+    },
+    {
+      "id": "SLYT794",
+      "title": "Comparing two-wire microphone circuits for automotive applications",
+      "titleZh": "汽车应用中两线制麦克风电路的比较",
+      "type": "技术文章",
+      "topics": ["放大器", "汽车电子"],
+      "level": "进阶",
+      "why": "车载麦克风要在同一对线上同时供电与传声，偏置方式、共模抑制与 EMI 抗扰差别很大。几种拓扑的实测对比，很有参考价值。",
+      "url": "https://www.ti.com/lit/an/slyt794/slyt794.pdf"
+    },
+    {
+      "id": "SLYT797",
+      "title": "Design considerations for USB Type-C Power Delivery AC adapters",
+      "titleZh": "USB Type-C PD 适配器的设计考量",
+      "type": "技术文章",
+      "topics": ["电源", "接口"],
+      "level": "进阶",
+      "why": "PD 适配器要在宽输出电压范围内保持效率与协议兼容。讲清反激/ACF 拓扑选择、输出电压切换与协议芯片配合的要点。",
+      "url": "https://www.ti.com/lit/an/slyt797/slyt797.pdf"
+    },
+    {
+      "id": "SLYT799",
+      "title": "Voltage Translation Selection Guide for Image Sensors",
+      "titleZh": "图像传感器电平转换选型指南",
+      "type": "选型指南",
+      "topics": ["逻辑与电平转换", "接口"],
+      "level": "进阶",
+      "why": "图像传感器的 MIPI、I²C、控制 IO 往往分属不同电压域，且对时序敏感。这篇给出一张按信号类型选转换方案的对照表。",
+      "url": "https://www.ti.com/lit/an/slyt799/slyt799.pdf"
+    },
+    {
+      "id": "SLYT801",
+      "title": "Wide-bandgap semiconductors: Performance and benefits of GaN versus SiC",
+      "titleZh": "宽禁带半导体：GaN 与 SiC 的性能对比与适用场景",
+      "type": "技术文章",
+      "topics": ["宽禁带", "电源"],
+      "level": "进阶",
+      "why": "GaN 和 SiC 常被混为一谈，实际分工明确：GaN 擅长高频低压，SiC 擅长高压高温。这篇从器件物理讲到应用边界，选型时能少走弯路。",
+      "url": "https://www.ti.com/lit/an/slyt801/slyt801.pdf"
+    },
+    {
+      "id": "SLYT802",
+      "title": "Automotive EMC-compliant reverse-battery protection with ideal-diode controllers",
+      "titleZh": "用理想二极管控制器实现符合汽车 EMC 要求的电池反接保护",
+      "type": "技术文章",
+      "topics": ["汽车电子", "电源"],
+      "level": "深水区",
+      "why": "理想二极管方案压降小，但开关瞬态容易超标 EMC。这篇讲清栅极驱动速率、缓冲网络与布局如何配合通过 CISPR 25。",
+      "url": "https://www.ti.com/lit/an/slyt802/slyt802.pdf"
+    },
+    {
+      "id": "SLYT804",
+      "title": "Transformer structures that achieve low EMI with low- and high-side rectifiers",
+      "titleZh": "配合低边与高边整流的低 EMI 变压器结构",
+      "type": "技术文章",
+      "topics": ["EMC与信号完整性", "电源"],
+      "level": "深水区",
+      "why": "反激的共模噪声很大程度由变压器绕组结构与屏蔽层决定。这篇对比不同绕法（三明治、屏蔽绕组加法拉第屏蔽）对共模电流的影响，是整改时的硬知识。",
+      "url": "https://www.ti.com/lit/an/slyt804/slyt804.pdf"
+    },
+    {
+      "id": "SLYT805",
+      "title": "Current sensing in high-power USB Type-C applications",
+      "titleZh": "大功率 USB Type-C 应用中的电流检测",
+      "type": "技术文章",
+      "topics": ["放大器", "接口"],
+      "level": "进阶",
+      "why": "USB PD 要求高精度双向电流检测用于功率协商与保护。分流电阻位置、共模范围与精度预算的取舍讲得很具体。",
+      "url": "https://www.ti.com/lit/an/slyt805/slyt805.pdf"
+    },
+    {
+      "id": "SLYT806",
+      "title": "Low-noise electrification using 48-V automotive systems",
+      "titleZh": "48V 汽车系统的低噪声电气化设计",
+      "type": "技术文章",
+      "topics": ["汽车电子", "电源"],
+      "level": "深水区",
+      "why": "48V 系统电压高、负载跳变剧烈，噪声耦合路径与 12V 系统完全不同。这篇讲降压架构、滤波与布局如何协同控制噪声。",
+      "url": "https://www.ti.com/lit/an/slyt806/slyt806.pdf"
+    },
+    {
+      "id": "SLYT807",
+      "title": "Maximize power density with three-level buck-switching chargers",
+      "titleZh": "用三电平 Buck 开关充电器提升功率密度",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "深水区",
+      "why": "三电平拓扑把开关管电压应力减半，可用更低耐压的器件换更高频率与更小体积。适合大功率快充，但要处理中点电容平衡。",
+      "url": "https://www.ti.com/lit/an/slyt807/slyt807.pdf"
+    },
+    {
+      "id": "SLYT808",
+      "title": "High-power, low-cost, discrete linear pre-regulator for automotive rear lights",
+      "titleZh": "汽车尾灯用大功率低成本分立线性预稳压器",
+      "type": "技术文章",
+      "topics": ["汽车电子", "电源"],
+      "level": "进阶",
+      "why": "汽车尾灯在负载突降时要承受高压，用分立线性预稳压比开关方案便宜且无 EMI。这篇讲清热耗散与保护怎么算。",
+      "url": "https://www.ti.com/lit/an/slyt808/slyt808.pdf"
+    }
+  ]
+}

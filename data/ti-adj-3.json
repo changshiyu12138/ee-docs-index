@@ -1,0 +1,157 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYT560",
+      "title": "CAN, Ethernet, or FPD-Link: Which is best for automotive communications?",
+      "titleZh": "CAN、以太网还是 FPD-Link：汽车通信该怎么选",
+      "type": "技术文章",
+      "topics": ["接口", "汽车电子"],
+      "level": "进阶",
+      "why": "车载通信三种主流方案按带宽、线束成本、拓扑与功能安全需求分工。这篇给出按应用场景（控制、传感、视频）选型的清晰对照。",
+      "url": "https://www.ti.com/lit/an/slyt560/slyt560.pdf"
+    },
+    {
+      "id": "SLYT584",
+      "title": "How to design an efficient non-inverting buck-boost converter",
+      "titleZh": "如何设计高效的同相 Buck-Boost 变换器",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "进阶",
+      "why": "输入电压可能高于也可能低于输出时用同相 buck-boost，但模式切换区效率与稳定性最考验设计。这篇讲清切换逻辑与元件选择。",
+      "url": "https://www.ti.com/lit/an/slyt584/slyt584.pdf"
+    },
+    {
+      "id": "SLYT596",
+      "title": "SPICE models for Precision DACs",
+      "titleZh": "精密 DAC 的 SPICE 模型",
+      "type": "技术文章",
+      "topics": ["数据转换", "测试测量"],
+      "level": "进阶",
+      "why": "DAC 的 SPICE 模型能反映毛刺、建立时间与输出阻抗，仿真结果才可信。这篇讲模型包含什么、怎么在仿真里正确使用。",
+      "url": "https://www.ti.com/lit/an/slyt596/slyt596.pdf"
+    },
+    {
+      "id": "SLYT614",
+      "title": "Five steps to a great PCB layout for a step-down converter",
+      "titleZh": "降压变换器优秀 PCB 布局的五个步骤",
+      "type": "Layout指南",
+      "topics": ["PCB Layout", "电源"],
+      "level": "入门",
+      "why": "把开关电源布局拆成五步：定位功率回路、放输入电容、布反馈、处理地、安排散热。步骤化到可以直接照着做，是布局入门最省时间的一篇。",
+      "url": "https://www.ti.com/lit/an/slyt614/slyt614.pdf"
+    },
+    {
+      "id": "SLYT638",
+      "title": "Debugging power-supply startup issues",
+      "titleZh": "调试电源启动问题",
+      "type": "技术文章",
+      "topics": ["电源", "测试测量"],
+      "level": "进阶",
+      "why": "上电不启动是电源调试最常见的故障，原因可能是软启动、欠压锁定、限流或环路。这篇给出按现象分类的排查路径。",
+      "url": "https://www.ti.com/lit/an/slyt638/slyt638.pdf"
+    },
+    {
+      "id": "SLYT650",
+      "title": "How to reduce current spikes at AC zero-crossing for totem-pole PFC",
+      "titleZh": "如何抑制图腾柱 PFC 在交流过零点处的电流尖峰",
+      "type": "技术文章",
+      "topics": ["电源", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "图腾柱 PFC 在过零点切换桥臂时，体二极管反向恢复会造成巨大电流尖峰，是效率与可靠性的主要杀手。讲清成因与几种抑制手段。",
+      "url": "https://www.ti.com/lit/an/slyt650/slyt650.pdf"
+    },
+    {
+      "id": "SLYT662",
+      "title": "Automating amplifier circuit design",
+      "titleZh": "放大器电路设计的自动化",
+      "type": "技术文章",
+      "topics": ["放大器"],
+      "level": "进阶",
+      "why": "把运放选型与外围取值变成可自动求解的流程：给定增益、带宽、噪声要求，反推器件参数与元件值。适合做设计工具化的人。",
+      "url": "https://www.ti.com/lit/an/slyt662/slyt662.pdf"
+    },
+    {
+      "id": "SLYT680",
+      "title": "Ratiometric measurement in the context of LVDT-sensor signal conditioning",
+      "titleZh": "LVDT 传感器信号调理中的比率测量",
+      "type": "技术文章",
+      "topics": ["传感器", "精密测量"],
+      "level": "深水区",
+      "why": "LVDT 靠比率测量消掉激励源漂移，但要求两路通道严格匹配。这篇讲清匹配误差如何变成位置误差。",
+      "url": "https://www.ti.com/lit/an/slyt680/slyt680.pdf"
+    },
+    {
+      "id": "SLYT692",
+      "title": "Motor-control considerations for electronic speed control in drones",
+      "titleZh": "无人机电子调速器的电机控制考量",
+      "type": "技术文章",
+      "topics": ["电源", "传感器"],
+      "level": "进阶",
+      "why": "无人机电调要在极高转速下保持换相准确，同时受限于重量与散热。讲清无感换相、PWM 频率与器件选型的实际约束。",
+      "url": "https://www.ti.com/lit/an/slyt692/slyt692.pdf"
+    },
+    {
+      "id": "SLYT720",
+      "title": "Designing a modern power supply for RF sampling converters",
+      "titleZh": "为射频采样转换器设计现代电源",
+      "type": "技术文章",
+      "topics": ["电源", "时钟与射频"],
+      "level": "深水区",
+      "why": "RF 采样对电源噪声极其敏感，开关杂散会直接落到信号带内。这篇讲开关频率规划、LDO 后级与布局的协同设计。",
+      "url": "https://www.ti.com/lit/an/slyt720/slyt720.pdf"
+    },
+    {
+      "id": "SLYT740",
+      "title": "Reducing noise on the output of a switching regulator",
+      "titleZh": "降低开关稳压器的输出噪声",
+      "type": "技术文章",
+      "topics": ["电源", "EMC与信号完整性"],
+      "level": "进阶",
+      "why": "开关噪声分纹波与高频尖刺两类，抑制手段完全不同：前者靠电容与电感，后者靠布局与缓冲。这篇把两者分开讲。",
+      "url": "https://www.ti.com/lit/an/slyt740/slyt740.pdf"
+    },
+    {
+      "id": "SLYT748",
+      "title": "How to parallel two DC/DC converters with digital controllers",
+      "titleZh": "如何用数字控制器并联两路 DC/DC",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "深水区",
+      "why": "数字控制器并联可以做均流与相位交错，但通信延迟与采样同步是难点。适合需要扩容或冗余的电源系统。",
+      "url": "https://www.ti.com/lit/an/slyt748/slyt748.pdf"
+    },
+    {
+      "id": "SLYT764",
+      "title": "The impact of a balun on the second harmonic of an RF DAC",
+      "titleZh": "巴伦对 RF DAC 二次谐波的影响",
+      "type": "技术文章",
+      "topics": ["时钟与射频", "数据转换"],
+      "level": "深水区",
+      "why": "射频输出常用巴伦做差分转单端，但巴伦的不平衡会把二次谐波抬高。这篇量化了这个效应，做射频 DAC 输出级时很关键。",
+      "url": "https://www.ti.com/lit/an/slyt764/slyt764.pdf"
+    },
+    {
+      "id": "SLYT768",
+      "title": "High-side current sources for industrial applications",
+      "titleZh": "工业应用中的高边电流源",
+      "type": "技术文章",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "4-20mA 环路与传感器激励都需要高边电流源。这篇讲清运放加 MOS 的经典结构、精度来源与稳定性问题。",
+      "url": "https://www.ti.com/lit/an/slyt768/slyt768.pdf"
+    },
+    {
+      "id": "SLYT776",
+      "title": "Precision signal-conditioning solutions for motor control with position feedback",
+      "titleZh": "带位置反馈的电机控制精密信号调理方案",
+      "type": "技术文章",
+      "topics": ["传感器", "放大器"],
+      "level": "进阶",
+      "why": "编码器、旋变与霍尔三类位置反馈的信号调理链路差异很大。这篇给出各自的接口方案与精度考量。",
+      "url": "https://www.ti.com/lit/an/slyt776/slyt776.pdf"
+    }
+  ]
+}
