@@ -1,0 +1,47 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYT809",
+      "title": "The pros and cons of spread-spectrum implementation methods in buck regulators",
+      "titleZh": "Buck 变换器中展频（SSC）的实现方式与取舍",
+      "type": "技术文章",
+      "topics": ["EMC与信号完整性", "电源"],
+      "level": "进阶",
+      "why": "展频不是一开就完事：调制方式、调制深度与调制频率决定 EMI 改善幅度与输出纹波代价。这篇把几种实现方式的利弊摆在一起比。",
+      "url": "https://www.ti.com/lit/an/slyt809/slyt809.pdf"
+    },
+    {
+      "id": "SLYT813",
+      "title": "How to prevent transformer saturation in push-pull converters",
+      "titleZh": "如何防止推挽变换器中的变压器饱和",
+      "type": "技术文章",
+      "topics": ["电源", "汽车电子"],
+      "level": "深水区",
+      "why": "推挽拓扑最大的隐患是直流偏磁：两个半周期的伏秒不平衡会累积到变压器饱和，直接炸管。这篇讲成因和几种校正手段。",
+      "url": "https://www.ti.com/lit/an/slyt813/slyt813.pdf"
+    },
+    {
+      "id": "SLYT814",
+      "title": "Using voltage supervisors for rail monitoring in functional safety applications",
+      "titleZh": "功能安全应用中用电压监控器监测电源轨",
+      "type": "技术文章",
+      "topics": ["电源", "测试测量"],
+      "level": "进阶",
+      "why": "功能安全要求对电源轨做可信的监测，监控器的阈值精度、响应时间、自诊断能力都要满足安全目标。讲清了选型与诊断设计。",
+      "url": "https://www.ti.com/lit/an/slyt814/slyt814.pdf"
+    },
+    {
+      "id": "SLYT815",
+      "title": "Clutter-free power supplies for RF converters in radar applications (Part 2)",
+      "titleZh": "雷达应用中 RF 转换器的纯净电源（下）",
+      "type": "技术文章",
+      "topics": ["电源", "时钟与射频"],
+      "level": "深水区",
+      "why": "RF 采样系统里电源噪声会直接调制到信号上，表现为杂散。下篇讲实测优化：开关频率选择、LDO 后级滤波与布局。",
+      "url": "https://www.ti.com/lit/an/slyt815/slyt815.pdf"
+    }
+  ]
+}

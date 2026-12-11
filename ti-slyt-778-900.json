@@ -1,0 +1,943 @@
+[
+  {
+    "id": "SLYT778",
+    "url": "https://www.ti.com/lit/an/slyt778/slyt778.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Analog Design Journal Article Archive Guide (Rev. D)",
+    "finalUrl": "https://www.ti.com/lit/sg/slyt778d/slyt778d.pdf?ts=1796888026790"
+  },
+  {
+    "id": "SLYT779",
+    "url": "https://www.ti.com/lit/an/slyt779/slyt779.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "How an auxless PSR-flyback converter can increase PLC reliability and density",
+    "finalUrl": "https://www.ti.com/lit/an/slyt779/slyt779.pdf"
+  },
+  {
+    "id": "SLYT780",
+    "url": "https://www.ti.com/lit/an/slyt780/slyt780.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Implementing STO functionality w/ diagnostic and monitoring for ind. motor drive",
+    "finalUrl": "https://www.ti.com/lit/an/slyt780/slyt780.pdf"
+  },
+  {
+    "id": "SLYT781",
+    "url": "https://www.ti.com/lit/an/slyt781/slyt781.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "",
+    "finalUrl": "https://www.ti.com/lit/an/slyt781/slyt781.pdf"
+  },
+  {
+    "id": "SLYT782",
+    "url": "https://www.ti.com/lit/an/slyt782/slyt782.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "EMI filter components and their nonidealities for automotive DC/DC regulators",
+    "finalUrl": "https://www.ti.com/lit/an/slyt782/slyt782.pdf"
+  },
+  {
+    "id": "SLYT783",
+    "url": "https://www.ti.com/lit/an/slyt783/slyt783.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Precision signal conditioning for safety-enabled AIMs in factory automation",
+    "finalUrl": "https://www.ti.com/lit/an/slyt783/slyt783.pdf"
+  },
+  {
+    "id": "SLYT784",
+    "url": "https://www.ti.com/lit/an/slyt784/slyt784.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "A small-footprint PoE solution for machine-vision cameras and sensors",
+    "finalUrl": "https://www.ti.com/lit/an/slyt784/slyt784.pdf"
+  },
+  {
+    "id": "SLYT785",
+    "url": "https://www.ti.com/lit/an/slyt785/slyt785.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "How to improve PFC light‐load efficiency",
+    "finalUrl": "https://www.ti.com/lit/an/slyt785/slyt785.pdf"
+  },
+  {
+    "id": "SLYT786",
+    "url": "https://www.ti.com/lit/an/slyt786/slyt786.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Error analysis for ratiometric and absolute methods of temperature sensing",
+    "finalUrl": "https://www.ti.com/lit/an/slyt786/slyt786.pdf"
+  },
+  {
+    "id": "SLYT787",
+    "url": "https://www.ti.com/lit/an/slyt787/slyt787.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Designing PoE switching supplies for input power sharing and with power limiting",
+    "finalUrl": "https://www.ti.com/lit/an/slyt787/slyt787.pdf"
+  },
+  {
+    "id": "SLYT788",
+    "url": "https://www.ti.com/lit/an/slyt788/slyt788.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "How to simplify AFE filtering via high‐speed ADCs with internal digital filters",
+    "finalUrl": "https://www.ti.com/lit/an/slyt788/slyt788.pdf"
+  },
+  {
+    "id": "SLYT789",
+    "url": "https://www.ti.com/lit/an/slyt789/slyt789.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT790",
+    "url": "https://www.ti.com/lit/an/slyt790/slyt790.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Push‐pull converter simplifies isolated power supply in automotive HEV/EV system (Rev. B)",
+    "finalUrl": "https://www.ti.com/lit/an/slyt790b/slyt790b.pdf?ts=1796874781641"
+  },
+  {
+    "id": "SLYT791",
+    "url": "https://www.ti.com/lit/an/slyt791/slyt791.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt791a/slyt791a.pdf?ts=1796934446386&ref_url=https%253A%252F%252Fwww.engineeringniche.com%252Fhow-to-reduce-emi-in-wireless-charging-systems%252F"
+  },
+  {
+    "id": "SLYT792",
+    "url": "https://www.ti.com/lit/an/slyt792/slyt792.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Enabling precision delta‐sigma ADCs in functional safety applications",
+    "finalUrl": "https://www.ti.com/lit/an/slyt792/slyt792.pdf"
+  },
+  {
+    "id": "SLYT793",
+    "url": "https://www.ti.com/lit/an/slyt793/slyt793.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt793a/slyt793a.pdf?ts=1796951324901"
+  },
+  {
+    "id": "SLYT794",
+    "url": "https://www.ti.com/lit/an/slyt794/slyt794.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Comparing two‐wire microphone circuits for automotive applications",
+    "finalUrl": "https://www.ti.com/lit/an/slyt794/slyt794.pdf"
+  },
+  {
+    "id": "SLYT795",
+    "url": "https://www.ti.com/lit/an/slyt795/slyt795.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Designing high‐performance PWM DACs for field transmitters",
+    "finalUrl": "https://www.ti.com/lit/an/slyt795/slyt795.pdf"
+  },
+  {
+    "id": "SLYT796",
+    "url": "https://www.ti.com/lit/an/slyt796/slyt796.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt796a/slyt796a.pdf?ts=1796882395028"
+  },
+  {
+    "id": "SLYT797",
+    "url": "https://www.ti.com/lit/an/slyt797/slyt797.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Design considerations for USB Type‐C™ Power Delivery AC adapters",
+    "finalUrl": "https://www.ti.com/lit/an/slyt797/slyt797.pdf"
+  },
+  {
+    "id": "SLYT798",
+    "url": "https://www.ti.com/lit/an/slyt798/slyt798.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Breaking down accuracy errors in a precision high-speed ADC signal chain",
+    "finalUrl": "https://www.ti.com/lit/an/slyt798/slyt798.pdf"
+  },
+  {
+    "id": "SLYT799",
+    "url": "https://www.ti.com/lit/an/slyt799/slyt799.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Voltage Translation Selection Guide for Image Sensors",
+    "finalUrl": "https://www.ti.com/lit/sg/slyt799/slyt799.pdf?ts=1796867722914"
+  },
+  {
+    "id": "SLYT800",
+    "url": "https://www.ti.com/lit/an/slyt800/slyt800.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt800b/slyt800b.pdf?ts=1796889751483"
+  },
+  {
+    "id": "SLYT801",
+    "url": "https://www.ti.com/lit/an/slyt801/slyt801.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Wide-bandgap semiconductors: Performance and benefits of GaN versus SiC",
+    "finalUrl": "https://www.ti.com/lit/an/slyt801/slyt801.pdf"
+  },
+  {
+    "id": "SLYT802",
+    "url": "https://www.ti.com/lit/an/slyt802/slyt802.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Automotive EMC-compliant reverse-battery protection with ideal-diode controllers",
+    "finalUrl": "https://www.ti.com/lit/an/slyt802/slyt802.pdf"
+  },
+  {
+    "id": "SLYT803",
+    "url": "https://www.ti.com/lit/an/slyt803/slyt803.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt803b/slyt803b.pdf?ts=1796879878147"
+  },
+  {
+    "id": "SLYT804",
+    "url": "https://www.ti.com/lit/an/slyt804/slyt804.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Transformer structures that achieve low EMI with low- and high-side rectifiers",
+    "finalUrl": "https://www.ti.com/lit/an/slyt804/slyt804.pdf"
+  },
+  {
+    "id": "SLYT805",
+    "url": "https://www.ti.com/lit/an/slyt805/slyt805.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Current sensing in high‐power USB Type‐C applications",
+    "finalUrl": "https://www.ti.com/lit/an/slyt805/slyt805.pdf"
+  },
+  {
+    "id": "SLYT806",
+    "url": "https://www.ti.com/lit/an/slyt806/slyt806.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Low-noise electrification using 48-V automotive systems",
+    "finalUrl": "https://www.ti.com/lit/an/slyt806/slyt806.pdf"
+  },
+  {
+    "id": "SLYT807",
+    "url": "https://www.ti.com/lit/an/slyt807/slyt807.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Maximize power density with three-level buck-switching chargers",
+    "finalUrl": "https://www.ti.com/lit/an/slyt807/slyt807.pdf"
+  },
+  {
+    "id": "SLYT808",
+    "url": "https://www.ti.com/lit/an/slyt808/slyt808.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "High-power, low-cost, discrete linear pre-regulator for automotive rear lights",
+    "finalUrl": "https://www.ti.com/lit/an/slyt808/slyt808.pdf"
+  },
+  {
+    "id": "SLYT809",
+    "url": "https://www.ti.com/lit/an/slyt809/slyt809.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "The pros and cons of spread‐spectrum implementation methods in buck regulators",
+    "finalUrl": "https://www.ti.com/lit/an/slyt809/slyt809.pdf"
+  },
+  {
+    "id": "SLYT810",
+    "url": "https://www.ti.com/lit/an/slyt810/slyt810.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Conclusion",
+    "finalUrl": "https://www.ti.com/lit/an/slyt810a/slyt810a.pdf?ts=1796908032341"
+  },
+  {
+    "id": "SLYT811",
+    "url": "https://www.ti.com/lit/an/slyt811/slyt811.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "",
+    "finalUrl": "https://www.ti.com/lit/an/slyt811/slyt811.pdf"
+  },
+  {
+    "id": "SLYT812",
+    "url": "https://www.ti.com/lit/an/slyt812/slyt812.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Active EMI filters to reduce size and cost of EMI filters in automotive systems",
+    "finalUrl": "https://www.ti.com/lit/an/slyt812/slyt812.pdf"
+  },
+  {
+    "id": "SLYT813",
+    "url": "https://www.ti.com/lit/an/slyt813/slyt813.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "How to prevent transformer saturation in push-pull converters",
+    "finalUrl": "https://www.ti.com/lit/an/slyt813/slyt813.pdf"
+  },
+  {
+    "id": "SLYT814",
+    "url": "https://www.ti.com/lit/an/slyt814/slyt814.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Using voltage supervisors for rail monitoring in functional safety applications",
+    "finalUrl": "https://www.ti.com/lit/an/slyt814/slyt814.pdf"
+  },
+  {
+    "id": "SLYT815",
+    "url": "https://www.ti.com/lit/an/slyt815/slyt815.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Clutter-free power supplies for RF converters in radar applications (Part 2)",
+    "finalUrl": "https://www.ti.com/lit/an/slyt815/slyt815.pdf"
+  },
+  {
+    "id": "SLYT816",
+    "url": "https://www.ti.com/lit/an/slyt816/slyt816.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt816/slyt816.pdf"
+  },
+  {
+    "id": "SLYT817",
+    "url": "https://www.ti.com/lit/an/slyt817/slyt817.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt817/slyt817.pdf"
+  },
+  {
+    "id": "SLYT818",
+    "url": "https://www.ti.com/lit/an/slyt818/slyt818.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt818/slyt818.pdf"
+  },
+  {
+    "id": "SLYT819",
+    "url": "https://www.ti.com/lit/an/slyt819/slyt819.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt819/slyt819.pdf"
+  },
+  {
+    "id": "SLYT820",
+    "url": "https://www.ti.com/lit/an/slyt820/slyt820.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt820/slyt820.pdf"
+  },
+  {
+    "id": "SLYT821",
+    "url": "https://www.ti.com/lit/an/slyt821/slyt821.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt821/slyt821.pdf"
+  },
+  {
+    "id": "SLYT822",
+    "url": "https://www.ti.com/lit/an/slyt822/slyt822.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt822/slyt822.pdf"
+  },
+  {
+    "id": "SLYT823",
+    "url": "https://www.ti.com/lit/an/slyt823/slyt823.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt823/slyt823.pdf"
+  },
+  {
+    "id": "SLYT824",
+    "url": "https://www.ti.com/lit/an/slyt824/slyt824.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction to Hall-Effect Sensors (Rev. B)",
+    "finalUrl": "https://www.ti.com/lit/po/slyt824b/slyt824b.pdf?ts=1796951341448"
+  },
+  {
+    "id": "SLYT825",
+    "url": "https://www.ti.com/lit/an/slyt825/slyt825.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt825/slyt825.pdf"
+  },
+  {
+    "id": "SLYT826",
+    "url": "https://www.ti.com/lit/an/slyt826/slyt826.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt826/slyt826.pdf"
+  },
+  {
+    "id": "SLYT827",
+    "url": "https://www.ti.com/lit/an/slyt827/slyt827.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt827/slyt827.pdf"
+  },
+  {
+    "id": "SLYT828",
+    "url": "https://www.ti.com/lit/an/slyt828/slyt828.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT829",
+    "url": "https://www.ti.com/lit/an/slyt829/slyt829.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT830",
+    "url": "https://www.ti.com/lit/an/slyt830/slyt830.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt830/slyt830.pdf"
+  },
+  {
+    "id": "SLYT831",
+    "url": "https://www.ti.com/lit/an/slyt831/slyt831.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt831/slyt831.pdf"
+  },
+  {
+    "id": "SLYT832",
+    "url": "https://www.ti.com/lit/an/slyt832/slyt832.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT833",
+    "url": "https://www.ti.com/lit/an/slyt833/slyt833.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt833/slyt833.pdf"
+  },
+  {
+    "id": "SLYT834",
+    "url": "https://www.ti.com/lit/an/slyt834/slyt834.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt834/slyt834.pdf"
+  },
+  {
+    "id": "SLYT835",
+    "url": "https://www.ti.com/lit/an/slyt835/slyt835.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt835/slyt835.pdf"
+  },
+  {
+    "id": "SLYT836",
+    "url": "https://www.ti.com/lit/an/slyt836/slyt836.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt836/slyt836.pdf"
+  },
+  {
+    "id": "SLYT837",
+    "url": "https://www.ti.com/lit/an/slyt837/slyt837.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt837/slyt837.pdf"
+  },
+  {
+    "id": "SLYT838",
+    "url": "https://www.ti.com/lit/an/slyt838/slyt838.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt838/slyt838.pdf"
+  },
+  {
+    "id": "SLYT839",
+    "url": "https://www.ti.com/lit/an/slyt839/slyt839.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt839/slyt839.pdf"
+  },
+  {
+    "id": "SLYT840",
+    "url": "https://www.ti.com/lit/an/slyt840/slyt840.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt840/slyt840.pdf"
+  },
+  {
+    "id": "SLYT841",
+    "url": "https://www.ti.com/lit/an/slyt841/slyt841.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt841/slyt841.pdf"
+  },
+  {
+    "id": "SLYT842",
+    "url": "https://www.ti.com/lit/an/slyt842/slyt842.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt842/slyt842.pdf"
+  },
+  {
+    "id": "SLYT843",
+    "url": "https://www.ti.com/lit/an/slyt843/slyt843.pdf",
+    "status": 0,
+    "err": "ct:text/html;charset=utf-8",
+    "finalUrl": "https://login.ti.com/as/authorization.oauth2?response_type=code&scope=openid%20email%20profile&client_id=DCIT_ALL_WWW-PROD&state=EZIBPrTLSdlV23uys4Ge_PMuk9k&redirect_uri=https%3A%2F%2Fwww.ti.com%2Foidc%2Fredirect_uri%2F&nonce=TPeaXihZ4rEZP7b_B3n79JYBYeglA0iaHzQYqyBBmEA&response_mode=form_post"
+  },
+  {
+    "id": "SLYT844",
+    "url": "https://www.ti.com/lit/an/slyt844/slyt844.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt844/slyt844.pdf"
+  },
+  {
+    "id": "SLYT845",
+    "url": "https://www.ti.com/lit/an/slyt845/slyt845.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "23-5065117027-Analog-Design-Journal-marketingcollateral_1Q23cover-Final",
+    "finalUrl": "https://www.ti.com/lit/an/slyt845/slyt845.pdf"
+  },
+  {
+    "id": "SLYT846",
+    "url": "https://www.ti.com/lit/an/slyt846/slyt846.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt846/slyt846.pdf"
+  },
+  {
+    "id": "SLYT847",
+    "url": "https://www.ti.com/lit/an/slyt847/slyt847.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt847/slyt847.pdf"
+  },
+  {
+    "id": "SLYT848",
+    "url": "https://www.ti.com/lit/an/slyt848/slyt848.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt848/slyt848.pdf"
+  },
+  {
+    "id": "SLYT849",
+    "url": "https://www.ti.com/lit/an/slyt849/slyt849.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt849/slyt849.pdf"
+  },
+  {
+    "id": "SLYT850",
+    "url": "https://www.ti.com/lit/an/slyt850/slyt850.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt850/slyt850.pdf"
+  },
+  {
+    "id": "SLYT851",
+    "url": "https://www.ti.com/lit/an/slyt851/slyt851.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Switching frequency variation",
+    "finalUrl": "https://www.ti.com/lit/an/slyt851/slyt851.pdf"
+  },
+  {
+    "id": "SLYT852",
+    "url": "https://www.ti.com/lit/an/slyt852/slyt852.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT853",
+    "url": "https://www.ti.com/lit/an/slyt853/slyt853.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt853/slyt853.pdf"
+  },
+  {
+    "id": "SLYT854",
+    "url": "https://www.ti.com/lit/an/slyt854/slyt854.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt854/slyt854.pdf"
+  },
+  {
+    "id": "SLYT855",
+    "url": "https://www.ti.com/lit/an/slyt855/slyt855.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt855/slyt855.pdf"
+  },
+  {
+    "id": "SLYT856",
+    "url": "https://www.ti.com/lit/an/slyt856/slyt856.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt856/slyt856.pdf"
+  },
+  {
+    "id": "SLYT857",
+    "url": "https://www.ti.com/lit/an/slyt857/slyt857.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt857/slyt857.pdf"
+  },
+  {
+    "id": "SLYT858",
+    "url": "https://www.ti.com/lit/an/slyt858/slyt858.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "How much phase margin do you need?",
+    "finalUrl": "https://www.ti.com/lit/an/slyt858/slyt858.pdf"
+  },
+  {
+    "id": "SLYT859",
+    "url": "https://www.ti.com/lit/an/slyt859/slyt859.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt859/slyt859.pdf"
+  },
+  {
+    "id": "SLYT860",
+    "url": "https://www.ti.com/lit/an/slyt860/slyt860.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt860/slyt860.pdf"
+  },
+  {
+    "id": "SLYT861",
+    "url": "https://www.ti.com/lit/an/slyt861/slyt861.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Analog Design Journal: Issue 3 2024",
+    "finalUrl": "https://www.ti.com/lit/an/slyt861/slyt861.pdf"
+  },
+  {
+    "id": "SLYT862",
+    "url": "https://www.ti.com/lit/an/slyt862/slyt862.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt862/slyt862.pdf"
+  },
+  {
+    "id": "SLYT863",
+    "url": "https://www.ti.com/lit/an/slyt863/slyt863.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt863/slyt863.pdf"
+  },
+  {
+    "id": "SLYT864",
+    "url": "https://www.ti.com/lit/an/slyt864/slyt864.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt864/slyt864.pdf"
+  },
+  {
+    "id": "SLYT865",
+    "url": "https://www.ti.com/lit/an/slyt865/slyt865.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt865/slyt865.pdf"
+  },
+  {
+    "id": "SLYT866",
+    "url": "https://www.ti.com/lit/an/slyt866/slyt866.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Nyquist rules",
+    "finalUrl": "https://www.ti.com/lit/an/slyt866/slyt866.pdf"
+  },
+  {
+    "id": "SLYT867",
+    "url": "https://www.ti.com/lit/an/slyt867/slyt867.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt867/slyt867.pdf"
+  },
+  {
+    "id": "SLYT868",
+    "url": "https://www.ti.com/lit/an/slyt868/slyt868.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Analog Design Journal - Issue 1, 2025",
+    "finalUrl": "https://www.ti.com/lit/an/slyt868/slyt868.pdf"
+  },
+  {
+    "id": "SLYT869",
+    "url": "https://www.ti.com/lit/an/slyt869/slyt869.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Real Time Diagnostics (RTD)",
+    "finalUrl": "https://www.ti.com/lit/an/slyt869/slyt869.pdf"
+  },
+  {
+    "id": "SLYT870",
+    "url": "https://www.ti.com/lit/an/slyt870/slyt870.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Choosing the ADC and balun",
+    "finalUrl": "https://www.ti.com/lit/an/slyt870/slyt870.pdf"
+  },
+  {
+    "id": "SLYT871",
+    "url": "https://www.ti.com/lit/an/slyt871/slyt871.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Gain error",
+    "finalUrl": "https://www.ti.com/lit/an/slyt871a/slyt871a.pdf?ts=1796938121757"
+  },
+  {
+    "id": "SLYT872",
+    "url": "https://www.ti.com/lit/an/slyt872/slyt872.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Challenge 1: High voltage stress during reverse supply fault",
+    "finalUrl": "https://www.ti.com/lit/an/slyt872/slyt872.pdf"
+  },
+  {
+    "id": "SLYT873",
+    "url": "https://www.ti.com/lit/an/slyt873/slyt873.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt873/slyt873.pdf"
+  },
+  {
+    "id": "SLYT874",
+    "url": "https://www.ti.com/lit/an/slyt874/slyt874.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt874/slyt874.pdf"
+  },
+  {
+    "id": "SLYT875",
+    "url": "https://www.ti.com/lit/an/slyt875/slyt875.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Circuit configuration vs. bandwidth and other errors",
+    "finalUrl": "https://www.ti.com/lit/an/slyt875a/slyt875a.pdf?ts=1796951361330"
+  },
+  {
+    "id": "SLYT876",
+    "url": "https://www.ti.com/lit/an/slyt876/slyt876.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt876/slyt876.pdf"
+  },
+  {
+    "id": "SLYT877",
+    "url": "https://www.ti.com/lit/an/slyt877/slyt877.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt877/slyt877.pdf"
+  },
+  {
+    "id": "SLYT878",
+    "url": "https://www.ti.com/lit/an/slyt878/slyt878.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Choosing the right DC/DC",
+    "finalUrl": "https://www.ti.com/lit/an/slyt878/slyt878.pdf"
+  },
+  {
+    "id": "SLYT879",
+    "url": "https://www.ti.com/lit/an/slyt879/slyt879.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt879/slyt879.pdf"
+  },
+  {
+    "id": "SLYT880",
+    "url": "https://www.ti.com/lit/an/slyt880/slyt880.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Analog Design Journal, Issue 1, 2026",
+    "finalUrl": "https://www.ti.com/lit/an/slyt880/slyt880.pdf"
+  },
+  {
+    "id": "SLYT881",
+    "url": "https://www.ti.com/lit/an/slyt881/slyt881.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt881a/slyt881a.pdf?ts=1796866197722"
+  },
+  {
+    "id": "SLYT882",
+    "url": "https://www.ti.com/lit/an/slyt882/slyt882.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt882/slyt882.pdf"
+  },
+  {
+    "id": "SLYT883",
+    "url": "https://www.ti.com/lit/an/slyt883/slyt883.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt883/slyt883.pdf"
+  },
+  {
+    "id": "SLYT884",
+    "url": "https://www.ti.com/lit/an/slyt884/slyt884.pdf",
+    "status": 200,
+    "ct": "pdf",
+    "title": "Introduction",
+    "finalUrl": "https://www.ti.com/lit/an/slyt884/slyt884.pdf"
+  },
+  {
+    "id": "SLYT885",
+    "url": "https://www.ti.com/lit/an/slyt885/slyt885.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT886",
+    "url": "https://www.ti.com/lit/an/slyt886/slyt886.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT887",
+    "url": "https://www.ti.com/lit/an/slyt887/slyt887.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT888",
+    "url": "https://www.ti.com/lit/an/slyt888/slyt888.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT889",
+    "url": "https://www.ti.com/lit/an/slyt889/slyt889.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT890",
+    "url": "https://www.ti.com/lit/an/slyt890/slyt890.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT891",
+    "url": "https://www.ti.com/lit/an/slyt891/slyt891.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT892",
+    "url": "https://www.ti.com/lit/an/slyt892/slyt892.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT893",
+    "url": "https://www.ti.com/lit/an/slyt893/slyt893.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT894",
+    "url": "https://www.ti.com/lit/an/slyt894/slyt894.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT895",
+    "url": "https://www.ti.com/lit/an/slyt895/slyt895.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT896",
+    "url": "https://www.ti.com/lit/an/slyt896/slyt896.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT897",
+    "url": "https://www.ti.com/lit/an/slyt897/slyt897.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT898",
+    "url": "https://www.ti.com/lit/an/slyt898/slyt898.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT899",
+    "url": "https://www.ti.com/lit/an/slyt899/slyt899.pdf",
+    "status": 404,
+    "err": 404
+  },
+  {
+    "id": "SLYT900",
+    "url": "https://www.ti.com/lit/an/slyt900/slyt900.pdf",
+    "status": 404,
+    "err": 404
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "ampliers",
+    "author": "Esteban Garcia, Jacob Nogaj"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "Realizing 5G network potential through mMIMO and precise beamforming technology",
+    "author": "Bhavesh Rathod"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "Selecting precision op amps as ADC drivers Souane",
+    "author": "Bendaoud"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "Achieving nanosecond-level precision laser pulse control for lidar and ToF systems",
+    "author": "Leaphar Castro, Anant Sinha"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "A novel CCM-TCM multimode control method for totem-pole bridgeless PFC",
+    "author": "Bosheng Sun"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "How to cut PLC output power dissipation in half using an adaptive supply",
+    "author": "Ahmed Noeman"
+  },
+  {
+    "issue": "2026 Q2",
+    "year": "2026",
+    "quarter": "Q2",
+    "title": "How integrated isolated bias modules improve power density and reliability",
+    "author": "Mark Allen Esquillo, Carter Pollan"
+  },
+  {
+    "issue": "2025 Q4",
+    "year": "2025",
+    "quarter": "Q4",
+    "title": "A novel approach to narrowband matching high-speed RF ADCs",
+    "author": "Rob Reeder"
+  },
+  {
+    "issue": "2025 Q4",
+    "year": "2025",
+    "quarter": "Q4",
+    "title": "Cascaded ideal diodes: Solving 48V EV power challenges",
+    "author": "Shiven Dhir, Rakesh Panguloori"
+  },
+  {
+    "issue": "2025 Q2",
+    "year": "2025",
+    "quarter": "Q2",
+    "title": "Optimizing signal chain cost and accuracy for isolated current sensing in energy metering",
+    "author": "Dr. Ralph Oberhuber"
+  },
+  {
+    "issue": "2025 Q1",
+    "year": "2025",
+    "quarter": "Q1",
+    "title": "Addressing the protection challenges of 48V AI servers using hot-swap controllers",
+    "author": "Avishek Pal, Rakesh Panguloori"
+  },
+  {
+    "issue": "2025 Q1",
+    "year": "2025",
+    "quarter": "Q1",
+    "title": "How to limit PFC re-rush current",
+    "author": "Bosheng Sun"
+  },
+  {
+    "issue": "2025 Q1",
+    "year": "2025",
+    "quarter": "Q1",
+    "title": "Transient protection design for power switches to achieve robust, reliable power- path protection",
+    "author": "Rakesh Panguloori, Kunal Goel"
+  },
+  {
+    "issue": "2025 Q1",
+    "year": "2025",
+    "quarter": "Q1",
+    "title": "Sampling around Nyquist holes in highspeed converters Rob Reeder, Luke Allen, Chase",
+    "author": "Wood"
+  },
+  {
+    "issue": "2024 Q3",
+    "year": "2024",
+    "quarter": "Q3",
+    "title": "Powering an offboard capacitive load in automotive zone-based power distribution systems",
+    "author": "Dilip Jain, Rakesh Panguloori"
+  },
+  {
+    "issue": "2024 Q3",
+    "year": "2024",
+    "quarter": "Q3",
+    "title": "An overview on basic operational amplier stability",
+    "author": "Jerry Madalvanos"
+  },
+  {
+    "issue": "2024 Q3",
+    "year": "2024",
+    "quarter": "Q3",
+    "title": "Exploring fast frequency hopping in RF sampling data converters in test and measurement applications",
+    "author": "Chase Wood"
+  },
+  {
+    "issue": "2024 Q3",
+    "year": "2024",
+    "quarter": "Q3",
+    "title": "The art of passive matching a highspeed ADC analog-input front end",
+    "author": "Rob Reeder, Luke Allen"
+  },
+  {
+    "issue": "2024 Q2",
+    "year": "2024",
+    "quarter": "Q2",
+    "title": "Designing 4mA to 20mA loop-powered transmitters",
+    "author": "Ahmed Noeman"
+  },
+  {
+    "issue": "2024 Q2",
+    "year": "2024",
+    "quarter": "Q2",
+    "title": "How anti-aliasing lter design techniques improve active RF converter front ends",
+    "author": "Rob Reeder"
+  },
+  {
+    "issue": "2024 Q2",
+    "year": "2024",
+    "quarter": "Q2",
+    "title": "Impact of voltage reference noise on ADC ENOB and noise-free resolution Jackson Wightman, Shridhar",
+    "author": "More"
+  },
+  {
+    "issue": "2024 Q2",
+    "year": "2024",
+    "quarter": "Q2",
+    "title": "How to use an ideal diode controller as a scalable input bypass switch in solar applications Yang Wu, Abhijeet Godbole, Dilip",
+    "author": "Jain"
+  },
+  {
+    "issue": "2024 Q1",
+    "year": "2024",
+    "quarter": "Q1",
+    "title": "Fixed-frequency DCS-Control: Fast transient response with clock synchronization",
+    "author": "Chris Glaser"
+  },
+  {
+    "issue": "2024 Q1",
+    "year": "2024",
+    "quarter": "Q1",
+    "title": "Redundant supply topologies for automotive applications using ideal diode controllers",
+    "author": "Abhijeet Godbole, Praveen GD"
+  },
+  {
+    "issue": "2024 Q1",
+    "year": "2024",
+    "quarter": "Q1",
+    "title": "Low-EMI designs for isolated ADC signal-chain solutions",
+    "author": "Dr. Ralph Oberhuber"
+  },
+  {
+    "issue": "2024 Q1",
+    "year": "2024",
+    "quarter": "Q1",
+    "title": "A novel charge-mode control algorithm for PFC",
+    "author": "Bosheng Sun"
+  },
+  {
+    "issue": "2023 Q2",
+    "year": "2023",
+    "quarter": "Q2",
+    "title": "Comparing dual-supply discrete and integrated instrumentation ampliers Peter Semig, Jacob Nogaj, Jerry",
+    "author": "Madalvanos"
+  },
+  {
+    "issue": "2023 Q2",
+    "year": "2023",
+    "quarter": "Q2",
+    "title": "Optimize your application with a power path battery charger",
+    "author": "Charles Harthan"
+  },
+  {
+    "issue": "2023 Q3",
+    "year": "2023",
+    "quarter": "Q3",
+    "title": "How the ADC noise gure impacts RF receiver designs",
+    "author": "Thomas Neu"
+  },
+  {
+    "issue": "2023 Q3",
+    "year": "2023",
+    "quarter": "Q3",
+    "title": "Powering precision ADCs: Average versus transient current",
+    "author": "Luke Allen, Brian Lizon"
+  },
+  {
+    "issue": "2023 Q3",
+    "year": "2023",
+    "quarter": "Q3",
+    "title": "Solving AC dropout recovery in a highdensity GaN-optimized PFC converter",
+    "author": "Rakesh Panguloori, Kunal Goel"
+  },
+  {
+    "issue": "2023 Q1",
+    "year": "2023",
+    "quarter": "Q1",
+    "title": "Analog Design Journal 1 Implementing an isolated USB2.0 On-the-go (OTG) port Manasa Gadiyar and Anant",
+    "author": "Kamath"
+  },
+  {
+    "issue": "2023 Q1",
+    "year": "2023",
+    "quarter": "Q1",
+    "title": "Achieving high converter efciency with an active clamp in a PSFB converter Sheng-Yang Yu, Benjamin Lough",
+    "author": "and LiehChung Yin"
+  },
+  {
+    "issue": "2023 Q1",
+    "year": "2023",
+    "quarter": "Q1",
+    "title": "Building a multipatient contactless vital signs sensor for at-home use with mmWave Greg Peake and Matthieu",
+    "author": "Chevrier"
+  },
+  {
+    "issue": "2022 Q4",
+    "year": "2022",
+    "quarter": "Q4",
+    "title": "Using a second stage lter to reduce voltage ripple Rich Nowakowski and Sarmad",
+    "author": "Abedin"
+  },
+  {
+    "issue": "2022 Q4",
+    "year": "2022",
+    "quarter": "Q4",
+    "title": "Power factor correction using peak current-mode control",
+    "author": "Bosheng Sun"
+  },
+  {
+    "issue": "2022 Q3",
+    "year": "2022",
+    "quarter": "Q3",
+    "title": "Addressing EMI conducted emissions challenges in electric vehicles with GaN- based OBCs",
+    "author": "Brent McDonald"
+  },
+  {
+    "issue": "2022 Q3",
+    "year": "2022",
+    "quarter": "Q3",
+    "title": "Extending the holdup time for a wide-input DC/DC converter",
+    "author": "Tiger Zhou"
+  },
+  {
+    "issue": "2022 Q3",
+    "year": "2022",
+    "quarter": "Q3",
+    "title": "Designing for high common-mode voltages in analog input modules",
+    "author": "Ahmed Noeman"
+  },
+  {
+    "issue": "2022 Q2",
+    "year": "2022",
+    "quarter": "Q2",
+    "title": "Isolated voltage sensing in AC motor drives Alex Smith, Roland Bucksch and",
+    "author": "Martin Staebler"
+  },
+  {
+    "issue": "2022 Q2",
+    "year": "2022",
+    "quarter": "Q2",
+    "title": "Improve power density with a baby boost converter in a PFC circuit Sheng-Yang Yu, Benjamin",
+    "author": "Genereaux and LiehChung Yin"
+  },
+  {
+    "issue": "2022 Q2",
+    "year": "2022",
+    "quarter": "Q2",
+    "title": "Using Hall-effect sensors for contactless linear movement sensing",
+    "author": "Mekre Mesganaw"
+  },
+  {
+    "issue": "2022 Q1",
+    "year": "2022",
+    "quarter": "Q1",
+    "title": "Protect against high-current faults using hybrid hot-swap architecture Rakesh Panguloori and Durga",
+    "author": "Praveen G"
+  },
+  {
+    "issue": "2022 Q1",
+    "year": "2022",
+    "quarter": "Q1",
+    "title": "How to ensure the stability and performance of an active EMI lter Yongbin Chu and Yogesh",
+    "author": "Ramadass"
+  },
+  {
+    "issue": "2022 Q1",
+    "year": "2022",
+    "quarter": "Q1",
+    "title": "How to implement an isolated USB 2.0 high-speed, Type-C  DRP Anant Kamath and Manasa",
+    "author": "Gadiyar"
+  },
+  {
+    "issue": "2022 Q1",
+    "year": "2022",
+    "quarter": "Q1",
+    "title": "Selecting a multichannel, ultra-low current measurement IC Eduardo Bartolome, Shriram",
+    "author": "Devi and Nagesh Surendranath"
+  },
+  {
+    "issue": "2022 Q1",
+    "year": "2022",
+    "quarter": "Q1",
+    "title": "Using isolated comparators for faulted detection in electric motor drives",
+    "author": "Krunal Maniar"
+  },
+  {
+    "issue": "2021 Q4",
+    "year": "2021",
+    "quarter": "Q4",
+    "title": "Going TVS-less in reverse-battery protection design",
+    "author": "Abhijeet Godbole and Dilip Jain"
+  },
+  {
+    "issue": "2021 Q4",
+    "year": "2021",
+    "quarter": "Q4",
+    "title": "Ultra-fast USB battery charging with power dense switched-cap converters",
+    "author": "Jing Ye and Xiaohu Qin"
+  },
+  {
+    "issue": "2021 Q4",
+    "year": "2021",
+    "quarter": "Q4",
+    "title": "Designing with small DC/DC converters: HotRod  QFN vs. enhanced HotRod  QFN packaging Rich Nowakowski and Simon",
+    "author": "Zhao"
+  },
+  {
+    "issue": "2021 Q4",
+    "year": "2021",
+    "quarter": "Q4",
+    "title": "Optimizing input and output transient settling times in amplier circuits",
+    "author": "Timothy Claycomb"
+  },
+  {
+    "issue": "2021 Q3",
+    "year": "2021",
+    "quarter": "Q3",
+    "title": "Active EMI lters to reduce size and cost of EMI lters in automotive systems Yongbin Chu and Yogesh",
+    "author": "Ramadass"
+  },
+  {
+    "issue": "2021 Q3",
+    "year": "2021",
+    "quarter": "Q3",
+    "title": "How to prevent transformer saturation in push-pull converters",
+    "author": "Anant Kamath",
+    "slytId": "SLYT813",
+    "inIndex": false
+  },
+  {
+    "issue": "2021 Q3",
+    "year": "2021",
+    "quarter": "Q3",
+    "title": "Using voltage supervisors for rail monitoring in functional safety applications",
+    "author": "Mathew Jacob",
+    "slytId": "SLYT814",
+    "inIndex": false
+  },
+  {
+    "issue": "2021 Q3",
+    "year": "2021",
+    "quarter": "Q3",
+    "title": "Clutter-free power supplies for RF converters in radar applications (Part 2)",
+    "author": "Rob Reeder and Neeraj Gill",
+    "slytId": "SLYT815",
+    "inIndex": false
+  },
+  {
+    "issue": "2021 Q2",
+    "year": "2021",
+    "quarter": "Q2",
+    "title": "The pros and cons of spread-spectrum implementation methods in buck regulators",
+    "author": "Sam Jaffe",
+    "slytId": "SLYT809",
+    "inIndex": false
+  },
+  {
+    "issue": "2021 Q2",
+    "year": "2021",
+    "quarter": "Q2",
+    "title": "Design considerations for isolated current sensing",
+    "author": "Alex Smith"
+  },
+  {
+    "issue": "2021 Q2",
+    "year": "2021",
+    "quarter": "Q2",
+    "title": "Clutter-free power supplies for RF converters in radar applications (Part 1)",
+    "author": "Rob Reeder, Neeraj Gill"
+  }
+]

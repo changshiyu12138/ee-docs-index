@@ -19,7 +19,8 @@ const files = fs.existsSync(DATA_DIR)
       f.endsWith('.json') &&
       f !== 'all.json' &&
       f !== 'curated.json' &&
-      !f.startsWith('digest')
+      !f.startsWith('digest') &&
+      !f.includes('checklist')
     )
   : [];
 
