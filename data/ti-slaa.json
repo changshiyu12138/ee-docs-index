@@ -1,0 +1,87 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLAA013",
+      "title": "Understanding Data Converters",
+      "titleZh": "理解数据转换器",
+      "type": "教材手册",
+      "topics": ["数据转换"],
+      "level": "入门",
+      "why": "从采样定理、量化噪声讲到 DNL/INL、SNR 与 ENOB 的换算关系，是把规格书数字翻译成真实性能的底层语法。概念不过时，是读所有 ADC/DAC 手册前的第一课。",
+      "url": "https://www.ti.com/lit/an/slaa013/slaa013.pdf"
+    },
+    {
+      "id": "SLAA068",
+      "title": "Understanding Basic Analog – Ideal Op Amps",
+      "titleZh": "理解模拟基础——理想运算放大器",
+      "type": "教材手册",
+      "topics": ["放大器"],
+      "level": "入门",
+      "why": "用虚短虚断推导反相/同相组态，再说明增益带宽积、压摆率、输入共模范围如何把\"理想\"拉回现实。读完能判断一个电路在什么频率上已经不能再按理想模型估。",
+      "url": "https://www.ti.com/lit/an/slaa068/slaa068.pdf"
+    },
+    {
+      "id": "SLAA036",
+      "title": "Switched-Capacitor ADC Analog Input Calculations",
+      "titleZh": "开关电容 ADC 的模拟输入计算",
+      "type": "应用手册",
+      "topics": ["数据转换"],
+      "level": "进阶",
+      "why": "把采样保持的电荷再分配写成公式：源阻抗、采样电容与采集时间如何共同决定建立误差和有效位数。设计 ADC 前端 RC 与挑选驱动运放时的定量依据，而不是凭经验凑值。",
+      "url": "https://www.ti.com/lit/an/slaa036/slaa036.pdf"
+    },
+    {
+      "id": "SLAA172",
+      "title": "Building a Stable DAC External Reference Circuit",
+      "titleZh": "构建稳定的 DAC 外部基准电路",
+      "type": "应用手册",
+      "topics": ["数据转换", "放大器"],
+      "level": "进阶",
+      "why": "基准缓冲器的环路稳定性、负载电容、输出电流与噪声如何直接吃掉 DAC 的 INL 和建立时间，并给出补偿与去耦的取舍方法。解决\"为什么换了高精度 DAC 精度还是不达标\"。",
+      "url": "https://www.ti.com/lit/an/slaa172/slaa172.pdf"
+    },
+    {
+      "id": "SLAA426",
+      "title": "Considerations for Selecting Digital Isolators",
+      "titleZh": "数字隔离器选型要点",
+      "type": "选型指南",
+      "topics": ["隔离"],
+      "level": "进阶",
+      "why": "把 VISO/VROM/VOWM 等额定值的真实含义、CMTI、传输延迟、通道方向与失效模式整理成选型判据，纠正\"隔离电压数字越大越好\"的误判。做安规隔离设计前的必读。",
+      "url": "https://www.ti.com/lit/an/slaa426/slaa426.pdf"
+    },
+    {
+      "id": "SLAA672",
+      "title": "Analysis of Power Supply Topologies for IGBT Gate Drivers in Industrial Drives",
+      "titleZh": "工业驱动中 IGBT 栅极驱动供电拓扑分析",
+      "type": "应用手册",
+      "topics": ["电源", "隔离"],
+      "level": "深水区",
+      "why": "逐一比较自举、隔离反激、推挽等栅驱偏置方案的效率、占空比限制与共模 dv/dt 应力，给出按母线电压与开关频率选拓扑的判据。做变频器、伺服与 UPS 电源时的设计依据。",
+      "url": "https://www.ti.com/lit/an/slaa672/slaa672.pdf"
+    },
+    {
+      "id": "SLAA691",
+      "title": "Extending JESD204B Link Distance on Low Cost Substrates",
+      "titleZh": "在低成本板材上延长 JESD204B 链路距离",
+      "type": "应用手册",
+      "topics": ["接口", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "用实测眼图说明码型、预加重与均衡、走线损耗、连接器如何共同压缩 JESD204B 的可用距离，并给出可复现的眼图质量评估流程和裕量判断标准。高速串行链路调试的实操范本。",
+      "url": "https://www.ti.com/lit/an/slaa691/slaa691.pdf"
+    },
+    {
+      "id": "SLAA114",
+      "title": "Digital Audio Measurements",
+      "titleZh": "数字音频测量",
+      "type": "应用手册",
+      "topics": ["测试测量"],
+      "level": "进阶",
+      "why": "说明 D 类音频功放为何不能直接用常规音频分析仪测量：输出滤波器、测量带宽与 AES17 加权如何改变 THD+N 的读数。避免测出漂亮但失真的数据。",
+      "url": "https://www.ti.com/lit/an/slaa114/slaa114.pdf"
+    }
+  ]
+}

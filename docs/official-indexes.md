@@ -1,82 +1,104 @@
-# 官方索引体系调研（SLYT778 及另两家）
+# 官方索引体系调研与补全记录
 
-调研时间：2026-12-11。目的：核实「按厂商官方精选索引来选文章」这条路是否可行，以及我们现有收录的覆盖率。
+更新时间：2026-12-11。目的：核实「按厂商官方精选索引来选文章」这条路是否可行，以及我们现有收录的覆盖率。
 
 ---
 
-## 一、TI 的系列构成
+## 一、当前收录规模
 
-TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不是一个统一体系。我们目前已收录的 TI 文献按前缀分布：
+| 厂商 | 篇数 | 主要构成 |
+|---|---|---|
+| TI | 107 | SLYT 70、SLAA 9、SLYY 6、SNVA/SNLA 8、SLUP 4、其它应用报告 10 |
+| Nexperia | 47 | AN9xxxx 器件级设计指南、AN5xxxx 应用设计笔记、AN11xxx 早期应用笔记 |
+| ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
+| **合计** | **206** | 全部有中文精读 |
+
+## 二、TI 的系列构成
+
+TI 每篇文献都有 Literature Number，**前缀本身就代表系列**，不是一个统一体系。当前已覆盖的主要前缀：
 
 | 前缀 | 系列含义 | 已收录 |
 |---|---|---|
-| SLYT | Analog Design Journal（模拟设计期刊）文章 | 33 |
+| SLYT | Analog Design Journal（模拟设计期刊）文章 | 70 |
+| SLAA | 模拟应用报告 | 9 |
 | SLYY | 电子书 / 培训手册 | 6 |
-| SNVA | 应用报告（电源，原 National 体系） | 5 |
+| SNVA / SNLA | 应用报告（原 National 体系） | 8 |
 | SLUP | 电源设计研讨会讲义（PSDS） | 4 |
-| SNLA | 应用报告（信号链，原 National 体系） | 3 |
-| SLVA | 电源应用报告 | 2 |
-| SLLA | 接口应用报告（RS-485 等） | 2 |
-| SCAA / SLOA / SLPA / SDAA / SLAA / SNAA / SZZA | 各类应用报告 | 各 1 |
+| SLVA / SLLA / SZZA 等 | 各类应用报告 | 各 1–2 |
 
-此外 TI 还有我们**尚未涉及**的主要系列：SLOD（设计手册）、SLVU（电源用户指南）、SZZQ（质量标准）、TIDR/TIDA（参考设计说明）、SLAA 大规模应用报告群、SBOA（早期 Burr-Brown 运放应用报告）。
+尚未系统覆盖的主要系列：SLOD（设计手册）、SLVU（电源用户指南）、SZZQ（质量标准）、TIDR/TIDA（参考设计说明）、SBOA（早期 Burr-Brown 运放应用报告）。
 
-## 二、SLYT778 到底是什么
+## 三、SLYT778 是什么
 
-**SLYT778 = Analog Design Journal Article Archive Guide**，是《模拟设计期刊》的**全部文章总索引**（表格：标题 / 作者 / 期号）。
+**SLYT778 = Analog Design Journal Article Archive Guide**，是《模拟设计期刊》的官方文章总索引（表格：标题 / 作者 / 期号）。
 
-抽出的实际内容：
+抽取核对结果：
 
 - **58 篇文章**
-- **17 个期号**，范围为 **2021 Q2 ～ 2026 Q2**
+- **17 个期号**，范围 **2021 Q2 ～ 2026 Q2**
 - 按年：2021 年 11 篇、2022 年 13 篇、2023 年 8 篇、2024 年 12 篇、2025 年 7 篇、2026 年 7 篇
-- 2023 Q4、2024 Q4 本就没有刊期（不是抽取遗漏，已核对原始文本）
+- 2023 Q4、2024 Q4 本来就没有刊期（已核对原始文本，不是抽取遗漏）
 
-**关键结论：SLYT778 只覆盖 2021 年以后的文章。** 我们收录的 SLYT782 / 786 / 790 / 795 / 798 等虽然编号落在 ADJ 区间，但发表时间在 2020 年及以前，**本来就不在这份索引里**——不是我们漏收。
+**关键结论：SLYT778 只覆盖 2021 年以后的文章。** 我们此前收录的 SLYT782 / 786 / 790 / 795 / 798 等虽然编号落在 ADJ 区间，但发表时间在 2020 年及以前，本来就不在这份索引里。
 
-## 三、我们与 SLYT778 的实际关系
+## 四、本轮 ADJ 补全
 
-- 我们收录的 33 篇 SLYT 中，**26 篇编号 < 778**，属于 SLYT778 索引范围之前的老文章（SLYT087 运放稳定性、SLYT166 PCB 是运放元件、SLYT499/512 混合信号接地等）。
-- 落在 778–890 区间的我们收了 **7 篇**，其中能确认被 SLYT778 收录的只有 **SLYT812**（2021 Q3，Active EMI Filters）。
-- 已确认 SLYT778 与我们都有、且标题逐字一致的：**1 篇**（SLYT812）。
-- 已确认编号对应关系但**不在 SLYT778 内**的：SLYT809（扩频取舍）、SLYT813（推挽变压器饱和）、SLYT814（电压监控器）、SLYT815（雷达 RF 电源 Part 2）——这 4 篇是我们未收录、且 SLYT778 也未收录的 ADJ 文章。
+按官方索引与编号区间筛选，本轮新增 **37 篇 ADJ 文章**：
 
-完整 58 条清单与标注见 `data/slyt778-checklist.json`。
+- SLYT809 / 813 / 814 / 815：4 篇补充
+- SLYT779～SLYT808 区间：18 篇
+- 2021 年前的老 ADJ 文章抽样筛选：15 篇
 
-## 四、ADJ 编号区间（778–890）实测
+新增内容包括展频取舍、推挽变压器饱和、功能安全电压监控、雷达 RF 电源、GaN 与 SiC 对比、低 EMI 变压器结构、图腾柱 PFC 过零尖峰、RF 采样电源、JESD204B 等。
 
-对 SLYT778～SLYT900 逐个探测 PDF，得到：
+### 与 SLYT778 的精确对应
 
-- **101 个编号存在**，但其中约 60 个是**文章正文页片段**（元数据标题为 `Introduction` / `Conclusion`），不是独立文献。
+目前能高置信度确认、且同时出现在 SLYT778 与我们索引中的有 **5 篇**：
+
+- SLYT809 — The pros and cons of spread-spectrum implementation methods in buck regulators
+- SLYT812 — Active EMI filters to reduce size and cost of EMI filters in automotive systems
+- SLYT813 — How to prevent transformer saturation in push-pull converters
+- SLYT814 — Using voltage supervisors for rail monitoring in functional safety applications
+- SLYT815 — Clutter-free power supplies for RF converters in radar applications (Part 2)
+
+其余 SLYT778 条目需要进一步从 PDF 封面提取标题来做编号映射，不能凭编号区间猜。完整 58 条清单见 `data/slyt778-checklist.json`，映射工作见 `data/slyt778-map.json`（完成后）。
+
+## 五、ADJ 编号区间实测
+
+对 SLYT778～SLYT900 逐个探测 PDF：
+
+- **101 个编号存在**，但其中约 60 个是文章正文页片段（元数据标题为 `Introduction` / `Conclusion`），不是独立文献。
 - 真正带完整标题的约 **41 个**。
-- 区间内还夹着**整期合订本**：SLYT861（2024 Issue 3）、SLYT868（2025 Issue 1）、SLYT880（2026 Issue 1）。
-- 因此**不能按编号顺序批量抓取**，必须靠标题筛选。
+- 区间内还夹着整期合订本：SLYT861（2024 Issue 3）、SLYT868（2025 Issue 1）、SLYT880（2026 Issue 1）。
+- 因此不能按编号顺序批量抓取，必须靠标题筛选。
 
-## 五、另外两家的官方索引体系
+## 六、另外两家的官方索引体系
 
 ### ADI
 
-- **MT 系列教程（MT-001 ～ MT-101）本身就是一套官方精选体系**，已全部核实存在并提取真实标题，我们收录了其中 32 篇。
+- **MT 系列教程（MT-001 ～ MT-101）本身就是官方精选体系**，已全部核实存在并提取真实标题，我们收录了其中 32 篇。
 - **《Analog Dialogue》有按期合订本 PDF**，旧地址规律为
   `https://www.analog.com/library/analogdialogue/cd/vol{V}n{N}.pdf`
-  实测在 vol44～vol50 区间有 21 期可用（覆盖不全，返回内容有的只是封面图 `ADI_Logo KO`）。
-- ADI 的 `analog-dialogue.html` 页面是 JS 渲染，抓不到卷期列表。
-- **官方设计手册**按章拆分：`design-handbooks/Data-Conversion-Handbook/Chapter{1..9}.pdf`、`design-handbooks/Op-Amp-Applications/Section{1..7}.pdf`（实测 Section1、Section2 存在）。`Linear Circuit Design Handbook` 未找到可验证的官方整本 PDF。
+  实测在 vol44～vol50 区间有 21 期可用（覆盖不全，部分返回内容只是封面图）。
+- ADI 的 `analog-dialogue.html` 页面是 JS 渲染，静态抓取拿不到卷期列表。
+- **官方设计手册**按章拆分：`design-handbooks/Data-Conversion-Handbook/Chapter{1..9}.pdf`、`design-handbooks/Op-Amp-Applications/Section{1..7}.pdf`。`Linear Circuit Design Handbook` 未找到可验证的官方整本 PDF。
 
 ### 安世（Nexperia）
 
-- **IAN 系列（Interactive Application Notes）= 官方精选的 13 篇**，推荐度最高。
-- 对应关系：IAN5xxxx ↔ AN5xxxx（同一内容，IAN 是交互式版本）。
-- 我们已收录 **12 / 13**，仅缺 **IAN50012 / AN50012**。
+- **IAN 系列（Interactive Application Notes）= 官方精选的 13 篇**。
+- 其中 12 篇对应 AN5xxxx；**IAN50012 实际对应 AN90034**，不是 AN50012。
+- AN90034（Nexperia Precision Electrothermal models in SPICE and VHDL-AMS for Power MOSFETs）已收录，因此 IAN 精选内容实际覆盖 **13 / 13**。
 - 官网 `/applications/interactive-app-notes` 页面只暴露这 13 篇，其余 AN 编号需逐个探测。
 
-## 六、结论：按官方索引来选文章，可行但只能作为补充
+## 七、SLAA 系列补全
 
-1. **TI**：SLYT778 是 ADJ 文章的权威清单，但**只覆盖 2021 年起**，用它精选可以补齐 2021–2026 的 ADJ 文章，但不能替代对整个 SLYT 区间的筛选。
-2. **ADI**：MT 系列和官方手册章节已经是最好的「官方精选」，已基本覆盖。
-3. **安世**：IAN 13 篇是官方精选，已覆盖 12 篇，补 1 篇即可。
+- TI 官方 sitemap 中 SLAA 系列共 **96 个编号**，全部实测存在。
+- 其中约 2/3 是 MSP430 固件、代码示例、器件说明或 erratum，不属于通用硬件方法论文档。
+- 本轮精选 **8 篇**入库：SLAA013、SLAA036、SLAA068、SLAA114、SLAA172、SLAA426、SLAA672、SLAA691。
+- 剔除 4 篇边界项：SLAA822（具体 D 类功放 PBTL）、SLAA462（EM430 参考设计）、SLAA458（MSP430 血氧仪）、SLAA752（TSW 采集卡 MATLAB 工具文档）。
 
-**待办**：
-- 从 SLYT778 的 58 条里，挑出我们没有的、且有工程价值的文章补进索引（需先确定各自的 SLYT 编号）。
-- 补 AN50012（安世 IAN 精选缺口）。
-- 若要覆盖 2021 年前的 ADJ 老文章，SLYT778 帮不上，仍需按 SLYT 编号区间筛选。
+## 八、下一步
+
+1. 完成 SLYT778 剩余条目的编号映射，再决定是否追加高价值文章。
+2. 调研 SLOD（设计手册）系列；这是 TI 目前唯一尚未系统覆盖的主流系列。
+3. 安世 IAN 已无缺口；ADI 的官方精选体系已基本覆盖。
