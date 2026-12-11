@@ -1,0 +1,187 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYT860",
+      "title": "The art of passive matching a high-speed ADC analog-input front end",
+      "titleZh": "高速 ADC 模拟输入前端的无源匹配设计",
+      "type": "技术文章",
+      "topics": ["数据转换", "时钟与射频", "EMC与信号完整性"],
+      "level": "深水区",
+      "why": "高速 ADC 的输入匹配不是简单并联一个 50Ω 电阻。本文从源阻抗、端接、插入损耗和回波损耗出发，讲清无源网络如何兼顾带宽平坦度、SNR 与 SFDR。",
+      "url": "https://www.ti.com/lit/an/slyt860/slyt860.pdf"
+    },
+    {
+      "id": "SLYT847",
+      "title": "Designing 4mA to 20mA loop-powered transmitters",
+      "titleZh": "4mA–20mA 环路供能发送器设计",
+      "type": "技术文章",
+      "topics": ["接口", "放大器", "电源"],
+      "level": "进阶",
+      "why": "两线制变送器必须从环路取电并同时输出过程信号。本文围绕环路顺应电压、低功耗、DAC 选型、环路稳定性与反接浪涌保护，给出可落地的实现框架。",
+      "url": "https://www.ti.com/lit/an/slyt847/slyt847.pdf"
+    },
+    {
+      "id": "SLYT853",
+      "title": "How anti-aliasing filter design techniques improve active RF converter front ends",
+      "titleZh": "抗混叠滤波设计如何改善有源射频转换器前端",
+      "type": "技术文章",
+      "topics": ["数据转换", "时钟与射频"],
+      "level": "深水区",
+      "why": "全差分放大器与高速 ADC 之间加抗混叠滤波器时，端接和串联电阻会显著改变通带峰值与线性度。本文给出一套从阻抗规划到元件取值的设计流程。",
+      "url": "https://www.ti.com/lit/an/slyt853/slyt853.pdf"
+    },
+    {
+      "id": "SLYT854",
+      "title": "Impact of voltage reference noise on ADC ENOB and noise-free resolution",
+      "titleZh": "电压基准噪声对 ADC ENOB 与无噪声分辨率的影响",
+      "type": "技术文章",
+      "topics": ["数据转换", "精密测量"],
+      "level": "进阶",
+      "why": "ADC 标称位数高，不代表参考电压噪声不会先拖垮系统精度。本文把基准噪声折算进 ADC 的 ENOB 和无噪声位数，帮助选型时找到真正的精度瓶颈。",
+      "url": "https://www.ti.com/lit/an/slyt854/slyt854.pdf"
+    },
+    {
+      "id": "SLYT855",
+      "title": "How to use an ideal diode controller as a scalable input bypass switch in solar applications",
+      "titleZh": "如何在太阳能应用中用理想二极管控制器实现可扩展输入旁路开关",
+      "type": "技术文章",
+      "topics": ["电源", "分立器件"],
+      "level": "进阶",
+      "why": "光伏优化器的旁路开关要兼顾低导通损耗、高反向耐压和故障独立性。本文介绍用理想二极管控制器驱动 MOSFET，并用耗尽型器件扩展反向电压范围。",
+      "url": "https://www.ti.com/lit/an/slyt855/slyt855.pdf"
+    },
+    {
+      "id": "SLYT846",
+      "title": "Fixed-frequency DCS-Control: Fast transient response with clock synchronization",
+      "titleZh": "固定频率 DCS 控制：兼具快速瞬态响应与时钟同步",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "深水区",
+      "why": "电源既要负载跳变时响应快，又要开关频率固定以控制 EMI 与同步。本文解析 DCS 控制如何在两者之间取得平衡，并说明多相同步的实现边界。",
+      "url": "https://www.ti.com/lit/an/slyt846/slyt846.pdf"
+    },
+    {
+      "id": "SLYT848",
+      "title": "Redundant supply topologies for automotive applications using ideal diode controllers",
+      "titleZh": "使用理想二极管控制器的汽车冗余电源拓扑",
+      "type": "技术文章",
+      "topics": ["汽车电子", "电源"],
+      "level": "进阶",
+      "why": "汽车双电源冗余不能只用二极管或简单 ORing。本文比较理想二极管控制器在反接保护、负载突降、故障隔离与低损耗之间的取舍，适合关键负载供电设计。",
+      "url": "https://www.ti.com/lit/an/slyt848/slyt848.pdf"
+    },
+    {
+      "id": "SLYT849",
+      "title": "Low-EMI designs for isolated ADC signal-chain solutions",
+      "titleZh": "隔离 ADC 信号链的低 EMI 设计",
+      "type": "技术文章",
+      "topics": ["隔离", "EMC与信号完整性", "数据转换"],
+      "level": "深水区",
+      "why": "隔离 ADC 的隔离屏障会承受高共模瞬态，布局寄生又容易把开关噪声耦合进敏感采样链。本文从器件选型、PCB 分区与去耦说明如何同时满足隔离和低 EMI。",
+      "url": "https://www.ti.com/lit/an/slyt849/slyt849.pdf"
+    },
+    {
+      "id": "SLYT850",
+      "title": "A novel charge-mode control algorithm for PFC",
+      "titleZh": "一种新型 PFC 电荷模式控制算法",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "深水区",
+      "why": "PFC 传统电流模式控制在轻载和开关周期采样上存在局限。本文提出电荷模式控制思路，说明如何改善电流整形、动态响应与数字实现的可行性。",
+      "url": "https://www.ti.com/lit/an/slyt850/slyt850.pdf"
+    },
+    {
+      "id": "SLYT840",
+      "title": "Comparing dual-supply discrete and integrated instrumentation amplifiers",
+      "titleZh": "双电源分立与集成仪表放大器对比",
+      "type": "技术文章",
+      "topics": ["放大器", "精密测量"],
+      "level": "进阶",
+      "why": "仪表放大器可以用分立运放搭建，也可以直接选集成器件。本文从匹配、共模范围、增益误差、温漂与 PCB 面积对比两种方案，避免只看到低成本而忽略系统精度。",
+      "url": "https://www.ti.com/lit/an/slyt840/slyt840.pdf"
+    },
+    {
+      "id": "SLYT842",
+      "title": "Optimize your application with a power path battery charger",
+      "titleZh": "用 Power-Path 电池充电器优化应用",
+      "type": "技术文章",
+      "topics": ["电源", "接口"],
+      "level": "进阶",
+      "why": "电池供电设备常遇到“系统负载与电池充电抢电”的问题。本文说明 Power-Path 充电管理如何分配输入功率、维持系统电压并优化充电时间与热设计。",
+      "url": "https://www.ti.com/lit/an/slyt842/slyt842.pdf"
+    },
+    {
+      "id": "SLYT839",
+      "title": "How the ADC noise figure impacts RF receiver designs",
+      "titleZh": "ADC 噪声因数如何影响射频接收机设计",
+      "type": "技术文章",
+      "topics": ["数据转换", "时钟与射频"],
+      "level": "深水区",
+      "why": "射频接收机不能只看 ADC 的 SNR 和位数，噪声因数决定了前端需要多大增益与多低噪声。本文把采样噪声、输入驱动和系统噪声预算联系起来。",
+      "url": "https://www.ti.com/lit/an/slyt839/slyt839.pdf"
+    },
+    {
+      "id": "SLYT841",
+      "title": "Powering precision ADCs: Average versus transient current",
+      "titleZh": "为精密 ADC 供电：平均电流与瞬态电流",
+      "type": "技术文章",
+      "topics": ["电源", "数据转换", "精密测量"],
+      "level": "进阶",
+      "why": "精密 ADC 的电源设计要同时满足平均功耗和采样瞬间的大动态电流。本文区分两种电流需求，说明稳压器、去耦电容与布局应分别怎样设计。",
+      "url": "https://www.ti.com/lit/an/slyt841/slyt841.pdf"
+    },
+    {
+      "id": "SLYT844",
+      "title": "Solving AC dropout recovery in a high-density GaN-optimized PFC converter",
+      "titleZh": "解决高功率密度 GaN 优化型 PFC 变换器的交流掉电恢复问题",
+      "type": "技术文章",
+      "topics": ["电源", "宽禁带"],
+      "level": "深水区",
+      "why": "GaN PFC 功率密度高，但交流短时掉电后的储能、重启与过冲更容易暴露。本文分析掉电恢复过程中的电压电流应力，并给出控制与保护侧的解决思路。",
+      "url": "https://www.ti.com/lit/an/slyt844/slyt844.pdf"
+    },
+    {
+      "id": "SLYT834",
+      "title": "Implementing an isolated USB 2.0 On-the-Go port",
+      "titleZh": "实现隔离 USB 2.0 On-the-Go 端口",
+      "type": "技术文章",
+      "topics": ["接口", "隔离"],
+      "level": "进阶",
+      "why": "USB OTG 要处理主机与设备角色切换，工业场景还要跨越隔离屏障。本文说明隔离 USB 2.0 在供电、速度、角色检测与 ESD 保护之间的实现约束。",
+      "url": "https://www.ti.com/lit/an/slyt834/slyt834.pdf"
+    },
+    {
+      "id": "SLYT835",
+      "title": "Achieving high converter efficiency with an active clamp in a PSFB converter",
+      "titleZh": "在 PSFB 变换器中用有源钳位实现高效率",
+      "type": "技术文章",
+      "topics": ["电源"],
+      "level": "深水区",
+      "why": "移相全桥 PSFB 的漏感能量和占空比损失会限制效率与功率密度。本文介绍有源钳位如何回收漏感能量、改善软开关并降低次级整流应力。",
+      "url": "https://www.ti.com/lit/an/slyt835/slyt835.pdf"
+    },
+    {
+      "id": "SLYT836",
+      "title": "Building a multipatient contactless vital signs sensor for at-home use with mmWave radar sensors",
+      "titleZh": "用毫米波雷达构建居家多人生命体征传感器",
+      "type": "技术文章",
+      "topics": ["传感器", "时钟与射频", "MCU与嵌入式"],
+      "level": "进阶",
+      "why": "居家毫米波雷达生命体征检测要同时处理多人静止、微动与环境杂波。本文从射频前端、天线布局到信号处理，说明如何提取心率与呼吸并区分不同目标。",
+      "url": "https://www.ti.com/lit/an/slyt836/slyt836.pdf"
+    },
+    {
+      "id": "SLYT837",
+      "title": "Using a second stage filter to reduce voltage ripple",
+      "titleZh": "使用二级滤波器降低电压纹波",
+      "type": "技术文章",
+      "topics": ["电源", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "开关电源后级对纹波敏感时，可在输出端增加二级 LC 滤波器。本文说明衰减估算、阻尼、启动冲击和负载瞬态之间的取舍，避免滤波后反而振荡。",
+      "url": "https://www.ti.com/lit/an/slyt837/slyt837.pdf"
+    }
+  ]
+}

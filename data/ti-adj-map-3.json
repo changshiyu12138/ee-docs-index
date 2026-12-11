@@ -1,0 +1,270 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYT838",
+      "title": "Power factor correction using peak current-mode control",
+      "titleZh": "采用峰值电流模式控制实现功率因数校正",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "解决母线电阻损耗与电流互感器采样偏移问题，掌握用特殊斜坡补偿让峰值电流模式实现单位功率因数，并比较 CCM、DCM 与合并控制器布局。",
+      "author": "Bosheng Sun",
+      "issue": "2022 Q4",
+      "url": "https://www.ti.com/lit/an/slyt838/slyt838.pdf"
+    },
+    {
+      "id": "SLYT831",
+      "title": "Addressing EMI conducted emissions challenges in electric vehicles with GaN-based OBCs",
+      "titleZh": "应对电动汽车 GaN 车载充电机的传导 EMI 挑战",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "汽车电子",
+        "宽禁带"
+      ],
+      "level": "进阶",
+      "why": "围绕 GaN 车载充电机的传导噪声，梳理 CISPR 32 测试布置、冷板寄生电容、滤波器谐振与屏蔽措施，帮助定位真实 EMI 来源。",
+      "author": "Brent McDonald",
+      "issue": "2022 Q3",
+      "url": "https://www.ti.com/lit/an/slyt831/slyt831.pdf"
+    },
+    {
+      "id": "SLYT833",
+      "title": "Designing for high common-mode voltages in analog input modules",
+      "titleZh": "面向模拟输入模块的高共模电压设计",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换",
+        "精密测量"
+      ],
+      "level": "进阶",
+      "why": "比较通道隔离、高压多路复用、光 MOS 开关与缩放放大等方案，按共模范围、带宽、输入阻抗和成本选型。",
+      "author": "Ahmed Noeman",
+      "issue": "2022 Q3",
+      "url": "https://www.ti.com/lit/an/slyt833/slyt833.pdf"
+    },
+    {
+      "id": "SLYT827",
+      "title": "Isolated voltage sensing in AC motor drives",
+      "titleZh": "交流电机驱动中的隔离电压检测",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "汽车电子",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "针对交流输入、直流母线和电机相电压三类节点，说明隔离放大器的量程、延迟、高压侧供电与电阻分压误差取舍。",
+      "author": "Alex Smith, Roland Bucksch and Martin Staebler",
+      "issue": "2022 Q2",
+      "url": "https://www.ti.com/lit/an/slyt827/slyt827.pdf"
+    },
+    {
+      "id": "SLYT830",
+      "title": "Improve power density with a baby boost converter in a PFC circuit",
+      "titleZh": "利用 Baby Boost 变换器提升 PFC 电路功率密度",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "说明只在交流掉电时工作的 Baby Boost 如何扩大母线电容能量利用窗口，并掌握峰值应力、器件耐压与软磁电感设计。",
+      "author": "Sheng-Yang Yu, Benjamin Genereaux and LiehChung Yin",
+      "issue": "2022 Q2",
+      "url": "https://www.ti.com/lit/an/slyt830/slyt830.pdf"
+    },
+    {
+      "id": "SLYT826",
+      "title": "Using Hall-effect sensors for contactless linear movement sensing",
+      "titleZh": "利用霍尔效应传感器实现非接触式直线位移检测",
+      "type": "技术文章",
+      "topics": [
+        "传感器"
+      ],
+      "level": "入门",
+      "why": "用磁体与线性霍尔器件替代易磨损电位器，掌握灵敏度方向、头对头/滑过布局、极性及封装安装高度对位移读数的影响。",
+      "author": "Mekre Mesganaw",
+      "issue": "2022 Q2",
+      "url": "https://www.ti.com/lit/an/slyt826/slyt826.pdf"
+    },
+    {
+      "id": "SLYT825",
+      "title": "Protect against high-current faults using hybrid hot-swap architecture",
+      "titleZh": "采用混合热插拔架构防范大电流故障",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "分析大电流、大电容负载下热插拔 MOSFET 的 SOA 困境，掌握 eFuse 与热插拔支路并联时的启动时序和故障分工。",
+      "author": "Rakesh Panguloori and Durga Praveen G",
+      "issue": "2022 Q1",
+      "url": "https://www.ti.com/lit/an/slyt825/slyt825.pdf"
+    },
+    {
+      "id": "SLYT823",
+      "title": "How to ensure the stability and performance of an active EMI filter",
+      "titleZh": "确保有源 EMI 滤波器的稳定性与性能",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "围绕运放型有源 EMI 滤波器，讲解低频与高频补偿、谐振阻尼及饱和风险，帮助在缩小滤波器的同时保持噪声抑制能力。",
+      "author": "Yongbin Chu and Yogesh Ramadass",
+      "issue": "2022 Q1",
+      "url": "https://www.ti.com/lit/an/slyt823/slyt823.pdf"
+    },
+    {
+      "id": "SLYT822",
+      "title": "How to implement an isolated USB 2.0 high-speed, Type-C DRP",
+      "titleZh": "实现隔离 USB 2.0 高速 Type-C 双角色端口",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "用一个隔离 Type-C 端口同时支持主机与外设，掌握 CC 角色检测、自动方向隔离中继器、VBUS 开关和隔离供电的实现要点。",
+      "author": "Anant Kamath and Manasa Gadiyar",
+      "issue": "2022 Q1",
+      "url": "https://www.ti.com/lit/an/slyt822/slyt822.pdf"
+    },
+    {
+      "id": "SLYT821",
+      "title": "Selecting a multichannel ultra-low current measurement IC",
+      "titleZh": "选择多通道超低电流测量 IC",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "精密测量",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "比较 DDC 与 X-ray AFE 两类积分式测量器，按通道数、满量程电荷、积分时间、采样速度、电流方向和封装约束完成选型。",
+      "author": "Eduardo Bartolome, Shriram Devi and Nagesh Surendranath",
+      "issue": "2022 Q1",
+      "url": "https://www.ti.com/lit/an/slyt821/slyt821.pdf"
+    },
+    {
+      "id": "SLYT820",
+      "title": "Using isolated comparators for fault detection in electric motor drives",
+      "titleZh": "在电机驱动中使用隔离比较器进行故障检测",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "汽车电子",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "梳理直通、接地、相间短路和过压故障，掌握用低延迟隔离比较器监测三相电流、直流母线电压与 IGBT 过温。",
+      "author": "Krunal Maniar",
+      "issue": "2022 Q1",
+      "url": "https://www.ti.com/lit/an/slyt820/slyt820.pdf"
+    },
+    {
+      "id": "SLYT818",
+      "title": "Going TVS-less in reverse-battery protection design",
+      "titleZh": "汽车反接电池保护设计中去掉 TVS",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "分立器件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "介绍理想二极管控制器的 VDS 有源钳位，用外部 MOSFET 承受汽车负瞬态能量，在保持 EMC 的同时取消占面积的 TVS。",
+      "author": "Abhijeet Godbole and Dilip Jain",
+      "issue": "2021 Q4",
+      "url": "https://www.ti.com/lit/an/slyt818/slyt818.pdf"
+    },
+    {
+      "id": "SLYT819",
+      "title": "Ultra-fast USB battery charging with power dense switched-cap converters",
+      "titleZh": "采用高功率密度开关电容变换器实现超快 USB 电池充电",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "解释 USB PD PPS 为何适合开关电容充电，掌握 2:1 拓扑、输出阻抗与开关损耗模型、双相交错及高功率密度实现。",
+      "author": "Jing Ye and Xiaohu Qin",
+      "issue": "2021 Q4",
+      "url": "https://www.ti.com/lit/an/slyt819/slyt819.pdf"
+    },
+    {
+      "id": "SLYT816",
+      "title": "Designing with small DC/DC converters: HotRod QFN vs. enhanced HotRod QFN packaging",
+      "titleZh": "小型 DC/DC 变换器设计：HotRod QFN 与增强型 HotRod QFN 封装",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "用同芯片对比两种 QFN 封装的热、效率、负载瞬态和开关节点振铃，判断增强型封装的布局灵活性与实际收益。",
+      "author": "Rich Nowakowski and Simon Zhao",
+      "issue": "2021 Q4",
+      "url": "https://www.ti.com/lit/an/slyt816/slyt816.pdf"
+    },
+    {
+      "id": "SLYT817",
+      "title": "Optimizing input and output transient settling times in amplifier circuits",
+      "titleZh": "优化放大器电路的输入与输出瞬态建立时间",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "数据转换"
+      ],
+      "level": "深水区",
+      "why": "揭示隔离电阻加双反馈电路中输入阶跃与负载瞬态的不同主导时间常数，掌握反馈比、稳定性和 ADC 参考驱动建立时间的优化。",
+      "author": "Timothy Claycomb",
+      "issue": "2021 Q4",
+      "url": "https://www.ti.com/lit/an/slyt817/slyt817.pdf"
+    },
+    {
+      "id": "SLYT810",
+      "title": "Design considerations for isolated current sensing",
+      "titleZh": "隔离电流检测的设计考量",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "电源",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "从隔离等级、高压侧供电和输入量程三方面选型，掌握分流电阻功耗、自热漂移、线性区与最大电流校验的设计流程。",
+      "author": "Alex Smith",
+      "issue": "2021 Q2",
+      "url": "https://www.ti.com/lit/an/slyt810/slyt810.pdf"
+    },
+    {
+      "id": "SLYT811",
+      "title": "Clutter-free power supplies for RF converters in radar applications (Part 1)",
+      "titleZh": "雷达应用射频变换器的低噪声电源设计（第 1 部分）",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "数据转换",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "说明电源噪声如何经 ADC 电源脚混频成频谱杂波，比较 SMPS 加 LDO 与纯 SMPS 方案的 PSRR、布局和噪声性能取舍。",
+      "author": "Rob Reeder, Neeraj Gill",
+      "issue": "2021 Q2",
+      "url": "https://www.ti.com/lit/an/slyt811/slyt811.pdf"
+    }
+  ]
+}

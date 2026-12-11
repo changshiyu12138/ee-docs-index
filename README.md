@@ -26,10 +26,10 @@
 
 | 厂商 | 篇数 | 主要构成 |
 |---|---|---|
-| TI | 107 | Analog Design Journal（SLYT）、SLAA 应用报告、电源设计研讨会（SLUP）、PCB/EMI 布局指南、电子书（Circuit Cookbook / LDO Basics） |
+| TI | 161 | SLYT 123、SLAA 9、SLYY 6、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
 | Nexperia | 47 | AN9xxxx 器件级设计指南、AN5xxxx 应用设计笔记、AN11xxx 早期应用笔记 |
 | ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
-| **合计** | **206** | 19 个技术方向 |
+| **合计** | **260** | 19 个技术方向 |
 
 其中 **4 篇需要厂商账号登录**才能下载（TI 的电子书类），卡片上标了「🔒 需登录」，页面顶部也统计了数量。登录是免费的，注册一下即可——这类文档本身质量很高，值得。
 
@@ -37,7 +37,7 @@
 
 索引里每一条链接都是**实际请求验证过**的，不是凭记忆或搜索摘要写的：
 
-- 全部 206 条都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
+- 全部 260 条都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
 - 那 4 篇需登录的，验证结果是「302 跳转到 login.ti.com」——这恰好证明**文档存在且只是被登录墙挡住**，不是死链。不存在的编号会返回 404。
 - 英文标题优先从 PDF 自身的元数据里读取；元数据不可靠时（如老文档显示 `Introduction`），再核对 PDF 封面/正文。需登录的 4 篇读不到 PDF，标题通过多个独立来源交叉确认。
 - 验证脚本保留在 `tools/` 里，文档更新后可以重跑。
@@ -53,11 +53,11 @@
 
 ### 中文精读页（二级界面）
 
-点任意卡片的标题，进入 `viewer.html` 阅读页。**206 篇全部覆盖**，每篇包含：
+点任意卡片的标题，进入 `viewer.html` 阅读页。**260 篇全部覆盖**，每篇包含：
 
 - **这篇讲什么** —— 文档到底在解决什么问题
-- **关键结论** —— 3～5 条能直接拿去用的判断（全站合计约 700 条）
-- **术语对照** —— 这篇里的英文术语 → 中文（全站合计约 640 条）
+- **关键结论** —— 3～5 条能直接拿去用的判断（全站合计约 1140 条）
+- **术语对照** —— 这篇里的英文术语 → 中文（全站合计约 1040 条）
 - **怎么读** —— 时间有限时先看哪几节
 - 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
 
@@ -76,14 +76,16 @@ ee-docs-index/
 │   ├── ti-gated.json    TI 需登录的电子书
 │   ├── ti-adj-*.json    ADJ 期刊文章补全批次
 │   ├── ti-slaa.json     SLAA 应用报告精选
+│   ├── ti-slod.json     SLOD 设计手册补遗
 │   ├── nxp.json         安世数据（主）
 │   ├── nxp-extra.json   安世数据（补）
 │   ├── adi-mt.json      ADI 的 MT 系列教程
 │   ├── adi.json         ADI 其他文档
 │   ├── digest-adi.json  中文精读（ADI 部分）
 │   ├── digest-txn.json  中文精读（TI / 安世部分）
-│   ├── digest-a1..a12.json 中文精读（其余批次）
-│   ├── slyt778-checklist.json SLYT778 官方索引清单与覆盖标注
+│   ├── digest-a1..a16.json 中文精读（其余批次）
+│   ├── slyt778-checklist.json SLYT778 早期解析清单
+│   ├── slyt778-map.json SLYT778 官方索引→编号映射（权威版）
 │   ├── curated.json     「先读这 13 篇」的选择与短评
 │   └── all.json         构建产物，全部数据的合并视图
 ├── docs/                调研说明与官方索引对照
@@ -141,7 +143,7 @@ node tools/pdfinfo.mjs urls.txt
 ## 已知限制
 
 - **原版 PDF 无法内嵌**：TI 设了 `X-Frame-Options: SAMEORIGIN`，ADI 与安世设了 `Content-Security-Policy: frame-ancestors`，三家都禁止第三方页面嵌入。TI 和 ADI 也不返回 `Access-Control-Allow-Origin`，浏览器拿不到 PDF 字节流，所以没法用 PDF.js 自己渲染、再叠加译文并同步滚动。原文只能在新标签页打开，中文部分以「精读」形式提供。
-- **精读不是全文翻译**：206 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
+- **精读不是全文翻译**：260 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
 - **TI 的登录墙**：Circuit Cookbook、LDO Basics 这类电子书需要免费 myTI 账号，点开会先跳到登录页，登录后自动回到文档。卡片上有「🔒 需登录」标记，页面顶部统计了总数。
 - **ADI**：《Linear Circuit Design Handbook》《Op Amp Applications Handbook》官网只提供分章 PDF，且部分用子集字体，机读不出章节名，所以只收了能确认标题的章节。
 - **安世**：官网对脚本抓取有 WAF 拦截，但**用浏览器打开完全正常**，链接本身没问题。
