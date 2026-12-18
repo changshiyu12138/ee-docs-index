@@ -1,0 +1,18 @@
+{
+  "vendor": "TI",
+  "vendorFull": "Texas Instruments",
+  "site": "https://www.ti.com",
+  "docs": [
+    {
+      "id": "SLYY208",
+      "title": "An Engineer’s Guide to Low EMI in DC/DC Regulators",
+      "titleZh": "工程师指南：DC/DC 稳压器的低 EMI 设计",
+      "type": "教材手册",
+      "topics": ["EMC与信号完整性", "PCB Layout", "电源"],
+      "level": "进阶",
+      "why": "66 页官方电子书，从 EMI 标准、DM/CM 噪声、寄生参数与辐射发射讲到布局、滤波、隔离设计和展频，适合作为电源 EMC 设计的系统入门与整改参考。",
+      "url": "https://www.ti.com/lit/eb/slyy208/slyy208.pdf",
+      "digestDepth": "轻量导读"
+    }
+  ]
+}

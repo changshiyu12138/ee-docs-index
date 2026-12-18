@@ -355,7 +355,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
           <span class="badge">${esc(d.vendor)}</span>
           ${d.id?`<span class="docid">${esc(d.id)}</span>`:''}
           <span class="ty">${esc(d.type)}</span>
-          ${d.hasDigest?'<span class="dg">中文精读</span>':''}
+          ${d.hasDigest?`<span class="dg">${esc(d.digestDepth||'中文精读')}</span>`:''}
           ${d.gated?`<span class="gate" title="需登录厂商账号才能下载">🔒 需登录</span>`:''}
           ${lv?`<span class="lv ${lv[1]}">${esc(d.level)}</span>`:''}
         </div>

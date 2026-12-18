@@ -32,6 +32,7 @@ main{max-width:720px;margin:0 auto;padding:38px 24px 90px}
 .badge{background:var(--vc,#16181d);color:#fff;border-radius:4px;padding:2px 8px;font-size:11.5px;font-weight:600}
 .docid{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f1efe9;border-radius:4px;padding:2px 6px;color:var(--ink-2)}
 .gate{background:#fff4e5;border:1px solid #f0d9b5;color:#8a5a00;border-radius:4px;padding:1px 6px;font-size:11px}
+.depth{background:#eef2f7;border:1px solid #d6deea;color:#41556f;border-radius:4px;padding:1px 6px;font-size:11px}
 h1{font-size:26px;line-height:1.35;letter-spacing:-.01em;margin:14px 0 4px;font-weight:650}
 .en{color:var(--ink-3);font-size:14px;margin:0 0 22px;line-height:1.5}
 .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 8px}
@@ -133,6 +134,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
         + '<span class="badge">' + esc(doc.vendor) + '</span>'
         + (doc.id ? '<span class="docid">' + esc(doc.id) + '</span>' : '')
         + '<span>' + esc(doc.type) + '</span>'
+        + (doc.digestDepth ? '<span class="depth">' + esc(doc.digestDepth) + '</span>' : '')
         + '<span>·</span><span>' + esc(doc.level) + '</span>'
         + (doc.gated ? '<span class="gate">🔒 需登录</span>' : '')
         + '</div>';
@@ -145,7 +147,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
         + (doc.previewUrl ? '<a class="btn" style="background:#4a4f5a" href="' + esc(doc.previewUrl) + '" target="_blank" rel="noopener">打开预览 PDF ↗</a>' : '')
         + '<label class="done"><input type="checkbox" id="rd" ' + (isRead?'checked':'') + '> 标记为已读</label>'
         + '</div>';
-  html += '<p class="hint">厂商禁止跨域嵌入 PDF，所以原文在新标签页打开，这里只放中文精读。</p>';
+  html += '<p class="hint">厂商禁止跨域嵌入 PDF，所以原文在新标签页打开；这里放中文导读，深度以页面标记为准。</p>';
 
   if (d) {
     html += '<h2>这篇讲什么</h2><p class="body">' + esc(d.summary) + '</p>';

@@ -95,6 +95,7 @@ for (const f of files) {
       gated: !!d.gated,
       gateNote: d.gateNote || '',
       previewUrl: d.previewUrl || '',
+      digestDepth: d.digestDepth || '',
       pick: null
     });
     kept++;

@@ -8,7 +8,7 @@
 
 | 厂商 | 篇数 | 主要构成 |
 |---|---|---|
-| TI | 161 | SLYT 123、SLAA 9、SLYY 6、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
+| TI | 162 | SLYT 123、SLAA 9、SLYY 7、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
 | Nexperia | 226 | 原有 47 篇 + Documentation Center 缺口 175 篇 + 2 篇手册种子 + 2 个官方索引页 |
 | ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
 | ST | 23 | 基础应用笔记与 ESD Documentation 专题 |
@@ -20,7 +20,7 @@
 | Wolfspeed | 40 | Knowledge Center 工程文档 36 篇 + 官方 PDF + 索引页 |
 | ROHM | 46 | Tech Web 索引 31 篇 + 专题文章 + 索引页 |
 | MPS | 73 | Application Notes 72 篇 + 索引页 |
-| **合计** | **792** | 全部有中文精读 |
+| **合计** | **793** | 全部有中文精读 |
 
 ## 二、TI 的系列构成
 
