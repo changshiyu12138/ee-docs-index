@@ -64,17 +64,27 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .vpop-actions a{color:var(--ink-3);text-decoration:none}
 .vpop-actions a:hover{color:var(--vc)}
 
-/* ---------- curated ---------- */
-.cur{margin:30px 0 0}
-.cur h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin:0 0 12px;display:flex;align-items:center;gap:10px}
-.cur h2::after{content:"";flex:1;height:1px;background:var(--line)}
-.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.pick{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px;display:flex;flex-direction:column;gap:6px;text-decoration:none;transition:.16s}
-.pick:hover{border-color:#c9c6bc;box-shadow:var(--shadow);transform:translateY(-1px)}
-.pick .r{font-size:11px;font-weight:700;color:#fff;background:var(--vc);width:19px;height:19px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
-.pick .t{font-size:14px;font-weight:600;line-height:1.4;display:flex;gap:8px;align-items:flex-start}
-.pick .zh{font-size:12.5px;color:var(--ink-2)}
-.pick .note{font-size:12.5px;color:var(--ink-3);line-height:1.55;border-top:1px dashed var(--line-2);padding-top:7px;margin-top:1px}
+/* ---------- learning paths ---------- */
+.paths{margin:26px 0 0}
+.paths-toggle{width:100%;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:12px 14px;cursor:pointer;color:var(--ink-2);font:inherit;text-align:left;box-shadow:var(--shadow)}
+.paths-toggle:hover{border-color:#c9c6bc}
+.paths-icon{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;flex:0 0 auto}
+.paths-toggle .label{font-weight:600;color:var(--ink)}
+.paths-toggle .hint{color:var(--ink-3);font-size:12.5px}
+.paths-arrow{margin-left:auto;transition:transform .2s;color:var(--ink-3)}
+.paths-toggle[aria-expanded="true"] .paths-arrow{transform:rotate(180deg)}
+.paths-body{margin-top:12px}
+.path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.path-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:15px 16px;position:relative;overflow:hidden}
+.path-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--pc)}
+.path-card h3{margin:0 0 4px;font-size:15px;font-weight:650}
+.path-card p{margin:0 0 10px;font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.path-list{list-style:none;margin:0;padding:0;counter-reset:path}
+.path-list li{position:relative;padding:7px 0 7px 30px;border-top:1px solid var(--line-2);font-size:13px;line-height:1.55}
+.path-list li::before{counter-increment:path;content:counter(path);position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:50%;background:var(--pc);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700}
+.path-list a{font-weight:600;color:var(--ink);text-decoration:none}
+.path-list a:hover{color:var(--pc);text-decoration:underline;text-underline-offset:3px}
+.path-list span{display:block;color:var(--ink-3);font-size:12px;margin-top:2px}
 
 /* ---------- toolbar ---------- */
 .bar{position:sticky;top:0;z-index:20;background:#f7f6f3;border-bottom:1px solid var(--line);margin-top:30px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset}
@@ -132,7 +142,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 46px;color:var(--ink-3);f
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media(max-width:900px){
   .vinfo{gap:11px}
-  .grid{grid-template-columns:1fr}
+  .grid,.path-grid{grid-template-columns:1fr}
   .wrap{padding:0 18px}
   .bar .wrap,.filters{padding-left:18px;padding-right:18px}
   h1{font-size:23px}
@@ -146,7 +156,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   .vendor-monogram{font-size:15px}
 }
 @media print{
-  .bar,.vinfo,.cur,.foot,footer .wrap a{display:none}
+  .bar,.vinfo,.paths,.foot,footer .wrap a{display:none}
   body{background:#fff}
 }
 </style>
@@ -170,9 +180,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   </div>
 </header>
 
-<section class="wrap cur" id="curated-sec">
-  <h2 id="curated-title">先读这 17 篇</h2>
-  <div class="picks" id="picks"></div>
+<section class="wrap paths" id="paths-sec">
+  <button class="paths-toggle" id="paths-toggle" type="button" aria-expanded="false" aria-controls="paths-body">
+    <span class="paths-icon">?</span>
+    <span class="label">不知道从哪开始？</span>
+    <span class="hint">展开 4 条主题学习路径</span>
+    <span class="paths-arrow">⌄</span>
+  </button>
+  <div class="paths-body" id="paths-body" hidden></div>
 </section>
 
 <div class="bar">
@@ -315,16 +330,35 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   window.addEventListener('scroll', hideVendorPopover, {passive:true});
   window.addEventListener('resize', hideVendorPopover);
 
-  // ---- 精选 ----
-  const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick);
-  document.getElementById('picks').innerHTML = picks.map(d=>`
-    <a class="pick" href="${d.hasDigest&&d.id?`viewer.html?id=${encodeURIComponent(d.id)}`:esc(d.url)}"${d.hasDigest&&d.id?'':' target="_blank" rel="noopener"'} style="--vc:${vc(d.vendor)}">
-      <div class="t"><span class="r">${d.pick}</span><span>${esc(d.titleZh||d.title)}</span></div>
-      <div class="zh">${esc(d.vendor)} · ${esc(d.id||d.type)}${d.gated?' · 🔒 需登录':''}</div>
-      <div class="note">${esc(d.pickNote||d.why||'')}</div>
-    </a>`).join('');
-  if(!picks.length) document.getElementById('curated-sec').hidden = true;
-  else document.getElementById('curated-title').textContent = `先读这 ${picks.length} 篇`;
+  // ---- 学习路径 ----
+  const paths = DATA.paths || [];
+  const docById = new Map(DOCS.map(d=>[d.id,d]));
+  const pathsSec = document.getElementById('paths-sec');
+  const pathsToggle = document.getElementById('paths-toggle');
+  const pathsBody = document.getElementById('paths-body');
+  if(paths.length){
+    pathsToggle.querySelector('.hint').textContent = `展开 ${paths.length} 条主题学习路径`;
+    pathsBody.innerHTML = `<div class="path-grid">${paths.map(p=>`
+      <article class="path-card" style="--pc:${p.color||'#16181d'}">
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.description||'')}</p>
+        <ol class="path-list">
+          ${(p.docs||[]).map(item=>{
+            const d = docById.get(item.id);
+            if(!d) return '';
+            return `<li><a href="viewer.html?id=${encodeURIComponent(d.id)}">${esc(d.titleZh||d.title)}</a><span>${esc(item.note||'')}</span></li>`;
+          }).join('')}
+        </ol>
+      </article>`).join('')}</div>`;
+    pathsToggle.addEventListener('click', ()=>{
+      const open = pathsToggle.getAttribute('aria-expanded') === 'true';
+      pathsToggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+      pathsBody.hidden = open;
+      pathsToggle.querySelector('.label').textContent = open ? '不知道从哪开始？' : '收起学习路径';
+    });
+  } else {
+    pathsSec.hidden = true;
+  }
 
   function vc(v){ const f = VENDORS.find(x=>x.vendor===v); return f? f.color : '#16181d'; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -407,7 +441,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   function render(){
     const rows = filtered();
     const active = st.q || st.v.size || st.t.size || st.ty.size || st.unread;
-    document.getElementById('curated-sec').hidden = !!active || !picks.length;
+    pathsSec.hidden = !!active || !paths.length;
 
     listEl.innerHTML = rows.map(d=>{
       const isRead = read.has(d.url);

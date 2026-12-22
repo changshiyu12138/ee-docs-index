@@ -56,6 +56,7 @@ const files = fs.existsSync(DATA_DIR)
       !f.startsWith('.') &&
       f !== 'all.json' &&
       f !== 'curated.json' &&
+      f !== 'learning-paths.json' &&
       !f.startsWith('digest') &&
       !f.includes('checklist') &&
       !f.endsWith('-index-manifest.json') &&
@@ -125,22 +126,18 @@ vendors.sort((a, b) => {
   return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
 });
 
-// --- 精选 ---
-const curatedPath = path.join(DATA_DIR, 'curated.json');
-if (fs.existsSync(curatedPath)) {
-  const cur = JSON.parse(fs.readFileSync(curatedPath, 'utf8'));
-  let rank = 0;
-  for (const p of cur.picks || []) {
-    const hit = docs.find(d =>
-      (p.url && d.url.toLowerCase() === p.url.toLowerCase()) ||
-      (p.id && d.id && d.id.toLowerCase() === p.id.toLowerCase())
-    );
-    if (!hit) { console.warn(`! curated 未匹配: ${p.id || p.url}`); continue; }
-    hit.pick = ++rank;
-    if (p.note) hit.pickNote = p.note;
+// --- 学习路径 ---
+const pathsFile = path.join(DATA_DIR, 'learning-paths.json');
+const paths = fs.existsSync(pathsFile) ? JSON.parse(fs.readFileSync(pathsFile, 'utf8')).paths || [] : [];
+const pathIds = new Set(docs.map(d => d.id));
+const missingPathDocs = [];
+for (const p of paths) {
+  for (const item of p.docs || []) {
+    if (!pathIds.has(item.id)) missingPathDocs.push(`${p.id}:${item.id}`);
   }
-  console.log(`精选命中 ${rank} / ${(cur.picks || []).length}`);
 }
+console.log(`学习路径 ${paths.length} 条，引用文档 ${paths.reduce((n,p)=>n+(p.docs?.length||0),0)} 篇`);
+if (missingPathDocs.length) console.warn(`! 学习路径引用不存在: ${missingPathDocs.join(', ')}`);
 
 // --- 精读内容 ---
 const digest = {};
@@ -165,7 +162,7 @@ const indexDocs = docs.map(d => {
   const { digest: g, ...rest } = d;
   return { ...rest, hasDigest: !!g };
 });
-const payload = { builtAt, vendors, docs: indexDocs };
+const payload = { builtAt, vendors, docs: indexDocs, paths };
 
 const tpl = fs.readFileSync(path.join(DIR, 'template.html'), 'utf8');
 const json = JSON.stringify(payload).replace(/<\//g, '<\\/');
@@ -177,7 +174,7 @@ fs.writeFileSync(path.join(DATA_DIR, 'all.json'), JSON.stringify(payload, null, 
 const viewerDocs = [...docs].sort((a, b) =>
   (a.pick || 99) - (b.pick || 99) || a.vendor.localeCompare(b.vendor)
 );
-const viewerPayload = { builtAt, vendors, docs: viewerDocs };
+const viewerPayload = { builtAt, vendors, docs: viewerDocs, paths };
 const viewerTpl = fs.readFileSync(path.join(DIR, 'viewer-template.html'), 'utf8');
 const viewerJson = JSON.stringify(viewerPayload).replace(/<\//g, '<\\/');
 const viewerHtml = viewerTpl.replace('__DATA__', () => viewerJson);

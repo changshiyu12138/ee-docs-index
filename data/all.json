@@ -128,8 +128,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 1,
-      "pickNote": "先读这篇。去耦不是「每个电源脚放 0.1µF」，而是一整条从电源到地的低阻抗路径。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -150,8 +149,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 2,
-      "pickNote": "接着读接地。AGND 和 DGND 是同一块铜皮——这句话能纠正很多年的误解。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -425,8 +423,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 8,
-      "pickNote": "噪声计算的模板文：三项噪声合成 + 噪声带宽积分，照着算一遍就懂了。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -802,8 +799,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 5,
-      "pickNote": "高速 ADC 的有效位数是布局吃掉的。读完你会知道参考面和时钟走线该怎么做。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -822,8 +818,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 9,
-      "pickNote": "电源环路补偿从抄参考设计变成自己算，判断负载跳变会不会振荡。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -2461,8 +2456,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 17,
-      "pickNote": "通用整板布局框架：回流路径、连续地平面、差分对与屏蔽，规则可从以太网例子推广到整块 PCB。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -8349,8 +8343,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 15,
-      "pickNote": "跨产品模拟 PCB 布局方法：层叠、器件摆放、电源/地噪声隔离和热设计，适合在原理图阶段确定板级约束。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -8951,8 +8944,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 10,
-      "pickNote": "MOSFET 炸管八次出在栅极。这篇是最系统的栅极驱动排查依据。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -8972,8 +8964,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 11,
-      "pickNote": "开关节点的振铃怎么定量，snubber 怎么算——不是靠试。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -9271,8 +9262,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 12,
-      "pickNote": "结温到环境的热阻链怎么算，PCB 铜箔到底能带走多少热。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -10509,8 +10499,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 16,
-      "pickNote": "瑞萨用同一块运放电路对比三种接地布局，先建立回流路径与环路面积的直观判断。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -11965,8 +11954,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 14,
-      "pickNote": "STM32U5 硬件开发入口：供电轨、时钟、复位、调试、启动引脚和低功耗设计走一遍，流程可迁移到其他 STM32 系列。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -14487,8 +14475,7 @@
       "gateNote": "需免费 myTI 账号登录后下载",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 13,
-      "pickNote": "当字典用而不是通读：遇到具体电路需求时翻进去找配方。要一个免费 myTI 账号才能下。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -14762,8 +14749,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 3,
-      "pickNote": "TI 版的接地真相，讲的是电流回路而不是符号。和 MT-031 互为印证。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -14803,8 +14789,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 4,
-      "pickNote": "四页纸讲完 EMI 布局规则，篇幅短、可执行，适合当画板前的检查清单。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -14903,8 +14888,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 7,
-      "pickNote": "板子上那点寄生电容怎么让运放振荡，以及补偿电容该放多大。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -15119,8 +15103,7 @@
       "gateNote": "",
       "previewUrl": "",
       "digestDepth": "",
-      "pick": 6,
-      "pickNote": "想知道 16 位 ADC 为什么只有 13 位有效，这篇把误差拆成了一张表。",
+      "pick": null,
       "hasDigest": true
     },
     {
@@ -16366,6 +16349,120 @@
       "digestDepth": "",
       "pick": null,
       "hasDigest": true
+    }
+  ],
+  "paths": [
+    {
+      "id": "emc-pcb",
+      "title": "EMC / PCB 布局基础",
+      "description": "先建立回流路径与接地直觉，再进入高速 ADC 布局和电源低 EMI 设计。",
+      "color": "#0b6b62",
+      "docs": [
+        {
+          "id": "AD-GROUNDING",
+          "note": "先用一篇短文建立“地是回流路径”的基本直觉。"
+        },
+        {
+          "id": "MT-031",
+          "note": "理解 AGND/DGND、分割地与混合信号芯片下方的地平面处理。"
+        },
+        {
+          "id": "SZZA009",
+          "note": "把 EMI 规则压缩成可执行的 PCB 检查清单。"
+        },
+        {
+          "id": "AN-1142",
+          "note": "进入高速 ADC 板级设计，处理参考面、时钟与模拟输入。"
+        },
+        {
+          "id": "SLYY208",
+          "note": "从器件、布局、滤波和隔离系统理解 DC/DC 低 EMI 设计。"
+        }
+      ]
+    },
+    {
+      "id": "power-design",
+      "title": "电源设计与环路",
+      "description": "从线性稳压和拓扑选型开始，逐步掌握电感、环路补偿与设计检查流程。",
+      "color": "#b3121b",
+      "docs": [
+        {
+          "id": "SLUP239",
+          "note": "先理解 LDO 的压差、静态电流、PSRR 与稳定性。"
+        },
+        {
+          "id": "MPS-AN122",
+          "note": "掌握升压拓扑中电感电流、纹波与饱和约束。"
+        },
+        {
+          "id": "SLYT775",
+          "note": "把 Buck 电感选型拆成可计算的效率与可靠性流程。"
+        },
+        {
+          "id": "AN-149",
+          "note": "从功率级传递函数走到环路补偿与动态响应。"
+        },
+        {
+          "id": "SLYT734",
+          "note": "用一份紧凑检查清单收尾，把布局、热与保护串起来。"
+        }
+      ]
+    },
+    {
+      "id": "analog-frontend",
+      "title": "模拟前端与 ADC",
+      "description": "按“采样原理 → 驱动建立 → 噪声 → 系统误差预算”的顺序读。",
+      "color": "#1d4e89",
+      "docs": [
+        {
+          "id": "SLAA013",
+          "note": "先分清分辨率、精度、线性度和动态指标。"
+        },
+        {
+          "id": "MT-002",
+          "note": "理解奈奎斯特、混叠与过采样，确定抗混叠需求。"
+        },
+        {
+          "id": "SLAA036",
+          "note": "定量分析 SAR ADC 前端 RC 与建立误差。"
+        },
+        {
+          "id": "MT-049",
+          "note": "掌握运放电路噪声合成与噪声带宽计算。"
+        },
+        {
+          "id": "SLYT798",
+          "note": "最后把时钟、参考源、运放与 ADC 折成一张误差预算。"
+        }
+      ]
+    },
+    {
+      "id": "mosfet-drive",
+      "title": "MOSFET 驱动与热设计",
+      "description": "从读懂参数开始，进入栅极驱动、振铃测量、缓冲与散热设计。",
+      "color": "#5b2c83",
+      "docs": [
+        {
+          "id": "IFX-001",
+          "note": "先建立栅极电荷、驱动电流与开关损耗的整体认识。"
+        },
+        {
+          "id": "AN11158",
+          "note": "学会正确使用 RDS(on)、VGS(th) 与 SOA 曲线。"
+        },
+        {
+          "id": "AN90001",
+          "note": "处理米勒误导通、栅极电阻与驱动布局。"
+        },
+        {
+          "id": "AN90004",
+          "note": "避免被探头地线环伪造的开关尖峰误导。"
+        },
+        {
+          "id": "AN90003",
+          "note": "最后把器件损耗落到结温、铜箔与热阻链。"
+        }
+      ]
     }
   ]
 }
