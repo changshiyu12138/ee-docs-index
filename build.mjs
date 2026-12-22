@@ -67,6 +67,7 @@ const vendors = [];
 const docs = [];
 const seen = new Set();
 const ignoredIds = new Set();
+let translationCount = 0;
 const vIndex = new Map(); // vendor -> vendors[] 中的引用
 
 for (const f of files) {
@@ -101,6 +102,12 @@ for (const f of files) {
     const key = docKey(d.url);
     if (seen.has(key)) { dropped++; continue; }
     seen.add(key);
+    const translationNames = d.id ? [`${d.id}.pdf`, `${d.id}_中文翻译.pdf`] : [];
+    const translationName = translationNames.find(name =>
+      fs.existsSync(path.join(DIR, 'assets', 'translations', name))
+    );
+    const translationUrl = translationName ? `assets/translations/${translationName}` : '';
+    if (translationUrl) translationCount++;
     docs.push({
       vendor: raw.vendor,
       id: d.id || '',
@@ -114,6 +121,7 @@ for (const f of files) {
       gated: !!d.gated,
       gateNote: d.gateNote || '',
       previewUrl: d.previewUrl || '',
+      translationUrl,
       digestDepth: d.digestDepth || '',
       pick: null
     });
@@ -171,7 +179,7 @@ fs.writeFileSync(path.join(DIR, 'viewer.html'), viewerHtml, 'utf8');
 
 const byV = {};
 docs.forEach(d => byV[d.vendor] = (byV[d.vendor] || 0) + 1);
-console.log(`\n合计 ${docs.length} 篇`);
+console.log(`\n合计 ${docs.length} 篇，中文译版 ${translationCount} 篇`);
 console.log(`  index.html   ${(html.length / 1024).toFixed(0)} KB`);
 console.log(`  viewer.html  ${(viewerHtml.length / 1024).toFixed(0)} KB`);
 console.log(byV);

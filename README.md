@@ -121,6 +121,9 @@ ee-docs-index/
 │   ├── slyt778-checklist.json SLYT778 早期解析清单
 │   ├── slyt778-map.json SLYT778 官方索引→编号映射（权威版）
 │   └── all.json         构建产物，全部数据的合并视图
+├── assets/
+│   ├── vendors/          厂商 Logo
+│   └── translations/     中文译版 PDF（按文档 id 命名）
 ├── docs/                调研说明与官方索引对照
 └── tools/               数据抓取与校验脚本（不影响网页使用）
 ```
@@ -134,6 +137,8 @@ node build.mjs
 ```
 
 构建会按规范化 URL 去重，但**保留 `#page=` 等文档内定位片段**。因此 Microchip 合集里同一本 PDF 的不同章节可以分别收录，不会被误去重。
+
+中文译版 PDF 放在 `assets/translations/<文档id>.pdf`（也支持 `<文档id>_中文翻译.pdf`）。构建时自动检测，阅读页会在英文原版按钮右侧显示「打开中文译版 PDF」。
 
 新增文档的条目格式：
 
