@@ -9,30 +9,30 @@ const DATA_DIR = path.join(DIR, 'data');
 const COLORS = {
   TI: '#b3121b',
   Nexperia: '#0b6b62',
-  ADI: '#1d4e89',
-  ST: '#c2410c',
+  ADI: '#0067b9',
+  ST: '#001e91',
   NXP: '#6d28d9',
-  Renesas: '#2f855a',
+  Renesas: '#2a2c9d',
   Microchip: '#a16207',
   Infineon: '#5b2c83',
   onsemi: '#e36c0a',
-  Wolfspeed: '#4b5563',
-  ROHM: '#c81e1e',
+  Wolfspeed: '#582c83',
+  ROHM: '#d7092f',
   MPS: '#0b5cab'
 };
 const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS'];
 const VENDOR_META = {
   TI: { short: 'TI', logo: 'assets/vendors/ti.jpg' },
   Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png' },
-  ADI: { short: 'ADI', logo: 'assets/vendors/adi-circle.png', logoCover: true },
-  ST: { short: 'ST', logo: 'assets/vendors/st-circle.png', logoCover: true },
+  ADI: { short: 'ADI', logo: 'assets/vendors/adi.jpg', logoTheme: '#0067b9', logoSize: 38 },
+  ST: { short: 'ST', logo: 'assets/vendors/st.webp', logoTheme: '#001e91', logoSize: 32 },
   NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
   Renesas: { short: 'R', logo: 'assets/vendors/renesas.png', logoCover: true },
   Microchip: { short: 'MCP', logo: 'assets/vendors/microchip.png' },
   Infineon: { short: 'IFX', logo: 'assets/vendors/infineon.svg' },
   onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
-  Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed-circle.png', logoCover: true },
-  ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg' },
+  Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed.png', logoTheme: '#582c83', logoSize: 38 },
+  ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg', logoTheme: '#d7092f', logoSize: 38 },
   MPS: { short: 'MPS', logo: '' }
 };
 
@@ -86,7 +86,9 @@ for (const f of files) {
       color: COLORS[raw.vendor] || '#16181d',
       short: VENDOR_META[raw.vendor]?.short || raw.vendor.slice(0, 3).toUpperCase(),
       logo: VENDOR_META[raw.vendor]?.logo || '',
-      logoCover: !!VENDOR_META[raw.vendor]?.logoCover
+      logoCover: !!VENDOR_META[raw.vendor]?.logoCover,
+      logoTheme: VENDOR_META[raw.vendor]?.logoTheme || '',
+      logoSize: VENDOR_META[raw.vendor]?.logoSize || 0
     };
     vendors.push(v);
     vIndex.set(raw.vendor, v);
