@@ -21,6 +21,20 @@ const COLORS = {
   MPS: '#0b5cab'
 };
 const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS'];
+const VENDOR_META = {
+  TI: { short: 'TI', logo: 'assets/vendors/ti.jpg' },
+  Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png' },
+  ADI: { short: 'ADI', logo: 'assets/vendors/adi.jpg' },
+  ST: { short: 'ST', logo: 'assets/vendors/st.webp' },
+  NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
+  Renesas: { short: 'R', logo: 'assets/vendors/renesas.ico' },
+  Microchip: { short: 'MCP', logo: 'assets/vendors/microchip.png' },
+  Infineon: { short: 'IFX', logo: '' },
+  onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
+  Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed.png' },
+  ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg' },
+  MPS: { short: 'MPS', logo: '' }
+};
 
 // URL 去重时保留 #page= 等文档内定位片段；同一 PDF 的不同章节仍是不同文档。
 function docKey(url) {
@@ -69,7 +83,9 @@ for (const f of files) {
       vendorFull: raw.vendorFull || raw.vendor,
       site: raw.site || '',
       intro: raw.intro || '',
-      color: COLORS[raw.vendor] || '#16181d'
+      color: COLORS[raw.vendor] || '#16181d',
+      short: VENDOR_META[raw.vendor]?.short || raw.vendor.slice(0, 3).toUpperCase(),
+      logo: VENDOR_META[raw.vendor]?.logo || ''
     };
     vendors.push(v);
     vIndex.set(raw.vendor, v);

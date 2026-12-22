@@ -43,16 +43,26 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .prog{position:relative;flex:1 1 180px;min-width:140px;height:4px;background:#e6e4dd;border-radius:99px;overflow:hidden}
 .prog i{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
 
-/* ---------- vendor cards ---------- */
-.vinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 0}
-.vcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 14px;position:relative;overflow:hidden}
-.vcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--vc)}
-.vcard h3{margin:0 0 2px;font-size:15px;font-weight:650;display:flex;align-items:baseline;gap:8px}
-.vcard h3 span{font-size:12px;color:var(--ink-3);font-weight:400}
-.vcard p{margin:8px 0 10px;font-size:13px;color:var(--ink-2);line-height:1.6}
-.vcard .n{font-size:12px;color:var(--ink-3)}
-.vcard button{margin-top:2px;border:1px solid var(--line);background:#fbfaf7;border-radius:6px;padding:3px 9px;font-size:12px;color:var(--ink-2);cursor:pointer;font-family:inherit}
-.vcard button:hover{border-color:var(--vc);color:var(--vc)}
+/* ---------- vendor orbits ---------- */
+.vinfo{display:flex;flex-wrap:nowrap;gap:14px;margin:22px 0 0;padding:6px 2px 12px;overflow-x:auto;scrollbar-width:none}
+.vinfo::-webkit-scrollbar{display:none}
+.vendor-item{position:relative;flex:0 0 auto;width:54px;height:54px}
+.vendor-dot{position:relative;width:54px;height:54px;border:0;border-radius:50%;background:var(--vc);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 14px rgba(20,22,26,.18),0 2px 4px rgba(20,22,26,.12);transition:transform .18s ease,box-shadow .18s ease;padding:0}
+.vendor-dot.has-logo::before{content:"";position:absolute;inset:5px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(20,22,26,.12)}
+.vendor-dot:hover,.vendor-dot:focus-visible{transform:translateY(-4px) scale(1.06);box-shadow:0 12px 24px rgba(20,22,26,.24),0 4px 8px rgba(20,22,26,.14);outline:none}
+.vendor-dot img{position:relative;z-index:1;width:64%;height:64%;object-fit:contain;pointer-events:none}
+.vendor-monogram{font-size:17px;font-weight:800;letter-spacing:-.04em;line-height:1;pointer-events:none}
+.vendor-popover{position:fixed;z-index:100;width:300px;max-width:calc(100vw - 24px);background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 50px rgba(20,22,26,.22),0 4px 12px rgba(20,22,26,.12);padding:14px 15px 13px;color:var(--ink)}
+.vendor-popover[hidden]{display:none}
+.vpop-head{display:flex;align-items:baseline;gap:8px;margin-bottom:7px}
+.vpop-title{font-size:15px;font-weight:700}
+.vpop-count{font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.vpop-intro{font-size:13px;line-height:1.65;color:var(--ink-2);margin:0 0 11px}
+.vpop-actions{display:flex;align-items:center;gap:12px;font-size:12.5px}
+.vpop-actions button{border:1px solid var(--line);background:#fbfaf7;border-radius:6px;padding:4px 9px;font:inherit;color:var(--ink-2);cursor:pointer}
+.vpop-actions button:hover{border-color:var(--vc);color:var(--vc)}
+.vpop-actions a{color:var(--ink-3);text-decoration:none}
+.vpop-actions a:hover{color:var(--vc)}
 
 /* ---------- curated ---------- */
 .cur{margin:30px 0 0}
@@ -121,7 +131,7 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 footer{border-top:1px solid var(--line);padding:22px 0 46px;color:var(--ink-3);font-size:12px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media(max-width:900px){
-  .vinfo{grid-template-columns:1fr}
+  .vinfo{gap:11px}
   .grid{grid-template-columns:1fr}
   .wrap{padding:0 18px}
   .bar .wrap,.filters{padding-left:18px;padding-right:18px}
@@ -132,6 +142,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   .filters{flex-wrap:nowrap;overflow-x:auto;padding-left:18px;scrollbar-width:none;-ms-overflow-style:none}
   .filters::-webkit-scrollbar{display:none}
   .filters .lbl{position:static;width:auto;margin-right:2px;flex:0 0 auto}
+  .vendor-item,.vendor-dot{width:48px;height:48px}
+  .vendor-monogram{font-size:15px}
 }
 @media print{
   .bar,.vinfo,.cur,.foot,footer .wrap a{display:none}
@@ -154,6 +166,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       <span class="mono" id="s-date"></span>
     </div>
     <div class="vinfo" id="vinfo"></div>
+    <div class="vendor-popover" id="vendor-popover" role="tooltip" hidden></div>
   </div>
 </header>
 
@@ -238,20 +251,69 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   document.getElementById('f-n').textContent = DOCS.length;
   document.getElementById('s-date').textContent = DATA.builtAt || '';
   document.getElementById('f-date').textContent = DATA.builtAt || '';
-  document.getElementById('vinfo').innerHTML = VENDORS.map(v=>`
-    <div class="vcard" style="--vc:${v.color}">
-      <h3>${v.vendor}<span>${v.vendorFull}</span></h3>
-      <p>${v.intro||''}</p>
-      <div style="display:flex;align-items:center;gap:12px">
-        <button data-v="${v.vendor}">只看这家 (${byVendor[v.vendor]||0})</button>
-        <span class="n">${v.site ? '<a href="'+v.site+'" target="_blank" rel="noopener" style="color:var(--ink-3)">官网 ↗</a>' : ''}</span>
-      </div>
+  const vinfo = document.getElementById('vinfo');
+  const vendorPopover = document.getElementById('vendor-popover');
+  let hidePopoverTimer = null;
+  vinfo.innerHTML = VENDORS.map(v=>`
+    <div class="vendor-item" data-vendor="${esc(v.vendor)}" style="--vc:${v.color}">
+      <button class="vendor-dot ${v.logo?'has-logo':''}" type="button" data-v="${esc(v.vendor)}" aria-label="${esc(v.vendor)}：${byVendor[v.vendor]||0} 篇文档" aria-describedby="vendor-popover">
+        ${v.logo ? `<img src="${esc(v.logo)}" alt="" loading="lazy">` : `<span class="vendor-monogram">${esc(v.short||v.vendor)}</span>`}
+      </button>
     </div>`).join('');
-  document.getElementById('vinfo').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-v]'); if(!b) return;
-    st.v.clear(); st.v.add(b.dataset.v); syncChips(); render();
+
+  function filterVendor(v){
+    st.v.clear(); st.v.add(v); syncChips(); render(); hideVendorPopover();
     document.querySelector('.bar').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function showVendorPopover(v, anchor){
+    clearTimeout(hidePopoverTimer);
+    const meta = VENDORS.find(x=>x.vendor===v); if(!meta) return;
+    vendorPopover.style.setProperty('--vc', meta.color);
+    vendorPopover.innerHTML = `
+      <div class="vpop-head"><span class="vpop-title">${esc(meta.vendor)}</span><span class="vpop-count">${byVendor[meta.vendor]||0} 篇</span></div>
+      <p class="vpop-intro">${esc(meta.intro||'这家厂商的官方文档正在持续补充。')}</p>
+      <div class="vpop-actions">
+        <button type="button" data-v="${esc(meta.vendor)}">只看这家</button>
+        ${meta.site ? `<a href="${esc(meta.site)}" target="_blank" rel="noopener">官网 ↗</a>` : ''}
+      </div>`;
+    vendorPopover.hidden = false;
+    const r = anchor.getBoundingClientRect();
+    const pw = vendorPopover.offsetWidth;
+    const ph = vendorPopover.offsetHeight;
+    let left = r.left + r.width/2 - pw/2;
+    left = Math.max(12, Math.min(left, window.innerWidth - pw - 12));
+    let top = r.top - ph - 12;
+    if(top < 12) top = r.bottom + 12;
+    vendorPopover.style.left = left + 'px';
+    vendorPopover.style.top = top + 'px';
+  }
+  function hideVendorPopover(){ vendorPopover.hidden = true; }
+  vinfo.addEventListener('mouseover', e=>{
+    const item = e.target.closest('.vendor-item'); if(!item) return;
+    showVendorPopover(item.dataset.vendor, item.querySelector('.vendor-dot'));
   });
+  vinfo.addEventListener('mouseleave', ()=>{ hidePopoverTimer = setTimeout(hideVendorPopover, 150); });
+  vinfo.addEventListener('focusin', e=>{
+    const item = e.target.closest('.vendor-item'); if(!item) return;
+    showVendorPopover(item.dataset.vendor, item.querySelector('.vendor-dot'));
+  });
+  vinfo.addEventListener('focusout', ()=>{ hidePopoverTimer = setTimeout(hideVendorPopover, 150); });
+  vinfo.addEventListener('click', e=>{
+    const b = e.target.closest('button[data-v]'); if(!b) return;
+    filterVendor(b.dataset.v);
+  });
+  vendorPopover.addEventListener('mouseenter', ()=>clearTimeout(hidePopoverTimer));
+  vendorPopover.addEventListener('mouseleave', ()=>{ hidePopoverTimer = setTimeout(hideVendorPopover, 150); });
+  vendorPopover.addEventListener('click', e=>{
+    const b = e.target.closest('button[data-v]'); if(!b) return;
+    filterVendor(b.dataset.v);
+  });
+  document.addEventListener('click', e=>{
+    if(!e.target.closest('.vendor-item') && !e.target.closest('.vendor-popover')) hideVendorPopover();
+  });
+  document.addEventListener('keydown', e=>{ if(e.key === 'Escape') hideVendorPopover(); });
+  window.addEventListener('scroll', hideVendorPopover, {passive:true});
+  window.addEventListener('resize', hideVendorPopover);
 
   // ---- 精选 ----
   const picks = DOCS.filter(d=> d.pick).sort((a,b)=> a.pick-b.pick);
