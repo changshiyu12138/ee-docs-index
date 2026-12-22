@@ -28,8 +28,8 @@
       "intro": "ADI 的文档体系里最值钱的是 MT 系列教程（MT-001 到 MT-101，共 101 篇），它是一套从采样定理讲到接地的完整模拟电路课程，比绝大多数教材讲得清楚。其次是 AN 系列应用笔记和几本免费的设计手册。建议从 MT-101 去耦、MT-031 接地、MT-002 采样定理这三篇切入。",
       "color": "#1d4e89",
       "short": "ADI",
-      "logo": "assets/vendors/adi.jpg",
-      "logoCover": false
+      "logo": "assets/vendors/adi-circle.png",
+      "logoCover": true
     },
     {
       "vendor": "ST",
@@ -38,8 +38,8 @@
       "intro": "ST 的应用笔记覆盖 MCU、模拟、功率、MEMS 与射频，强项是把器件外围设计写成可复用的工程流程。入门先看 STM32 供电/时钟/复位，进阶重点读 EMC、ADC 精度、热设计与 RF 布局，模拟设计可从运放稳定性切入。",
       "color": "#c2410c",
       "short": "ST",
-      "logo": "assets/vendors/st.webp",
-      "logoCover": false
+      "logo": "assets/vendors/st-circle.png",
+      "logoCover": true
     },
     {
       "vendor": "NXP",
@@ -98,8 +98,8 @@
       "intro": "Wolfspeed Knowledge Center 官方索引页，汇总 SiC 器件、栅极驱动、布局、热设计、EMI、仿真与可靠性等技术文章和白皮书。",
       "color": "#4b5563",
       "short": "W",
-      "logo": "assets/vendors/wolfspeed.png",
-      "logoCover": false
+      "logo": "assets/vendors/wolfspeed-circle.png",
+      "logoCover": true
     },
     {
       "vendor": "ROHM",

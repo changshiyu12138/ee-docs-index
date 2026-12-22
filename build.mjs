@@ -24,14 +24,14 @@ const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'In
 const VENDOR_META = {
   TI: { short: 'TI', logo: 'assets/vendors/ti.jpg' },
   Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png' },
-  ADI: { short: 'ADI', logo: 'assets/vendors/adi.jpg' },
-  ST: { short: 'ST', logo: 'assets/vendors/st.webp' },
+  ADI: { short: 'ADI', logo: 'assets/vendors/adi-circle.png', logoCover: true },
+  ST: { short: 'ST', logo: 'assets/vendors/st-circle.png', logoCover: true },
   NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
   Renesas: { short: 'R', logo: 'assets/vendors/renesas.png', logoCover: true },
   Microchip: { short: 'MCP', logo: 'assets/vendors/microchip.png' },
   Infineon: { short: 'IFX', logo: 'assets/vendors/infineon.svg' },
   onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
-  Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed.png' },
+  Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed-circle.png', logoCover: true },
   ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg' },
   MPS: { short: 'MPS', logo: '' }
 };
