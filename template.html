@@ -62,8 +62,6 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .vpop-count{font-size:11.5px;color:var(--ink-3);margin-left:auto}
 .vpop-intro{font-size:13px;line-height:1.65;color:var(--ink-2);margin:0 0 11px}
 .vpop-actions{display:flex;align-items:center;gap:12px;font-size:12.5px}
-.vpop-actions button{border:1px solid var(--line);background:#fbfaf7;border-radius:6px;padding:4px 9px;font:inherit;color:var(--ink-2);cursor:pointer}
-.vpop-actions button:hover{border-color:var(--vc);color:var(--vc)}
 .vpop-actions a{color:var(--ink-3);text-decoration:none}
 .vpop-actions a:hover{color:var(--vc)}
 
@@ -260,7 +258,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       <div class="vpop-head"><span class="vpop-title">${esc(meta.vendor)}</span><span class="vpop-count">${byVendor[meta.vendor]||0} 篇</span></div>
       <p class="vpop-intro">${esc(meta.intro||'这家厂商的官方文档正在持续补充。')}</p>
       <div class="vpop-actions">
-        <button type="button" data-v="${esc(meta.vendor)}">只看这家</button>
         ${meta.site ? `<a href="${esc(meta.site)}" target="_blank" rel="noopener">官网 ↗</a>` : ''}
       </div>`;
     vendorPopover.hidden = false;
@@ -291,10 +288,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   });
   vendorPopover.addEventListener('mouseenter', ()=>clearTimeout(hidePopoverTimer));
   vendorPopover.addEventListener('mouseleave', ()=>{ hidePopoverTimer = setTimeout(hideVendorPopover, 150); });
-  vendorPopover.addEventListener('click', e=>{
-    const b = e.target.closest('button[data-v]'); if(!b) return;
-    filterVendor(b.dataset.v);
-  });
   document.addEventListener('click', e=>{
     if(!e.target.closest('.vendor-item') && !e.target.closest('.vendor-popover')) hideVendorPopover();
   });
