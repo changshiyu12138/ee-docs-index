@@ -8,7 +8,8 @@
       "intro": "TI 每篇文献都有编号（Literature Number），前缀就代表文档性质：SLYT 是《Analog Design Journal》杂志文章，最接近「行业实践经验」；SLUP 是电源设计研讨会（PSDS）讲义；SZZA 偏封装与 EMI；SLAA/SLVA 是应用报告。想找方法论优先看 SLYT，想找某一类电路的完整推导看 SBOA。",
       "color": "#b3121b",
       "short": "TI",
-      "logo": "assets/vendors/ti.jpg"
+      "logo": "assets/vendors/ti.jpg",
+      "logoCover": false
     },
     {
       "vendor": "Nexperia",
@@ -17,7 +18,8 @@
       "intro": "本批以 Nexperia 官方设计工程师手册为主，补足单篇应用笔记之间的体系缺口：从汽车接口 ESD 的测试、钳位、闩锁与系统仿真，到 MOSFET/GaN 的栅驱、雪崩、热模型、PCB 布局与 EMC，强调可直接用于设计复核的工程方法。",
       "color": "#0b6b62",
       "short": "N",
-      "logo": "assets/vendors/nexperia.png"
+      "logo": "assets/vendors/nexperia.png",
+      "logoCover": false
     },
     {
       "vendor": "ADI",
@@ -26,7 +28,8 @@
       "intro": "ADI 的文档体系里最值钱的是 MT 系列教程（MT-001 到 MT-101，共 101 篇），它是一套从采样定理讲到接地的完整模拟电路课程，比绝大多数教材讲得清楚。其次是 AN 系列应用笔记和几本免费的设计手册。建议从 MT-101 去耦、MT-031 接地、MT-002 采样定理这三篇切入。",
       "color": "#1d4e89",
       "short": "ADI",
-      "logo": "assets/vendors/adi.jpg"
+      "logo": "assets/vendors/adi.jpg",
+      "logoCover": false
     },
     {
       "vendor": "ST",
@@ -35,7 +38,8 @@
       "intro": "ST 的应用笔记覆盖 MCU、模拟、功率、MEMS 与射频，强项是把器件外围设计写成可复用的工程流程。入门先看 STM32 供电/时钟/复位，进阶重点读 EMC、ADC 精度、热设计与 RF 布局，模拟设计可从运放稳定性切入。",
       "color": "#c2410c",
       "short": "ST",
-      "logo": "assets/vendors/st.webp"
+      "logo": "assets/vendors/st.webp",
+      "logoCover": false
     },
     {
       "vendor": "NXP",
@@ -44,7 +48,8 @@
       "intro": "NXP 文档以应用笔记和硬件设计指南为主，覆盖汽车 MCU、i.MX、NFC、电源与接口；RF 有官方通用技术索引。建议先看 AN10897、AN3962 和 AN1525。",
       "color": "#6d28d9",
       "short": "NXP",
-      "logo": "assets/vendors/nxp.svg"
+      "logo": "assets/vendors/nxp.svg",
+      "logoCover": false
     },
     {
       "vendor": "Renesas",
@@ -53,7 +58,8 @@
       "intro": "瑞萨文档以应用笔记、硬件/用户手册和设计指南为主，官方文档搜索与 MCP 可覆盖全部产品线。跨产品复用优先看 EMC、接地、隔离、时钟、电源与 PCB 布局方法，再查具体产品手册落实参数。",
       "color": "#2f855a",
       "short": "R",
-      "logo": "assets/vendors/renesas.ico"
+      "logo": "assets/vendors/renesas.png",
+      "logoCover": true
     },
     {
       "vendor": "Microchip",
@@ -62,7 +68,8 @@
       "intro": "Microchip 总索引 microchip.com/appnotes 收录 4221 篇应用笔记，覆盖 MCU、模拟、接口与电源。先看通用 PCB/EMC、单电源运放、ADC 采集和开关电源拓扑。",
       "color": "#a16207",
       "short": "MCP",
-      "logo": "assets/vendors/microchip.png"
+      "logo": "assets/vendors/microchip.png",
+      "logoCover": false
     },
     {
       "vendor": "Infineon",
@@ -71,7 +78,8 @@
       "intro": "英飞凌官方应用笔记索引页，覆盖 PSoC 6、PSoC 4 与 CoolSiC 产品平台；适合按平台查全部应用笔记，再进入具体文档。",
       "color": "#5b2c83",
       "short": "IFX",
-      "logo": "assets/vendors/infineon.svg"
+      "logo": "assets/vendors/infineon.svg",
+      "logoCover": false
     },
     {
       "vendor": "onsemi",
@@ -80,7 +88,8 @@
       "intro": "onsemi System Solution Guides 官方索引页，按汽车、工业、能源基础设施、计算通信、智慧楼宇与消费应用分类，是整机级设计指南的总入口。",
       "color": "#e36c0a",
       "short": "on",
-      "logo": "assets/vendors/onsemi.png"
+      "logo": "assets/vendors/onsemi.png",
+      "logoCover": false
     },
     {
       "vendor": "Wolfspeed",
@@ -89,7 +98,8 @@
       "intro": "Wolfspeed Knowledge Center 官方索引页，汇总 SiC 器件、栅极驱动、布局、热设计、EMI、仿真与可靠性等技术文章和白皮书。",
       "color": "#4b5563",
       "short": "W",
-      "logo": "assets/vendors/wolfspeed.png"
+      "logo": "assets/vendors/wolfspeed.png",
+      "logoCover": false
     },
     {
       "vendor": "ROHM",
@@ -98,7 +108,8 @@
       "intro": "ROHM Tech Web 官方技术文档下载索引，按电源、EMC、传感器、热设计、元器件与通用电路设计分类。",
       "color": "#c81e1e",
       "short": "ROHM",
-      "logo": "assets/vendors/rohm.svg"
+      "logo": "assets/vendors/rohm.svg",
+      "logoCover": false
     },
     {
       "vendor": "MPS",
@@ -107,7 +118,8 @@
       "intro": "MPS 官方 Application Notes 总表，按电池、汽车、AC-DC、DC-DC、LED、电机与传感等分类，是电源设计笔记的系统入口。",
       "color": "#0b5cab",
       "short": "MPS",
-      "logo": ""
+      "logo": "",
+      "logoCover": false
     }
   ],
   "docs": [

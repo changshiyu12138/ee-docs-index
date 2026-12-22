@@ -27,7 +27,7 @@ const VENDOR_META = {
   ADI: { short: 'ADI', logo: 'assets/vendors/adi.jpg' },
   ST: { short: 'ST', logo: 'assets/vendors/st.webp' },
   NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
-  Renesas: { short: 'R', logo: 'assets/vendors/renesas.ico' },
+  Renesas: { short: 'R', logo: 'assets/vendors/renesas.png', logoCover: true },
   Microchip: { short: 'MCP', logo: 'assets/vendors/microchip.png' },
   Infineon: { short: 'IFX', logo: 'assets/vendors/infineon.svg' },
   onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
@@ -85,7 +85,8 @@ for (const f of files) {
       intro: raw.intro || '',
       color: COLORS[raw.vendor] || '#16181d',
       short: VENDOR_META[raw.vendor]?.short || raw.vendor.slice(0, 3).toUpperCase(),
-      logo: VENDOR_META[raw.vendor]?.logo || ''
+      logo: VENDOR_META[raw.vendor]?.logo || '',
+      logoCover: !!VENDOR_META[raw.vendor]?.logoCover
     };
     vendors.push(v);
     vIndex.set(raw.vendor, v);
