@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>精读 · 硬件设计文档索引</title>
+<script>
+(function(){try{var t=localStorage.getItem('eeidx.theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
 <link rel="stylesheet" href="assets/sync.css">
 <style>
 :root{
@@ -78,11 +81,16 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
   .pager .n2{text-align:left}
 }
 </style>
+<link rel="stylesheet" href="assets/theme.css">
 </head>
 <body>
 <div class="vbar">
   <a class="back" href="index.html">← 索引</a>
   <span class="crumb" id="crumb"></span>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+  </button>
   <span id="sync-widget"></span>
   <span class="sp"></span>
   <a class="nav" id="prev" title="上一篇 (←)">←</a>
@@ -91,6 +99,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 <main id="app"></main>
 
 <script id="doc-data" type="application/json">__DATA__</script>
+<script src="assets/theme.js"></script>
 <script src="assets/sync.js"></script>
 <script>
 (function(){

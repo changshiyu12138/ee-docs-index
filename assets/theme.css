@@ -1,0 +1,115 @@
+/* Shared theme tokens and controls for index + viewer pages. */
+:root{
+  color-scheme:light;
+  --panel-2:#fbfaf7;
+  --soft:#f1efe9;
+  --bar-bg:#f7f6f3;
+  --bar-highlight:rgba(255,255,255,.9);
+  --track:#e6e4dd;
+  --line-strong:#c9c6bc;
+  --accent-ink:#fff;
+  --danger:#b3121b;
+  --modal-backdrop:rgba(20,22,26,.42);
+  --focus:rgba(22,24,29,.07);
+  --logo-disc:#fff;
+  --l1-fg:#1a6b3c;--l1-bg:#f2f9f4;--l1-line:#cfe6d8;
+  --l2-fg:#8a5a00;--l2-bg:#fdf8ec;--l2-line:#eaddc2;
+  --l3-fg:#8a1b3c;--l3-bg:#fbf2f5;--l3-line:#e6cdd5;
+  --gate-fg:#8a5a00;--gate-bg:#fff4e5;--gate-line:#f0d9b5;
+  --dg-fg:#1a6b3c;--dg-bg:#eef6f1;--dg-line:#cfe6d8;
+  --depth-fg:#41556f;--depth-bg:#eef2f7;--depth-line:#d6deea;
+}
+
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#111318;
+  --panel:#191c22;
+  --panel-2:#15181d;
+  --ink:#e8e9ed;
+  --ink-2:#b4b8c2;
+  --ink-3:#858b97;
+  --line:#2c3038;
+  --line-2:#242830;
+  --accent:#e8e9ed;
+  --accent-ink:#15171b;
+  --soft:#22262e;
+  --bar-bg:#15181d;
+  --bar-highlight:rgba(255,255,255,.025);
+  --track:#2a2e37;
+  --line-strong:#3b404b;
+  --danger:#ff8a8a;
+  --modal-backdrop:rgba(0,0,0,.66);
+  --focus:rgba(232,233,237,.12);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 22px -12px rgba(0,0,0,.55);
+  --l1-fg:#7bd3a0;--l1-bg:#16281f;--l1-line:#28513b;
+  --l2-fg:#e8be6a;--l2-bg:#2a2315;--l2-line:#55451f;
+  --l3-fg:#ef9bb1;--l3-bg:#2c1a22;--l3-line:#573040;
+  --gate-fg:#e8be6a;--gate-bg:#2a2315;--gate-line:#55451f;
+  --dg-fg:#7bd3a0;--dg-bg:#16281f;--dg-line:#28513b;
+  --depth-fg:#a9c1e6;--depth-bg:#1a2330;--depth-line:#31445f;
+}
+
+/* Compact moon / sun switch used in both page headers. */
+.theme-toggle{
+  width:30px;height:28px;flex:0 0 auto;display:grid;place-items:center;
+  border:1px solid var(--line,#e2e0d9);border-radius:7px;
+  background:var(--panel,#fff);color:var(--ink-2,#4a4f5a);
+  cursor:pointer;padding:0;transition:border-color .15s,color .15s,background .15s;
+}
+.theme-toggle:hover{border-color:var(--line-strong,#c9c6bc);color:var(--ink,#16181d)}
+.theme-toggle:focus-visible{outline:2px solid var(--line-strong,#c9c6bc);outline-offset:2px}
+.theme-toggle svg{width:16px;height:16px;display:block}
+.theme-toggle .icon-sun{display:none}
+html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+
+/* Dark-mode replacements for the few literal light surfaces in page CSS. */
+html[data-theme="dark"] header.top{background:linear-gradient(180deg,#181b21,var(--bg))}
+html[data-theme="dark"] .prog{background:var(--track)}
+html[data-theme="dark"] .bar{
+  background:var(--bar-bg);
+  box-shadow:0 1px 0 var(--bar-highlight) inset;
+}
+html[data-theme="dark"] #q,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .sel{background:var(--panel);border-color:var(--line)}
+html[data-theme="dark"] #q:focus{border-color:var(--line-strong);box-shadow:0 0 0 3px var(--focus)}
+html[data-theme="dark"] .chip:hover,
+html[data-theme="dark"] .card:hover,
+html[data-theme="dark"] .ti a:hover,
+html[data-theme="dark"] .nav:hover,
+html[data-theme="dark"] .pager a:hover{border-color:var(--line-strong)}
+html[data-theme="dark"] .ti a:hover{text-decoration-color:var(--line-strong)}
+html[data-theme="dark"] .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+html[data-theme="dark"] .chip.v.on{background:var(--vc);border-color:var(--vc);color:#fff}
+html[data-theme="dark"] .tgl input,
+html[data-theme="dark"] .done input{accent-color:var(--accent)}
+html[data-theme="dark"] .docid,
+html[data-theme="dark"] .tg,
+html[data-theme="dark"] ol.pts li::before{background:var(--soft)}
+html[data-theme="dark"] .lv.l1{color:var(--l1-fg);border-color:var(--l1-line);background:var(--l1-bg)}
+html[data-theme="dark"] .lv.l2{color:var(--l2-fg);border-color:var(--l2-line);background:var(--l2-bg)}
+html[data-theme="dark"] .lv.l3{color:var(--l3-fg);border-color:var(--l3-line);background:var(--l3-bg)}
+html[data-theme="dark"] .gate{color:var(--gate-fg);border-color:var(--gate-line);background:var(--gate-bg)}
+html[data-theme="dark"] .dg{color:var(--dg-fg);border-color:var(--dg-line);background:var(--dg-bg)}
+html[data-theme="dark"] .depth{color:var(--depth-fg);border-color:var(--depth-line);background:var(--depth-bg)}
+html[data-theme="dark"] .vbar{background:var(--bar-bg)}
+html[data-theme="dark"] .nav,
+html[data-theme="dark"] .done,
+html[data-theme="dark"] .pager a{background:var(--panel);border-color:var(--line)}
+html[data-theme="dark"] .nodigest{background:var(--panel-2);border-color:var(--line)}
+
+/* Keep the GitHub dialog readable in dark mode too. */
+html[data-theme="dark"] .gh-modal{background:var(--modal-backdrop)}
+html[data-theme="dark"] .gh-modal-close:hover{background:var(--soft)}
+html[data-theme="dark"] .gh-code{background:var(--panel-2);border-color:var(--line-strong)}
+html[data-theme="dark"] .gh-token-input{background:var(--panel);border-color:var(--line)}
+html[data-theme="dark"] .gh-token-input:focus{border-color:var(--line-strong);box-shadow:0 0 0 3px var(--focus)}
+html[data-theme="dark"] .gh-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+html[data-theme="dark"] .gh-secondary{background:var(--panel);border-color:var(--line)}
+html[data-theme="dark"] .gh-small:hover,
+html[data-theme="dark"] .gh-login:hover,
+html[data-theme="dark"] .gh-secondary:hover{border-color:var(--line-strong)}
+html[data-theme="dark"] .gh-spinner{border-color:var(--line);border-top-color:var(--accent)}
+html[data-theme="dark"] .gh-status.is-error,
+html[data-theme="dark"] .gh-error{color:var(--danger)}
