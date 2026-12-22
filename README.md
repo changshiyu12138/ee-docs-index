@@ -85,6 +85,16 @@
 - **怎么读** —— 时间有限时先看哪几节（全站合计 2229 步）
 - 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
 
+## GitHub 已读同步
+
+点击页面顶部的 **GitHub 登录同步**，粘贴一个有 `gist` 权限的 GitHub Personal Access Token，即可把已读记录同步到账号下的私有 Gist。
+
+- Token 只保存在当前标签页的 `sessionStorage`，不上传本站服务器。
+- 私有 Gist 描述为 `ee-docs-index-reading-progress`，文件为 `progress.json`。
+- 登录后以 Gist 为云端来源；如果还没有 Gist，会把当前本地记录上传并创建。
+- 退出登录后保留本地记录，不影响未登录使用。
+- 创建 Token：<https://github.com/settings/tokens/new?scopes=gist&description=ee-docs-index>
+
 ## 目录结构
 
 ```
@@ -123,7 +133,9 @@ ee-docs-index/
 │   └── all.json         构建产物，全部数据的合并视图
 ├── assets/
 │   ├── vendors/          厂商 Logo
-│   └── translations/     中文译版 PDF（按文档 id 命名）
+│   ├── translations/     中文译版 PDF（按文档 id 命名）
+│   ├── sync.js           GitHub Token 登录与 Gist 同步
+│   └── sync.css          登录与同步状态样式
 ├── docs/                调研说明与官方索引对照
 └── tools/               数据抓取与校验脚本（不影响网页使用）
 ```

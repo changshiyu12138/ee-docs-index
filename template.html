@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>硬件设计文档索引 · 多厂商</title>
+<link rel="stylesheet" href="assets/sync.css">
 <style>
 :root{
   --bg:#f6f5f2;
@@ -154,6 +155,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       <span>已读 <b id="s-read">0</b></span>
       <div class="prog"><i id="prog"></i></div>
       <span class="mono" id="s-date"></span>
+      <span id="sync-widget"></span>
     </div>
     <div class="vinfo" id="vinfo"></div>
     <div class="vendor-popover" id="vendor-popover" role="tooltip" hidden></div>
@@ -192,6 +194,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 </footer>
 
 <script id="doc-data" type="application/json">__DATA__</script>
+<script src="assets/sync.js"></script>
 <script>
 (function(){
   "use strict";
@@ -208,7 +211,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   // ---- 已读 ----
   let read = new Set();
   try{ read = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); }catch(e){}
-  const saveRead = () => { try{ localStorage.setItem(KEY, JSON.stringify([...read])); }catch(e){} };
+  const saveRead = () => {
+    try{ localStorage.setItem(KEY, JSON.stringify([...read])); }catch(e){}
+    window.dispatchEvent(new CustomEvent('eeidx:read-change', { detail: { read: [...read], source: 'local' } }));
+  };
+  window.addEventListener('eeidx:read-change', e=>{
+    if(!e.detail || !Array.isArray(e.detail.read)) return;
+    read = new Set(e.detail.read);
+    render();
+  });
 
   // ---- 状态 ----
   const st = { q:'', v:new Set(), t:new Set(), ty:new Set(), unread:false, sort:'rec' };

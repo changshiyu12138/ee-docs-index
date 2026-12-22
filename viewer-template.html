@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>精读 · 硬件设计文档索引</title>
+<link rel="stylesheet" href="assets/sync.css">
 <style>
 :root{
   --bg:#f6f5f2;--panel:#fff;--ink:#16181d;--ink-2:#4a4f5a;--ink-3:#868c98;
@@ -82,6 +83,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 <div class="vbar">
   <a class="back" href="index.html">← 索引</a>
   <span class="crumb" id="crumb"></span>
+  <span id="sync-widget"></span>
   <span class="sp"></span>
   <a class="nav" id="prev" title="上一篇 (←)">←</a>
   <a class="nav" id="next" title="下一篇 (→)">→</a>
@@ -89,6 +91,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 <main id="app"></main>
 
 <script id="doc-data" type="application/json">__DATA__</script>
+<script src="assets/sync.js"></script>
 <script>
 (function(){
   "use strict";
@@ -97,7 +100,10 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
   const KEY = 'eeidx.read.v1';
   let read = new Set();
   try { read = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch(e){}
-  const saveRead = () => { try { localStorage.setItem(KEY, JSON.stringify([...read])); } catch(e){} };
+  const saveRead = () => {
+    try { localStorage.setItem(KEY, JSON.stringify([...read])); } catch(e){}
+    window.dispatchEvent(new CustomEvent('eeidx:read-change', { detail: { read: [...read], source: 'local' } }));
+  };
 
   const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const vc = v => (DATA.vendors.find(x=>x.vendor===v) || {}).color || '#16181d';
@@ -128,6 +134,12 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 
   const d = doc.digest;
   const isRead = read.has(doc.url);
+  window.addEventListener('eeidx:read-change', e=>{
+    if(!e.detail || !Array.isArray(e.detail.read)) return;
+    read = new Set(e.detail.read);
+    const rd = document.getElementById('rd');
+    if(rd) rd.checked = read.has(doc.url);
+  });
 
   let html = '';
   html += '<div class="meta" style="--vc:' + vc(doc.vendor) + '">'
