@@ -64,28 +64,6 @@ h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);l
 .vpop-actions a{color:var(--ink-3);text-decoration:none}
 .vpop-actions a:hover{color:var(--vc)}
 
-/* ---------- learning paths ---------- */
-.paths{margin:26px 0 0}
-.paths-toggle{width:fit-content;max-width:100%;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:10px 15px;cursor:pointer;color:var(--ink-2);font:inherit;text-align:center;box-shadow:var(--shadow)}
-.paths-toggle:hover{border-color:#c9c6bc}
-.paths-icon{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;flex:0 0 auto}
-.paths-toggle .label{font-weight:600;color:var(--ink)}
-.paths-toggle .hint{color:var(--ink-3);font-size:12.5px}
-.paths-arrow{margin-left:2px;transition:transform .2s;color:var(--ink-3)}
-.paths-toggle[aria-expanded="true"] .paths-arrow{transform:rotate(180deg)}
-.paths-body{margin-top:12px}
-.path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.path-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:15px 16px;position:relative;overflow:hidden}
-.path-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--pc)}
-.path-card h3{margin:0 0 4px;font-size:15px;font-weight:650}
-.path-card p{margin:0 0 10px;font-size:12.5px;color:var(--ink-3);line-height:1.6}
-.path-list{list-style:none;margin:0;padding:0;counter-reset:path}
-.path-list li{position:relative;padding:7px 0 7px 30px;border-top:1px solid var(--line-2);font-size:13px;line-height:1.55}
-.path-list li::before{counter-increment:path;content:counter(path);position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:50%;background:var(--pc);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700}
-.path-list a{font-weight:600;color:var(--ink);text-decoration:none}
-.path-list a:hover{color:var(--pc);text-decoration:underline;text-underline-offset:3px}
-.path-list span{display:block;color:var(--ink-3);font-size:12px;margin-top:2px}
-
 /* ---------- toolbar ---------- */
 .bar{position:sticky;top:0;z-index:20;background:#f7f6f3;border-bottom:1px solid var(--line);margin-top:30px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:9px 28px}
@@ -142,7 +120,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 46px;color:var(--ink-3);f
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media(max-width:900px){
   .vinfo{gap:11px}
-  .grid,.path-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
   .wrap{padding:0 18px}
   .bar .wrap,.filters{padding-left:18px;padding-right:18px}
   h1{font-size:23px}
@@ -157,7 +135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   .vinfo{overflow-x:auto;padding:14px 2px 18px}
 }
 @media print{
-  .bar,.vinfo,.paths,.foot,footer .wrap a{display:none}
+  .bar,.vinfo,.foot,footer .wrap a{display:none}
   body{background:#fff}
 }
 </style>
@@ -180,16 +158,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     <div class="vendor-popover" id="vendor-popover" role="tooltip" hidden></div>
   </div>
 </header>
-
-<section class="wrap paths" id="paths-sec">
-  <button class="paths-toggle" id="paths-toggle" type="button" aria-expanded="false" aria-controls="paths-body">
-    <span class="paths-icon">?</span>
-    <span class="label">不知道从哪开始？</span>
-    <span class="hint">展开 4 条主题学习路径</span>
-    <span class="paths-arrow">⌄</span>
-  </button>
-  <div class="paths-body" id="paths-body" hidden></div>
-</section>
 
 <div class="bar">
   <div class="wrap">
@@ -331,36 +299,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   window.addEventListener('scroll', hideVendorPopover, {passive:true});
   window.addEventListener('resize', hideVendorPopover);
 
-  // ---- 学习路径 ----
-  const paths = DATA.paths || [];
-  const docById = new Map(DOCS.map(d=>[d.id,d]));
-  const pathsSec = document.getElementById('paths-sec');
-  const pathsToggle = document.getElementById('paths-toggle');
-  const pathsBody = document.getElementById('paths-body');
-  if(paths.length){
-    pathsToggle.querySelector('.hint').textContent = `展开 ${paths.length} 条主题学习路径`;
-    pathsBody.innerHTML = `<div class="path-grid">${paths.map(p=>`
-      <article class="path-card" style="--pc:${p.color||'#16181d'}">
-        <h3>${esc(p.title)}</h3>
-        <p>${esc(p.description||'')}</p>
-        <ol class="path-list">
-          ${(p.docs||[]).map(item=>{
-            const d = docById.get(item.id);
-            if(!d) return '';
-            return `<li><a href="viewer.html?id=${encodeURIComponent(d.id)}">${esc(d.titleZh||d.title)}</a><span>${esc(item.note||'')}</span></li>`;
-          }).join('')}
-        </ol>
-      </article>`).join('')}</div>`;
-    pathsToggle.addEventListener('click', ()=>{
-      const open = pathsToggle.getAttribute('aria-expanded') === 'true';
-      pathsToggle.setAttribute('aria-expanded', open ? 'false' : 'true');
-      pathsBody.hidden = open;
-      pathsToggle.querySelector('.label').textContent = open ? '不知道从哪开始？' : '收起学习路径';
-    });
-  } else {
-    pathsSec.hidden = true;
-  }
-
   function vc(v){ const f = VENDORS.find(x=>x.vendor===v); return f? f.color : '#16181d'; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
@@ -442,7 +380,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   function render(){
     const rows = filtered();
     const active = st.q || st.v.size || st.t.size || st.ty.size || st.unread;
-    pathsSec.hidden = !!active || !paths.length;
 
     listEl.innerHTML = rows.map(d=>{
       const isRead = read.has(d.url);
