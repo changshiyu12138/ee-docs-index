@@ -71,7 +71,7 @@
       "intro": "英飞凌官方应用笔记索引页，覆盖 PSoC 6、PSoC 4 与 CoolSiC 产品平台；适合按平台查全部应用笔记，再进入具体文档。",
       "color": "#5b2c83",
       "short": "IFX",
-      "logo": ""
+      "logo": "assets/vendors/infineon.svg"
     },
     {
       "vendor": "onsemi",

@@ -29,7 +29,7 @@ const VENDOR_META = {
   NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
   Renesas: { short: 'R', logo: 'assets/vendors/renesas.ico' },
   Microchip: { short: 'MCP', logo: 'assets/vendors/microchip.png' },
-  Infineon: { short: 'IFX', logo: '' },
+  Infineon: { short: 'IFX', logo: 'assets/vendors/infineon.svg' },
   onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
   Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed.png' },
   ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg' },
