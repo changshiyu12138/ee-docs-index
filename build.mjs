@@ -23,7 +23,7 @@ const COLORS = {
 const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS'];
 const VENDOR_META = {
   TI: { short: 'TI', logo: 'assets/vendors/ti.jpg' },
-  Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png' },
+  Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png', logoSize: 40 },
   ADI: { short: 'ADI', logo: 'assets/vendors/adi.jpg', logoTheme: '#0067b9', logoSize: 38 },
   ST: { short: 'ST', logo: 'assets/vendors/st.webp', logoTheme: '#001e91', logoSize: 32 },
   NXP: { short: 'NXP', logo: 'assets/vendors/nxp.svg' },
