@@ -14,7 +14,11 @@ try {
     if ($whoami -match 'not authenticated') {
       Write-Host 'Please complete Cloudflare login in your browser.' -ForegroundColor Yellow
       npx wrangler login
-      if ($LASTEXITCODE -ne 0) { throw 'Cloudflare login failed.' }
+      if ($LASTEXITCODE -ne 0) {
+        Write-Host 'Browser login failed; trying device authorization.' -ForegroundColor Yellow
+        npx wrangler login --device
+        if ($LASTEXITCODE -ne 0) { throw 'Cloudflare login failed.' }
+      }
       $whoami = npx wrangler whoami 2>&1 | Out-String
       Write-Output $whoami
       if ($whoami -match 'not authenticated') { throw 'Cloudflare login did not persist.' }

@@ -22,7 +22,7 @@ npm run dev
 
 ## 3. 部署
 
-最省事的方式是在网站根目录运行：
+最省事的方式是在网站根目录**双击 `deploy-oauth.cmd`**，或运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File worker/setup.ps1
