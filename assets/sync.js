@@ -1,16 +1,13 @@
-/* GitHub Personal Access Token + private Gist sync for reading progress */
+/* GitHub OAuth via Cloudflare Worker + private Gist sync. */
 (function () {
   'use strict';
 
   const GIST_DESCRIPTION = 'ee-docs-index-reading-progress';
   const GIST_FILE = 'progress.json';
-  const TOKEN_KEY = 'eeidx.github.token';
-  const USER_KEY = 'eeidx.github.user';
   const LOCAL_KEY = 'eeidx.read.v1';
-  const API = 'https://api.github.com';
+  const WORKER = String((window.EEIDX_SYNC_CONFIG || {}).workerUrl || '').replace(/\/$/, '');
 
   const state = {
-    token: '',
     user: null,
     gist: null,
     status: 'local', // local | syncing | synced | error | offline
@@ -20,7 +17,6 @@
 
   const listeners = new Set();
   let pushTimer = null;
-  let modal = null;
 
   function emit() {
     listeners.forEach(fn => { try { fn(state); } catch (e) { console.error(e); } });
@@ -46,46 +42,33 @@
     } catch (e) { return null; }
   }
 
-  function setToken(token) {
-    state.token = token || '';
-    try {
-      if (state.token) sessionStorage.setItem(TOKEN_KEY, state.token);
-      else sessionStorage.removeItem(TOKEN_KEY);
-    } catch (e) {}
-  }
-  function getToken() {
-    try { return sessionStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; }
-  }
-  function setUser(user) {
-    state.user = user || null;
-    try {
-      if (state.user) sessionStorage.setItem(USER_KEY, JSON.stringify(state.user));
-      else sessionStorage.removeItem(USER_KEY);
-    } catch (e) {}
-  }
-  function getUser() {
-    try { return JSON.parse(sessionStorage.getItem(USER_KEY) || 'null'); }
-    catch (e) { return null; }
-  }
-
-  async function gh(path, options) {
+  async function api(path, options) {
+    if (!WORKER) {
+      const err = new Error('同步服务尚未配置');
+      err.status = 0;
+      throw err;
+    }
     const opts = options || {};
-    const headers = Object.assign({
-      Accept: 'application/vnd.github+json',
-      'User-Agent': 'ee-docs-index-sync'
-    }, opts.headers || {});
-    if (state.token) headers.Authorization = 'Bearer ' + state.token;
-    const res = await fetch(API + path, {
+    const headers = new Headers(opts.headers || {});
+    headers.set('Accept', 'application/json');
+    if (opts.body && !headers.has('Content-Type')) headers.set('Content-Type', 'application/json');
+    const res = await fetch(WORKER + path, {
       method: opts.method || 'GET',
       headers,
-      body: opts.body
+      body: opts.body,
+      credentials: 'include',
+      mode: 'cors'
     });
     if (!res.ok) {
       let msg = res.status + ' ' + res.statusText;
       try {
-        const j = await res.json();
-        if (j && j.message) msg += ' — ' + j.message;
+        const data = await res.json();
+        if (data && data.message) msg += ' — ' + data.message;
       } catch (e) {}
+      if (res.status === 401) {
+        state.user = null;
+        state.gist = null;
+      }
       const err = new Error(msg);
       err.status = res.status;
       throw err;
@@ -106,7 +89,7 @@
 
   async function findGist() {
     for (let page = 1; page <= 5; page++) {
-      const gists = await gh('/gists?per_page=100&page=' + page);
+      const gists = await api('/api/gists?per_page=100&page=' + page);
       const hit = gists.find(g => g.description === GIST_DESCRIPTION);
       if (hit) return hit;
       if (!gists || gists.length < 100) break;
@@ -115,7 +98,7 @@
   }
 
   async function createGist(read, meta) {
-    return gh('/gists', {
+    return api('/api/gists', {
       method: 'POST',
       body: JSON.stringify({
         description: GIST_DESCRIPTION,
@@ -126,7 +109,7 @@
   }
 
   async function updateGist(gist, read, meta) {
-    return gh('/gists/' + gist.id, {
+    return api('/api/gists/' + gist.id, {
       method: 'PATCH',
       body: JSON.stringify({
         files: { [GIST_FILE]: { content: progressContent(read, meta) } }
@@ -165,7 +148,7 @@
   }
 
   function pushRead(read) {
-    if (!state.token) return;
+    if (!state.user) return;
     clearTimeout(pushTimer);
     state.status = 'syncing';
     emit();
@@ -186,39 +169,19 @@
     }, 700);
   }
 
-  async function loginWithToken(rawToken) {
-    const token = String(rawToken || '').trim();
-    if (!token) { openLoginModal('请输入 GitHub Token'); return; }
-    if (state.busy) return;
-    state.busy = true;
-    state.error = '';
-    setToken(token);
-    state.status = 'syncing';
-    emit();
-    openModal('loading');
-    try {
-      state.user = await gh('/user');
-      setUser(state.user);
-      await pullRemote();
-      state.busy = false;
-      closeModal();
+  function login() {
+    if (!WORKER) {
+      state.error = '同步服务尚未配置，请先部署 Cloudflare Worker。';
       emit();
-    } catch (e) {
-      setToken('');
-      setUser(null);
-      state.gist = null;
-      state.busy = false;
-      state.status = 'local';
-      state.error = e.message;
-      openModal('error', { message: '登录失败：' + e.message });
-      emit();
+      return;
     }
+    window.location.href = WORKER + '/auth/start';
   }
 
-  function logout() {
+  async function logout() {
     clearTimeout(pushTimer);
-    setToken('');
-    setUser(null);
+    try { await api('/auth/logout', { method: 'POST' }); } catch (e) {}
+    state.user = null;
     state.gist = null;
     state.status = 'local';
     state.error = '';
@@ -226,24 +189,37 @@
   }
 
   async function init() {
-    const token = getToken();
-    if (!token) { emit(); return; }
-    setToken(token);
-    setUser(getUser());
+    try {
+      sessionStorage.removeItem('eeidx.github.token');
+      sessionStorage.removeItem('eeidx.github.user');
+    } catch (e) {}
+    const params = new URLSearchParams(location.search);
+    const authError = params.get('auth') === 'error'
+      ? (params.get('message') || 'GitHub 授权失败')
+      : '';
+    if (!WORKER) {
+      if (authError) { state.error = authError; state.status = 'error'; }
+      emit();
+      return;
+    }
     state.status = 'syncing';
     emit();
     try {
-      if (!state.user) state.user = await gh('/user');
-      setUser(state.user);
+      state.user = await api('/api/me');
       await pullRemote();
     } catch (e) {
-      state.status = navigator.onLine ? 'error' : 'offline';
-      state.error = e.message;
+      if (e.status === 401) {
+        state.user = null;
+        state.status = authError ? 'error' : 'local';
+        state.error = authError;
+      } else {
+        state.status = navigator.onLine ? 'error' : 'offline';
+        state.error = e.message;
+      }
       emit();
     }
   }
 
-  // ---------- UI ----------
   function statusText() {
     if (state.status === 'syncing') return '同步中…';
     if (state.status === 'synced') return '已同步';
@@ -255,7 +231,7 @@
   function renderWidget() {
     const el = document.getElementById('sync-widget');
     if (!el) return;
-    if (state.token && state.user) {
+    if (state.user) {
       el.innerHTML = `
         <span class="gh-widget">
           <img class="gh-avatar" src="${escapeAttr(state.user.avatar_url || '')}" alt="" referrerpolicy="no-referrer">
@@ -264,64 +240,9 @@
           <button type="button" class="gh-small" data-gh-logout>退出</button>
         </span>`;
     } else {
-      el.innerHTML = `<button type="button" class="gh-login" data-gh-login>GitHub 登录同步</button>`;
+      el.innerHTML = `<button type="button" class="gh-login" data-gh-login title="${escapeAttr(state.error || '')}">GitHub 登录</button>`;
     }
   }
-
-  function ensureModal() {
-    if (modal) return modal;
-    modal = document.createElement('div');
-    modal.className = 'gh-modal';
-    modal.hidden = true;
-    modal.innerHTML = `
-      <div class="gh-modal-card" role="dialog" aria-modal="true" aria-labelledby="gh-modal-title">
-        <button type="button" class="gh-modal-close" data-gh-close aria-label="关闭">×</button>
-        <h2 id="gh-modal-title">登录 GitHub 同步已读记录</h2>
-        <div class="gh-modal-body"></div>
-      </div>`;
-    document.body.appendChild(modal);
-    modal.addEventListener('click', e => {
-      if (e.target === modal || e.target.closest('[data-gh-close]')) closeModal();
-    });
-    modal.addEventListener('submit', e => {
-      if (e.target.id !== 'gh-token-form') return;
-      e.preventDefault();
-      const input = modal.querySelector('#gh-token');
-      if (input) loginWithToken(input.value);
-    });
-    return modal;
-  }
-
-  function openLoginModal(errorMessage) {
-    const m = ensureModal();
-    const body = m.querySelector('.gh-modal-body');
-    body.innerHTML = `
-      <p class="gh-muted">粘贴一个有 <strong>gist</strong> 权限的 GitHub Personal Access Token。网站会用它在你的账号下创建一个<strong>私有 Gist</strong>，保存已读记录与研读成就。</p>
-      ${errorMessage ? `<p class="gh-error">${escapeHtml(errorMessage)}</p>` : ''}
-      <form id="gh-token-form">
-        <input id="gh-token" class="gh-token-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub Token">
-        <div class="gh-modal-actions">
-          <button type="submit" class="gh-primary">登录并同步</button>
-          <a class="gh-secondary" href="https://github.com/settings/tokens/new?scopes=gist&description=ee-docs-index" target="_blank" rel="noopener">创建 Token ↗</a>
-        </div>
-      </form>
-      <p class="gh-wait">Token 只保存在当前标签页的 sessionStorage 中，不会上传到本站服务器；关闭标签页后需要重新输入。</p>`;
-    m.hidden = false;
-    setTimeout(() => { const input = modal.querySelector('#gh-token'); if (input) input.focus(); }, 50);
-  }
-
-  function openModal(mode, data) {
-    const m = ensureModal();
-    const body = m.querySelector('.gh-modal-body');
-    if (mode === 'loading') {
-      body.innerHTML = `<p class="gh-muted">正在验证 GitHub Token 并同步记录…</p><p class="gh-wait"><span class="gh-spinner"></span>请稍候</p>`;
-    } else {
-      body.innerHTML = `<p class="gh-error">${escapeHtml((data && data.message) || '登录失败，请稍后重试。')}</p>
-        <div class="gh-modal-actions"><button type="button" class="gh-primary" data-gh-close>关闭</button></div>`;
-    }
-    m.hidden = false;
-  }
-  function closeModal() { if (modal) modal.hidden = true; }
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -329,18 +250,18 @@
   function escapeAttr(s) { return escapeHtml(s); }
 
   document.addEventListener('click', e => {
-    if (e.target.closest('[data-gh-login]')) openLoginModal();
+    if (e.target.closest('[data-gh-login]')) login();
     if (e.target.closest('[data-gh-logout]')) logout();
   });
   window.addEventListener('eeidx:read-change', e => {
-    if (e.detail && e.detail.source === 'local' && state.token) pushRead(new Set(e.detail.read));
+    if (e.detail && e.detail.source === 'local' && state.user) pushRead(new Set(e.detail.read));
   });
   window.addEventListener('eeidx:achievement-change', e => {
-    if (state.token && (!e.detail || e.detail.source !== 'cloud')) pushRead(getLocalRead());
+    if (state.user && (!e.detail || e.detail.source !== 'cloud')) pushRead(getLocalRead());
   });
-  window.addEventListener('online', () => { if (state.token) pushRead(getLocalRead()); });
+  window.addEventListener('online', () => { if (state.user) pushRead(getLocalRead()); });
 
-  window.EEIdxSync = { state, loginWithToken, logout, syncNow: () => pushRead(getLocalRead()), onChange, getRead: getLocalRead, getMeta: getLocalMeta };
+  window.EEIdxSync = { state, login, logout, syncNow: () => pushRead(getLocalRead()), onChange, getRead: getLocalRead, getMeta: getLocalMeta };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

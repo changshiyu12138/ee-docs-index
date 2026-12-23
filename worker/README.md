@@ -1,0 +1,46 @@
+# eeidx-sync Worker
+
+GitHub OAuth 授权码流程与 GitHub API 代理。Token 只保存在 HttpOnly Cookie 中，前端 JavaScript 无法读取。
+
+## 1. 配置 GitHub OAuth App
+
+- Homepage URL：`https://changshiyu12138.github.io/ee-docs-index/`
+- Authorization callback URL：`https://eeidx-sync.<你的 Cloudflare 子域>.workers.dev/auth/callback`
+- 生成 Client Secret
+
+## 2. 本地开发
+
+```powershell
+Copy-Item .dev.vars.example .dev.vars
+# 编辑 .dev.vars，填入 GITHUB_CLIENT_SECRET
+npm install
+npm test
+npm run dev
+```
+
+本地测试时，可将 `wrangler.toml` 的 `APP_ORIGIN` 临时改为 `http://127.0.0.1:8765`，并在 GitHub OAuth App 中增加对应的回调地址。
+
+## 3. 部署
+
+```powershell
+npx wrangler login
+npx wrangler secret put GITHUB_CLIENT_SECRET
+npm run deploy
+```
+
+部署成功后，Wrangler 会输出 Worker 地址。将该地址写入网站仓库的 `assets/sync-config.js`：
+
+```js
+window.EEIDX_SYNC_CONFIG = {
+  workerUrl: 'https://eeidx-sync.<你的 Cloudflare 子域>.workers.dev'
+};
+```
+
+然后重新构建并推送网站。
+
+## 安全说明
+
+- `GITHUB_CLIENT_SECRET` 只保存在 Cloudflare Worker Secret 中。
+- GitHub Access Token 只存放在 `__Host-eeidx_gh_token` HttpOnly Cookie 中。
+- OAuth `state` 用于防止 CSRF。
+- Worker 只允许网站源 `APP_ORIGIN` 跨域携带 Cookie 调用。

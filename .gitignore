@@ -1,3 +1,9 @@
-﻿# 抓取过程的原始数据，体积大且可重新生成，不入库
+# 抓取过程的原始数据，体积大且可重新生成，不入库
 tools/*.json
 tools/ti-lits.txt
+
+# Cloudflare Worker 本地机密与缓存
+worker/.dev.vars
+worker/.wrangler/
+worker/.dry-run/
+worker/node_modules/

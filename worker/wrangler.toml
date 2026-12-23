@@ -1,0 +1,9 @@
+name = "eeidx-sync"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+[vars]
+APP_ORIGIN = "https://changshiyu12138.github.io"
+APP_RETURN_PATH = "/ee-docs-index/"
+GITHUB_CLIENT_ID = "Ov23liFLDGn1MgEhRKqo"

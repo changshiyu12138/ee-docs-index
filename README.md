@@ -88,16 +88,19 @@
 - **怎么读** —— 时间有限时先看哪几节（全站合计 2229 步）
 - 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
 
-## GitHub 已读同步
+## GitHub 已读与成就同步
 
-点击页面顶部的 **GitHub 登录同步**，粘贴一个有 `gist` 权限的 GitHub Personal Access Token，即可把已读记录与研读成就同步到账号下的私有 Gist。
+点击页面右上角的 **GitHub 登录**，浏览器会直接跳转到 GitHub 官方授权页；授权后自动回到网站并完成登录，不再需要复制 Token。
 
-- Token 只保存在当前标签页的 `sessionStorage`，不上传本站服务器。
+- 使用 GitHub OAuth 授权码流程，只申请 `gist` 权限。
+- Client Secret 保存在 Cloudflare Worker Secret 中，不会出现在网页里。
+- GitHub Access Token 保存在 HttpOnly Cookie 中，前端 JavaScript 无法读取。
 - 私有 Gist 描述为 `ee-docs-index-reading-progress`，文件为 `progress.json`。
-- Gist 内容升级为 v2，包含 `read` 与 `achievements`；旧版 v1 记录仍可读取。
+- Gist 内容为 v2，包含 `read` 与 `achievements`；旧版 v1 记录仍可读取。
 - 登录后以 Gist 为云端来源；如果还没有 Gist，会把当前本地记录上传并创建。
 - 退出登录后保留本地记录，不影响未登录使用。
-- 创建 Token：<https://github.com/settings/tokens/new?scopes=gist&description=ee-docs-index>
+
+Worker 的配置与部署步骤见 [worker/README.md](worker/README.md)。网站端的 Worker 地址在 `assets/sync-config.js` 中配置。
 
 ## 目录结构
 
@@ -138,12 +141,14 @@ ee-docs-index/
 ├── assets/
 │   ├── vendors/          厂商 Logo
 │   ├── translations/     中文译版 PDF（按文档 id 命名）
-│   ├── sync.js           GitHub Token 登录与 Gist 同步
+│   ├── sync.js          GitHub OAuth 登录与 Gist 同步客户端
+│   ├── sync-config.js   Cloudflare Worker 地址配置
 │   ├── sync.css          登录与同步状态样式
 │   ├── theme.js         夜间模式切换与偏好记忆
 │   ├── theme.css        日间 / 夜间主题样式
 │   ├── achievements.js  研读成就、连续研读与成就面板
 │   └── achievements.css 成就面板与右上角操作区样式
+├── worker/              Cloudflare OAuth Worker 与 GitHub API 代理
 ├── docs/                调研说明与官方索引对照
 └── tools/               数据抓取与校验脚本（不影响网页使用）
 ```
