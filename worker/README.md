@@ -22,6 +22,16 @@ npm run dev
 
 ## 3. 部署
 
+最省事的方式是在网站根目录运行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File worker/setup.ps1
+```
+
+脚本会依次完成 Cloudflare 登录检查、安全输入 Client Secret、保存 Worker Secret、部署 Worker，并自动把 Worker 地址写入 `assets/sync-config.js`。
+
+也可以手动执行：
+
 ```powershell
 npx wrangler login
 npx wrangler secret put GITHUB_CLIENT_SECRET
