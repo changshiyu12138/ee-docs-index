@@ -82,24 +82,32 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 }
 </style>
 <link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/achievements.css">
 </head>
 <body>
 <div class="vbar">
   <a class="back" href="index.html">← 索引</a>
   <span class="crumb" id="crumb"></span>
-  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
-    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
-  </button>
-  <span id="sync-widget"></span>
-  <span class="sp"></span>
   <a class="nav" id="prev" title="上一篇 (←)">←</a>
   <a class="nav" id="next" title="下一篇 (→)">→</a>
+  <span class="sp"></span>
+  <div class="top-actions">
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+    </button>
+    <button class="achievement-toggle" type="button" data-achievement-toggle aria-label="打开研读成就" title="研读成就">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg>
+      <span data-achievement-label>研读成就</span>
+    </button>
+    <span id="sync-widget"></span>
+  </div>
 </div>
 <main id="app"></main>
 
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/theme.js"></script>
+<script src="assets/achievements.js"></script>
 <script src="assets/sync.js"></script>
 <script>
 (function(){
@@ -132,6 +140,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 
   document.title = (doc.titleZh || doc.title) + ' · 精读';
   document.getElementById('crumb').textContent = doc.id + ' · ' + doc.title;
+  if (window.EEIdxAchievements) window.EEIdxAchievements.recordStudy();
   app.style.setProperty('--vc', vc(doc.vendor));
 
   const prev = idx > 0 ? DOCS[idx-1] : null;
@@ -206,6 +215,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
   if (rd) rd.addEventListener('change', () => {
     rd.checked ? read.add(doc.url) : read.delete(doc.url);
     saveRead();
+    if(rd.checked && window.EEIdxAchievements) window.EEIdxAchievements.recordStudy();
   });
 
   document.addEventListener('keydown', e => {

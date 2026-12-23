@@ -75,6 +75,8 @@
 - 「已读」标记，存在浏览器本地，关掉再开还在
 - 「导出当前结果」把筛选后的清单存成 Markdown，方便做学习计划
 - 夜间模式：默认跟随系统，可点顶部月亮 / 太阳按钮切换，并记住手动选择
+- 研读成就：古风称号、方向修为、类型勋章、厂商足迹、连续研读与里程碑
+- 页面右上角集中放置主题切换、研读成就与 GitHub 同步入口
 
 ### 中文精读页（二级界面）
 
@@ -88,10 +90,11 @@
 
 ## GitHub 已读同步
 
-点击页面顶部的 **GitHub 登录同步**，粘贴一个有 `gist` 权限的 GitHub Personal Access Token，即可把已读记录同步到账号下的私有 Gist。
+点击页面顶部的 **GitHub 登录同步**，粘贴一个有 `gist` 权限的 GitHub Personal Access Token，即可把已读记录与研读成就同步到账号下的私有 Gist。
 
 - Token 只保存在当前标签页的 `sessionStorage`，不上传本站服务器。
 - 私有 Gist 描述为 `ee-docs-index-reading-progress`，文件为 `progress.json`。
+- Gist 内容升级为 v2，包含 `read` 与 `achievements`；旧版 v1 记录仍可读取。
 - 登录后以 Gist 为云端来源；如果还没有 Gist，会把当前本地记录上传并创建。
 - 退出登录后保留本地记录，不影响未登录使用。
 - 创建 Token：<https://github.com/settings/tokens/new?scopes=gist&description=ee-docs-index>
@@ -138,7 +141,9 @@ ee-docs-index/
 │   ├── sync.js           GitHub Token 登录与 Gist 同步
 │   ├── sync.css          登录与同步状态样式
 │   ├── theme.js         夜间模式切换与偏好记忆
-│   └── theme.css        日间 / 夜间主题样式
+│   ├── theme.css        日间 / 夜间主题样式
+│   ├── achievements.js  研读成就、连续研读与成就面板
+│   └── achievements.css 成就面板与右上角操作区样式
 ├── docs/                调研说明与官方索引对照
 └── tools/               数据抓取与校验脚本（不影响网页使用）
 ```
@@ -206,7 +211,7 @@ node tools/pdfinfo.mjs urls.txt
 - **Microchip 合集章节**：Analog and Interface Guide Volume 1 的 10 篇文章共享同一个 PDF，URL 用 `#page=` 区分；构建去重会保留这些片段。
 - **Renesas 文档落地页**：部分官方链接先进入文档详情页，再提供 PDF 下载；索引保留官方权威 URL。
 - 少数文档的中文译名是按内容意译的，不是官方译名；英文标题才是准确依据。
-- 「已读」进度存在浏览器 localStorage，换设备或清缓存会丢。
+- 未登录 GitHub 时，已读与成就记录只存在当前浏览器；登录后可同步到私有 Gist。
 
 ---
 

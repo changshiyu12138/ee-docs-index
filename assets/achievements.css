@@ -1,0 +1,173 @@
+/* Shared top actions and achievement journal UI. */
+:root{
+  --achv-gold:#a87922;
+  --achv-gold-soft:#f6efdf;
+  --achv-gold-line:#e4d3ad;
+}
+html[data-theme="dark"]{
+  --achv-gold:#d8b469;
+  --achv-gold-soft:#2a2418;
+  --achv-gold-line:#55462a;
+}
+
+/* ---------- top-right actions ---------- */
+header.top .wrap{position:relative;padding-top:64px}
+.top-actions{
+  position:absolute;top:16px;right:28px;z-index:45;
+  display:flex;align-items:center;gap:7px;
+  padding:5px;border:1px solid var(--line);border-radius:999px;
+  background:var(--panel);box-shadow:var(--shadow);
+}
+.top-actions .gh-login{
+  border:0;background:transparent;box-shadow:none;padding:5px 8px;
+}
+.top-actions .gh-widget{gap:6px}
+.top-actions .gh-small{padding:1px 5px}
+.achievement-toggle{
+  display:inline-flex;align-items:center;gap:6px;height:28px;
+  border:1px solid var(--line);border-radius:999px;padding:0 9px;
+  background:var(--panel);color:var(--ink-2);font:inherit;font-size:12px;
+  cursor:pointer;white-space:nowrap;transition:.15s;
+}
+.achievement-toggle:hover{border-color:var(--achv-gold-line);color:var(--achv-gold)}
+.achievement-toggle:focus-visible{outline:2px solid var(--achv-gold-line);outline-offset:2px}
+.achievement-toggle svg{width:15px;height:15px;color:var(--achv-gold)}
+.achievement-toggle span{max-width:96px;overflow:hidden;text-overflow:ellipsis}
+
+/* Viewer keeps the same actions inside its sticky bar. */
+.vbar .top-actions{
+  position:static;margin-left:auto;padding:0;border:0;border-radius:0;
+  background:transparent;box-shadow:none;
+}
+
+/* ---------- modal shell ---------- */
+.achv-modal{
+  position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;
+  padding:20px;background:var(--modal-backdrop);
+}
+.achv-modal[hidden]{display:none}
+.achv-open{overflow:hidden}
+.achv-dialog{
+  width:min(900px,100%);max-height:90vh;display:flex;flex-direction:column;
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  box-shadow:0 30px 90px rgba(0,0,0,.32);overflow:hidden;
+}
+.achv-header{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:20px 24px 14px;
+}
+.achv-eyebrow{display:block;color:var(--achv-gold);font-size:11px;letter-spacing:.16em;margin-bottom:3px}
+.achv-header h2{margin:0;font-size:21px;letter-spacing:.02em}
+.achv-close{
+  width:32px;height:32px;border:1px solid var(--line);border-radius:9px;
+  background:var(--panel-2);color:var(--ink-3);font-size:22px;line-height:1;cursor:pointer;
+}
+.achv-close:hover{border-color:var(--line-strong);color:var(--ink)}
+
+/* ---------- rank hero ---------- */
+.achv-hero{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;
+  margin:0 24px 16px;padding:18px;border:1px solid var(--achv-gold-line);border-radius:14px;
+  background:linear-gradient(135deg,var(--achv-gold-soft),var(--panel-2));
+}
+.achv-rank-seal{
+  width:64px;height:64px;display:grid;place-items:center;border-radius:16px;
+  border:1px solid var(--achv-gold-line);background:var(--panel);color:var(--achv-gold);
+  font-size:28px;font-weight:750;box-shadow:0 8px 20px -12px rgba(0,0,0,.35);
+}
+.achv-rank-main{min-width:0}
+.achv-rank-main h3{margin:0;font-size:24px;line-height:1.25;letter-spacing:.04em}
+.achv-rank-main p{margin:5px 0 10px;color:var(--ink-2);font-size:12.5px;line-height:1.6}
+.achv-rank-progress{height:5px;border-radius:99px;background:var(--track);overflow:hidden}
+.achv-rank-progress i{display:block;height:100%;background:var(--achv-gold);border-radius:99px;transition:width .3s}
+.achv-rank-next{display:block;margin-top:6px;color:var(--ink-3);font-size:11.5px}
+.achv-hero-stats{display:flex;gap:18px;padding-left:18px;border-left:1px solid var(--achv-gold-line)}
+.achv-hero-stats div{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:48px}
+.achv-hero-stats b{font-size:22px;line-height:1.1;color:var(--achv-gold)}
+.achv-hero-stats span{font-size:11px;color:var(--ink-3);white-space:nowrap}
+
+/* ---------- tabs + content ---------- */
+.achv-tabs{
+  display:flex;gap:4px;padding:0 24px 12px;border-bottom:1px solid var(--line);
+  overflow-x:auto;scrollbar-width:none;
+}
+.achv-tabs::-webkit-scrollbar{display:none}
+.achv-tabs button{
+  flex:0 0 auto;border:1px solid transparent;border-radius:8px;padding:6px 13px;
+  background:transparent;color:var(--ink-3);font:inherit;font-size:13px;cursor:pointer;
+}
+.achv-tabs button:hover{color:var(--ink)}
+.achv-tabs button.on{border-color:var(--achv-gold-line);background:var(--achv-gold-soft);color:var(--achv-gold)}
+.achv-content{padding:18px 24px 26px;overflow:auto}
+.achv-section + .achv-section{margin-top:24px}
+.achv-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:11px}
+.achv-section-head h3{margin:0;font-size:14px}
+.achv-section-head span{color:var(--ink-3);font-size:11.5px}
+.achv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:9px}
+.achv-card{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;
+  padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--panel-2);
+  opacity:.72;
+}
+.achv-card.is-unlocked{opacity:1;border-color:var(--achv-gold-line);background:var(--panel)}
+.achv-card-icon{
+  width:30px;height:30px;display:grid;place-items:center;border-radius:9px;
+  background:var(--soft);color:var(--ink-3);font-size:16px;
+}
+.achv-card.is-unlocked .achv-card-icon{background:var(--achv-gold-soft);color:var(--achv-gold)}
+.achv-card-main{min-width:0}
+.achv-card-main h4{margin:0;font-size:13px;line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.achv-card-main h4 span{margin-left:5px;color:var(--achv-gold);font-size:11px;font-weight:600}
+.achv-card-main p{margin:3px 0 7px;color:var(--ink-3);font-size:11px;line-height:1.45;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.achv-bar{height:4px;border-radius:99px;background:var(--track);overflow:hidden}
+.achv-bar i{display:block;height:100%;background:var(--achv-gold);border-radius:99px}
+.achv-card-count{color:var(--ink-3);font:11px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:nowrap}
+.achv-recent{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.achv-recent-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.achv-recent-item > span{color:var(--achv-gold);font-size:18px}
+.achv-recent-item b{display:block;font-size:12.5px}
+.achv-recent-item small{display:block;margin-top:2px;color:var(--ink-3);font-size:10.5px}
+.achv-empty{padding:22px;border:1px dashed var(--line);border-radius:10px;text-align:center;color:var(--ink-3);font-size:12.5px}
+
+/* ---------- unlock toasts ---------- */
+.achv-toasts{position:fixed;right:20px;bottom:20px;z-index:1300;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.achv-toast{
+  display:flex;align-items:center;gap:10px;min-width:220px;max-width:320px;
+  padding:12px 15px;border:1px solid var(--achv-gold-line);border-radius:12px;
+  background:var(--panel);box-shadow:0 16px 40px rgba(0,0,0,.2);
+  animation:achv-toast-in .25s ease both;
+}
+.achv-toast > span{color:var(--achv-gold);font-size:22px}
+.achv-toast b{display:block;color:var(--achv-gold);font-size:11px;letter-spacing:.08em}
+.achv-toast small{display:block;margin-top:2px;color:var(--ink);font-size:13px}
+@keyframes achv-toast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:900px){
+  .top-actions{right:18px}
+  .achv-hero{grid-template-columns:auto minmax(0,1fr)}
+  .achv-hero-stats{grid-column:1 / -1;justify-content:flex-start;padding:12px 0 0;border-left:0;border-top:1px solid var(--achv-gold-line)}
+}
+@media(max-width:700px){
+  header.top .wrap{padding-top:72px}
+  .top-actions{top:12px;right:12px}
+  .vbar{gap:8px}
+  .vbar .crumb{display:none}
+  .vbar .top-actions .gh-name{display:none}
+  .achievement-toggle{width:30px;padding:0;justify-content:center}
+  .achievement-toggle span{display:none}
+  .achv-modal{padding:10px}
+  .achv-dialog{max-height:94vh;border-radius:14px}
+  .achv-header{padding:16px 16px 12px}
+  .achv-hero{margin:0 16px 14px;padding:14px;gap:13px}
+  .achv-rank-seal{width:52px;height:52px;font-size:23px;border-radius:13px}
+  .achv-rank-main h3{font-size:20px}
+  .achv-tabs{padding:0 16px 10px}
+  .achv-content{padding:15px 16px 22px}
+  .achv-grid{grid-template-columns:1fr}
+  .achv-toasts{right:12px;bottom:12px;left:12px}
+  .achv-toast{max-width:none;min-width:0}
+}
+@media(max-width:420px){
+  .achievement-toggle span{max-width:72px}
+  .top-actions .gh-login{font-size:11px;padding:5px 6px}
+}

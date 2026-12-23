@@ -145,11 +145,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 }
 </style>
 <link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/achievements.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
+    <div class="top-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button class="achievement-toggle" type="button" data-achievement-toggle aria-label="打开研读成就" title="研读成就">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg>
+        <span data-achievement-label>研读成就</span>
+      </button>
+      <span id="sync-widget"></span>
+    </div>
     <h1>硬件设计文档索引<span class="tag" id="vendor-tag"></span></h1>
     <p class="sub">从 <span id="s-vendors">多家</span> 官网里筛出来的设计指南、应用手册与工程方法论文献。剔掉了 datasheet、产品页和营销材料，只留"读完能改变你画板子方式"的那一类。</p>
     <div class="hbar">
@@ -159,11 +171,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       <span>已读 <b id="s-read">0</b></span>
       <div class="prog"><i id="prog"></i></div>
       <span class="mono" id="s-date"></span>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
-      </button>
-      <span id="sync-widget"></span>
     </div>
     <div class="vinfo" id="vinfo"></div>
     <div class="vendor-popover" id="vendor-popover" role="tooltip" hidden></div>
@@ -197,12 +204,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 <footer>
   <div class="wrap">
     <span>共 <b id="f-n">0</b> 篇 · 全部链接指向厂商官网原文 · 生成于 <span id="f-date"></span></span>
-    <span>已读进度存在本机浏览器，换设备不会同步</span>
+    <span>已读与研读成就保存在本机，可登录 GitHub 跨设备同步</span>
   </div>
 </footer>
 
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/theme.js"></script>
+<script src="assets/achievements.js"></script>
 <script src="assets/sync.js"></script>
 <script>
 (function(){
@@ -431,6 +439,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     const c = e.target.closest('input[data-u]'); if(!c) return;
     c.checked ? read.add(c.dataset.u) : read.delete(c.dataset.u);
     saveRead(); render();
+    if(c.checked && window.EEIdxAchievements) window.EEIdxAchievements.recordStudy();
   });
   function updateProgress(){
     document.getElementById('s-read').textContent = read.size;

@@ -38,6 +38,13 @@
       detail: { read: [...read], source: source || 'local' }
     }));
   }
+  function getLocalMeta() {
+    try {
+      return window.EEIdxAchievements && window.EEIdxAchievements.getSyncData
+        ? window.EEIdxAchievements.getSyncData()
+        : null;
+    } catch (e) { return null; }
+  }
 
   function setToken(token) {
     state.token = token || '';
@@ -87,12 +94,14 @@
     return res.json();
   }
 
-  function progressContent(read) {
-    return JSON.stringify({
-      version: 1,
+  function progressContent(read, meta) {
+    const data = {
+      version: 2,
       updatedAt: new Date().toISOString(),
       read: [...read]
-    }, null, 2);
+    };
+    if (meta) data.achievements = meta;
+    return JSON.stringify(data, null, 2);
   }
 
   async function findGist() {
@@ -105,33 +114,36 @@
     return null;
   }
 
-  async function createGist(read) {
+  async function createGist(read, meta) {
     return gh('/gists', {
       method: 'POST',
       body: JSON.stringify({
         description: GIST_DESCRIPTION,
         public: false,
-        files: { [GIST_FILE]: { content: progressContent(read) } }
+        files: { [GIST_FILE]: { content: progressContent(read, meta) } }
       })
     });
   }
 
-  async function updateGist(gist, read) {
+  async function updateGist(gist, read, meta) {
     return gh('/gists/' + gist.id, {
       method: 'PATCH',
       body: JSON.stringify({
-        files: { [GIST_FILE]: { content: progressContent(read) } }
+        files: { [GIST_FILE]: { content: progressContent(read, meta) } }
       })
     });
   }
 
   function parseGist(gist) {
     const file = gist && gist.files && gist.files[GIST_FILE];
-    if (!file || !file.content) return new Set();
+    if (!file || !file.content) return { read: new Set(), achievements: null };
     try {
       const data = JSON.parse(file.content);
-      return new Set(Array.isArray(data.read) ? data.read : []);
-    } catch (e) { return new Set(); }
+      return {
+        read: new Set(Array.isArray(data.read) ? data.read : []),
+        achievements: data.achievements && typeof data.achievements === 'object' ? data.achievements : null
+      };
+    } catch (e) { return { read: new Set(), achievements: null }; }
   }
 
   async function pullRemote() {
@@ -140,9 +152,13 @@
     const gist = await findGist();
     if (gist) {
       state.gist = gist;
-      setLocalRead(parseGist(gist), 'cloud');
+      const remote = parseGist(gist);
+      setLocalRead(remote.read, 'cloud');
+      if (window.EEIdxAchievements && window.EEIdxAchievements.mergeRemote) {
+        window.EEIdxAchievements.mergeRemote(remote.achievements);
+      }
     } else {
-      state.gist = await createGist(getLocalRead());
+      state.gist = await createGist(getLocalRead(), getLocalMeta());
     }
     state.status = 'synced';
     emit();
@@ -155,9 +171,10 @@
     emit();
     pushTimer = setTimeout(async () => {
       try {
+        const meta = getLocalMeta();
         if (!state.gist) state.gist = await findGist();
-        if (!state.gist) state.gist = await createGist(read);
-        else state.gist = await updateGist(state.gist, read);
+        if (!state.gist) state.gist = await createGist(read, meta);
+        else state.gist = await updateGist(state.gist, read, meta);
         state.status = 'synced';
         state.error = '';
       } catch (e) {
@@ -279,7 +296,7 @@
     const m = ensureModal();
     const body = m.querySelector('.gh-modal-body');
     body.innerHTML = `
-      <p class="gh-muted">粘贴一个有 <strong>gist</strong> 权限的 GitHub Personal Access Token。网站会用它在你的账号下创建一个<strong>私有 Gist</strong>，只保存已读记录。</p>
+      <p class="gh-muted">粘贴一个有 <strong>gist</strong> 权限的 GitHub Personal Access Token。网站会用它在你的账号下创建一个<strong>私有 Gist</strong>，保存已读记录与研读成就。</p>
       ${errorMessage ? `<p class="gh-error">${escapeHtml(errorMessage)}</p>` : ''}
       <form id="gh-token-form">
         <input id="gh-token" class="gh-token-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub Token">
@@ -318,9 +335,12 @@
   window.addEventListener('eeidx:read-change', e => {
     if (e.detail && e.detail.source === 'local' && state.token) pushRead(new Set(e.detail.read));
   });
+  window.addEventListener('eeidx:achievement-change', e => {
+    if (state.token && (!e.detail || e.detail.source !== 'cloud')) pushRead(getLocalRead());
+  });
   window.addEventListener('online', () => { if (state.token) pushRead(getLocalRead()); });
 
-  window.EEIdxSync = { state, loginWithToken, logout, syncNow: () => pushRead(getLocalRead()), onChange, getRead: getLocalRead };
+  window.EEIdxSync = { state, loginWithToken, logout, syncNow: () => pushRead(getLocalRead()), onChange, getRead: getLocalRead, getMeta: getLocalMeta };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
