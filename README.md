@@ -100,7 +100,7 @@
 - 登录后以 Gist 为云端来源；如果还没有 Gist，会把当前本地记录上传并创建。
 - 退出登录后保留本地记录，不影响未登录使用。
 
-Worker 的配置与部署步骤见 [worker/README.md](worker/README.md)。网站端的 Worker 地址在 `assets/sync-config.js` 中配置。
+Worker 的配置与部署步骤见 [worker/README.md](worker/README.md)。网站端的 Worker 地址在 `assets/sync-config.js` 中配置；地址为空时保留 PAT 兼容登录，配置 Worker 后自动切换为 OAuth。
 
 ## 目录结构
 
@@ -142,6 +142,7 @@ ee-docs-index/
 │   ├── vendors/          厂商 Logo
 │   ├── translations/     中文译版 PDF（按文档 id 命名）
 │   ├── sync.js          GitHub OAuth 登录与 Gist 同步客户端
+│   ├── sync-pat.js      Worker 配置前的 PAT 兼容登录
 │   ├── sync-config.js   Cloudflare Worker 地址配置
 │   ├── sync.css          登录与同步状态样式
 │   ├── theme.js         夜间模式切换与偏好记忆

@@ -6,6 +6,7 @@
   const GIST_FILE = 'progress.json';
   const LOCAL_KEY = 'eeidx.read.v1';
   const WORKER = String((window.EEIDX_SYNC_CONFIG || {}).workerUrl || '').replace(/\/$/, '');
+  if (!WORKER) return;
 
   const state = {
     user: null,
