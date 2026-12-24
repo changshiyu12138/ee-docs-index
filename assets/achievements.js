@@ -249,14 +249,14 @@
     return { snapshot, defs };
   }
 
-  function updateToggle(snapshot) {
+  function updateToggle() {
     const button = document.querySelector('[data-achievement-toggle]');
     if (!button) return;
-    const label = snapshot.currentRank ? snapshot.currentRank.title : '研读成就';
+    const label = '研读成就';
     const labelEl = button.querySelector('[data-achievement-label]');
     if (labelEl) labelEl.textContent = label;
-    button.setAttribute('aria-label', `打开研读成就：${label}`);
-    button.setAttribute('title', `研读成就 · ${label}`);
+    button.setAttribute('aria-label', '打开研读成就');
+    button.setAttribute('title', '研读成就');
   }
 
   function recordStudy() {
