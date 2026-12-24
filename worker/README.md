@@ -48,6 +48,29 @@ window.EEIDX_SYNC_CONFIG = {
 
 然后重新构建并推送网站。
 
+## 常见问题
+
+### 部署时提示 requires a workers.dev subdomain
+
+说明 Cloudflare 账号还没有设置 Workers 子域名。到 Cloudflare 后台的 **Workers & Pages → Overview** 页面设置一个 `workers.dev` 子域名，然后重新运行部署脚本。也可以使用 Cloudflare API：
+
+```text
+PUT /accounts/{account_id}/workers/subdomain
+{"subdomain":"your-subdomain"}
+```
+
+本次部署已为账号设置子域名 `eeidx-sync`，Worker 地址为：
+
+```text
+https://eeidx-sync.eeidx-sync.workers.dev
+```
+
+对应 GitHub OAuth 回调地址：
+
+```text
+https://eeidx-sync.eeidx-sync.workers.dev/auth/callback
+```
+
 ## 安全说明
 
 - `GITHUB_CLIENT_SECRET` 只保存在 Cloudflare Worker Secret 中。
