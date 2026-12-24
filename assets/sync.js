@@ -58,7 +58,8 @@
       headers,
       body: opts.body,
       credentials: 'include',
-      mode: 'cors'
+      mode: 'cors',
+      cache: 'no-store'
     });
     if (!res.ok) {
       let msg = res.status + ' ' + res.statusText;

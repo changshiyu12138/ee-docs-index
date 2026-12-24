@@ -60,7 +60,11 @@ test('auth/callback exchanges a valid code and sets the session cookie', async (
       headers: { Cookie: '__Host-eeidx_oauth_state=expected' }
     }), env);
     assert.equal(res.status, 302);
-    assert.ok(res.headers.get('Location').startsWith('https://example.com/ee-docs-index/?auth=success'));
+    const location = new URL(res.headers.get('Location'));
+    assert.equal(location.origin, 'https://example.com');
+    assert.equal(location.pathname, '/ee-docs-index/');
+    assert.equal(location.searchParams.get('auth'), 'success');
+    assert.ok(location.searchParams.get('v'));
     const cookies = res.headers.get('Set-Cookie') || '';
     assert.ok(cookies.includes('__Host-eeidx_gh_token=gh-token'));
     assert.ok(cookies.includes('__Host-eeidx_oauth_state='));

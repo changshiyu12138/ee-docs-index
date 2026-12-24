@@ -92,6 +92,7 @@ function authError(env, message) {
   const url = new URL(appOrigin(env) + returnPath(env));
   url.searchParams.set('auth', 'error');
   url.searchParams.set('message', message);
+  url.searchParams.set('v', String(Date.now()));
   return redirect(url.toString(), env);
 }
 
@@ -178,6 +179,7 @@ export default {
         }
         const target = new URL(appOrigin(env) + returnPath(env));
         target.searchParams.set('auth', 'success');
+        target.searchParams.set('v', String(Date.now()));
         const headers = new Headers({
           Location: target.toString(),
           ...corsHeaders(env),
