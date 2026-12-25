@@ -96,6 +96,105 @@
     setTimeout(() => item.remove(), 3600);
   }
 
+  function apiRoot(value) {
+    let root = String(value || '').trim().replace(/\/$/, '');
+    if (root.endsWith('/chat/completions')) root = root.slice(0, -'/chat/completions'.length);
+    if (root.endsWith('/models')) root = root.slice(0, -'/models'.length);
+    return root;
+  }
+
+  function formSettings() {
+    return {
+      baseUrl: modal.querySelector('#translator-base-url').value.trim(),
+      apiKey: modal.querySelector('#translator-api-key').value.trim(),
+      model: modal.querySelector('#translator-model').value.trim(),
+      vision: modal.querySelector('#translator-vision').checked
+    };
+  }
+
+  function setModelStatus(message, type) {
+    const el = modal.querySelector('#translator-model-status');
+    el.textContent = message || '';
+    el.className = 'translator-model-status' + (type ? ' ' + type : '');
+  }
+
+  async function fetchModels() {
+    const current = formSettings();
+    if (!current.baseUrl || !current.apiKey) {
+      setModelStatus('请先填写 Base URL 和 API Key', 'error');
+      return;
+    }
+    const button = modal.querySelector('[data-translator-fetch-models]');
+    button.disabled = true;
+    button.textContent = '获取中…';
+    setModelStatus('正在获取模型列表…');
+    try {
+      const res = await fetch(apiRoot(current.baseUrl) + '/models', {
+        headers: { Authorization: `Bearer ${current.apiKey}`, Accept: 'application/json' },
+        cache: 'no-store'
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const list = Array.isArray(data.data) ? data.data : Array.isArray(data.models) ? data.models : [];
+      const ids = list.map(item => typeof item === 'string' ? item : item && item.id).filter(Boolean);
+      if (!ids.length) throw new Error('接口没有返回可用模型');
+      const options = modal.querySelector('#translator-model-options');
+      options.innerHTML = '';
+      ids.forEach(id => {
+        const option = document.createElement('option');
+        option.value = id;
+        options.appendChild(option);
+      });
+      if (!current.model) modal.querySelector('#translator-model').value = ids[0];
+      setModelStatus(`已获取 ${ids.length} 个模型`, 'success');
+      toast(`模型列表已更新：${ids.length} 个`, 'success');
+    } catch (e) {
+      setModelStatus('获取失败：' + e.message, 'error');
+      toast('获取模型失败：' + e.message, 'error');
+    } finally {
+      button.disabled = false;
+      button.textContent = '获取模型';
+    }
+  }
+
+  async function testModel() {
+    const current = formSettings();
+    if (!current.baseUrl || !current.apiKey || !current.model) {
+      setModelStatus('请完整填写 Base URL、API Key 和模型', 'error');
+      return;
+    }
+    const button = modal.querySelector('[data-translator-test-model]');
+    button.disabled = true;
+    button.textContent = '测试中…';
+    setModelStatus('正在测试模型…');
+    try {
+      const endpoint = apiRoot(current.baseUrl) + '/chat/completions';
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${current.apiKey}` },
+        body: JSON.stringify({
+          model: current.model,
+          temperature: 0,
+          messages: [{ role: 'user', content: 'Reply with OK only.' }]
+        }),
+        cache: 'no-store',
+        signal: AbortSignal.timeout(60000)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const reply = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+      if (!reply) throw new Error('接口未返回消息内容');
+      setModelStatus(`测试成功：${String(reply).trim().slice(0, 80)}`, 'success');
+      toast('模型测试成功', 'success');
+    } catch (e) {
+      setModelStatus('测试失败：' + e.message, 'error');
+      toast('模型测试失败：' + e.message, 'error');
+    } finally {
+      button.disabled = false;
+      button.textContent = '测试模型';
+    }
+  }
+
   function ensureModal() {
     if (modal) return modal;
     modal = document.createElement('div');
@@ -116,9 +215,16 @@
           <label class="translator-field">API Key
             <input id="translator-api-key" type="password" placeholder="sk-..." autocomplete="off">
           </label>
-          <label class="translator-field">模型
-            <input id="translator-model" type="text" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
-          </label>
+          <div class="translator-field">
+            <span>模型</span>
+            <div class="translator-model-row">
+              <input id="translator-model" type="text" list="translator-model-options" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
+              <button type="button" data-translator-fetch-models>获取模型</button>
+              <button type="button" data-translator-test-model>测试模型</button>
+            </div>
+            <datalist id="translator-model-options"></datalist>
+            <div id="translator-model-status" class="translator-model-status"></div>
+          </div>
           <label class="translator-check"><input id="translator-vision" type="checkbox"> 发送页面图像（仅视觉模型）</label>
           <p class="translator-help">API Key 不会上传到本站服务器。若接口不允许浏览器跨域，请使用支持 CORS 的服务。</p>
         </div>
@@ -130,6 +236,8 @@
     document.body.appendChild(modal);
     modal.addEventListener('click', e => {
       if (e.target === modal || e.target.closest('[data-translator-close]')) closeSettings();
+      if (e.target.closest('[data-translator-fetch-models]')) fetchModels();
+      if (e.target.closest('[data-translator-test-model]')) testModel();
       if (e.target.closest('[data-translator-save]')) {
         const settings = saveSettings({
           baseUrl: modal.querySelector('#translator-base-url').value,
@@ -155,6 +263,7 @@
     m.querySelector('#translator-api-key').value = settings.apiKey;
     m.querySelector('#translator-model').value = settings.model;
     m.querySelector('#translator-vision').checked = settings.vision;
+    setModelStatus('');
     m.hidden = false;
     setTimeout(() => m.querySelector('#translator-base-url').focus(), 30);
   }
