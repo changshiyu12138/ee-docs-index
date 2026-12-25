@@ -193,8 +193,6 @@ async function renderAllSources() {
     const canvas = document.querySelector(`#p${pageNo} .source-canvas`);
     canvas.width = Math.floor(viewport.width * dpr);
     canvas.height = Math.floor(viewport.height * dpr);
-    canvas.style.width = `${Math.floor(viewport.width)}px`;
-    canvas.style.height = `${Math.floor(viewport.height)}px`;
     await page.render({
       canvasContext: canvas.getContext('2d'),
       viewport,
