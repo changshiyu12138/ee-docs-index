@@ -428,6 +428,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <div class="tags">${(d.topics||[]).map(t=>`<span class="tg">${esc(t)}</span>`).join('')}</div>
         <div class="foot">
           <a href="${esc(d.url)}" target="_blank" rel="noopener">${d.gated?'登录后下载 ↗':'打开原文 ↗'}</a>
+          ${d.bilingualUrl?`<a class="bilingual-link" href="${esc(d.bilingualUrl)}">中英对照</a>`:''}
           ${d.gated&&d.gateNote?`<span style="color:var(--ink-3);font-size:11.5px">${esc(d.gateNote)}</span>`:''}
           <span class="sp"></span>
           <label class="done"><input type="checkbox" data-u="${esc(d.url)}" ${isRead?'checked':''}> 已读</label>

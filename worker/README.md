@@ -48,6 +48,13 @@ window.EEIDX_SYNC_CONFIG = {
 
 然后重新构建并推送网站。
 
+## 中英对照阅读路由
+
+- `GET /api/pdf?id=SLYT799`：白名单 PDF 代理，仅支持 `src/bilingual-config.js` 中的 5 篇文档。
+- `POST /api/translate`：免费翻译 API 聚合，请求体为 `{"text":"..."}`。
+- 浏览器端会优先直接尝试 Google / MyMemory，Worker 作为跨网络回退。
+- 自定义 OpenAI 兼容大模型由浏览器直接请求，API Key 不经过 Worker。
+
 ## 常见问题
 
 ### 部署时提示 requires a workers.dev subdomain

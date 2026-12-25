@@ -3,6 +3,7 @@ const GITHUB_TOKEN_URL = 'https://github.com/login/oauth/access_token';
 const GITHUB_API_URL = 'https://api.github.com';
 const TOKEN_COOKIE = '__Host-eeidx_gh_token';
 const STATE_COOKIE = '__Host-eeidx_oauth_state';
+import { handleReaderRequest } from './reader.js';
 
 function appOrigin(env) {
   return String(env.APP_ORIGIN || '').replace(/\/$/, '');
@@ -131,6 +132,11 @@ export default {
 
     if (method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: { ...corsHeaders(env), ...securityHeaders() } });
+    }
+
+    if (url.pathname === '/api/pdf' || url.pathname === '/api/translate') {
+      const handled = await handleReaderRequest(request, env, url);
+      if (handled) return handled;
     }
 
     if (url.pathname === '/auth/start' && method === 'GET') {

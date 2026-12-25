@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026/12/24",
+  "builtAt": "2026/12/25",
   "vendors": [
     {
       "vendor": "TI",
@@ -660,6 +660,7 @@
       "gateNote": "",
       "previewUrl": "",
       "translationUrl": "",
+      "bilingualUrl": "reader.html?id=MT-092",
       "digestDepth": "",
       "pick": null,
       "hasDigest": true
@@ -13103,6 +13104,7 @@
       "gateNote": "",
       "previewUrl": "",
       "translationUrl": "",
+      "bilingualUrl": "reader.html?id=SLYT799",
       "digestDepth": "",
       "pick": null,
       "hasDigest": true
@@ -13332,6 +13334,7 @@
       "gateNote": "",
       "previewUrl": "",
       "translationUrl": "",
+      "bilingualUrl": "reader.html?id=SLYT614",
       "digestDepth": "",
       "pick": null,
       "hasDigest": true
@@ -13353,6 +13356,7 @@
       "gateNote": "",
       "previewUrl": "",
       "translationUrl": "",
+      "bilingualUrl": "reader.html?id=SLYT638",
       "digestDepth": "",
       "pick": null,
       "hasDigest": true
@@ -13478,6 +13482,7 @@
       "gateNote": "",
       "previewUrl": "",
       "translationUrl": "",
+      "bilingualUrl": "reader.html?id=SLYT740",
       "digestDepth": "",
       "pick": null,
       "hasDigest": true

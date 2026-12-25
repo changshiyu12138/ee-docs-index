@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { BILINGUAL_DOCS } from './worker/src/bilingual-config.js';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(DIR, 'data');
@@ -122,6 +123,7 @@ for (const f of files) {
       gateNote: d.gateNote || '',
       previewUrl: d.previewUrl || '',
       translationUrl,
+      ...(BILINGUAL_DOCS[d.id] ? { bilingualUrl: `reader.html?id=${encodeURIComponent(d.id)}` } : {}),
       digestDepth: d.digestDepth || '',
       pick: null
     });
@@ -177,9 +179,17 @@ const viewerJson = JSON.stringify(viewerPayload).replace(/<\//g, '<\\/');
 const viewerHtml = viewerTpl.replace('__DATA__', () => viewerJson);
 fs.writeFileSync(path.join(DIR, 'viewer.html'), viewerHtml, 'utf8');
 
+const readerDocs = docs.filter(d => d.bilingualUrl);
+const readerPayload = { builtAt, vendors, docs: readerDocs };
+const readerTpl = fs.readFileSync(path.join(DIR, 'reader-template.html'), 'utf8');
+const readerJson = JSON.stringify(readerPayload).replace(/<\//g, '<\\/');
+const readerHtml = readerTpl.replace('__DATA__', () => readerJson);
+fs.writeFileSync(path.join(DIR, 'reader.html'), readerHtml, 'utf8');
+
 const byV = {};
 docs.forEach(d => byV[d.vendor] = (byV[d.vendor] || 0) + 1);
-console.log(`\n合计 ${docs.length} 篇，中文译版 ${translationCount} 篇`);
+console.log(`\n合计 ${docs.length} 篇，中文译版 ${translationCount} 篇，中英对照 ${readerDocs.length} 篇`);
 console.log(`  index.html   ${(html.length / 1024).toFixed(0)} KB`);
 console.log(`  viewer.html  ${(viewerHtml.length / 1024).toFixed(0)} KB`);
+console.log(`  reader.html  ${(readerHtml.length / 1024).toFixed(0)} KB`);
 console.log(byV);

@@ -63,6 +63,10 @@ html[data-theme="dark"]{
 html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
 html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
 
+.bilingual-link{color:#0b6b62!important;text-decoration:none;font-weight:650;white-space:nowrap}
+.bilingual-link:hover{text-decoration:underline;text-underline-offset:3px}
+html[data-theme="dark"] .bilingual-link{color:#6fd0c4!important}
+
 /* Dark-mode replacements for the few literal light surfaces in page CSS. */
 html[data-theme="dark"] header.top{background:linear-gradient(180deg,#181b21,var(--bg))}
 html[data-theme="dark"] .prog{background:var(--track)}

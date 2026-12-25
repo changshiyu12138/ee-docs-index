@@ -76,6 +76,7 @@
 - 「导出当前结果」把筛选后的清单存成 Markdown，方便做学习计划
 - 夜间模式：默认跟随系统，可点顶部月亮 / 太阳按钮切换，并记住手动选择
 - 研读成就：古风称号、方向修为、类型勋章、厂商足迹、连续研读与里程碑
+- 中英对照阅读：5 篇短 PDF 支持左侧英文原版、右侧中文翻译、同步翻页，并可自定义 OpenAI 兼容大模型 API
 - 页面右上角集中放置主题切换、研读成就与 GitHub 同步入口
 
 ### 中文精读页（二级界面）
@@ -87,6 +88,26 @@
 - **术语对照** —— 这篇里的英文术语 → 中文（全站合计 3210 条）
 - **怎么读** —— 时间有限时先看哪几节（全站合计 2229 步）
 - 顶部一键打开英文原版 PDF，底部上一篇/下一篇（也支持 ← → 方向键，Esc 回索引）
+
+## 中英对照阅读（MVP）
+
+首批启用 5 篇短 PDF：
+
+- SLYT799（3 页）
+- SLYT638（5 页）
+- SLYT614（6 页）
+- SLYT740（7 页）
+- MT-092（9 页）
+
+点击卡片或精读页的 **「中英对照」** 进入 `reader.html`：
+
+- 左侧：PDF.js 渲染英文原版
+- 右侧：中文翻译，支持翻页同步与原文对照
+- 免费翻译：浏览器优先尝试 Google / MyMemory，失败后由 Worker 聚合 Google / MyMemory / LibreTranslate
+- 自定义模型：支持任意 OpenAI 兼容的 Base URL、API Key 和模型名
+- 译文缓存在本地，避免重复请求
+
+PDF 由 Cloudflare Worker 的白名单代理读取，仅允许首批 5 篇，避免形成开放代理。
 
 ## GitHub 已读与成就同步
 
@@ -108,9 +129,11 @@ Worker 的配置与部署步骤见 [worker/README.md](worker/README.md)。网站
 ee-docs-index/
 ├── index.html           索引页（自包含，数据已内嵌）
 ├── viewer.html          中文精读阅读页（自包含）
+├── reader.html          中英对照 PDF 阅读页
 ├── template.html        索引页模板
 ├── viewer-template.html 阅读页模板
-├── build.mjs            合并 data/*.json → index.html + viewer.html
+├── reader-template.html 中英对照阅读页模板
+├── build.mjs            合并 data/*.json → index.html + viewer.html + reader.html
 ├── data/
 │   ├── ti.json          TI 数据（主）
 │   ├── ti-extra.json    TI 数据（补：布局/EMC/电源/接口）
@@ -140,7 +163,10 @@ ee-docs-index/
 │   └── all.json         构建产物，全部数据的合并视图
 ├── assets/
 │   ├── vendors/          厂商 Logo
+│   ├── vendor/           PDF.js 浏览器与 Worker 文件
 │   ├── translations/     中文译版 PDF（按文档 id 命名）
+│   ├── reader.js         PDF.js 双栏阅读与翻译客户端
+│   ├── reader.css        双栏阅读器与设置界面样式
 │   ├── sync.js          GitHub OAuth 登录与 Gist 同步客户端
 │   ├── sync-pat.js      Worker 配置前的 PAT 兼容登录
 │   ├── sync-config.js   Cloudflare Worker 地址配置

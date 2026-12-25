@@ -1,0 +1,86 @@
+:root{
+  --reader-head-h:58px;
+  --reader-tools-h:50px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:var(--bg);color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+button,input,select{font:inherit}
+button,a{ -webkit-tap-highlight-color:transparent }
+.reader-bar{
+  height:var(--reader-head-h);display:flex;align-items:center;gap:14px;padding:0 20px;
+  border-bottom:1px solid var(--line);background:var(--panel);position:relative;z-index:5;
+}
+.reader-back{color:var(--ink-2);text-decoration:none;font-weight:600;white-space:nowrap}
+.reader-back:hover{color:var(--ink)}
+.reader-heading{min-width:0;flex:1;display:flex;align-items:baseline;gap:10px}
+.reader-heading strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.reader-heading span{color:var(--ink-3);font-size:11.5px;white-space:nowrap}
+.reader-actions{display:flex;align-items:center;gap:8px}
+.reader-actions button,.reader-actions a,.reader-toolbar button,.reader-modal-footer button{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);border-radius:7px;
+  padding:5px 10px;text-decoration:none;cursor:pointer;white-space:nowrap;
+}
+.reader-actions button:hover,.reader-actions a:hover,.reader-toolbar button:hover,.reader-modal-footer button:hover{border-color:var(--line-strong);color:var(--ink)}
+.reader-toolbar{
+  height:var(--reader-tools-h);display:flex;align-items:center;gap:12px;padding:0 20px;
+  border-bottom:1px solid var(--line);background:var(--bar-bg);overflow-x:auto;scrollbar-width:none;
+}
+.reader-toolbar::-webkit-scrollbar{display:none}
+.reader-pager{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.reader-pager button{width:28px;height:28px;padding:0;display:grid;place-items:center}
+.reader-pager input{width:48px;height:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);text-align:center;outline:none}
+.reader-pager span{color:var(--ink-3);font-size:12px}
+.reader-zoom{display:flex;align-items:center;gap:6px;color:var(--ink-3);font-size:12px;white-space:nowrap}
+.reader-zoom select{height:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink-2);padding:0 6px}
+.reader-check{display:flex;align-items:center;gap:5px;color:var(--ink-2);font-size:12px;white-space:nowrap}
+.reader-check input{accent-color:var(--accent)}
+.reader-toolbar .reader-primary,.reader-modal-footer .reader-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.reader-status{margin-left:auto;color:var(--ink-3);font-size:11.5px;white-space:nowrap}
+.reader-grid{
+  height:calc(100vh - var(--reader-head-h) - var(--reader-tools-h));
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+}
+.reader-pane{min-width:0;overflow:auto;background:var(--panel-2);position:relative}
+.original-pane{display:flex;justify-content:center;align-items:flex-start;padding:22px}
+#pdf-canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.16);border-radius:2px}
+.reader-loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink-3);pointer-events:none}
+.translation-pane{background:var(--panel);padding:26px 30px 60px}
+.translation-content{max-width:760px;margin:0 auto;font-size:15px;line-height:1.9;color:var(--ink)}
+.reader-placeholder{padding:60px 0;text-align:center;color:var(--ink-3)}
+.translation-block{padding:0 0 14px;margin:0 0 14px;border-bottom:1px solid var(--line-2)}
+.translation-block:last-child{border-bottom:0}
+.translation-original{color:var(--ink-3);font-size:12px;line-height:1.6;margin-bottom:6px;white-space:pre-wrap}
+.translation-text{white-space:pre-wrap}
+.translation-error{padding:14px;border:1px solid var(--danger);border-radius:9px;color:var(--danger);background:var(--panel-2)}
+.reader-modal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--modal-backdrop)}
+.reader-modal[hidden]{display:none}
+.reader-modal-card{width:min(560px,100%);max-height:90vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 28px 80px rgba(0,0,0,.3)}
+.reader-modal-card>header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px 12px}
+.reader-modal-card h2{margin:0;font-size:20px}
+.reader-modal-card header button{border:0;background:transparent;color:var(--ink-3);font-size:24px;cursor:pointer}
+.reader-eyebrow{display:block;color:var(--achv-gold,#a87922);font-size:10.5px;letter-spacing:.14em;margin-bottom:3px}
+.reader-modal-body{padding:8px 22px 18px}
+.reader-field{display:block;margin:0 0 13px;color:var(--ink-2);font-size:12.5px}
+.reader-field input,.reader-field select{display:block;width:100%;margin-top:5px;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--panel-2);color:var(--ink);padding:0 10px;outline:none}
+.reader-field input:focus,.reader-field select:focus{border-color:var(--line-strong);box-shadow:0 0 0 3px var(--focus)}
+.reader-help{margin:8px 0 0;color:var(--ink-3);font-size:11.5px;line-height:1.65}
+.reader-modal-footer{display:flex;gap:9px;justify-content:flex-end;padding:14px 22px 20px;border-top:1px solid var(--line)}
+.reader-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:1300;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);box-shadow:0 12px 32px rgba(0,0,0,.2);color:var(--ink);font-size:12.5px}
+.reader-toast[hidden]{display:none}
+@media(max-width:900px){
+  .reader-heading span{display:none}
+  .reader-toolbar{gap:9px;padding:0 14px}
+  .translation-pane{padding:22px 20px 50px}
+}
+@media(max-width:700px){
+  :root{--reader-head-h:54px;--reader-tools-h:48px}
+  .reader-bar{padding:0 12px;gap:9px}
+  .reader-heading strong{font-size:12.5px}
+  .reader-actions a{display:none}
+  .reader-grid{grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+  .original-pane{padding:12px}
+  .translation-pane{padding:18px 16px 40px}
+  .translation-content{font-size:14px}
+  .reader-status{display:none}
+}
