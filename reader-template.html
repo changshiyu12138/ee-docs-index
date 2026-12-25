@@ -8,100 +8,45 @@
 (function(){try{var t=localStorage.getItem('eeidx.theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
 </script>
 <link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/translator-settings.css">
 <link rel="stylesheet" href="assets/reader.css">
 </head>
 <body>
-<header class="reader-bar">
-  <a class="reader-back" href="index.html">← 索引</a>
-  <div class="reader-heading">
-    <strong id="reader-title">中英对照阅读</strong>
-    <span id="reader-subtitle"></span>
+<header class="reader-hero">
+  <div class="reader-hero-main">
+    <a class="reader-back" href="index.html">← 索引</a>
+    <div class="reader-heading">
+      <h1 id="reader-title">中英对照阅读</h1>
+      <p id="reader-subtitle"></p>
+    </div>
+    <div class="reader-hero-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button class="translator-settings-button" type="button" data-translator-settings>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1.6 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+        <span>翻译设置</span>
+      </button>
+      <a class="reader-original" id="original-link" href="#" target="_blank" rel="noopener">英文原版 ↗</a>
+    </div>
   </div>
-  <div class="reader-actions">
-    <button type="button" id="open-settings">翻译设置</button>
-    <a id="original-link" href="#" target="_blank" rel="noopener">英文原版 ↗</a>
+  <div class="reader-taskbar">
+    <span id="task-status">准备翻译任务…</span>
+    <div class="reader-task-progress"><i id="task-progress"></i></div>
+    <span id="task-count">0 / 0</span>
+    <button type="button" id="retry-failed" hidden>重试失败页</button>
   </div>
 </header>
 
-<div class="reader-toolbar">
-  <div class="reader-pager">
-    <button type="button" id="prev-page" aria-label="上一页">←</button>
-    <input id="page-input" type="number" min="1" value="1" aria-label="页码">
-    <span>/ <span id="page-total">–</span></span>
-    <button type="button" id="next-page" aria-label="下一页">→</button>
-  </div>
-  <label class="reader-zoom">缩放
-    <select id="zoom-select">
-      <option value="0.8">80%</option>
-      <option value="1" selected>100%</option>
-      <option value="1.25">125%</option>
-      <option value="1.5">150%</option>
-      <option value="1.75">175%</option>
-    </select>
-  </label>
-  <label class="reader-zoom">模式
-    <select id="reader-mode">
-      <option value="translate">对照翻译</option>
-      <option value="web">AI 网页翻译</option>
-    </select>
-  </label>
-  <label class="reader-check"><input type="checkbox" id="auto-translate" checked> 自动翻译</label>
-  <label class="reader-check"><input type="checkbox" id="show-original"> 右侧显示原文</label>
-  <button type="button" id="translate-page" class="reader-primary">翻译本页</button>
-  <span id="translation-status" class="reader-status">准备中…</span>
-</div>
-
-<main class="reader-grid">
-  <section class="reader-pane original-pane" aria-label="英文原版">
-    <div id="pdf-loading" class="reader-loading">正在加载 PDF…</div>
-    <canvas id="pdf-canvas"></canvas>
-  </section>
-  <section class="reader-pane translation-pane" aria-label="中文翻译">
-    <div id="translation-content" class="translation-content">
-      <div class="reader-placeholder">左侧加载完成后，这里会显示中文翻译。</div>
-    </div>
-  </section>
-</main>
-
-<div id="settings-modal" class="reader-modal" hidden>
-  <div class="reader-modal-card" role="dialog" aria-modal="true" aria-labelledby="settings-title">
-    <header>
-      <div><span class="reader-eyebrow">Translation</span><h2 id="settings-title">翻译设置</h2></div>
-      <button type="button" id="close-settings" aria-label="关闭">×</button>
-    </header>
-    <div class="reader-modal-body">
-      <label class="reader-field">翻译方式
-        <select id="provider-select">
-          <option value="free">免费 API 聚合（Google / MyMemory / LibreTranslate）</option>
-          <option value="custom">自定义大模型 API（OpenAI 兼容）</option>
-        </select>
-      </label>
-      <div id="custom-fields" hidden>
-        <label class="reader-field">API Base URL
-          <input id="custom-base-url" type="url" placeholder="https://api.openai.com/v1" autocomplete="off">
-        </label>
-        <label class="reader-field">API Key
-          <input id="custom-api-key" type="password" placeholder="sk-..." autocomplete="off">
-        </label>
-        <label class="reader-field">模型
-          <input id="custom-model" type="text" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
-        </label>
-        <label class="reader-check"><input type="checkbox" id="custom-vision"> 发送页面图像（仅视觉模型）</label>
-        <p class="reader-help">API Key 只保存在当前浏览器的 localStorage 中，并直接请求你填写的接口。若接口不允许浏览器跨域，请改用支持 CORS 的服务。</p>
-      </div>
-      <p class="reader-help">免费方式会自动按顺序尝试多个无需 Key 的翻译接口；遇到额度或网络限制时，可切换到自定义大模型。</p>
-    </div>
-    <footer>
-      <button type="button" id="save-settings" class="reader-primary">保存设置</button>
-      <button type="button" id="clear-cache">清除翻译缓存</button>
-    </footer>
-  </div>
-</div>
-
-<div id="reader-toast" class="reader-toast" hidden></div>
+<nav class="reader-page-nav" id="page-nav" aria-label="页码跳转"></nav>
+<main class="reader-pages" id="reader-pages"></main>
+<div class="reader-message" id="reader-message" hidden></div>
 
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/sync-config.js"></script>
+<script src="assets/theme.js"></script>
+<script src="assets/translator-settings.js"></script>
 <script type="module" src="assets/reader.js"></script>
 </body>
 </html>

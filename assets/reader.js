@@ -3,53 +3,27 @@ import * as pdfjsLib from './vendor/pdf.min.mjs';
 pdfjsLib.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdf.worker.min.mjs', import.meta.url).href;
 
 const WORKER = String((window.EEIDX_SYNC_CONFIG || {}).workerUrl || '').replace(/\/$/, '');
-const SETTINGS_KEY = 'eeidx.translator.settings.v1';
 const CACHE_KEY = 'eeidx.translation.cache.v1';
 const data = JSON.parse(document.getElementById('doc-data').textContent);
 const doc = data.docs.find(d => d.id === new URLSearchParams(location.search).get('id'));
-
 const $ = id => document.getElementById(id);
+
 let pdfDoc = null;
-let currentPage = 1;
-let scale = 1;
-let renderTask = null;
-let translating = false;
-let translationRun = 0;
-let readerMode = new URLSearchParams(location.search).get('mode') === 'web' ? 'web' : 'translate';
-let settings = loadSettings();
+let task = null;
+let running = false;
+let settings = window.EEIdxTranslator ? window.EEIdxTranslator.getSettings() : { baseUrl: '', apiKey: '', model: '', vision: false };
 let cache = loadCache();
+const pageTexts = new Map();
+const pageCanvases = new Map();
 
 if (!doc) {
-  $('reader-title').textContent = '文档未启用中英对照';
-  $('reader-subtitle').textContent = '当前 MVP 仅支持 5 篇短 PDF';
-  $('pdf-loading').textContent = '请从索引页选择带有「中英对照」按钮的文章。';
+  showMessage('文档未启用中英对照', '当前 MVP 仅支持首批 5 篇短 PDF。');
 } else {
-  $('reader-title').textContent = doc.titleZh || doc.title;
-  $('reader-subtitle').textContent = `${doc.id} · ${doc.vendor}`;
+  $('reader-title').textContent = `${doc.titleZh || doc.title} · 中文网页阅读版`;
+  $('reader-subtitle').textContent = `${doc.id} · ${doc.vendor} · 左侧原 PDF，右侧结构化中文`;
   $('original-link').href = doc.url;
   document.title = `${doc.titleZh || doc.title} · 中英对照`;
   initReader();
-}
-
-function loadSettings() {
-  const fallback = { provider: 'free', vision: false, custom: { baseUrl: '', apiKey: '', model: '' } };
-  try {
-    const raw = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
-    if (!raw || typeof raw !== 'object') return fallback;
-    return {
-      provider: raw.provider === 'custom' ? 'custom' : 'free',
-      vision: !!raw.vision,
-      custom: {
-        baseUrl: String(raw.custom && raw.custom.baseUrl || ''),
-        apiKey: String(raw.custom && raw.custom.apiKey || ''),
-        model: String(raw.custom && raw.custom.model || '')
-      }
-    };
-  } catch (e) { return fallback; }
-}
-
-function saveSettings() {
-  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch (e) {}
 }
 
 function loadCache() {
@@ -72,18 +46,21 @@ function hashText(text) {
   return (hash >>> 0).toString(36);
 }
 
-function cacheKey(text, provider) {
-  const model = provider === 'custom' ? settings.custom.model : 'free';
-  return `${doc.id}:${provider}:${model}:${hashText(text)}`;
+function cacheKey(pageNo, text) {
+  return `web:${doc.id}:${settings.model}:${settings.vision ? 1 : 0}:${pageNo}:${hashText(text)}`;
+}
+
+function configured() {
+  return !!(settings.baseUrl && settings.apiKey && settings.model);
 }
 
 async function initReader() {
-  syncSettingsForm();
-  $('reader-mode').value = readerMode;
-  updateModeUi();
-  bindEvents();
+  if (!window.EEIdxTranslator) {
+    showMessage('翻译设置模块未加载', '请刷新页面后重试。');
+    return;
+  }
   if (!WORKER) {
-    $('pdf-loading').textContent = '翻译服务尚未配置。';
+    showMessage('PDF 服务尚未配置', '请先部署 Cloudflare Worker。');
     return;
   }
   try {
@@ -91,15 +68,33 @@ async function initReader() {
     if (!res.ok) throw new Error(await responseError(res));
     const buffer = await res.arrayBuffer();
     pdfDoc = await pdfjsLib.getDocument({ data: new Uint8Array(buffer), useSystemFonts: true }).promise;
-    $('pdf-loading').hidden = true;
-    $('page-total').textContent = pdfDoc.numPages;
-    $('page-input').max = pdfDoc.numPages;
-    $('translation-status').textContent = '就绪';
-    await renderPage(1);
+    buildCards();
+    buildNav();
+    await renderAllSources();
+    restoreCachedPages();
+    task = window.EEIdxTranslator.getTask(doc.id);
+    if (!task && configured()) task = window.EEIdxTranslator.createTask(doc.id);
+    if (task) task = window.EEIdxTranslator.updateTask(doc.id, { totalPages: pdfDoc.numPages });
+    updateProgress();
+    if (configured()) {
+      if (!task || task.status !== 'completed') await startTask();
+    } else {
+      showMessage('请先配置翻译模型 API', '点击右上角「翻译设置」，填写 Base URL、API Key 和模型后，后台翻译会自动开始。');
+      updateProgress();
+    }
   } catch (e) {
-    $('pdf-loading').textContent = 'PDF 加载失败：' + e.message;
-    $('translation-status').textContent = '加载失败';
+    showMessage('PDF 加载失败', e.message);
   }
+
+  window.addEventListener('eeidx:translator-settings-change', () => {
+    settings = window.EEIdxTranslator.getSettings();
+    if (pdfDoc && configured() && !running) startTask();
+  });
+  $('retry-failed').addEventListener('click', () => {
+    if (!task) return;
+    task = window.EEIdxTranslator.updateTask(doc.id, { status: 'queued', failed: [] });
+    startTask();
+  });
 }
 
 async function responseError(res) {
@@ -109,73 +104,66 @@ async function responseError(res) {
   } catch (e) { return `HTTP ${res.status}`; }
 }
 
-function updateModeUi() {
-  $('translate-page').textContent = readerMode === 'web' ? '生成本页' : '翻译本页';
-  $('translation-content').innerHTML = readerMode === 'web'
-    ? '<div class="reader-placeholder">AI 网页模式会使用你配置的大模型，把本页整理成结构化中文 HTML。</div>'
-    : '<div class="reader-placeholder">左侧加载完成后，这里会显示中文翻译。</div>';
+function buildCards() {
+  const root = $('reader-pages');
+  root.innerHTML = '';
+  for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+    const card = document.createElement('section');
+    card.className = 'page-card';
+    card.id = `p${pageNo}`;
+    card.dataset.sourcePage = pageNo;
+    card.innerHTML = `
+      <header class="page-title"><span>第 ${pageNo} 页</span><h2>等待翻译</h2></header>
+      <div class="page-grid">
+        <figure class="source-wrap">
+          <canvas class="source-canvas"></canvas>
+          <figcaption>原始手册第 ${pageNo} 页</figcaption>
+        </figure>
+        <article class="translation"><div class="page-state pending"><span>等待后台翻译…</span></div></article>
+      </div>`;
+    root.appendChild(card);
+  }
+  const footer = document.createElement('div');
+  footer.className = 'reader-footer';
+  footer.textContent = `共 ${pdfDoc.numPages} 页 · 参数、型号、引脚、符号、数值、单位和测试条件以源 PDF 为准`;
+  root.appendChild(footer);
 }
 
-function bindEvents() {
-  $('prev-page').addEventListener('click', () => goToPage(currentPage - 1));
-  $('next-page').addEventListener('click', () => goToPage(currentPage + 1));
-  $('page-input').addEventListener('change', e => goToPage(Number(e.target.value)));
-  $('zoom-select').addEventListener('change', e => { scale = Number(e.target.value); renderPage(currentPage, false); });
-  $('reader-mode').addEventListener('change', e => {
-    readerMode = e.target.value === 'web' ? 'web' : 'translate';
-    updateModeUi();
-    if (pdfDoc) translatePage(true);
-  });
-  $('translate-page').addEventListener('click', () => translatePage(true));
-  $('open-settings').addEventListener('click', openSettings);
-  $('close-settings').addEventListener('click', closeSettings);
-  $('save-settings').addEventListener('click', saveSettingsFromForm);
-  $('clear-cache').addEventListener('click', () => {
-    cache = {};
-    saveCache();
-    showToast('翻译缓存已清除');
-    if (pdfDoc) translatePage(true);
-  });
-  $('provider-select').addEventListener('change', e => {
-    $('custom-fields').hidden = e.target.value !== 'custom';
-  });
-  $('settings-modal').addEventListener('click', e => {
-    if (e.target === $('settings-modal')) closeSettings();
-  });
-  document.addEventListener('keydown', e => {
-    if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
-    if (e.key === 'ArrowLeft') goToPage(currentPage - 1);
-    if (e.key === 'ArrowRight') goToPage(currentPage + 1);
-    if (e.key === 'Escape') closeSettings();
-  });
-  window.addEventListener('resize', () => { if (pdfDoc) renderPage(currentPage, false); });
+function buildNav() {
+  const nav = $('page-nav');
+  nav.innerHTML = '';
+  for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+    const link = document.createElement('a');
+    link.href = `#p${pageNo}`;
+    link.textContent = pageNo;
+    link.dataset.page = pageNo;
+    link.className = 'pending';
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.getElementById(`p${pageNo}`).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    nav.appendChild(link);
+  }
 }
 
-async function goToPage(page) {
-  if (!pdfDoc) return;
-  const next = Math.max(1, Math.min(pdfDoc.numPages, page));
-  if (next === currentPage) return;
-  await renderPage(next);
-}
-
-async function renderPage(pageNumber, auto = true) {
-  if (!pdfDoc) return;
-  translationRun++;
-  currentPage = Math.max(1, Math.min(pdfDoc.numPages, pageNumber));
-  $('page-input').value = currentPage;
-  const page = await pdfDoc.getPage(currentPage);
-  const viewport = page.getViewport({ scale });
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const canvas = $('pdf-canvas');
-  canvas.width = Math.floor(viewport.width * dpr);
-  canvas.height = Math.floor(viewport.height * dpr);
-  canvas.style.width = `${Math.floor(viewport.width)}px`;
-  canvas.style.height = `${Math.floor(viewport.height)}px`;
-  if (renderTask) renderTask.cancel();
-  renderTask = page.render({ canvasContext: canvas.getContext('2d'), viewport, transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : undefined });
-  try { await renderTask.promise; } catch (e) { if (e.name !== 'RenderingCancelledException') console.error(e); }
-  $('translation-status').textContent = `第 ${currentPage} / ${pdfDoc.numPages} 页`;
-  if (auto && $('auto-translate').checked) translatePage(false);
+async function renderAllSources() {
+  for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+    const page = await pdfDoc.getPage(pageNo);
+    const viewport = page.getViewport({ scale: 1.25 });
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const canvas = document.querySelector(`#p${pageNo} .source-canvas`);
+    canvas.width = Math.floor(viewport.width * dpr);
+    canvas.height = Math.floor(viewport.height * dpr);
+    canvas.style.width = `${Math.floor(viewport.width)}px`;
+    canvas.style.height = `${Math.floor(viewport.height)}px`;
+    await page.render({
+      canvasContext: canvas.getContext('2d'),
+      viewport,
+      transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : undefined
+    }).promise;
+    pageCanvases.set(pageNo, canvas);
+    pageTexts.set(pageNo, await extractPageText(page));
+  }
 }
 
 async function extractPageText(page) {
@@ -199,138 +187,91 @@ async function extractPageText(page) {
   return lines.join('\n').trim();
 }
 
-function chunkText(text, maxChars = 900) {
-  const paragraphs = text.split(/\n+/).map(s => s.trim()).filter(Boolean);
-  const chunks = [];
-  let current = '';
-  for (const paragraph of paragraphs) {
-    if (!current) { current = paragraph; continue; }
-    if ((current + '\n' + paragraph).length <= maxChars) current += '\n' + paragraph;
-    else { chunks.push(current); current = paragraph; }
+function restoreCachedPages() {
+  if (!task) return;
+  for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+    const text = pageTexts.get(pageNo) || '';
+    const key = cacheKey(pageNo, text);
+    if (cache[key] && cache[key].html) {
+      renderWebPage(pageNo, cache[key].title, cache[key].html);
+      if (!task.completed.includes(pageNo)) {
+        task = window.EEIdxTranslator.updateTask(doc.id, { completed: [...task.completed, pageNo] });
+      }
+    }
   }
-  if (current) chunks.push(current);
-  return chunks.flatMap(chunk => {
-    if (chunk.length <= maxChars) return [chunk];
-    const parts = [];
-    for (let i = 0; i < chunk.length; i += maxChars) parts.push(chunk.slice(i, i + maxChars));
-    return parts;
-  });
+  updateProgress();
 }
 
-async function translatePage(force) {
-  if (!pdfDoc) return;
-  const run = ++translationRun;
-  if (readerMode === 'web') return generateWebPage(force, run);
-  const page = await pdfDoc.getPage(currentPage);
-  const original = await extractPageText(page);
-  if (!original) {
-    $('translation-content').innerHTML = '<div class="reader-placeholder">这一页没有可提取的文本层，可能是扫描件或纯图片。</div>';
-    return;
-  }
-  const chunks = chunkText(original);
-  translating = true;
-  $('translate-page').disabled = true;
-  $('translation-status').textContent = '翻译中…';
-  $('translation-content').innerHTML = '';
+async function startTask() {
+  if (!pdfDoc || running || !configured()) return;
+  running = true;
+  task = window.EEIdxTranslator.updateTask(doc.id, { status: 'running', totalPages: pdfDoc.numPages });
+  updateProgress();
   try {
-    let completed = 0;
-    let provider = '';
-    for (const chunk of chunks) {
-      const key = cacheKey(chunk, settings.provider);
-      let translated = !force && cache[key] && cache[key].text;
-      provider = cache[key] && cache[key].provider || provider;
-      if (!translated) {
-        const result = await translateText(chunk);
-        if (run !== translationRun) return;
-        translated = result.text;
-        provider = result.provider;
-        cache[key] = { text: translated, provider, updatedAt: new Date().toISOString() };
-        saveCache();
+    for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+      const text = pageTexts.get(pageNo) || '';
+      const key = cacheKey(pageNo, text);
+      if (task.completed.includes(pageNo) && cache[key] && cache[key].html) {
+        renderWebPage(pageNo, cache[key].title, cache[key].html);
+        continue;
       }
-      if (run !== translationRun) return;
-      const block = document.createElement('div');
-      block.className = 'translation-block';
-      if ($('show-original').checked) {
-        const source = document.createElement('div');
-        source.className = 'translation-original';
-        source.textContent = chunk;
-        block.appendChild(source);
-      }
-      const target = document.createElement('div');
-      target.className = 'translation-text';
-      target.textContent = translated;
-      block.appendChild(target);
-      $('translation-content').appendChild(block);
-      completed++;
-      $('translation-status').textContent = `翻译中 ${completed}/${chunks.length}`;
+      if (task.failed.includes(pageNo)) continue;
+      await translatePage(pageNo);
     }
-    if (run !== translationRun) return;
-    $('translation-status').textContent = `翻译完成 · ${provider || (settings.provider === 'custom' ? settings.custom.model : '免费 API')}`;
+    const complete = task.completed.length >= pdfDoc.numPages;
+    task = window.EEIdxTranslator.updateTask(doc.id, { status: complete ? 'completed' : 'failed' });
+    if (complete) window.EEIdxTranslator.toast('全部页面翻译完成', 'success');
   } catch (e) {
-    if (run !== translationRun) return;
-    const box = document.createElement('div');
-    box.className = 'translation-error';
-    box.textContent = '翻译失败：' + e.message + '。可打开「翻译设置」切换自定义大模型 API。';
-    $('translation-content').appendChild(box);
-    $('translation-status').textContent = '翻译失败';
+    task = window.EEIdxTranslator.updateTask(doc.id, { status: 'failed' });
+    window.EEIdxTranslator.toast('翻译任务中断：' + e.message, 'error');
   } finally {
-    if (run === translationRun) {
-      translating = false;
-      $('translate-page').disabled = false;
-    }
+    running = false;
+    updateProgress();
   }
 }
 
-async function generateWebPage(force, run) {
-  const config = settings.custom;
-  if (settings.provider !== 'custom' || !config.baseUrl || !config.apiKey || !config.model) {
-    $('translation-content').innerHTML = '<div class="translation-error">AI 网页模式需要自定义大模型 API。请打开「翻译设置」，选择「自定义大模型 API」并填写 Base URL、API Key 和模型。</div>';
-    $('translation-status').textContent = '需要配置模型';
-    return;
-  }
-  const page = await pdfDoc.getPage(currentPage);
-  const original = await extractPageText(page);
+async function translatePage(pageNo) {
+  const card = document.getElementById(`p${pageNo}`);
+  const article = card.querySelector('.translation');
+  const title = card.querySelector('.page-title h2');
+  article.innerHTML = '<div class="page-state"><span class="spinner"></span><span>AI 正在生成本页…</span></div>';
+  title.textContent = '正在翻译…';
+  setNavState(pageNo, 'translating');
+  const original = pageTexts.get(pageNo) || '';
   if (!original) {
-    $('translation-content').innerHTML = '<div class="reader-placeholder">这一页没有可提取的文本层，无法生成结构化网页。</div>';
-    return;
+    const message = '这一页没有可提取的文本层';
+    article.innerHTML = `<div class="page-state error"><span>${message}</span></div>`;
+    title.textContent = message;
+    task = window.EEIdxTranslator.updateTask(doc.id, { failed: [...new Set([...task.failed, pageNo])] });
+    setNavState(pageNo, 'failed');
+    updateProgress();
+    throw new Error(message);
   }
-  const key = `web:${doc.id}:${config.model}:${settings.vision ? 1 : 0}:${hashText(original)}`;
-  if (!force && cache[key] && cache[key].html) {
-    renderWebPage(cache[key].title, cache[key].html);
-    $('translation-status').textContent = '已读取本地 AI 网页缓存';
-    return;
-  }
-
-  translating = true;
-  $('translate-page').disabled = true;
-  $('translation-status').textContent = 'AI 正在生成本页…';
-  $('translation-content').innerHTML = '<div class="reader-placeholder">正在整理标题、段落、表格与技术参数…</div>';
   try {
-    const result = await generateWebPageCustom(original, currentPage);
-    if (run !== translationRun) return;
+    const result = await generateWebPageCustom(original, pageNo);
     const safeHtml = sanitizeHtml(result.html);
+    const key = cacheKey(pageNo, original);
     cache[key] = { title: result.title, html: safeHtml, provider: 'custom', updatedAt: new Date().toISOString() };
     saveCache();
-    renderWebPage(result.title, safeHtml);
-    $('translation-status').textContent = `AI 网页已生成 · ${config.model}`;
+    renderWebPage(pageNo, result.title, safeHtml);
+    task = window.EEIdxTranslator.updateTask(doc.id, {
+      completed: [...new Set([...task.completed, pageNo])].sort((a, b) => a - b),
+      failed: task.failed.filter(p => p !== pageNo)
+    });
+    setNavState(pageNo, 'done');
+    updateProgress();
   } catch (e) {
-    if (run !== translationRun) return;
-    const box = document.createElement('div');
-    box.className = 'translation-error';
-    box.textContent = 'AI 网页生成失败：' + e.message;
-    $('translation-content').replaceChildren(box);
-    $('translation-status').textContent = '生成失败';
-  } finally {
-    if (run === translationRun) {
-      translating = false;
-      $('translate-page').disabled = false;
-    }
+    article.innerHTML = `<div class="page-state error"><span>翻译失败：${escapeHtml(e.message)}</span></div>`;
+    title.textContent = '翻译失败';
+    task = window.EEIdxTranslator.updateTask(doc.id, { failed: [...new Set([...task.failed, pageNo])] });
+    setNavState(pageNo, 'failed');
+    updateProgress();
+    throw e;
   }
 }
 
 async function generateWebPageCustom(original, pageNumber) {
-  const config = settings.custom;
-  let endpoint = config.baseUrl.trim().replace(/\/$/, '');
+  let endpoint = settings.baseUrl.trim().replace(/\/$/, '');
   if (!endpoint.endsWith('/chat/completions')) endpoint += '/chat/completions';
   const system = [
     'You convert one English semiconductor PDF page into a page-aligned Simplified Chinese HTML fragment for engineers.',
@@ -345,8 +286,8 @@ async function generateWebPageCustom(original, pageNumber) {
   const prompt = `Document: ${doc.titleZh || doc.title}\nPage: ${pageNumber}\n\nExtracted source text:\n${original}`;
   let content = prompt;
   if (settings.vision) {
-    const canvas = $('pdf-canvas');
-    if (canvas && canvas.width && canvas.height) {
+    const canvas = pageCanvases.get(pageNumber);
+    if (canvas) {
       content = [
         { type: 'text', text: prompt + '\n\nAlso use the attached rendered source page image to recover table layout and unclear text.' },
         { type: 'image_url', image_url: { url: canvas.toDataURL('image/png') } }
@@ -355,15 +296,16 @@ async function generateWebPageCustom(original, pageNumber) {
   }
   const res = await fetch(endpoint, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${config.apiKey}` },
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${settings.apiKey}` },
     body: JSON.stringify({
-      model: config.model,
+      model: settings.model,
       temperature: 0,
       messages: [
         { role: 'system', content: system },
         { role: 'user', content }
       ]
-    })
+    }),
+    signal: AbortSignal.timeout(180000)
   });
   if (!res.ok) throw new Error(`自定义 API HTTP ${res.status}`);
   const data = await res.json();
@@ -413,132 +355,56 @@ function sanitizeHtml(html) {
   return parsed.body.innerHTML;
 }
 
-function renderWebPage(title, html) {
-  const root = document.createElement('div');
-  root.className = 'web-page';
-  const heading = document.createElement('h2');
-  heading.textContent = title;
-  root.appendChild(heading);
+function renderWebPage(pageNo, title, html) {
+  const card = document.getElementById(`p${pageNo}`);
+  card.querySelector('.page-title h2').textContent = title;
+  const article = card.querySelector('.translation');
+  article.innerHTML = '';
   const body = document.createElement('div');
   body.innerHTML = html;
-  root.appendChild(body);
-  $('translation-content').replaceChildren(root);
+  article.appendChild(body);
 }
 
-async function translateText(text) {
-  if (settings.provider === 'custom') return translateCustom(text);
-  try {
-    return await translateFreeDirect(text);
-  } catch (directError) {
-    if (!WORKER) throw directError;
+function setNavState(pageNo, state) {
+  const link = document.querySelector(`#page-nav a[data-page="${pageNo}"]`);
+  if (!link) return;
+  link.className = state;
+}
+
+function updateProgress() {
+  const total = pdfDoc ? pdfDoc.numPages : 0;
+  const completed = task && Array.isArray(task.completed) ? task.completed.length : 0;
+  const failed = task && Array.isArray(task.failed) ? task.failed.length : 0;
+  $('task-count').textContent = `${completed} / ${total}`;
+  $('task-progress').style.width = (total ? completed / total * 100 : 0) + '%';
+  $('retry-failed').hidden = !failed;
+  if (!task) {
+    $('task-status').textContent = configured() ? '等待启动' : '需要配置模型';
+    return;
   }
-  const res = await fetch(`${WORKER}/api/translate`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text }),
-    cache: 'no-store'
-  });
-  if (!res.ok) {
-    const data = await res.json().catch(() => ({}));
-    throw new Error(data.message || `HTTP ${res.status}`);
+  if (task.status === 'completed') $('task-status').textContent = '翻译完成';
+  else if (task.status === 'failed') $('task-status').textContent = failed ? `失败 ${failed} 页` : '任务已停止';
+  else if (task.status === 'running') $('task-status').textContent = `后台翻译中 ${completed}/${total}`;
+  else $('task-status').textContent = '任务排队中';
+  for (let pageNo = 1; pageNo <= total; pageNo++) {
+    if (task.completed.includes(pageNo)) setNavState(pageNo, 'done');
+    else if (task.failed.includes(pageNo)) setNavState(pageNo, 'failed');
+    else setNavState(pageNo, task.status === 'running' ? 'pending' : 'pending');
   }
-  return res.json();
 }
 
-async function translateFreeDirect(text) {
-  const errors = [];
-  try {
-    const url = new URL('https://clients5.google.com/translate_a/t');
-    url.searchParams.set('client', 'dict-chrome-ex');
-    url.searchParams.set('sl', 'en');
-    url.searchParams.set('tl', 'zh-CN');
-    url.searchParams.set('q', text);
-    const res = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store' });
-    if (!res.ok) throw new Error('Google HTTP ' + res.status);
-    const data = await res.json();
-    const translated = Array.isArray(data) && typeof data[0] === 'string' ? data.join('').trim() : '';
-    if (!translated) throw new Error('Google returned empty text');
-    return { text: translated, provider: 'google' };
-  } catch (e) { errors.push(e); }
-
-  try {
-    const url = new URL('https://api.mymemory.translated.net/get');
-    url.searchParams.set('q', text);
-    url.searchParams.set('langpair', 'en|zh-CN');
-    const res = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store' });
-    if (!res.ok) throw new Error('MyMemory HTTP ' + res.status);
-    const data = await res.json();
-    if (data.responseStatus !== 200 || data.quotaFinished) throw new Error(data.responseDetails || 'MyMemory quota exhausted');
-    const translated = String(data.responseData && data.responseData.translatedText || '').trim();
-    if (!translated) throw new Error('MyMemory returned empty text');
-    return { text: translated, provider: 'mymemory' };
-  } catch (e) { errors.push(e); }
-
-  throw errors[0] || new Error('Free translation providers failed');
+function showMessage(title, detail) {
+  const box = $('reader-message');
+  box.hidden = false;
+  box.innerHTML = '';
+  const h = document.createElement('h2');
+  h.textContent = title;
+  const p = document.createElement('p');
+  p.textContent = detail;
+  box.appendChild(h);
+  box.appendChild(p);
 }
 
-async function translateCustom(text) {
-  const config = settings.custom;
-  if (!config.baseUrl || !config.apiKey || !config.model) throw new Error('请完整填写 Base URL、API Key 和模型');
-  let endpoint = config.baseUrl.trim().replace(/\/$/, '');
-  if (!endpoint.endsWith('/chat/completions')) endpoint += '/chat/completions';
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${config.apiKey}` },
-    body: JSON.stringify({
-      model: config.model,
-      temperature: 0,
-      messages: [
-        { role: 'system', content: 'You are a professional technical translator. Translate the user text into Simplified Chinese. Preserve technical terms, equations, component names, and paragraph breaks. Return only the translation.' },
-        { role: 'user', content: text }
-      ]
-    })
-  });
-  if (!res.ok) throw new Error(`自定义 API HTTP ${res.status}`);
-  const data = await res.json();
-  const translated = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
-  if (!translated || !String(translated).trim()) throw new Error('自定义 API 返回了空译文');
-  return { text: String(translated).trim(), provider: 'custom' };
-}
-
-function syncSettingsForm() {
-  $('provider-select').value = settings.provider;
-  $('custom-base-url').value = settings.custom.baseUrl;
-  $('custom-api-key').value = settings.custom.apiKey;
-  $('custom-model').value = settings.custom.model;
-  $('custom-vision').checked = settings.vision;
-  $('custom-fields').hidden = settings.provider !== 'custom';
-}
-
-function openSettings() {
-  syncSettingsForm();
-  $('settings-modal').hidden = false;
-}
-
-function closeSettings() {
-  $('settings-modal').hidden = true;
-}
-
-function saveSettingsFromForm() {
-  settings = {
-    provider: $('provider-select').value === 'custom' ? 'custom' : 'free',
-    vision: $('custom-vision').checked,
-    custom: {
-      baseUrl: $('custom-base-url').value.trim(),
-      apiKey: $('custom-api-key').value.trim(),
-      model: $('custom-model').value.trim()
-    }
-  };
-  saveSettings();
-  closeSettings();
-  showToast('翻译设置已保存');
-  if (pdfDoc) translatePage(true);
-}
-
-function showToast(message) {
-  const toast = $('reader-toast');
-  toast.textContent = message;
-  toast.hidden = false;
-  clearTimeout(showToast.timer);
-  showToast.timer = setTimeout(() => { toast.hidden = true; }, 2600);
+function escapeHtml(value) {
+  return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }

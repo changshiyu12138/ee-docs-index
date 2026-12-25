@@ -51,9 +51,8 @@ window.EEIDX_SYNC_CONFIG = {
 ## 中英对照阅读路由
 
 - `GET /api/pdf?id=SLYT799`：白名单 PDF 代理，仅支持 `src/bilingual-config.js` 中的 5 篇文档。
-- `POST /api/translate`：免费翻译 API 聚合，请求体为 `{"text":"..."}`。
-- 浏览器端会优先直接尝试 Google / MyMemory，Worker 作为跨网络回退。
-- 自定义 OpenAI 兼容大模型由浏览器直接请求，API Key 不经过 Worker。
+- `POST /api/translate`：旧版免费翻译聚合接口，当前逐页网页阅读器不使用它。
+- 当前阅读器仅使用用户在浏览器中配置的 OpenAI 兼容大模型，API Key 不经过 Worker。
 
 ## 常见问题
 
