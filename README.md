@@ -77,6 +77,7 @@
 - 夜间模式：默认跟随系统，可点顶部月亮 / 太阳按钮切换，并记住手动选择
 - 研读成就：古风称号、方向修为、类型勋章、厂商足迹、连续研读与里程碑
 - 中英对照阅读：5 篇短 PDF 支持左侧英文原版、右侧中文翻译、同步翻页，并可自定义 OpenAI 兼容大模型 API
+- AI 网页翻译：大模型逐页生成结构化中文 HTML，保留真实表格、标题、参数与 MIN/TYP/MAX 关系
 - 页面右上角集中放置主题切换、研读成就与 GitHub 同步入口
 
 ### 中文精读页（二级界面）
@@ -106,6 +107,19 @@
 - 免费翻译：浏览器优先尝试 Google / MyMemory，失败后由 Worker 聚合 Google / MyMemory / LibreTranslate
 - 自定义模型：支持任意 OpenAI 兼容的 Base URL、API Key 和模型名
 - 译文缓存在本地，避免重复请求
+
+### AI 网页翻译模式
+
+在阅读器工具栏把「模式」切换为 **AI 网页翻译**：
+
+- 使用用户配置的 OpenAI 兼容大模型
+- 逐页生成 `{title, html}` 结构化中文内容
+- 保留真实 HTML 表格、标题、列表、参数符号与 MIN/TYP/MAX 顺序
+- 可选发送页面图像给视觉模型，帮助恢复表格布局
+- 生成结果经过 HTML 白名单清洗，移除脚本、事件句柄与外部危险资源
+- 生成结果按文档、页码、模型和源文本哈希缓存
+
+设计参考了 [datasheet-cn-reader](https://github.com/yitengchun833-gif/datasheet-cn-reader) 的逐页中文 HTML 与 fail-closed QA 理念，并保留其 MIT 许可声明，见 [第三方说明](docs/datasheet-cn-reader-notice.md)。
 
 PDF 由 Cloudflare Worker 的白名单代理读取，仅允许首批 5 篇，避免形成开放代理。
 

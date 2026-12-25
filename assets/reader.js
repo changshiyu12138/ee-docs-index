@@ -15,6 +15,7 @@ let scale = 1;
 let renderTask = null;
 let translating = false;
 let translationRun = 0;
+let readerMode = new URLSearchParams(location.search).get('mode') === 'web' ? 'web' : 'translate';
 let settings = loadSettings();
 let cache = loadCache();
 
@@ -31,12 +32,13 @@ if (!doc) {
 }
 
 function loadSettings() {
-  const fallback = { provider: 'free', custom: { baseUrl: '', apiKey: '', model: '' } };
+  const fallback = { provider: 'free', vision: false, custom: { baseUrl: '', apiKey: '', model: '' } };
   try {
     const raw = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
     if (!raw || typeof raw !== 'object') return fallback;
     return {
       provider: raw.provider === 'custom' ? 'custom' : 'free',
+      vision: !!raw.vision,
       custom: {
         baseUrl: String(raw.custom && raw.custom.baseUrl || ''),
         apiKey: String(raw.custom && raw.custom.apiKey || ''),
@@ -77,6 +79,8 @@ function cacheKey(text, provider) {
 
 async function initReader() {
   syncSettingsForm();
+  $('reader-mode').value = readerMode;
+  updateModeUi();
   bindEvents();
   if (!WORKER) {
     $('pdf-loading').textContent = '翻译服务尚未配置。';
@@ -105,11 +109,23 @@ async function responseError(res) {
   } catch (e) { return `HTTP ${res.status}`; }
 }
 
+function updateModeUi() {
+  $('translate-page').textContent = readerMode === 'web' ? '生成本页' : '翻译本页';
+  $('translation-content').innerHTML = readerMode === 'web'
+    ? '<div class="reader-placeholder">AI 网页模式会使用你配置的大模型，把本页整理成结构化中文 HTML。</div>'
+    : '<div class="reader-placeholder">左侧加载完成后，这里会显示中文翻译。</div>';
+}
+
 function bindEvents() {
   $('prev-page').addEventListener('click', () => goToPage(currentPage - 1));
   $('next-page').addEventListener('click', () => goToPage(currentPage + 1));
   $('page-input').addEventListener('change', e => goToPage(Number(e.target.value)));
   $('zoom-select').addEventListener('change', e => { scale = Number(e.target.value); renderPage(currentPage, false); });
+  $('reader-mode').addEventListener('change', e => {
+    readerMode = e.target.value === 'web' ? 'web' : 'translate';
+    updateModeUi();
+    if (pdfDoc) translatePage(true);
+  });
   $('translate-page').addEventListener('click', () => translatePage(true));
   $('open-settings').addEventListener('click', openSettings);
   $('close-settings').addEventListener('click', closeSettings);
@@ -204,6 +220,7 @@ function chunkText(text, maxChars = 900) {
 async function translatePage(force) {
   if (!pdfDoc) return;
   const run = ++translationRun;
+  if (readerMode === 'web') return generateWebPage(force, run);
   const page = await pdfDoc.getPage(currentPage);
   const original = await extractPageText(page);
   if (!original) {
@@ -262,6 +279,150 @@ async function translatePage(force) {
       $('translate-page').disabled = false;
     }
   }
+}
+
+async function generateWebPage(force, run) {
+  const config = settings.custom;
+  if (settings.provider !== 'custom' || !config.baseUrl || !config.apiKey || !config.model) {
+    $('translation-content').innerHTML = '<div class="translation-error">AI 网页模式需要自定义大模型 API。请打开「翻译设置」，选择「自定义大模型 API」并填写 Base URL、API Key 和模型。</div>';
+    $('translation-status').textContent = '需要配置模型';
+    return;
+  }
+  const page = await pdfDoc.getPage(currentPage);
+  const original = await extractPageText(page);
+  if (!original) {
+    $('translation-content').innerHTML = '<div class="reader-placeholder">这一页没有可提取的文本层，无法生成结构化网页。</div>';
+    return;
+  }
+  const key = `web:${doc.id}:${config.model}:${settings.vision ? 1 : 0}:${hashText(original)}`;
+  if (!force && cache[key] && cache[key].html) {
+    renderWebPage(cache[key].title, cache[key].html);
+    $('translation-status').textContent = '已读取本地 AI 网页缓存';
+    return;
+  }
+
+  translating = true;
+  $('translate-page').disabled = true;
+  $('translation-status').textContent = 'AI 正在生成本页…';
+  $('translation-content').innerHTML = '<div class="reader-placeholder">正在整理标题、段落、表格与技术参数…</div>';
+  try {
+    const result = await generateWebPageCustom(original, currentPage);
+    if (run !== translationRun) return;
+    const safeHtml = sanitizeHtml(result.html);
+    cache[key] = { title: result.title, html: safeHtml, provider: 'custom', updatedAt: new Date().toISOString() };
+    saveCache();
+    renderWebPage(result.title, safeHtml);
+    $('translation-status').textContent = `AI 网页已生成 · ${config.model}`;
+  } catch (e) {
+    if (run !== translationRun) return;
+    const box = document.createElement('div');
+    box.className = 'translation-error';
+    box.textContent = 'AI 网页生成失败：' + e.message;
+    $('translation-content').replaceChildren(box);
+    $('translation-status').textContent = '生成失败';
+  } finally {
+    if (run === translationRun) {
+      translating = false;
+      $('translate-page').disabled = false;
+    }
+  }
+}
+
+async function generateWebPageCustom(original, pageNumber) {
+  const config = settings.custom;
+  let endpoint = config.baseUrl.trim().replace(/\/$/, '');
+  if (!endpoint.endsWith('/chat/completions')) endpoint += '/chat/completions';
+  const system = [
+    'You convert one English semiconductor PDF page into a page-aligned Simplified Chinese HTML fragment for engineers.',
+    'Return ONLY valid JSON with exactly two keys: title and html.',
+    'Translate natural language, headings, notes, and table cells into Simplified Chinese.',
+    'Preserve exactly: product models, ordering codes, pin names, symbols, formulas, numeric values, signs, ranges, decimal precision, units, test conditions, MIN/TYP/MAX order, and page/figure/table order.',
+    'Use real HTML tables with thead/tbody/tr/th/td. Do not flatten tables into images or plain text.',
+    'Do not invent missing values. Mark uncertain text with 待人工确认.',
+    'The html value must be a fragment, not a full document. Do not include script, style, iframe, or event handlers.',
+    'Prefer concise engineering Chinese and keep the source page structure.'
+  ].join(' ');
+  const prompt = `Document: ${doc.titleZh || doc.title}\nPage: ${pageNumber}\n\nExtracted source text:\n${original}`;
+  let content = prompt;
+  if (settings.vision) {
+    const canvas = $('pdf-canvas');
+    if (canvas && canvas.width && canvas.height) {
+      content = [
+        { type: 'text', text: prompt + '\n\nAlso use the attached rendered source page image to recover table layout and unclear text.' },
+        { type: 'image_url', image_url: { url: canvas.toDataURL('image/png') } }
+      ];
+    }
+  }
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${config.apiKey}` },
+    body: JSON.stringify({
+      model: config.model,
+      temperature: 0,
+      messages: [
+        { role: 'system', content: system },
+        { role: 'user', content }
+      ]
+    })
+  });
+  if (!res.ok) throw new Error(`自定义 API HTTP ${res.status}`);
+  const data = await res.json();
+  const raw = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+  if (!raw) throw new Error('自定义 API 返回了空内容');
+  const parsed = parseGeneratedJson(String(raw));
+  if (!parsed.html || typeof parsed.html !== 'string') throw new Error('模型没有返回有效的 html 字段');
+  return { title: String(parsed.title || `第 ${pageNumber} 页`), html: parsed.html };
+}
+
+function parseGeneratedJson(raw) {
+  let text = raw.trim();
+  if (text.startsWith('```')) text = text.replace(/^```(?:json)?\s*/i, '').replace(/```$/, '').trim();
+  try { return JSON.parse(text); } catch (e) {}
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  if (start >= 0 && end > start) return JSON.parse(text.slice(start, end + 1));
+  throw new Error('模型输出不是有效 JSON');
+}
+
+function sanitizeHtml(html) {
+  const parsed = new DOMParser().parseFromString(String(html), 'text/html');
+  parsed.querySelectorAll('script,style,iframe,object,embed,link,meta,form,input,button,textarea,select').forEach(el => el.remove());
+  const allowedTags = new Set(['h3','h4','h5','p','ul','ol','li','strong','em','b','i','span','div','br','hr','sub','sup','code','pre','blockquote','table','thead','tbody','tfoot','tr','th','td','caption','colgroup','col','a','img','details','summary']);
+  const allowedAttrs = new Set(['class','colspan','rowspan','scope','align','valign','href','src','alt','title']);
+  [...parsed.body.querySelectorAll('*')].forEach(el => {
+    const tag = el.tagName.toLowerCase();
+    if (!allowedTags.has(tag)) {
+      el.replaceWith(...el.childNodes);
+      return;
+    }
+    [...el.attributes].forEach(attr => {
+      const name = attr.name.toLowerCase();
+      if (!allowedAttrs.has(name)) el.removeAttribute(attr.name);
+    });
+    if (el.hasAttribute('href') && !/^https?:\/\//i.test(el.getAttribute('href') || '')) el.removeAttribute('href');
+    if (el.hasAttribute('src') && !/^data:image\/(png|jpeg|webp);base64,/i.test(el.getAttribute('src') || '')) el.removeAttribute('src');
+  });
+  parsed.querySelectorAll('table').forEach(table => {
+    if (!table.parentElement || !table.parentElement.classList.contains('table-scroll')) {
+      const wrapper = parsed.createElement('div');
+      wrapper.className = 'table-scroll';
+      table.parentNode.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+    }
+  });
+  return parsed.body.innerHTML;
+}
+
+function renderWebPage(title, html) {
+  const root = document.createElement('div');
+  root.className = 'web-page';
+  const heading = document.createElement('h2');
+  heading.textContent = title;
+  root.appendChild(heading);
+  const body = document.createElement('div');
+  body.innerHTML = html;
+  root.appendChild(body);
+  $('translation-content').replaceChildren(root);
 }
 
 async function translateText(text) {
@@ -345,6 +506,7 @@ function syncSettingsForm() {
   $('custom-base-url').value = settings.custom.baseUrl;
   $('custom-api-key').value = settings.custom.apiKey;
   $('custom-model').value = settings.custom.model;
+  $('custom-vision').checked = settings.vision;
   $('custom-fields').hidden = settings.provider !== 'custom';
 }
 
@@ -360,6 +522,7 @@ function closeSettings() {
 function saveSettingsFromForm() {
   settings = {
     provider: $('provider-select').value === 'custom' ? 'custom' : 'free',
+    vision: $('custom-vision').checked,
     custom: {
       baseUrl: $('custom-base-url').value.trim(),
       apiKey: $('custom-api-key').value.trim(),

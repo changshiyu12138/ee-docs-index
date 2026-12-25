@@ -39,6 +39,12 @@
       <option value="1.75">175%</option>
     </select>
   </label>
+  <label class="reader-zoom">模式
+    <select id="reader-mode">
+      <option value="translate">对照翻译</option>
+      <option value="web">AI 网页翻译</option>
+    </select>
+  </label>
   <label class="reader-check"><input type="checkbox" id="auto-translate" checked> 自动翻译</label>
   <label class="reader-check"><input type="checkbox" id="show-original"> 右侧显示原文</label>
   <button type="button" id="translate-page" class="reader-primary">翻译本页</button>
@@ -80,6 +86,7 @@
         <label class="reader-field">模型
           <input id="custom-model" type="text" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
         </label>
+        <label class="reader-check"><input type="checkbox" id="custom-vision"> 发送页面图像（仅视觉模型）</label>
         <p class="reader-help">API Key 只保存在当前浏览器的 localStorage 中，并直接请求你填写的接口。若接口不允许浏览器跨域，请改用支持 CORS 的服务。</p>
       </div>
       <p class="reader-help">免费方式会自动按顺序尝试多个无需 Key 的翻译接口；遇到额度或网络限制时，可切换到自定义大模型。</p>
