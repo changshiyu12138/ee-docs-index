@@ -63,6 +63,7 @@ async function initReader() {
     showMessage('PDF 服务尚未配置', '请先部署 Cloudflare Worker。');
     return;
   }
+  let bundledLoaded = false;
   try {
     const res = await fetch(`${WORKER}/api/pdf?id=${encodeURIComponent(doc.id)}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(await responseError(res));
@@ -71,16 +72,19 @@ async function initReader() {
     buildCards();
     buildNav();
     await renderAllSources();
-    restoreCachedPages();
-    task = window.EEIdxTranslator.getTask(doc.id);
-    if (!task && configured()) task = window.EEIdxTranslator.createTask(doc.id);
-    if (task) task = window.EEIdxTranslator.updateTask(doc.id, { totalPages: pdfDoc.numPages });
-    updateProgress();
-    if (configured()) {
-      if (!task || task.status !== 'completed') await startTask();
-    } else {
-      showMessage('请先配置翻译模型 API', '点击右上角「翻译设置」，填写 Base URL、API Key 和模型后，后台翻译会自动开始。');
+    bundledLoaded = await loadBundledTranslation();
+    if (!bundledLoaded) {
+      restoreCachedPages();
+      task = window.EEIdxTranslator.getTask(doc.id);
+      if (!task && configured()) task = window.EEIdxTranslator.createTask(doc.id);
+      if (task) task = window.EEIdxTranslator.updateTask(doc.id, { totalPages: pdfDoc.numPages });
       updateProgress();
+      if (configured()) {
+        if (!task || task.status !== 'completed') await startTask();
+      } else {
+        showMessage('请先配置翻译模型 API', '点击右上角「翻译设置」，填写 Base URL、API Key 和模型后，后台翻译会自动开始。');
+        updateProgress();
+      }
     }
   } catch (e) {
     showMessage('PDF 加载失败', e.message);
@@ -88,13 +92,48 @@ async function initReader() {
 
   window.addEventListener('eeidx:translator-settings-change', () => {
     settings = window.EEIdxTranslator.getSettings();
-    if (pdfDoc && configured() && !running) startTask();
+    if (pdfDoc && configured() && !running && (!task || task.source !== 'bundled')) startTask();
   });
   $('retry-failed').addEventListener('click', () => {
     if (!task) return;
     task = window.EEIdxTranslator.updateTask(doc.id, { status: 'queued', failed: [] });
     startTask();
   });
+}
+
+async function loadBundledTranslation() {
+  try {
+    const res = await fetch(`data/bilingual/${encodeURIComponent(doc.id)}.json?v=ai-1`, { cache: 'no-cache' });
+    if (!res.ok) return false;
+    const data = await res.json();
+    if (!data || data.id !== doc.id || !Array.isArray(data.pages) || data.pages.length !== pdfDoc.numPages) return false;
+    const pages = new Map(data.pages.map(item => [Number(item.page), item]));
+    for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+      const item = pages.get(pageNo);
+      if (!item || typeof item.html !== 'string' || !item.html.trim()) return false;
+    }
+    for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+      const item = pages.get(pageNo);
+      const safeHtml = sanitizeHtml(item.html);
+      renderWebPage(pageNo, String(item.title || `第 ${pageNo} 页`), safeHtml);
+      const key = cacheKey(pageNo, pageTexts.get(pageNo) || '');
+      cache[key] = { title: item.title || `第 ${pageNo} 页`, html: safeHtml, provider: 'ai-bundled', updatedAt: new Date().toISOString() };
+    }
+    saveCache();
+    task = window.EEIdxTranslator.updateTask(doc.id, {
+      status: 'completed',
+      source: 'bundled',
+      model: 'ai-bundled',
+      vision: false,
+      totalPages: pdfDoc.numPages,
+      completed: Array.from({ length: pdfDoc.numPages }, (_, i) => i + 1),
+      failed: []
+    });
+    updateProgress();
+    return true;
+  } catch (e) {
+    return false;
+  }
 }
 
 async function responseError(res) {
@@ -329,7 +368,7 @@ function parseGeneratedJson(raw) {
 function sanitizeHtml(html) {
   const parsed = new DOMParser().parseFromString(String(html), 'text/html');
   parsed.querySelectorAll('script,style,iframe,object,embed,link,meta,form,input,button,textarea,select').forEach(el => el.remove());
-  const allowedTags = new Set(['h3','h4','h5','p','ul','ol','li','strong','em','b','i','span','div','br','hr','sub','sup','code','pre','blockquote','table','thead','tbody','tfoot','tr','th','td','caption','colgroup','col','a','img','details','summary']);
+  const allowedTags = new Set(['h1','h2','h3','h4','h5','header','figure','figcaption','p','ul','ol','li','strong','em','b','i','span','div','br','hr','sub','sup','code','pre','blockquote','table','thead','tbody','tfoot','tr','th','td','caption','colgroup','col','a','img','details','summary']);
   const allowedAttrs = new Set(['class','colspan','rowspan','scope','align','valign','href','src','alt','title']);
   [...parsed.body.querySelectorAll('*')].forEach(el => {
     const tag = el.tagName.toLowerCase();
@@ -382,7 +421,7 @@ function updateProgress() {
     $('task-status').textContent = configured() ? '等待启动' : '需要配置模型';
     return;
   }
-  if (task.status === 'completed') $('task-status').textContent = '翻译完成';
+  if (task.status === 'completed') $('task-status').textContent = task.source === 'bundled' ? '内置 AI 译文' : '翻译完成';
   else if (task.status === 'failed') $('task-status').textContent = failed ? `失败 ${failed} 页` : '任务已停止';
   else if (task.status === 'running') $('task-status').textContent = `后台翻译中 ${completed}/${total}`;
   else $('task-status').textContent = '任务排队中';

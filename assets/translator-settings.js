@@ -4,8 +4,11 @@
 
   const SETTINGS_KEY = 'eeidx.translator.settings.v1';
   const TASK_PREFIX = 'eeidx.translate.task.';
+  const BUNDLED_DOCS = new Set(['SLYT799', 'SLYT638', 'SLYT614', 'SLYT740', 'MT-092']);
   let modal = null;
   let modelOptions = [];
+  const taskWindows = new Map();
+  const notifiedTasks = new Set();
 
   function defaults() {
     return { baseUrl: '', apiKey: '', model: '', vision: false };
@@ -81,7 +84,7 @@
     return saveTask(task);
   }
 
-  function toast(message, type) {
+  function toast(message, type, action) {
     let box = document.getElementById('global-toasts');
     if (!box) {
       box = document.createElement('div');
@@ -92,9 +95,17 @@
     const item = document.createElement('div');
     item.className = 'global-toast ' + (type || 'success');
     item.setAttribute('role', 'status');
-    item.textContent = message;
+    const text = document.createElement('span');
+    text.textContent = message;
+    item.appendChild(text);
+    if (action && action.href) {
+      const link = document.createElement('a');
+      link.href = action.href;
+      link.textContent = action.label || '打开';
+      item.appendChild(link);
+    }
     box.appendChild(item);
-    setTimeout(() => item.remove(), 3600);
+    setTimeout(() => item.remove(), action ? 8000 : 3600);
   }
 
   function apiRoot(value) {
@@ -324,7 +335,7 @@
     const start = e.target.closest('[data-bilingual-start]');
     if (!start) return;
     e.preventDefault();
-    if (!isConfigured()) {
+    if (!isConfigured() && !BUNDLED_DOCS.has(start.dataset.bilingualStart)) {
       toast('请先配置翻译模型 API', 'error');
       openSettings();
       return;
@@ -332,8 +343,24 @@
     const id = start.dataset.bilingualStart;
     const task = createTask(id);
     if (!task) return;
-    toast(task.status === 'completed' ? '翻译已完成，直接打开阅读器' : '翻译任务已启动，正在后台处理', 'success');
-    setTimeout(() => { window.location.href = start.href; }, 900);
+    if (task.status === 'completed') {
+      toast('翻译已完成', 'success', { href: start.href, label: '打开阅读' });
+      return;
+    }
+    const existing = taskWindows.get(id);
+    if (existing && !existing.closed) {
+      existing.focus();
+      toast('翻译任务正在后台进行', 'success');
+      return;
+    }
+    const reader = window.open(start.href, '_blank');
+    if (reader) {
+      taskWindows.set(id, reader);
+      try { reader.blur(); window.focus(); } catch (e) {}
+      toast('翻译任务已启动，正在后台处理', 'success');
+    } else {
+      toast('无法打开后台标签页，请允许浏览器弹窗', 'error');
+    }
   });
 
   document.addEventListener('keydown', e => {
@@ -341,6 +368,22 @@
     const list = modal.querySelector('#translator-model-list');
     if (list && !list.hidden) { hideModelList(); return; }
     closeSettings();
+  });
+
+  window.addEventListener('storage', e => {
+    if (!e.key || !e.key.startsWith(TASK_PREFIX) || !e.newValue) return;
+    let task;
+    try { task = JSON.parse(e.newValue); } catch (err) { return; }
+    if (!task || !task.id) return;
+    if (task.status === 'completed' && !notifiedTasks.has(task.id)) {
+      notifiedTasks.add(task.id);
+      toast(`翻译完成：${task.id}`, 'success', { href: `reader.html?id=${encodeURIComponent(task.id)}`, label: '打开阅读' });
+    } else if (task.status === 'failed' && !notifiedTasks.has(task.id)) {
+      notifiedTasks.add(task.id);
+      toast(`翻译失败：${task.id}`, 'error', { href: `reader.html?id=${encodeURIComponent(task.id)}`, label: '查看原因' });
+    } else if (task.status === 'queued' || task.status === 'running') {
+      notifiedTasks.delete(task.id);
+    }
   });
 
   window.EEIdxTranslator = {

@@ -1,0 +1,22 @@
+{
+  "id": "SLYT799",
+  "titleZh": "图像传感器电平转换选型指南",
+  "provider": "ai",
+  "pages": [
+    {
+      "page": 1,
+      "title": "图像传感器电平转换选型指南",
+      "html": "<p>ti.com/voltage-level-translation</p><h1>图像传感器电平转换选型指南</h1><p>自动方向检测 • 方向控制 • 应用特定</p>"
+    },
+    {
+      "page": 2,
+      "title": "器件系列概览与接口选型",
+      "html": "<h2>器件系列概览</h2><table><thead><tr><th>系列</th><th>AXC</th><th>AVC</th><th>LVC</th><th>LSF</th><th>TXB</th><th>TXS</th><th>AUP</th><th>LV1T</th></tr></thead><tbody><tr><th>类别</th><td colspan='3'>方向控制型</td><td colspan='4'>自动双向型</td><td>单向型</td></tr><tr><th>支持的接口</th><td colspan='3'>推挽</td><td>开漏或推挽</td><td>推挽</td><td>开漏</td><td colspan='2'>推挽</td></tr><tr><th>V<sub>CC</sub>（V）</th><td>0.65 – 3.6</td><td>1.2 – 3.6</td><td>1.65 – 5.5</td><td>0.9 – 5.5</td><td>1.2 – 5.5</td><td>1.2 – 5.5</td><td>0.9 – 3.6</td><td>1.65 – 5.5</td></tr><tr><th>驱动强度（mA）</th><td>12</td><td>12</td><td>32</td><td>—</td><td>0.02</td><td>0.02</td><td>4</td><td>8</td></tr><tr><th>最大数据速率（Mbps）</th><td>380</td><td>340</td><td>300</td><td>200</td><td>140</td><td>100</td><td>380</td><td>100</td></tr><tr><th>最大位数</th><td>8</td><td>32</td><td>16</td><td>8</td><td>8</td><td>8</td><td>1</td><td>1</td></tr></tbody></table><h2>按接口选型</h2><table><thead><tr><th>接口</th><th>2 通道</th><th>4 通道</th><th>6 通道</th><th>8 通道</th><th>16 通道</th></tr></thead><tbody><tr><th>SPI</th><td>—</td><td>SN74AXC4T774<br>TXB0104</td><td>—</td><td>SN74AXC8T245</td><td>SN74AVC16T245</td></tr><tr><th>UART</th><td>—</td><td>SN74AXC4T774<br>SN74AXC4T245<br>TXB0104</td><td>—</td><td>SN74AVC8T245<br>SN74AXC8T245</td><td>SN74AVC16T245</td></tr><tr><th>JTAG</th><td>SN74AXC2T245</td><td>SN74AXC4T774<br>SN74AXC4T245<br>TXB0104</td><td>—</td><td>SN74AXC8T245</td><td>SN74AVC16T245</td></tr><tr><th>I<sup>2</sup>S</th><td>—</td><td>TXB0104<br>SN74AXC4T245<br>SN74AXC4T774</td><td>SN74AVC6T622</td><td>SN74AXC8T245</td><td>SN74AVC16T245</td></tr><tr><th>I<sup>2</sup>C</th><td>TXS0102<br>LSF0102</td><td>TXS0104E<br>LSF0204</td><td>—</td><td>TXS0108E<br>LSF0108</td><td>—</td></tr><tr><th>MDIO</th><td>TXS0102<br>LSF0102</td><td>TXS0104E<br>LSF0204</td><td>—</td><td>TXS0108E<br>LSF0108</td><td>—</td></tr><tr><th>SMBus</th><td>TXS0102<br>LSF0102</td><td>TXS0104E<br>LSF0204</td><td>—</td><td>TXS0108E<br>LSF0108</td><td>—</td></tr><tr><th>RMII/RGMII</th><td>—</td><td>—</td><td>TXB0106</td><td>SN74AXC8T245<br>SN74AXCH8T245</td><td>SN74AVC16T245</td></tr><tr><th>Quad-SPI</th><td>—</td><td>—</td><td>TXB0106</td><td>—</td><td>—</td></tr><tr><th>SDIO</th><td>—</td><td>LSF0204<br>TXS0206</td><td>—</td><td>LSF0108</td><td>—</td></tr></tbody></table><p>© 2020 Texas Instruments Incorporated SLYT799</p><p>平台条带是 Texas Instruments 的商标。所有其他商标均归其各自所有者所有。</p><p><strong>重要声明：</strong>本文所述 Texas Instruments Incorporated 及其子公司的产品和服务，按 TI 的标准销售条款和条件销售。建议客户在订购前获取有关 TI 产品和服务的最新、完整信息。对于应用协助、客户应用或产品设计、软件性能或专利侵权，TI 不承担任何责任。发布有关任何其他公司产品或服务的信息，不构成 TI 对该等产品或服务的批准、保证或认可。</p><h2>通过电平转换实现图像传感器与处理器接口</h2><p>图像传感技术正被集成到当今众多应用中，以实现视频录制、图像扫描、机器视觉和占用检测等。图像传感与软件的结合，使得在任何应用中添加图像传感器都成为值得考虑的选择，从而实现不同的应用使用模式。</p><p>鉴于当今市场上有众多不同的图像传感器，设计人员需要灵活地为应用需求选择正确的图像传感器。电平转换器件使系统设计人员能够为应用选择最佳的图像传感器，而不必担心由于可能出现的电压不匹配而影响传感器与系统其余部分的接口。考虑到接口和电压电平组合种类繁多，使用简单的电平移位器件即可实现最佳传感器选择。下表根据需要转换的接口和电压电平提供了一个简单的选型指南。</p><p>如需更多信息，请访问 www.ti.com/translation 。</p><ul><li>SPI</li><li>I<sup>2</sup>C</li><li>UART</li><li>GPIO</li><li>SDIO</li><li>I<sup>2</sup>S</li></ul><div><p>IP 摄像机传感器</p><p>控制器接口</p><p>视频会议传感器</p><p>视频门铃传感器</p><p>传感器接口</p><p>数据控制</p></div>"
+    },
+    {
+      "page": 3,
+      "title": "重要声明与免责声明",
+      "html": "<h2>重要声明与免责声明</h2><p>TI 按“原样”并提供技术及可靠性数据（包括数据表）、设计资源（包括参考设计）、应用或其他设计建议、网络工具、安全信息及其他资源，且这些资源存在所有故障；TI 不提供任何明示或默示保证，包括但不限于任何有关适销性、特定用途适用性或第三方知识产权不侵权的默示保证。</p><p>这些资源面向使用 TI 产品进行设计的熟练开发人员。您应独自负责：(1) 为您的应用选择合适的 TI 产品；(2) 设计、验证和测试您的应用；(3) 确保您的应用符合适用标准以及任何其他安全、安保或其他要求。这些资源可能会在不另行通知的情况下变更。TI 仅授予您为开发使用资源中所述 TI 产品的应用而使用这些资源的许可。禁止以其他方式复制和展示这些资源。TI 不授予任何其他 TI 知识产权或任何第三方知识产权许可。对于因您使用这些资源而产生的任何索赔、损害、成本、损失和责任，TI 不承担责任，且您应就上述事项使 TI 及其代表免受损害。</p><p>TI 的产品受 TI 的销售条款（www.ti.com/legal/termsofsale.html）或 ti.com 上提供的其他适用条款，或随此类 TI 产品一并提供的其他适用条款约束。TI 提供这些资源不会扩大或以其他方式改变适用于 TI 产品的保证或保证免责声明。</p><p>邮寄地址：Texas Instruments，邮政信箱 655303，德克萨斯州达拉斯市 75265</p><p>版权所有 © 2020，Texas Instruments Incorporated</p>"
+    }
+  ]
+}
