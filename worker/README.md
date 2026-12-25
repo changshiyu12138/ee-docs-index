@@ -51,6 +51,7 @@ window.EEIDX_SYNC_CONFIG = {
 ## 中英对照阅读路由
 
 - `GET /api/pdf?id=SLYT799`：白名单 PDF 代理，仅支持 `src/bilingual-config.js` 中的 5 篇文档。
+- `GET /api/pdf?id=...&url=...`：按需 PDF 代理，仅允许 TI、ADI、ST、NXP、Renesas、Microchip、Infineon、onsemi、Wolfspeed、ROHM、MPS、Nexperia 的 HTTPS PDF。
 - `POST /api/translate`：旧版免费翻译聚合接口，当前逐页网页阅读器不使用它。
 - 当前阅读器仅使用用户在浏览器中配置的 OpenAI 兼容大模型，API Key 不经过 Worker。
 

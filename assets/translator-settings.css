@@ -40,6 +40,13 @@
 .translator-dialog>footer{display:flex;gap:9px;justify-content:flex-end;padding:14px 22px 20px;border-top:1px solid var(--line)}
 .translator-dialog>footer button{border:1px solid var(--line);background:var(--panel);color:var(--ink-2);border-radius:8px;padding:8px 13px;font:inherit;font-size:12.5px;cursor:pointer}
 .translator-dialog>footer .translator-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.viewer-bilingual-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:flex;align-items:center;gap:7px;padding:5px;border:1px solid var(--line);border-radius:999px;background:var(--panel);box-shadow:0 14px 36px rgba(0,0,0,.2)}
+.viewer-bilingual-fab[hidden]{display:none}
+.viewer-bilingual-main,.viewer-bilingual-cancel{display:inline-flex;align-items:center;justify-content:center;height:32px;border-radius:999px;padding:0 13px;font:inherit;font-size:12.5px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.viewer-bilingual-main{border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:650}
+.viewer-bilingual-cancel{border:1px solid var(--line);background:var(--panel);color:var(--ink-2)}
+.viewer-bilingual-cancel:hover{border-color:var(--danger);color:var(--danger)}
+.viewer-bilingual-cancel[hidden]{display:none}
 .global-toasts{position:fixed;top:16px;right:20px;z-index:1600;display:flex;flex-direction:column;gap:8px;pointer-events:none}
 .global-toast{min-width:220px;max-width:360px;padding:11px 15px;border:1px solid var(--line);border-radius:11px;background:var(--panel);box-shadow:0 14px 36px rgba(0,0,0,.2);color:var(--ink);font-size:12.5px;animation:global-toast-in .22s ease both;pointer-events:auto;display:flex;align-items:center;gap:10px}
 .global-toast a{flex:0 0 auto;margin-left:auto;color:var(--achv-gold,#a87922);font-weight:650;text-decoration:none;white-space:nowrap}
@@ -52,6 +59,7 @@
   .translator-settings-button span{display:none}
   .translator-model-row{flex-wrap:wrap}
   .translator-model-input{flex-basis:100%}
+  .viewer-bilingual-fab{right:12px;bottom:12px}
   .global-toasts{top:12px;right:12px;left:12px}
   .global-toast{max-width:none;min-width:0}
 }

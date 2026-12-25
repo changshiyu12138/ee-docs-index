@@ -65,7 +65,8 @@ async function initReader() {
   }
   let bundledLoaded = false;
   try {
-    const res = await fetch(`${WORKER}/api/pdf?id=${encodeURIComponent(doc.id)}`, { cache: 'no-store' });
+    const pdfSource = doc.previewUrl || doc.url;
+    const res = await fetch(`${WORKER}/api/pdf?id=${encodeURIComponent(doc.id)}&url=${encodeURIComponent(pdfSource)}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(await responseError(res));
     const buffer = await res.arrayBuffer();
     pdfDoc = await pdfjsLib.getDocument({ data: new Uint8Array(buffer), useSystemFonts: true }).promise;
@@ -90,6 +91,15 @@ async function initReader() {
     showMessage('PDF 加载失败', e.message);
   }
 
+  window.addEventListener('eeidx:translation-task-change', e => {
+    if (!e.detail || e.detail.id !== doc.id) return;
+    task = e.detail;
+    if (task.status === 'cancelled') {
+      translationRun++;
+      running = false;
+      updateProgress();
+    }
+  });
   window.addEventListener('eeidx:translator-settings-change', () => {
     settings = window.EEIdxTranslator.getSettings();
     if (pdfDoc && configured() && !running && (!task || task.source !== 'bundled')) startTask();
@@ -246,6 +256,7 @@ async function startTask() {
   updateProgress();
   try {
     for (let pageNo = 1; pageNo <= pdfDoc.numPages; pageNo++) {
+      if (task.status === 'cancelled') return;
       const text = pageTexts.get(pageNo) || '';
       const key = cacheKey(pageNo, text);
       if (task.completed.includes(pageNo) && cache[key] && cache[key].html) {
@@ -255,10 +266,12 @@ async function startTask() {
       if (task.failed.includes(pageNo)) continue;
       await translatePage(pageNo);
     }
+    if (task.status === 'cancelled') return;
     const complete = task.completed.length >= pdfDoc.numPages;
     task = window.EEIdxTranslator.updateTask(doc.id, { status: complete ? 'completed' : 'failed' });
     if (complete) window.EEIdxTranslator.toast('全部页面翻译完成', 'success');
   } catch (e) {
+    if (task.status === 'cancelled') return;
     task = window.EEIdxTranslator.updateTask(doc.id, { status: 'failed' });
     window.EEIdxTranslator.toast('翻译任务中断：' + e.message, 'error');
   } finally {
@@ -286,6 +299,7 @@ async function translatePage(pageNo) {
   }
   try {
     const result = await generateWebPageCustom(original, pageNo);
+    if (task.status === 'cancelled') return;
     const safeHtml = sanitizeHtml(result.html);
     const key = cacheKey(pageNo, original);
     cache[key] = { title: result.title, html: safeHtml, provider: 'custom', updatedAt: new Date().toISOString() };
@@ -298,6 +312,7 @@ async function translatePage(pageNo) {
     setNavState(pageNo, 'done');
     updateProgress();
   } catch (e) {
+    if (task.status === 'cancelled') return;
     article.innerHTML = `<div class="page-state error"><span>翻译失败：${escapeHtml(e.message)}</span></div>`;
     title.textContent = '翻译失败';
     task = window.EEIdxTranslator.updateTask(doc.id, { failed: [...new Set([...task.failed, pageNo])] });
@@ -420,6 +435,7 @@ function updateProgress() {
     return;
   }
   if (task.status === 'completed') $('task-status').textContent = task.source === 'bundled' ? '内置 AI 译文' : '翻译完成';
+  else if (task.status === 'cancelled') $('task-status').textContent = '已取消';
   else if (task.status === 'failed') $('task-status').textContent = failed ? `失败 ${failed} 页` : '任务已停止';
   else if (task.status === 'running') $('task-status').textContent = `后台翻译中 ${completed}/${total}`;
   else $('task-status').textContent = '任务排队中';

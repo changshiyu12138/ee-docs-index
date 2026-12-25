@@ -84,6 +84,52 @@
     return saveTask(task);
   }
 
+  function cancelTask(id) {
+    const task = getTask(id);
+    if (!task) return null;
+    const win = taskWindows.get(id);
+    if (win && !win.closed) win.close();
+    taskWindows.delete(id);
+    notifiedTasks.delete(id);
+    return updateTask(id, { status: 'cancelled', failed: [] });
+  }
+
+  function syncBilingualControls() {
+    document.querySelectorAll('[data-bilingual-control]').forEach(el => {
+      const id = el.dataset.bilingualControl;
+      const task = getTask(id);
+      const bundled = el.dataset.bundled === 'true';
+      const main = el.querySelector('[data-bilingual-main]');
+      const cancel = el.querySelector('[data-bilingual-cancel]');
+      if (!main) return;
+      let text = '中英对照';
+      if (bundled) text = task && task.status === 'completed' ? '查看译文' : '加载译文';
+      else if (task) {
+        if (task.status === 'queued' || task.status === 'running') text = '翻译中';
+        else if (task.status === 'completed') text = '查看译文';
+        else if (task.status === 'failed') text = '重试翻译';
+        else if (task.status === 'cancelled') text = '重新翻译';
+      }
+      main.textContent = text;
+      if (cancel) cancel.hidden = !(task && (task.status === 'queued' || task.status === 'running'));
+    });
+  }
+
+  function mountBilingualControl(container, id, href, bundled) {
+    if (!container) return;
+    container.dataset.bilingualControl = id;
+    container.dataset.bundled = bundled ? 'true' : 'false';
+    container.hidden = false;
+    container.innerHTML = `
+      <a class="viewer-bilingual-main" data-bilingual-main data-bilingual-start="${escapeAttr(id)}" href="${escapeAttr(href || '')}">中英对照</a>
+      <button type="button" class="viewer-bilingual-cancel" data-bilingual-cancel="${escapeAttr(id)}" hidden>取消翻译</button>`;
+    syncBilingualControls();
+  }
+
+  function escapeAttr(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
   function toast(message, type, action) {
     let box = document.getElementById('global-toasts');
     if (!box) {
@@ -332,6 +378,12 @@
   document.addEventListener('click', e => {
     if (modal && !modal.hidden && !e.target.closest('.translator-model-input') && !e.target.closest('.translator-model-list')) hideModelList();
     if (e.target.closest('[data-translator-settings]')) openSettings();
+    const cancel = e.target.closest('[data-bilingual-cancel]');
+    if (cancel) {
+      cancelTask(cancel.dataset.bilingualCancel);
+      toast('已取消翻译', 'success');
+      return;
+    }
     const start = e.target.closest('[data-bilingual-start]');
     if (!start) return;
     e.preventDefault();
@@ -370,11 +422,15 @@
     closeSettings();
   });
 
+  window.addEventListener('eeidx:translation-task-change', syncBilingualControls);
+  syncBilingualControls();
+
   window.addEventListener('storage', e => {
     if (!e.key || !e.key.startsWith(TASK_PREFIX) || !e.newValue) return;
     let task;
     try { task = JSON.parse(e.newValue); } catch (err) { return; }
     if (!task || !task.id) return;
+    syncBilingualControls();
     if (task.status === 'completed' && !notifiedTasks.has(task.id)) {
       notifiedTasks.add(task.id);
       toast(`翻译完成：${task.id}`, 'success', { href: `reader.html?id=${encodeURIComponent(task.id)}`, label: '打开阅读' });
@@ -395,6 +451,9 @@
     toast,
     getTask,
     createTask,
-    updateTask
+    updateTask,
+    cancelTask,
+    mountBilingualControl,
+    syncBilingualControls
   };
 })();

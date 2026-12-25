@@ -2,6 +2,20 @@ import { BILINGUAL_DOCS } from './bilingual-config.js';
 
 const MAX_TRANSLATE_CHARS = 12000;
 const MAX_PDF_BYTES = 20 * 1024 * 1024;
+const ALLOWED_PDF_HOSTS = [
+  'ti.com', 'analog.com', 'st.com', 'nxp.com', 'renesas.com', 'microchip.com',
+  'infineon.com', 'onsemi.com', 'wolfspeed.com', 'rohm.com', 'monolithicpower.com', 'nexperia.com'
+];
+
+function safePdfUrl(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== 'https:') return null;
+    if (!ALLOWED_PDF_HOSTS.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) return null;
+    if (!url.pathname.toLowerCase().endsWith('.pdf')) return null;
+    return url.toString();
+  } catch (e) { return null; }
+}
 
 function cors(env) {
   return {
@@ -126,7 +140,7 @@ async function translateFree(text, env) {
 
 async function handlePdf(request, env, url) {
   const id = url.searchParams.get('id') || '';
-  const upstreamUrl = BILINGUAL_DOCS[id];
+  const upstreamUrl = BILINGUAL_DOCS[id] || safePdfUrl(url.searchParams.get('url'));
   if (!upstreamUrl) return json({ message: 'Document is not enabled for bilingual reading' }, 404, env);
 
   try {

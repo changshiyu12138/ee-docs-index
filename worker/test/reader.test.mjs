@@ -32,6 +32,36 @@ test('pdf proxy returns a valid PDF with CORS and cache headers', async () => {
   }
 });
 
+test('pdf proxy accepts validated vendor PDF URLs for on-demand translation', async () => {
+  const originalFetch = globalThis.fetch;
+  let requested = '';
+  globalThis.fetch = async url => {
+    requested = String(url);
+    return new Response(new TextEncoder().encode('%PDF-1.4\n%%EOF'), { status: 200 });
+  };
+  try {
+    const target = encodeURIComponent('https://www.ti.com/lit/an/slyt499/slyt499.pdf');
+    const res = await worker.fetch(request(`/api/pdf?id=SLYT499&url=${target}`), env);
+    assert.equal(res.status, 200);
+    assert.equal(requested, 'https://www.ti.com/lit/an/slyt499/slyt499.pdf');
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test('pdf proxy rejects disallowed hosts and non-PDF URLs', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error('fetch should not be called'); };
+  try {
+    const badHost = encodeURIComponent('https://example.com/file.pdf');
+    const nonPdf = encodeURIComponent('https://www.ti.com/lit/an/slyt499/');
+    assert.equal((await worker.fetch(request(`/api/pdf?id=X&url=${badHost}`), env)).status, 404);
+    assert.equal((await worker.fetch(request(`/api/pdf?id=X&url=${nonPdf}`), env)).status, 404);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test('translation aggregation falls back to MyMemory when Google fails', async () => {
   const originalFetch = globalThis.fetch;
   globalThis.fetch = async url => {

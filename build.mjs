@@ -50,6 +50,15 @@ function docKey(url) {
   }
 }
 
+function pdfSource(doc) {
+  if (doc.gated && !doc.previewUrl) return '';
+  const candidate = [doc.url, doc.previewUrl].find(url => {
+    try { return new URL(url).pathname.toLowerCase().endsWith('.pdf'); }
+    catch (e) { return false; }
+  });
+  return candidate ? candidate.replace(/^http:/i, 'https:') : '';
+}
+
 // --- 读取厂商数据 ---
 const files = fs.existsSync(DATA_DIR)
   ? fs.readdirSync(DATA_DIR).filter(f =>
@@ -109,6 +118,7 @@ for (const f of files) {
     );
     const translationUrl = translationName ? `assets/translations/${translationName}` : '';
     if (translationUrl) translationCount++;
+    const bilingualPdf = d.id ? (BILINGUAL_DOCS[d.id] || pdfSource(d)) : '';
     docs.push({
       vendor: raw.vendor,
       id: d.id || '',
@@ -123,7 +133,7 @@ for (const f of files) {
       gateNote: d.gateNote || '',
       previewUrl: d.previewUrl || '',
       translationUrl,
-      ...(BILINGUAL_DOCS[d.id] ? { bilingualUrl: `reader.html?id=${encodeURIComponent(d.id)}` } : {}),
+      ...(bilingualPdf ? { bilingualUrl: `reader.html?id=${encodeURIComponent(d.id)}`, bundledBilingual: !!BILINGUAL_DOCS[d.id] } : {}),
       digestDepth: d.digestDepth || '',
       pick: null
     });
@@ -179,7 +189,7 @@ const viewerJson = JSON.stringify(viewerPayload).replace(/<\//g, '<\\/');
 const viewerHtml = viewerTpl.replace('__DATA__', () => viewerJson);
 fs.writeFileSync(path.join(DIR, 'viewer.html'), viewerHtml, 'utf8');
 
-const readerDocs = docs.filter(d => d.bilingualUrl);
+const readerDocs = docs.filter(d => d.bilingualUrl).map(({ digest, ...rest }) => rest);
 const readerPayload = { builtAt, vendors, docs: readerDocs };
 const readerTpl = fs.readFileSync(path.join(DIR, 'reader-template.html'), 'utf8');
 const readerJson = JSON.stringify(readerPayload).replace(/<\//g, '<\\/');
