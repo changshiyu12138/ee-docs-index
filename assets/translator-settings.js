@@ -5,6 +5,7 @@
   const SETTINGS_KEY = 'eeidx.translator.settings.v1';
   const TASK_PREFIX = 'eeidx.translate.task.';
   let modal = null;
+  let modelOptions = [];
 
   function defaults() {
     return { baseUrl: '', apiKey: '', model: '', vision: false };
@@ -138,14 +139,10 @@
       const list = Array.isArray(data.data) ? data.data : Array.isArray(data.models) ? data.models : [];
       const ids = list.map(item => typeof item === 'string' ? item : item && item.id).filter(Boolean);
       if (!ids.length) throw new Error('接口没有返回可用模型');
-      const options = modal.querySelector('#translator-model-options');
-      options.innerHTML = '';
-      ids.forEach(id => {
-        const option = document.createElement('option');
-        option.value = id;
-        options.appendChild(option);
-      });
+      modelOptions = ids;
       if (!current.model) modal.querySelector('#translator-model').value = ids[0];
+      renderModelList('');
+      hideModelList();
       setModelStatus(`已获取 ${ids.length} 个模型`, 'success');
       toast(`模型列表已更新：${ids.length} 个`, 'success');
     } catch (e) {
@@ -195,6 +192,49 @@
     }
   }
 
+  function renderModelList(filter) {
+    const list = modal.querySelector('#translator-model-list');
+    const query = String(filter || '').toLowerCase();
+    const matches = modelOptions.filter(id => !query || id.toLowerCase().includes(query));
+    list.innerHTML = '';
+    if (!modelOptions.length) {
+      const empty = document.createElement('div');
+      empty.className = 'translator-model-empty';
+      empty.textContent = '请先点击「获取模型」';
+      list.appendChild(empty);
+    } else if (!matches.length) {
+      const empty = document.createElement('div');
+      empty.className = 'translator-model-empty';
+      empty.textContent = '没有匹配的模型';
+      list.appendChild(empty);
+    } else {
+      matches.forEach(id => {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'translator-model-option';
+        item.textContent = id;
+        item.addEventListener('click', () => {
+          modal.querySelector('#translator-model').value = id;
+          hideModelList();
+          setModelStatus(`已选择模型：${id}`, 'success');
+        });
+        list.appendChild(item);
+      });
+    }
+    list.hidden = false;
+  }
+
+  function toggleModelList() {
+    const list = modal.querySelector('#translator-model-list');
+    if (list.hidden) renderModelList('');
+    else hideModelList();
+  }
+
+  function hideModelList() {
+    const list = modal.querySelector('#translator-model-list');
+    if (list) list.hidden = true;
+  }
+
   function ensureModal() {
     if (modal) return modal;
     modal = document.createElement('div');
@@ -218,11 +258,14 @@
           <div class="translator-field">
             <span>模型</span>
             <div class="translator-model-row">
-              <input id="translator-model" type="text" list="translator-model-options" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
+              <div class="translator-model-input">
+                <input id="translator-model" type="text" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
+                <button type="button" data-translator-toggle-models aria-label="展开模型列表">▾</button>
+              </div>
               <button type="button" data-translator-fetch-models>获取模型</button>
               <button type="button" data-translator-test-model>测试模型</button>
             </div>
-            <datalist id="translator-model-options"></datalist>
+            <div id="translator-model-list" class="translator-model-list" hidden></div>
             <div id="translator-model-status" class="translator-model-status"></div>
           </div>
           <label class="translator-check"><input id="translator-vision" type="checkbox"> 发送页面图像（仅视觉模型）</label>
@@ -236,6 +279,7 @@
     document.body.appendChild(modal);
     modal.addEventListener('click', e => {
       if (e.target.closest('[data-translator-close]')) closeSettings();
+      if (e.target.closest('[data-translator-toggle-models]')) toggleModelList();
       if (e.target.closest('[data-translator-fetch-models]')) fetchModels();
       if (e.target.closest('[data-translator-test-model]')) testModel();
       if (e.target.closest('[data-translator-save]')) {
@@ -253,6 +297,9 @@
         toast('翻译模型已保存', 'success');
       }
     });
+    modal.addEventListener('input', e => {
+      if (e.target.id === 'translator-model' && modelOptions.length) renderModelList(e.target.value);
+    });
     return modal;
   }
 
@@ -264,6 +311,7 @@
     m.querySelector('#translator-model').value = settings.model;
     m.querySelector('#translator-vision').checked = settings.vision;
     setModelStatus('');
+    hideModelList();
     m.hidden = false;
     setTimeout(() => m.querySelector('#translator-base-url').focus(), 30);
   }
@@ -271,6 +319,7 @@
   function closeSettings() { if (modal) modal.hidden = true; }
 
   document.addEventListener('click', e => {
+    if (modal && !modal.hidden && !e.target.closest('.translator-model-input') && !e.target.closest('.translator-model-list')) hideModelList();
     if (e.target.closest('[data-translator-settings]')) openSettings();
     const start = e.target.closest('[data-bilingual-start]');
     if (!start) return;
@@ -288,7 +337,10 @@
   });
 
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && modal && !modal.hidden) closeSettings();
+    if (e.key !== 'Escape' || !modal || modal.hidden) return;
+    const list = modal.querySelector('#translator-model-list');
+    if (list && !list.hidden) { hideModelList(); return; }
+    closeSettings();
   });
 
   window.EEIdxTranslator = {
