@@ -235,7 +235,7 @@
       </div>`;
     document.body.appendChild(modal);
     modal.addEventListener('click', e => {
-      if (e.target === modal || e.target.closest('[data-translator-close]')) closeSettings();
+      if (e.target.closest('[data-translator-close]')) closeSettings();
       if (e.target.closest('[data-translator-fetch-models]')) fetchModels();
       if (e.target.closest('[data-translator-test-model]')) testModel();
       if (e.target.closest('[data-translator-save]')) {
