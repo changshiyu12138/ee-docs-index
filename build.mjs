@@ -19,9 +19,18 @@ const COLORS = {
   onsemi: '#e36c0a',
   Wolfspeed: '#582c83',
   ROHM: '#d7092f',
-  MPS: '#0b5cab'
+  MPS: '#0b5cab',
+  'Cirrus Logic': '#006b54',
+  'Silicon Labs': '#0076a8',
+  'TE Connectivity': '#0072ce',
+  Molex: '#e31b23',
+  'AMD Xilinx': '#c8102e',
+  'Intel Altera': '#0068b5',
+  TDK: '#c7000b',
+  Murata: '#c8102e',
+  Vishay: '#005eb8'
 };
-const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS'];
+const ORDER = ['TI', 'Nexperia', 'ADI', 'ST', 'NXP', 'Renesas', 'Microchip', 'Infineon', 'onsemi', 'Wolfspeed', 'ROHM', 'MPS', 'Cirrus Logic', 'Silicon Labs', 'TE Connectivity', 'Molex', 'AMD Xilinx', 'Intel Altera', 'TDK', 'Murata', 'Vishay'];
 const VENDOR_META = {
   TI: { short: 'TI', logo: 'assets/vendors/ti.jpg' },
   Nexperia: { short: 'N', logo: 'assets/vendors/nexperia.png', logoSize: 40 },
@@ -34,7 +43,16 @@ const VENDOR_META = {
   onsemi: { short: 'on', logo: 'assets/vendors/onsemi.png' },
   Wolfspeed: { short: 'W', logo: 'assets/vendors/wolfspeed.png', logoTheme: '#582c83', logoSize: 38 },
   ROHM: { short: 'ROHM', logo: 'assets/vendors/rohm.svg', logoTheme: '#d7092f', logoSize: 38 },
-  MPS: { short: 'MPS', logo: '' }
+  MPS: { short: 'MPS', logo: '' },
+  'Cirrus Logic': { short: 'CL', logo: 'assets/vendors/cirrus-mark.png', logoTheme: '#0b1f33', logoSize: 38 },
+  'Silicon Labs': { short: 'SiLabs', logo: 'assets/vendors/silabs.svg' },
+  'TE Connectivity': { short: 'TE', logo: 'assets/vendors/te-connectivity.png', logoSize: 38 },
+  Molex: { short: 'M', logo: '' },
+  'AMD Xilinx': { short: 'Xilinx', logo: 'assets/vendors/xilinx.svg' },
+  'Intel Altera': { short: 'Altera', logo: 'assets/vendors/altera.svg' },
+  TDK: { short: 'TDK', logo: 'assets/vendors/tdk.svg', logoSize: 38 },
+  Murata: { short: 'Murata', logo: 'assets/vendors/murata.svg', logoSize: 38 },
+  Vishay: { short: 'Vishay', logo: 'assets/vendors/vishay.png' }
 };
 
 // URL 去重时保留 #page= 等文档内定位片段；同一 PDF 的不同章节仍是不同文档。

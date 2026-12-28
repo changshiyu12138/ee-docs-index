@@ -1,0 +1,412 @@
+{
+  "vendor": "Cirrus Logic",
+  "indexName": "Resource Library — Application Note",
+  "indexUrl": "https://www.cirrus.com/resource-library",
+  "indexBoundary": "Official Resource Library filtered to resourceType = Application Note. All 47 entries returned by the official prod_global_search index are included. Datasheets, product abstracts/bulletins, user guides, errata, CAD/models, publications, white papers, Technology Insights articles and other Document Library categories are excluded.",
+  "officialQuery": {
+    "index": "prod_global_search",
+    "filter": "resourceType:\"Application Note\"",
+    "hitsPerPage": 1000,
+    "page": 0,
+    "expectedCount": 47,
+    "returnedCount": 47
+  },
+  "retrievedAt": "2026-12-28T02:52:56.424Z",
+  "itemCount": 47,
+  "items": [
+    {
+      "id": "CL-001",
+      "documentNumber": "WAN_0129",
+      "officialTitle": "Decoupling and Layout Methodology for Wolfson DACs, ADCs and Codecs",
+      "officialIndexOrder": 18,
+      "officialObjectId": "document:7p48JsOqEFjPW7jRn7Nck1",
+      "url": "https://www.cirrus.com/docs/an/decoupling-and-layout-methodology-for-wolfson-dacs-adcs-and-codecs.pdf"
+    },
+    {
+      "id": "CL-002",
+      "documentNumber": "AN263REV1",
+      "officialTitle": "Audio Conversion Systems Noise Calculations and Requirements",
+      "officialIndexOrder": 40,
+      "officialObjectId": "document:5Z19pfj4TjJZ6MJgA1QOly",
+      "url": "https://www.cirrus.com/docs/an/audio-conversion-systems-noise-calculations-and-requirements.pdf"
+    },
+    {
+      "id": "CL-003",
+      "documentNumber": "AN241REV1",
+      "officialTitle": "Analog Input Buffer Architectures",
+      "officialIndexOrder": 42,
+      "officialObjectId": "document:77F5oE6T0Ztd1lCbrotCK0",
+      "url": "https://www.cirrus.com/docs/an/analog-input-buffer-architectures.pdf"
+    },
+    {
+      "id": "CL-004",
+      "documentNumber": "AN48REV2",
+      "officialTitle": "Design Notes for a 2-Pole Filter with Differential Input",
+      "officialIndexOrder": 46,
+      "officialObjectId": "document:4gufZ4QYGenzCwMSTB3izU",
+      "url": "https://www.cirrus.com/docs/an/design-notes-for-a-2-pole-filter-with-differential-input.pdf"
+    },
+    {
+      "id": "CL-005",
+      "documentNumber": "AN331REV1",
+      "officialTitle": "Increasing ADC Dynamic Range with Channel Summation",
+      "officialIndexOrder": 36,
+      "officialObjectId": "document:43lWfmapXFvw0BxZJ5Nl6B",
+      "url": "https://www.cirrus.com/docs/an/increasing-adc-dynamic-range-with-channel-summation.pdf"
+    },
+    {
+      "id": "CL-006",
+      "documentNumber": "AN270REV1",
+      "officialTitle": "Audio A/D Conversion with an Asynchronous Decimation Filter",
+      "officialIndexOrder": 38,
+      "officialObjectId": "document:6Q8Cj9cYDN3H74UqPXJ1Cz",
+      "url": "https://www.cirrus.com/docs/an/audio-a-d-conversion-with-an-asynchronous-decimation-filter.pdf"
+    },
+    {
+      "id": "CL-007",
+      "documentNumber": "AN22REV2",
+      "officialTitle": "Overview of Digital Audio Interface Data Structures",
+      "officialIndexOrder": 47,
+      "officialObjectId": "document:2jwcRtXiAZfGgiVQeRt0h6",
+      "url": "https://www.cirrus.com/docs/an/overview-of-digital-audio-interface-data-structures.pdf"
+    },
+    {
+      "id": "CL-008",
+      "documentNumber": "AN134REV5",
+      "officialTitle": "AES and SPDIF Recommended Transformers",
+      "officialIndexOrder": 39,
+      "officialObjectId": "document:3Fj8c6Yo4m4E6moRKIyNZd",
+      "url": "https://www.cirrus.com/docs/an/aes-and-spdif-recommended-transformers.pdf"
+    },
+    {
+      "id": "CL-009",
+      "documentNumber": "WAN_0209",
+      "officialTitle": "Wolfson Frequency Locked Loop (FLL)",
+      "officialIndexOrder": 31,
+      "officialObjectId": "document:7mtLapJVu3XuhsS7BqPLJh",
+      "url": "https://www.cirrus.com/docs/an/wolfson-frequency-locked-loop-fll.pdf"
+    },
+    {
+      "id": "CL-010",
+      "documentNumber": "WAN_0200",
+      "officialTitle": "Speaker Selection for Class D Output Drivers",
+      "officialIndexOrder": 30,
+      "officialObjectId": "document:VD6ZNcQ9KCqELE49hgOWs",
+      "url": "https://www.cirrus.com/docs/an/speaker-selection-for-class-d-output-drivers.pdf"
+    },
+    {
+      "id": "CL-011",
+      "documentNumber": "WAN_0212",
+      "officialTitle": "Impedance Compensation for Ground Referenced Outputs",
+      "officialIndexOrder": 33,
+      "officialObjectId": "document:5XsALTHZLlvP9SCgGzZcdq",
+      "url": "https://www.cirrus.com/docs/an/impedance-compensation-for-ground-referenced-outputs.pdf"
+    },
+    {
+      "id": "CL-012",
+      "documentNumber": "WAN_0214",
+      "officialTitle": "External Component Requirements for Ground Referenced Outputs",
+      "officialIndexOrder": 34,
+      "officialObjectId": "document:3ZMKSA0MzZtXBDsSgLi5TP",
+      "url": "https://www.cirrus.com/docs/an/external-component-requirements-for-ground-referenced-outputs.pdf"
+    },
+    {
+      "id": "CL-013",
+      "documentNumber": "WAN_0127",
+      "officialTitle": "AC Coupling Capacitor Selection for Wolfson AFE Devices",
+      "officialIndexOrder": 41,
+      "officialObjectId": "document:7dCM0VU64N3MOWcKitz7uK",
+      "url": "https://www.cirrus.com/docs/an/ac-coupling-capacitor-selection-for-wolfson-afe-devices.pdf"
+    },
+    {
+      "id": "CL-014",
+      "documentNumber": "AN0596R2",
+      "officialTitle": "CS530xP Hybrid Gain Control",
+      "officialIndexOrder": 1,
+      "officialObjectId": "document:2nToj1btMyBK8P1R1P4x1l",
+      "url": "https://www.cirrus.com/docs/an/cs530xp-hybrid-gain-control.pdf"
+    },
+    {
+      "id": "CL-015",
+      "documentNumber": "AN0556R1",
+      "officialTitle": "CS530x Input Buffer/Filter Circuits",
+      "officialIndexOrder": 4,
+      "officialObjectId": "document:64HWyZ22eXRFFfySgPns4b",
+      "url": "https://www.cirrus.com/docs/an/cs530x-input-buffer-filter-circuits.pdf"
+    },
+    {
+      "id": "CL-016",
+      "documentNumber": "AN0679R1",
+      "officialTitle": "CS430xx Output Buffer/Filter Circuits",
+      "officialIndexOrder": 3,
+      "officialObjectId": "document:1r9WqSGYEz3wzQ1lktjuHb",
+      "url": "https://www.cirrus.com/docs/an/cs430xx-output-buffer-filter-circuits.pdf"
+    },
+    {
+      "id": "CL-017",
+      "documentNumber": "AN0688R1",
+      "officialTitle": "CS4304P/8P DAC Output Summing Guide",
+      "officialIndexOrder": 2,
+      "officialObjectId": "document:70BqZL1PH5Xn34BOUhhxu2",
+      "url": "https://www.cirrus.com/docs/an/cs4304p-8p-dac-output-summing-guide.pdf"
+    },
+    {
+      "id": "CL-018",
+      "documentNumber": "AN0635R3",
+      "officialTitle": "CS5304P/8P DNR Improvements and ADC Input Channel Summing",
+      "officialIndexOrder": 5,
+      "officialObjectId": "document:12LiT7t0Olq1KddOToxfTq",
+      "url": "https://www.cirrus.com/docs/an/cs5304p-8p-dnr-improvements-and-adc-input-channel-summing.pdf"
+    },
+    {
+      "id": "CL-019",
+      "documentNumber": "WAN_0215",
+      "officialTitle": "DRC Operation in Wolfson Audio Codecs",
+      "officialIndexOrder": 29,
+      "officialObjectId": "document:6tA42ohFYEb1doLXi4trdg",
+      "url": "https://www.cirrus.com/docs/an/drc-operation-in-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-020",
+      "documentNumber": "WAN_0247",
+      "officialTitle": "DRC Attack and Decay Times for Real Audio Signals",
+      "officialIndexOrder": 25,
+      "officialObjectId": "document:288zZmhXMXOJZKAhMPRW86",
+      "url": "https://www.cirrus.com/docs/an/drc-attack-and-decay-times-for-real-audio-signals.pdf"
+    },
+    {
+      "id": "CL-021",
+      "documentNumber": "WAN_0218",
+      "officialTitle": "Implementing ReTune with Wolfson Audio Codecs",
+      "officialIndexOrder": 28,
+      "officialObjectId": "document:65bs6owHfUpmDGNHUITGwY",
+      "url": "https://www.cirrus.com/docs/an/implementing-retune-with-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-022",
+      "documentNumber": "WAN_0225",
+      "officialTitle": "Setting the 3D-Stereo Enhancement Block in Wolfson Codecs",
+      "officialIndexOrder": 26,
+      "officialObjectId": "document:lewFqjhr45WVClcgCLEsf",
+      "url": "https://www.cirrus.com/docs/an/setting-the-3d-stereo-enhancement-block-in-wolfson-codecs.pdf"
+    },
+    {
+      "id": "CL-023",
+      "documentNumber": "WAN_0258",
+      "officialTitle": "HD Bass Operation in Wolfson Audio Codecs",
+      "officialIndexOrder": 23,
+      "officialObjectId": "document:4z05EkQyPk0AFQ3O8fT3iU",
+      "url": "https://www.cirrus.com/docs/an/hd-bass-operation-in-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-024",
+      "documentNumber": "WAN_0240",
+      "officialTitle": "I²S USB Audio Streaming",
+      "officialIndexOrder": 24,
+      "officialObjectId": "document:7H0VwWk4lBgNWoAf7l8RAF",
+      "url": "https://www.cirrus.com/docs/an/i-s-usb-audio-streaming.pdf"
+    },
+    {
+      "id": "CL-025",
+      "documentNumber": "AN366REV2",
+      "officialTitle": "CS5480/84/90 Energy Measurement IC Calibration",
+      "officialIndexOrder": 20,
+      "officialObjectId": "document:5qNXjvkM3ha6bgDV5nd5Tk",
+      "url": "https://www.cirrus.com/docs/an/cs5480-84-90-energy-measurement-ic-calibration.pdf"
+    },
+    {
+      "id": "CL-026",
+      "documentNumber": "AN365REV1",
+      "officialTitle": "Using CS5480/84/90 with Rogowski Coil Current Sensors",
+      "officialIndexOrder": 21,
+      "officialObjectId": "document:3SbhJCGHiCnBfPgfJlIp5P",
+      "url": "https://www.cirrus.com/docs/an/using-cs5480-84-90-with-rogowski-coil-current-sensors.pdf"
+    },
+    {
+      "id": "CL-027",
+      "documentNumber": "AN362REV1",
+      "officialTitle": "CS5480/84/90 Measurement Accuracy vs. IEC Standards",
+      "officialIndexOrder": 22,
+      "officialObjectId": "document:14CylFCd5huoDqsrO6Advb",
+      "url": "https://www.cirrus.com/docs/an/cs5480-84-90-measurement-accuracy-vs-iec-standards.pdf"
+    },
+    {
+      "id": "CL-028",
+      "documentNumber": "AN397R1",
+      "officialTitle": "Surface Mount Assembly Considerations for WLCSP Devices",
+      "officialIndexOrder": 15,
+      "officialObjectId": "document:6xxlAy03oC2uLag3zowQRj",
+      "url": "https://www.cirrus.com/docs/an/surface-mount-assembly-considerations-for-wlcsp-devices.pdf"
+    },
+    {
+      "id": "CL-029",
+      "documentNumber": "WAN_0118",
+      "officialTitle": "QFN Package PCB Footprint and Soldering Guidelines",
+      "officialIndexOrder": 17,
+      "officialObjectId": "document:9wEaLTeK4n5HXAd3aGUt1",
+      "url": "https://www.cirrus.com/docs/an/qfn-package-pcb-footprint-and-soldering-guidelines.pdf"
+    },
+    {
+      "id": "CL-030",
+      "documentNumber": "WAN_0202",
+      "officialTitle": "Guidelines for Using W-CSP Packages and PCB Footprints",
+      "officialIndexOrder": 37,
+      "officialObjectId": "document:1kZPX6fmAMYMipCcbfAxjI",
+      "url": "https://www.cirrus.com/docs/an/guidelines-for-using-w-csp-packages-and-pcb-footprints.pdf"
+    },
+    {
+      "id": "CL-031",
+      "documentNumber": "TN_0665",
+      "officialTitle": "CS47L35 Example Power Up Timing",
+      "officialIndexOrder": 16,
+      "officialObjectId": "document:6KiuAv0OY2hFisu3tnpB3w",
+      "url": "https://www.cirrus.com/docs/an/cs47l35-example-power-up-timing.pdf"
+    },
+    {
+      "id": "CL-032",
+      "documentNumber": "WAN_0250",
+      "officialTitle": "WM1824 Recommended Power Sequence",
+      "officialIndexOrder": 27,
+      "officialObjectId": "document:7cwIwiPcxGrKz2uu6nY41F",
+      "url": "https://www.cirrus.com/docs/an/wm1824-recommended-power-sequence.pdf"
+    },
+    {
+      "id": "CL-033",
+      "documentNumber": "WTN_0302",
+      "officialTitle": "WM8524 Recommended Power Sequence",
+      "officialIndexOrder": 35,
+      "officialObjectId": "document:6ODieZkR6PBV3YdCRR6fjJ",
+      "url": "https://www.cirrus.com/docs/an/wm8524-recommended-power-sequence.pdf"
+    },
+    {
+      "id": "CL-034",
+      "documentNumber": "AN0650R1",
+      "officialTitle": "CS2600 OTP Programming Guide",
+      "officialIndexOrder": 9,
+      "officialObjectId": "document:HnZ6Nd1qhFkv00urDDMUD",
+      "url": "https://www.cirrus.com/docs/an/cs2600-otp-programming-guide.pdf"
+    },
+    {
+      "id": "CL-035",
+      "documentNumber": "AN0632R1",
+      "officialTitle": "CS2600 Migration Document",
+      "officialIndexOrder": 11,
+      "officialObjectId": "document:49RNTRrp2rpZ2QKs7Y4IUs",
+      "url": "https://www.cirrus.com/docs/an/cs2600-migration-document.pdf"
+    },
+    {
+      "id": "CL-036",
+      "documentNumber": "AN0631R1",
+      "officialTitle": "CS2501 Migration Document",
+      "officialIndexOrder": 12,
+      "officialObjectId": "document:458Msn9XjPmYcA60Bel16v",
+      "url": "https://www.cirrus.com/docs/an/cs2501-migration-document.pdf"
+    },
+    {
+      "id": "CL-037",
+      "documentNumber": "AN0630R1",
+      "officialTitle": "CS2500 Migration Document",
+      "officialIndexOrder": 13,
+      "officialObjectId": "document:3b4hwPvVGZ63ndxUEQoYJT",
+      "url": "https://www.cirrus.com/docs/an/cs2500-migration-document.pdf"
+    },
+    {
+      "id": "CL-038",
+      "documentNumber": "AN0626R1",
+      "officialTitle": "CS2XXX Device ID Compatibility",
+      "officialIndexOrder": 14,
+      "officialObjectId": "document:6zb4Pq9K6dtQQ2QMCJ3YlJ",
+      "url": "https://www.cirrus.com/docs/an/cs2xxx-device-id-compatibility.pdf"
+    },
+    {
+      "id": "CL-039",
+      "documentNumber": "WAN_0276",
+      "officialTitle": "WM8962 to WM8962B Migration Document",
+      "officialIndexOrder": 19,
+      "officialObjectId": "document:3NSEBkP3norEH9qdIeB4KO",
+      "url": "https://www.cirrus.com/docs/an/wm8962-to-wm8962b-migration-document.pdf"
+    },
+    {
+      "id": "CL-040",
+      "documentNumber": "AN339REV1",
+      "officialTitle": "CS8416 Delivers Performance Gains Over CS8413/14",
+      "officialIndexOrder": 32,
+      "officialObjectId": "document:605aNw1q2yYeqhZx0plvFA",
+      "url": "https://www.cirrus.com/docs/an/cs8416-delivers-performance-gains-over-cs8413-14.pdf"
+    },
+    {
+      "id": "CL-041",
+      "documentNumber": "AN234REV1",
+      "officialTitle": "AK5394A to CS5381 Conversion",
+      "officialIndexOrder": 43,
+      "officialObjectId": "document:6TcTl47Dm38Y31mSePRQyK",
+      "url": "https://www.cirrus.com/docs/an/ak5394a-to-cs5381-conversion.pdf"
+    },
+    {
+      "id": "CL-042",
+      "documentNumber": "AN232REV1",
+      "officialTitle": "AK5393 to CS5361/81 Conversion",
+      "officialIndexOrder": 44,
+      "officialObjectId": "document:5e55jHUgm6mhPdypYsrRmL",
+      "url": "https://www.cirrus.com/docs/an/ak5393-to-cs5361-81-conversion.pdf"
+    },
+    {
+      "id": "CL-043",
+      "documentNumber": "AN239REV1",
+      "officialTitle": "CS5361/CS5381 Compatibility",
+      "officialIndexOrder": 45,
+      "officialObjectId": "document:6lqNpET4M1Vg5IAcIyt30O",
+      "url": "https://www.cirrus.com/docs/an/cs5361-cs5381-compatibility.pdf"
+    },
+    {
+      "id": "CL-044",
+      "documentNumber": "AN0655R2",
+      "officialTitle": "CS82L44 Equivalent IO Circuits",
+      "officialIndexOrder": 6,
+      "officialObjectId": "document:1zdW7Vt9ElPdsnv3pRXhgS",
+      "url": "https://www.cirrus.com/docs/an/cs82l44-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-045",
+      "documentNumber": "AN0656R1",
+      "officialTitle": "CS82L41 Equivalent IO Circuits",
+      "officialIndexOrder": 7,
+      "officialObjectId": "document:7PW54O5PxO5WGno2nIAiKm",
+      "url": "https://www.cirrus.com/docs/an/cs82l41-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-046",
+      "documentNumber": "AN0654R1",
+      "officialTitle": "CS82L46 Equivalent IO Circuits",
+      "officialIndexOrder": 10,
+      "officialObjectId": "document:1XXlTl5mqlEQQ2PgjvKGwU",
+      "url": "https://www.cirrus.com/docs/an/cs82l46-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-047",
+      "documentNumber": "AN0673R1",
+      "officialTitle": "CS82L44/CS82L46 Input Impedance Calculation",
+      "officialIndexOrder": 8,
+      "officialObjectId": "document:2rqRum6z5eaUDbiSxatHdU",
+      "url": "https://www.cirrus.com/docs/an/cs82l44-cs82l46-input-impedance-calculation.pdf"
+    }
+  ],
+  "validation": {
+    "checkedAt": "2026-12-28T03:21:23.355Z",
+    "method": "HEAD requests with redirect following; all 47 PDFs also passed full GET download and %PDF- signature checks during ingestion.",
+    "urlTotal": 49,
+    "urlOk": 49,
+    "pdfTotal": 47,
+    "pdfOk": 47,
+    "indexStatus": 200,
+    "logoSourceStatus": 200,
+    "failures": [],
+    "repositoryVerifier": "node tools/verify.mjs <cirrus-urls.txt> => PDF 命中 47 / 47"
+  },
+  "logo": {
+    "path": "assets/vendors/cirrus.png",
+    "sourceUrl": "https://www.cirrus.com/images/cirrus-logic-logo.webp",
+    "sourceType": "image/webp",
+    "processing": "Official 1200×630 WebP cropped to logo content with 28 px padding and losslessly saved as PNG; logo artwork and brand background color are unchanged."
+  }
+}

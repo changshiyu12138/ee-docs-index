@@ -2,7 +2,7 @@
 
 **在线访问：<https://changshiyu12138.github.io/ee-docs-index/>**
 
-一份从 TI、Nexperia（安世半导体）、ADI、ST、NXP、Renesas、Microchip、Infineon、onsemi、Wolfspeed、ROHM、MPS 十二家官网里筛出来的技术文档索引，做成一个可以直接打开的网页。
+一份从 TI、Nexperia（安世半导体）、ADI（含 Maxim）、ST、NXP、Renesas、Microchip、Infineon、onsemi、Wolfspeed、ROHM、MPS、Cirrus Logic、Silicon Labs、TE Connectivity、Molex、AMD Xilinx、Intel Altera、TDK、Murata、Vishay 二十一家官网里筛出来的技术文档索引，做成一个可以直接打开的网页。
 
 本地打开方式：双击 `index.html`。不需要服务器、不需要联网（除了点文档链接时）。
 
@@ -22,13 +22,15 @@
 
 判断标准很简单：读完能不能改变你画板子、算参数、排查问题的方式。做不到的就不进这份索引。
 
+新增厂商必须先找到官网精选文章/专题索引，再按索引全量收录，不允许自行限制篇数；详见 [收录政策](docs/collection-policy.md)。
+
 ## 当前规模
 
 | 厂商 | 篇数 | 主要构成 |
 |---|---:|---|
 | TI | 162 | SLYT 123、SLAA 9、SLYY 7、SNVA/SNLA 8、SLUP 4、SLOD 1、其它应用报告 10 |
 | Nexperia | 226 | 原有 47 篇 + 官方 Documentation Center 缺口 175 篇 + 2 篇手册种子 + 2 个官方索引页 |
-| ADI | 52 | MT 系列教程 32 篇、AN 应用笔记、Data Conversion Handbook 分章 |
+| ADI（含 Maxim 归档） | 455 | 原有 52 篇 + Maxim Integrated 工程方法文档 403 篇（来自 ADI 官方站内搜索索引） |
 | ST | 23 | MCU、模拟与功率基础应用笔记，加 ESD Documentation 专题 10 篇 |
 | NXP | 29 | 原有通用硬件文档，加 General Device Technology Application Notes 官方表 18 条（4 条重叠） |
 | Renesas | 20 | 官方 Document Search / MCP 检索出的跨产品硬件方法论专题集合 |
@@ -38,7 +40,16 @@
 | Wolfspeed | 40 | Knowledge Center 128 条中保留的 36 篇工程文档 + 3 篇官方 PDF + 索引页 |
 | ROHM | 46 | Tech Web 官方下载索引 31 篇 + 14 篇专题文章 + 索引页 |
 | MPS | 73 | Application Notes 官方索引 72 篇 + 索引页 |
-| **合计** | **793** | **20 个技术方向** |
+| Cirrus Logic | 47 | 官方 Resource Library 中 Application Note 全量 47 篇 |
+| Silicon Labs | 49 | Wireless Hardware Application Notes 专题 6 个子页，58 条去重为 49 篇 |
+| TE Connectivity | 6 | 官方 Connector Design Navigator 系列：Power、Signal、Sealed、GRACE INERTIA、MATE-N-LOK、RAST |
+| Molex | 24 | Connectors 101 官方栏目归档 16 篇 + Engineering Insights 2 篇 + 官方设计指南/技术文章 6 篇 |
+| AMD Xilinx | 18 | Vivado Developer Hub 官方 Tutorials 7 篇 + Courses 11 篇 |
+| Intel Altera | 26 | docs.altera.com PCB Layout & Packaging 14 篇 + Power & Thermal Management 12 篇 |
+| TDK | 5 | TDK Electronics Application Guides 官方索引全量 5 篇 |
+| Murata | 69 | 官方 Capacitor Guide 28 篇 + Inductor Guide 8 篇 + Noise Suppression Filter Guide 33 篇 |
+| Vishay | 18 | Document Library 的 Published Articles 专题，36 行去重为 18 篇 |
+| **合计** | **1458** | **43 个技术方向** |
 
 其中 **36 篇需要厂商账号登录或接受许可**才能下载完整版（TI 电子书 4 篇、onsemi SSG 32 篇），卡片上标了「🔒 需登录」。onsemi 已额外保留可免费打开的 Preview PDF。
 
@@ -57,11 +68,27 @@
 - **MPS**：Application Notes 官方总表 72/72 全量收录。
 - **Nexperia**：Documentation Center REST 索引 222 条，176 个缺口全部有归宿；IAN 精选 13/13 已覆盖。
 
+### 本轮新增厂商（按官网精选索引收录）
+
+- **Cirrus Logic**：Resource Library 筛选 `resourceType = Application Note`，47/47 全量；47 个 PDF 全部验证通过。
+- **Silicon Labs**：Wireless Hardware Application Notes v2.0.1 六个子页，58 个索引条目去重为 49 篇；因原站 PDF 对服务器请求返回 403，卡片链接使用官方 `docs.silabs.com` HTML 入口。
+- **TE Connectivity**：Connector Design Navigator 系列 6 份官方 PDF，全部验证通过。
+- **TDK**：Tech Library → Publications → Application Guides，官方索引 5 项全量。
+- **Murata**：Capacitor Guide（28）、Inductor Guide（8）、Noise Suppression Filter Guide（33），共 69 篇全量，中文标题与摘要来自 Murata 官方中文文章。
+- **AMD Xilinx**：Vivado Developer Hub 官方 Tutorials 7 篇 + Courses 11 篇，共 18 篇。
+- **Intel Altera**：docs.altera.com 的 PCB Layout & Packaging 专题 14 篇 + Power & Thermal Management Application Notes 专题 12 篇，共 26 篇。
+- **Vishay**：Document Library 的 Published Articles 专题，36 行去重为 18 篇，全部验证通过。
+- **Molex**：Connectors 101 官方栏目经 `experience.molex.com` WordPress API 全量归档 16 篇（栏目元数据计数 19，已发布接口返回 16，差异写入 manifest），另收录 Engineering Insights 2 篇和官方设计指南/技术文章 6 篇，共 24 篇。当前 `www.molex.com` 从本机网络超时，因此链接验证状态按官方 API 返回或公开搜索索引如实标注；Logo 暂用文字徽标。
+- **Maxim Integrated（归入 ADI）**：原 Maxim 官网已并入 ADI。通过 ADI 官方站内搜索索引 `analogcom_web_en` 精确查询 `"Maxim"`，共 650 条；按跨产品工程方法标准保留 403 篇、剔除 247 篇。403 条保留 URL 均实测 HTTP 200，位于 analog.com 官方域名。中文精读为基于官方标题、分类与元数据生成的结构化学习摘要。
+
+各厂商的索引 URL、条目映射与验证状态见 `data/*-index-manifest.json`。
+
 ## 链接可信度
 
 索引里每一条链接都经过**实际请求验证**，不是凭记忆或搜索摘要写的：
 
-- 全部 793 条都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
+- 原有 793 条及本轮可访问的官方文档 URL 都用 `tools/verify.mjs` 或等价的 PDF 请求逐条跑过，确认返回 `application/pdf` 或有效 HTML，没有 404。
+- Molex 官网从当前网络连接超时，Maxim 旧站返回 403；这两部分的实际访问限制已在各自 manifest 中如实标注，未伪称已验证。
 - TI 的 4 篇电子书验证结果为「302 跳转到 login.ti.com」；onsemi 的 32 篇 SSG 完整版需登录，已保留可免费打开的 Preview PDF。
 - 英文标题优先从 PDF 自身的元数据读取；元数据不可靠时再核对 PDF 封面/正文或官方页面标题。
 - 各厂商官方索引的条目总数、保留/剔除原因与逐条映射保存在 `data/*-index-manifest.json`。
@@ -82,7 +109,7 @@
 
 ### 中文精读页（二级界面）
 
-点任意卡片的标题，进入 `viewer.html` 阅读页。**793 篇全部覆盖**，每篇包含：
+点任意卡片的标题，进入 `viewer.html` 阅读页。**1458 篇全部覆盖**，每篇包含：
 
 - **这篇讲什么** —— 文档到底在解决什么问题
 - **关键结论** —— 3～5 条能直接拿去用的判断（全站合计 3534 条）
@@ -261,7 +288,7 @@ node tools/pdfinfo.mjs urls.txt
 ## 已知限制
 
 - **原版 PDF 无法内嵌**：部分厂商（如 TI、ADI、安世）设置了 `X-Frame-Options` 或 `Content-Security-Policy: frame-ancestors`，禁止第三方页面嵌入；TI 和 ADI 也不返回 `Access-Control-Allow-Origin`，浏览器拿不到 PDF 字节流，所以没法用 PDF.js 自己渲染、再叠加译文并同步滚动。原文只能在新标签页打开，中文部分以「精读」形式提供。
-- **精读不是全文翻译**：793 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
+- **精读不是全文翻译**：1458 篇都是按内容写的导读与要点，不是逐段机翻。要全文双语对照，需要翻译 API 并本地生成（成品不宜公开转载厂商全文译文）。
 - **TI 的登录墙**：Circuit Cookbook、LDO Basics 这类电子书需要免费 myTI 账号，点开会先跳到登录页，登录后自动回到文档。卡片上有「🔒 需登录」标记，页面顶部统计了总数。
 - **onsemi 的完整版门控**：32 篇 System Solution Guide 完整版需登录或接受许可；索引同时保留官方 Preview PDF，阅读页提供「打开预览 PDF」按钮。
 - **ADI**：《Linear Circuit Design Handbook》《Op Amp Applications Handbook》官网只提供分章 PDF，且部分用子集字体，机读不出章节名，所以只收了能确认标题的章节。

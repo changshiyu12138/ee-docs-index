@@ -1,0 +1,280 @@
+{
+  "vendor": "AMD Xilinx",
+  "selectedIndexes": [
+    {
+      "title": "AMD Vivado Developer Hub — Tutorials",
+      "url": "https://www.amd.com/en/developer/resources/vivado.html#tutorials",
+      "boundary": "页面 Tutorials 区域的全部 7 个文档链接（3 个 Featured Tutorials + 4 个 More Tutorials）；视频播放列表不是文档，未收录。",
+      "entryCount": 7
+    },
+    {
+      "title": "AMD Vivado Developer Hub — Courses",
+      "url": "https://www.amd.com/en/developer/resources/vivado.html#courses",
+      "boundary": "页面 Courses 表格中的全部 11 个官方培训课程链接；外部 Training Center 入口不是课程条目，未收录。",
+      "entryCount": 11
+    }
+  ],
+  "boundary": "只收录 AMD Vivado Developer Hub 明确标注的 Tutorials 与 Courses 精选区域；不扫描整个 Technical Information Portal，不收录视频、社区项目或营销页面。",
+  "entryCount": 18,
+  "entries": [
+    {
+      "id": "XILINX-001",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Vivado Design Suite Tutorial: Designing with IP",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug939-vivado-designing-with-ip-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug939-vivado-designing-with-ip-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug939-vivado-designing-with-ip-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-002",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Vivado Design Suite Tutorial: Design Flows Overview",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug888-vivado-design-flows-overview-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug888-vivado-design-flows-overview-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug888-vivado-design-flows-overview-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-003",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Vivado Design Suite Tutorial: Implementation",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug986-vivado-tutorial-implementation",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug986-vivado-tutorial-implementation",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug986-vivado-tutorial-implementation",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-004",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Creating and Packaging IP Tutorial",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug1119-vivado-creating-packaging-ip-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug1119-vivado-creating-packaging-ip-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug1119-vivado-creating-packaging-ip-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-005",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Using Constraints Tutorial",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug945-vivado-using-constraints-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug945-vivado-using-constraints-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug945-vivado-using-constraints-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-006",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "IP Subsystems Tutorials",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug995-vivado-ip-subsystems-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug995-vivado-ip-subsystems-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug995-vivado-ip-subsystems-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-007",
+      "indexSource": "AMD Vivado Developer Hub — Tutorials",
+      "indexTitle": "Power Analysis Optimization Tutorial",
+      "documentUrl": "https://docs.amd.com/r/en-US/ug997-vivado-power-analysis-optimization-tutorial",
+      "verification": {
+        "url": "https://docs.amd.com/r/en-US/ug997-vivado-power-analysis-optimization-tutorial",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.amd.com/r/en-US/ug997-vivado-power-analysis-optimization-tutorial",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-008",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Introduction to FPGAs",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-fpgas/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-fpgas/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-fpgas/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-009",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "FPGA & Adaptive SoC Portfolio",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/fpga-adpative-soc-families/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/fpga-adpative-soc-families/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/fpga-adpative-soc-families/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-010",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Introduction to the Vivado Design Suite",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-vivado-design-suite/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-vivado-design-suite/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-vivado-design-suite/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-011",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Vivado Design Suite Project-based Mode",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-project-based-mode/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-project-based-mode/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-project-based-mode/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-012",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Vivado Design Suite Non-Project Based Mode",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-non-project-mode/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-non-project-mode/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-non-project-mode/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-013",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "UltraFast Design Methodology: Board and Device Planning",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/ufdm-board-device-planning/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/ufdm-board-device-planning/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/ufdm-board-device-planning/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-014",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "RTL Development",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/rtl-development/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/rtl-development/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/rtl-development/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-015",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Behavioral Simulation",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/behavioral-simulation/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/behavioral-simulation/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/behavioral-simulation/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-016",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Vivado Synthesis, Implementation, and Bitstream Generation",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-synthesis-implementation-bitgen/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-synthesis-implementation-bitgen/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-synthesis-implementation-bitgen/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-017",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Vivado Design Suite I/O Pin Planning",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-io-pin-planning/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-io-pin-planning/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-io-pin-planning/story.html",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "XILINX-018",
+      "indexSource": "AMD Vivado Developer Hub — Courses",
+      "indexTitle": "Vivado IP Flow",
+      "documentUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-ip-flow/story.html",
+      "verification": {
+        "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-ip-flow/story.html",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html",
+        "finalUrl": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-ip-flow/story.html",
+        "sampleBytes": 256
+      }
+    }
+  ],
+  "logo": {
+    "png": "assets/vendors/xilinx.png",
+    "svg": "assets/vendors/xilinx.svg",
+    "sourceUrl": "https://docs.amd.com/internal/api/webapp/header/logo?v=c5ea3faf",
+    "sourceType": "image/png (server returned WebP bytes)",
+    "note": "保留官方标志像素，仅转换为 PNG 并添加黑色底以便在浅色界面显示；SVG 为内嵌该 PNG 的兼容包装，并非伪造矢量标志。"
+  }
+}

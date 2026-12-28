@@ -1,0 +1,53 @@
+{
+  "vendor": "TE Connectivity",
+  "indexName": "TE Connectivity — Connector Design Navigator series",
+  "indexUrl": "https://www.te.com/en/campaigns/consumer-solutions/sealed-design-navigator.html",
+  "indexBoundary": "Official connector Design Navigator guides for appliances and industrial interconnects: Power, Signal, Sealed, GRACE INERTIA, MATE-N-LOK and RAST. Corporate news and single-product pages excluded.",
+  "retrievedAt": "2026-12-28T05:12:59.600Z",
+  "itemCount": 6,
+  "items": [
+    {
+      "id": "TE-001",
+      "title": "POWER INTERCONNECT DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/power-interconnect-navigator-v5.pdf",
+      "verified": true
+    },
+    {
+      "id": "TE-002",
+      "title": "SIGNAL INTERCONNECT DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/signal-interconnect-navigator-v4.pdf",
+      "verified": true
+    },
+    {
+      "id": "TE-003",
+      "title": "SEALED CONNECTOR DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/sealed-design-navigator-en-final.pdf",
+      "verified": true
+    },
+    {
+      "id": "TE-004",
+      "title": "GRACE INERTIA CONNECTOR DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/grace-inertia-design-navigator.pdf",
+      "verified": true
+    },
+    {
+      "id": "TE-005",
+      "title": "MATE-N-LOK CONNECTOR DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/mate-n-lok-design-nav-en.pdf",
+      "verified": true
+    },
+    {
+      "id": "TE-006",
+      "title": "RAST CONNECTORS DESIGN NAVIGATOR",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/rast-connectors-design-navigator.pdf",
+      "verified": true
+    }
+  ],
+  "accessNotes": [
+    "te.com HTML pages return 403 to server requests; official PDF URLs were verified via Range requests returning application/pdf."
+  ],
+  "logo": {
+    "path": "assets/vendors/te-connectivity.png",
+    "source": "TE Connectivity official brand logo package (tec-lockup-logo-orange-rgb.png)"
+  }
+}

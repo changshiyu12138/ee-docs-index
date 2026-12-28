@@ -1,0 +1,399 @@
+{
+  "vendor": "Intel Altera",
+  "selectedIndexes": [
+    {
+      "title": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "url": "https://docs.altera.com/",
+      "api": "https://docs.altera.com/api/khub/maps?size=10000",
+      "boundary": "官方元数据 Subject_Topic 包含 PCB Layout & Packaging，Resource_Type 包含 User Guides 或 Application Notes，且 islatest=true 的全部 14 条当前文档。",
+      "entryCount": 14
+    },
+    {
+      "title": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "url": "https://docs.altera.com/",
+      "api": "https://docs.altera.com/api/khub/maps?size=10000",
+      "boundary": "官方元数据 Subject_Topic 包含 Power & Thermal Management，Resource_Type 包含 Application Notes，且 islatest=true 的全部 12 条应用笔记；与 PCB 专题无重叠。",
+      "entryCount": 12
+    }
+  ],
+  "boundary": "采用 docs.altera.com 官方公开元数据中的两个完整专题：PCB Layout & Packaging（User Guides + Application Notes）与 Power & Thermal Management（Application Notes），仅取 islatest=true；两组共 26 条且无重叠，不扫描整个 Document Library。",
+  "entryCount": 26,
+  "entries": [
+    {
+      "id": "ALTERA-001",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 114: Board Design Guidelines for Altera Programmable Device Packages",
+      "documentUrl": "https://docs.altera.com/docs/683481/current/an-114-board-design-guidelines-for-altera-programmable-device-packages",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683481/current/an-114-board-design-guidelines-for-altera-programmable-device-packages",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683481/current/an-114-board-design-guidelines-for-altera-programmable-device-packages",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-002",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 613: PCB Stackup Design Considerations for Altera FPGAs",
+      "documentUrl": "https://docs.altera.com/docs/683883/current/an-613-pcb-stackup-design-considerations-for-altera-fpgas",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683883/current/an-613-pcb-stackup-design-considerations-for-altera-fpgas",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683883/current/an-613-pcb-stackup-design-considerations-for-altera-fpgas",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-003",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 692: Power Sequencing Considerations for Cyclone 10 GX, Arria 10, Stratix 10, Agilex 7, and Agilex 5 Devices",
+      "documentUrl": "https://docs.altera.com/docs/683725/current/an-692-power-sequencing-considerations-for-cyclone-10-gx-arria-10-stratix-10-agilextm-7-and-agilextm-5-devices",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683725/current/an-692-power-sequencing-considerations-for-cyclone-10-gx-arria-10-stratix-10-agilextm-7-and-agilextm-5-devices",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683725/current/an-692-power-sequencing-considerations-for-cyclone-10-gx-arria-10-stratix-10-agilextm-7-and-agilextm-5-devices",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-004",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 711: Power Reduction Features in Arria 10 Devices",
+      "documentUrl": "https://docs.altera.com/docs/683566/current/an-711-power-reduction-features-in-arria-10-devices",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683566/current/an-711-power-reduction-features-in-arria-10-devices",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683566/current/an-711-power-reduction-features-in-arria-10-devices",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-005",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 71: Guidelines for Handling J-Lead, QFP, BGA, FBGA, and Lidless FBGA Devices",
+      "documentUrl": "https://docs.altera.com/docs/683255/current/an-71-guidelines-for-handling-j-lead-qfp-bga-fbga-and-lidless-fbga-devices",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683255/current/an-71-guidelines-for-handling-j-lead-qfp-bga-fbga-and-lidless-fbga-devices",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683255/current/an-71-guidelines-for-handling-j-lead-qfp-bga-fbga-and-lidless-fbga-devices",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-006",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 721: Creating an FPGA Power Tree",
+      "documentUrl": "https://docs.altera.com/docs/683564/current/an-721-creating-an-fpga-power-tree",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683564/current/an-721-creating-an-fpga-power-tree",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683564/current/an-721-creating-an-fpga-power-tree",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-007",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 750: Using the Altera PDN Tool to Optimize Your Power Delivery Network Design",
+      "documentUrl": "https://docs.altera.com/docs/683155/current/an-750-using-the-altera-pdn-tool-to-optimize-your-power-delivery-network-design",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683155/current/an-750-using-the-altera-pdn-tool-to-optimize-your-power-delivery-network-design",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683155/current/an-750-using-the-altera-pdn-tool-to-optimize-your-power-delivery-network-design",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-008",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 769: Altera FPGA Remote Temperature Sensing Diode Implementation Guide",
+      "documentUrl": "https://docs.altera.com/docs/683139/current/an-769-altera-fpga-remote-temperature-sensing-diode-implementation-guide",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683139/current/an-769-altera-fpga-remote-temperature-sensing-diode-implementation-guide",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683139/current/an-769-altera-fpga-remote-temperature-sensing-diode-implementation-guide",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-009",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 775: Generating Initial I/O Timing Data and I/O Element Delays for Altera FPGAs",
+      "documentUrl": "https://docs.altera.com/docs/683103/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683103/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683103/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-010",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 787: Intel Stratix 10 Thermal Modeling and Management",
+      "documentUrl": "https://docs.altera.com/docs/683083/current/an-787-intel-stratix-10-thermal-modeling-and-management",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683083/current/an-787-intel-stratix-10-thermal-modeling-and-management",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683083/current/an-787-intel-stratix-10-thermal-modeling-and-management",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-011",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 821: Interface Planning for Intel Stratix 10 FPGAs",
+      "documentUrl": "https://docs.altera.com/docs/683307/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683307/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683307/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-012",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 872: Thermal and Power Guidelines for Intel Programmable Acceleration Card with Intel Arria 10 GX FPGA",
+      "documentUrl": "https://docs.altera.com/docs/683795/current/an-872-thermal-and-power-guidelines-for-intel-programmable-acceleration-card-with-intel-arria-10-gx-fpga",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683795/current/an-872-thermal-and-power-guidelines-for-intel-programmable-acceleration-card-with-intel-arria-10-gx-fpga",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683795/current/an-872-thermal-and-power-guidelines-for-intel-programmable-acceleration-card-with-intel-arria-10-gx-fpga",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-013",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 875: Intel Stratix 10 E-Tile PCB Design Guidelines",
+      "documentUrl": "https://docs.altera.com/docs/683262/current/an-875-intel-stratix-10-e-tile-pcb-design-guidelines",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683262/current/an-875-intel-stratix-10-e-tile-pcb-design-guidelines",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683262/current/an-875-intel-stratix-10-e-tile-pcb-design-guidelines",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-014",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 896: Multi-Rail Power Sequencer and Monitor Reference Design",
+      "documentUrl": "https://docs.altera.com/docs/683778/current/an-896-multi-rail-power-sequencer-and-monitor-reference-design",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683778/current/an-896-multi-rail-power-sequencer-and-monitor-reference-design",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683778/current/an-896-multi-rail-power-sequencer-and-monitor-reference-design",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-015",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 943: Thermal Modeling for Intel Stratix 10 FPGAs with the Intel FPGA Power and Thermal Calculator",
+      "documentUrl": "https://docs.altera.com/docs/683387/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683387/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683387/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-016",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 944: Thermal Modeling for Agilex 7 FPGAs with the Power and Thermal Calculator",
+      "documentUrl": "https://docs.altera.com/docs/683810/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683810/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683810/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-017",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "AN 950: Temperature Excursions for Stratix 10 and Agilex 7 F-Series/I-Series Device Families",
+      "documentUrl": "https://docs.altera.com/docs/713583/current/an-950-temperature-excursions-for-stratix-10-and-agilextm-7-f-series/i-series-device-families",
+      "verification": {
+        "url": "https://docs.altera.com/docs/713583/current/an-950-temperature-excursions-for-stratix-10-and-agilextm-7-f-series/i-series-device-families",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/713583/current/an-950-temperature-excursions-for-stratix-10-and-agilextm-7-f-series/i-series-device-families",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-018",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "AN 958: Board Design Guidelines",
+      "documentUrl": "https://docs.altera.com/docs/683073/current/an-958-board-design-guidelines",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683073/current/an-958-board-design-guidelines",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683073/current/an-958-board-design-guidelines",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-019",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "Agilex 7 FPGAs and SoC FPGAs Package, Pinout, and PCB Design User Guide",
+      "documentUrl": "https://docs.altera.com/docs/814028/current/agilex-7-fpgas-and-soc-fpgas-package-pinout-and-pcb-design-user-guide",
+      "verification": {
+        "url": "https://docs.altera.com/docs/814028/current/agilex-7-fpgas-and-soc-fpgas-package-pinout-and-pcb-design-user-guide",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/814028/current/agilex-7-fpgas-and-soc-fpgas-package-pinout-and-pcb-design-user-guide",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-020",
+      "indexSource": "Altera Documentation and Resources Center — Power & Thermal Management Application Notes",
+      "indexTitle": "Cyclone V SoC Power Optimization",
+      "documentUrl": "https://docs.altera.com/docs/683713/current/cyclone-v-soc-power-optimization",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683713/current/cyclone-v-soc-power-optimization",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683713/current/cyclone-v-soc-power-optimization",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-021",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "Cyclone V to Agilex 3 Device Migration Guide",
+      "documentUrl": "https://docs.altera.com/docs/857720/current/cyclone-v-to-agilextm-3-device-migration-guide",
+      "verification": {
+        "url": "https://docs.altera.com/docs/857720/current/cyclone-v-to-agilextm-3-device-migration-guide",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/857720/current/cyclone-v-to-agilextm-3-device-migration-guide",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-022",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "Cyclone V to Agilex 5 Device Migration Guide",
+      "documentUrl": "https://docs.altera.com/docs/787947/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/787947/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/787947/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-023",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "MAX 10 FPGA Signal Integrity Design Guidelines",
+      "documentUrl": "https://docs.altera.com/docs/683572/current/max-10-fpga-signal-integrity-design-guidelines",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683572/current/max-10-fpga-signal-integrity-design-guidelines",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683572/current/max-10-fpga-signal-integrity-design-guidelines",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-024",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "PCB Design Guidelines",
+      "documentUrl": "https://docs.altera.com/docs/853726/current/pcb-design-guidelines-agilex-3-fpgas-and-socs",
+      "verification": {
+        "url": "https://docs.altera.com/docs/853726/current/pcb-design-guidelines-agilex-3-fpgas-and-socs",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/853726/current/pcb-design-guidelines-agilex-3-fpgas-and-socs",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-025",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "PCB Design Guidelines (HSSI, EMIF, MIPI, True Differential, PDN) User Guide Agilex 5 FPGAs and SoCs",
+      "documentUrl": "https://docs.altera.com/docs/821801/current",
+      "verification": {
+        "url": "https://docs.altera.com/docs/821801/current",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/821801/current",
+        "sampleBytes": 256
+      }
+    },
+    {
+      "id": "ALTERA-026",
+      "indexSource": "Altera Documentation and Resources Center — PCB Layout & Packaging",
+      "indexTitle": "The Automotive-Grade Device Handbook",
+      "documentUrl": "https://docs.altera.com/docs/683121/current/the-automotive-grade-device-handbook",
+      "verification": {
+        "url": "https://docs.altera.com/docs/683121/current/the-automotive-grade-device-handbook",
+        "ok": true,
+        "status": 200,
+        "contentType": "text/html;charset=UTF-8",
+        "finalUrl": "https://docs.altera.com/docs/683121/current/the-automotive-grade-device-handbook",
+        "sampleBytes": 256
+      }
+    }
+  ],
+  "accessNotes": [
+    "Intel Board Developer Center 页面直连返回 HTTP 403，未绕过访问控制。",
+    "AutoGLM 浏览器扩展未登录，未能读取该页面。",
+    "最终采用 Altera 官方 docs.altera.com 公开 Fluid Topics API 和官方文档页面完成索引与 URL 验证。"
+  ],
+  "logo": {
+    "png": "assets/vendors/altera.png",
+    "svg": "assets/vendors/altera.svg",
+    "sourceUrl": "https://docs.altera.com/internal/api/webapp/header/logo?v=5506ea8a",
+    "sourceType": "image/png (server returned WebP bytes)",
+    "note": "保留官方标志像素，仅转换为 PNG 并添加 Altera 蓝色底以便在浅色界面显示；SVG 为内嵌该 PNG 的兼容包装，并非伪造矢量标志。"
+  }
+}

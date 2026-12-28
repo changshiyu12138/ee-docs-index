@@ -1,0 +1,913 @@
+{
+  "vendor": "Murata",
+  "vendorFull": "Murata Manufacturing Co., Ltd.",
+  "site": "https://www.murata.com",
+  "intro": "村田制作所的无源元件技术文章库，官方 Articles 专题下的 Capacitor Guide、Inductor Guide 与 Noise Suppression Filter Guide 覆盖陶瓷电容原理、失效与贴装，射频及功率电感选型，以及 EMI 滤波器、磁珠和共模扼流圈的工程应用。",
+  "docs": [
+    {
+      "id": "MURATA-001",
+      "title": "Insulation resistance and leakage current of ceramic capacitor",
+      "titleZh": "陶瓷电容器的绝缘电阻和漏电流",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "区分充电、吸收与漏电电流，说明绝缘电阻的测量时机及 CR 积换算，指导高阻抗、低漏电电路选型。",
+      "url": "https://article.murata.com/en-us/article/insulation-resistance-and-leakage-current-of-capacitor"
+    },
+    {
+      "id": "MURATA-002",
+      "title": "ESD Resistance of Capacitors",
+      "titleZh": "电容器的ESD耐性",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "厘清 HBM、MM、CDM 三种静电放电模型，理解电容量与 ESD 耐性的取舍，为接口与滤波电容选型提供依据。",
+      "url": "https://article.murata.com/en-us/article/esd-resistance-of-capacitors"
+    },
+    {
+      "id": "MURATA-003",
+      "title": "Polymer Capacitor Basics (Part 2): What Is a Polymer Capacitor?",
+      "titleZh": "聚合物电容器的基础（后编）何为聚合物电容器？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "用统一电压容量比较聚合物、钽、铝电解与 MLCC 的 ESR、纹波发热和偏压特性，支撑电源滤波选型。",
+      "url": "https://article.murata.com/en-us/article/polymer-capacitor-basics-part-2"
+    },
+    {
+      "id": "MURATA-004",
+      "title": "Polymer Capacitor Basics (Part 1): What Is a Polymer Capacitor?",
+      "titleZh": "聚合物电容器的基础（前编）何为聚合物电容器？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "从阴极材料解释聚合物电容低 ESR、温度稳定和长寿命的来源，帮助理解 ECAS 与液态铝电解、钽电容的差异。",
+      "url": "https://article.murata.com/en-us/article/polymer-capacitor-basics-part-1"
+    },
+    {
+      "id": "MURATA-005",
+      "title": "Technical Report: Evolving Capacitors Multilayer Ceramic Capacitors, Part 2: Technology (part 2/2)",
+      "titleZh": "演变中的电容器～多层陶瓷电容器～ Part2 技术篇 ～后编～",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "揭示高介电常数 MLCC 的两大短板：温度变化与直流偏压导致的容量衰减，提醒按实际工况降额设计。",
+      "url": "https://article.murata.com/en-us/article/technical-report-technology-part-2"
+    },
+    {
+      "id": "MURATA-006",
+      "title": "Technical Report: Evolving Capacitors - Multilayer Ceramic Capacitors Part 2: Technology (part 1 of 2)",
+      "titleZh": "演变中的电容器～多层陶瓷电容器～ Part2 技术篇 ～前篇～",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "理解 MLCC 靠薄层化与材料进步实现小型大容量，并掌握低 ESR、耐异常电压等优点背后的适用边界。",
+      "url": "https://article.murata.com/en-us/article/technical-report-technology-part-1"
+    },
+    {
+      "id": "MURATA-007",
+      "title": "Technical Report Evolving Capacitors - Multilayer Ceramic Capacitors - Part 1 Trend (part 2/2)",
+      "titleZh": "进化中的电容器～多层陶瓷电容器～ Part1 趋势编 ～后编～",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从整机用量和去耦功能说明 MLCC 为何成为数字电路基础元件，区分大容量储能与低 ESL 旁路两类角色。",
+      "url": "https://article.murata.com/en-us/article/technical-report-trend-part-2"
+    },
+    {
+      "id": "MURATA-008",
+      "title": "Technical Report Evolving Capacitors - Multilayer Ceramic Capacitors Part 1 Trend (part 1 of 2)",
+      "titleZh": "发展中的电容器～多层陶瓷电容器～ Part1趋势篇 ～上篇～",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从半导体供电和噪声旁路说明 MLCC 的不可替代性，并以小型化、大容量化历史解释其持续增长的原因。",
+      "url": "https://article.murata.com/en-us/article/technical-report-trend-part-1"
+    },
+    {
+      "id": "MURATA-009",
+      "title": "Multilayer Ceramic Capacitor GCG Series for Conductive Adhesives",
+      "titleZh": "导电性粘合剂对应 多层陶瓷电容器 GCG系列",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "解释导电胶贴装的低温、抗热冲击优势及 Ag-Sn 电迁移风险，指导车载传感器与发动机 ECU 的电容选型。",
+      "url": "https://article.murata.com/en-us/article/mlcc-gcg-series-for-conductive-adhesives"
+    },
+    {
+      "id": "MURATA-010",
+      "title": "RH series lead-type multilayer ceramic capacitors compatible to 150°C for automotive applications",
+      "titleZh": "车载用150℃对应引线型多层陶瓷电容器 RH系列",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "面向发动机周边与电流检测的高温、温度循环及浪涌需求，说明引线型 RH 系列如何做到 150°C 车载应用。",
+      "url": "https://article.murata.com/en-us/article/rh-series-lead-type-multilayer-ceramic-capacitors"
+    },
+    {
+      "id": "MURATA-011",
+      "title": "What kind of layout helps prevent chip multilayer ceramic capacitors from cracking?",
+      "titleZh": "何为避免片状多层陶瓷电容器断裂的安装方法？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用抗板弯试验说明贴装方向对 MLCC 抗裂性的影响，为 PCB 分板、螺钉固定和连接器附近布局提供可执行规则。",
+      "url": "https://article.murata.com/en-us/article/layout-helps-prevent-chip-mlcc-from-cracking"
+    },
+    {
+      "id": "MURATA-012",
+      "title": "Why does the electrostatic capacitance increase as the thickness decreases?",
+      "titleZh": "为什么电容器变薄了，静电容量却反而增加了呢？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从 C=εS/d 推导解释介质越薄容量反而越大，纠正对电荷存储位置的直觉误解，为高容 MLCC 设计打基础。",
+      "url": "https://article.murata.com/en-us/article/why-capacitance-increase-as-the-thickness-decreases"
+    },
+    {
+      "id": "MURATA-013",
+      "title": "Heat-generation characteristics of capacitors and measurement methods",
+      "titleZh": "电容器的发热特性与测量方法",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "说明纹波电流如何经 ESR 转化为热量，以及发热测量为何要控制散热与电压条件，指导高纹波电源选型。",
+      "url": "https://article.murata.com/en-us/article/heat-generation-characteristics-capacitors-measurement"
+    },
+    {
+      "id": "MURATA-014",
+      "title": "What are impedance/ ESR frequency characteristics in capacitors?",
+      "titleZh": "什么是电容器阻抗/ESR频率特性？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用 V 形阻抗曲线串起容性、谐振与感性区，解释 ESL 如何限制高频去耦，是读懂电容频响与选择高频电容的基础。",
+      "url": "https://article.murata.com/en-us/article/impedance-esr-frequency-characteristics-in-capacitors"
+    },
+    {
+      "id": "MURATA-015",
+      "title": "The voltage characteristics of electrostatic capacitance",
+      "titleZh": "静电容量的电压特性",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "区分直流偏压与交流电压引起的容量变化，提醒高介电常数 MLCC 必须按实际偏压条件核算有效容量。",
+      "url": "https://article.murata.com/en-us/article/voltage-characteristics-of-electrostatic-capacitance"
+    },
+    {
+      "id": "MURATA-016",
+      "title": "What is the temperature characteristics of ceramic capacitors?",
+      "titleZh": "什么是陶瓷电容器的温度特性?",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "对比 Class 1 温度补偿型与 Class 2 高介电常数型陶瓷电容的温度行为，帮助按温漂和容量需求选择介质。",
+      "url": "https://article.murata.com/en-us/article/temperature-characteristics-electrostatic-capacitance"
+    },
+    {
+      "id": "MURATA-017",
+      "title": "Strain Crack Mechanism and Preventive Measures for Multilayer Ceramic Capacitors",
+      "titleZh": "多层陶瓷电容扭曲裂纹的产生原理及预防方案",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "剖析焊接后板弯如何形成从端电极向对角扩展的隐性裂纹，并给出降低机械应力与筛选隐患的预防思路。",
+      "url": "https://article.murata.com/en-us/article/strain-crack-mechanism-and-preventive-measures-for-mlcc"
+    },
+    {
+      "id": "MURATA-018",
+      "title": "Basics of capacitors [Lesson 7] Measurement Method for the Electrostatic Capacitance of Ceramic Capacitors",
+      "titleZh": "电容器的基础 【第7讲】 陶瓷电容器的静电容量测量法",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "解释 LCR 测试仪自平衡电桥的虚地测量原理，帮助理解容量读数、测试频率与夹具补偿对测量一致性的影响。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-7"
+    },
+    {
+      "id": "MURATA-019",
+      "title": "Basics of capacitors Mounting Methods for Chip Multilayer Ceramic Capacitors",
+      "titleZh": "电容器的基础 片状多层陶瓷电容器的封装方法",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "串起基板设计、锡膏印刷、贴装与回流焊全流程，指出小型 MLCC 的封装良率取决于每一道工序的匹配。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-6"
+    },
+    {
+      "id": "MURATA-020",
+      "title": "What is reliability technology for ceramic capacitors?",
+      "titleZh": "什么是陶瓷电容器的可靠性技术？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "用故障率随时间变化的视角区分初期、偶发与磨耗故障，说明可靠性试验与降额设计为何是长期稳定性的基础。",
+      "url": "https://article.murata.com/en-us/article/what-is-a-reliability-test"
+    },
+    {
+      "id": "MURATA-021",
+      "title": "Multilayer Ceramic Capacitors Downsizing Challenges 3 -Mounting technology-",
+      "titleZh": "多层陶瓷电容器 向小型化的挑战(3) -封装技术篇-",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "回顾 0603 超小 MLCC 从焊料、钢网到贴片识别的联合开发，说明先进封装不是单靠元件尺寸就能落地。",
+      "url": "https://article.murata.com/en-us/article/multilayer-ceramic-capacitors-downsizing-challenges-3"
+    },
+    {
+      "id": "MURATA-022",
+      "title": "Basics of capacitors [Lesson 5] Applications of ceramic capacitors",
+      "titleZh": "电容器的基础 【第5讲】 陶瓷电容器的用途",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "以耦合、去耦、平滑、滤波四类典型用途建立陶瓷电容的选型地图，帮助根据电路功能而非仅容量选介质。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-5"
+    },
+    {
+      "id": "MURATA-023",
+      "title": "Multilayer Ceramic Capacitors Downsizing Challenges 2",
+      "titleZh": "多层陶瓷电容器 向小型化的挑战(2)",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "记录 0201 MLCC 从样品到量产的良率、测试、包装与贴装协同历程，适合了解小型化落地的组织与工艺挑战。",
+      "url": "https://article.murata.com/en-us/article/multilayer-ceramic-capacitors-downsizing-challenges-2"
+    },
+    {
+      "id": "MURATA-024",
+      "title": "Multilayer Ceramic Capacitors Downsizing Challenges 1",
+      "titleZh": "多层陶瓷电容器 迈向小型化的挑战 (1)",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以 0201 立项故事说明如何用封装密度趋势预测下一代尺寸，并呈现新技术导入时内部质疑与市场验证的重要性。",
+      "url": "https://article.murata.com/en-us/article/multilayer-ceramic-capacitors-downsizing-challenges-1"
+    },
+    {
+      "id": "MURATA-025",
+      "title": "Basics of capacitors [Lesson 3] How multilayer ceramic capacitors are made",
+      "titleZh": "电容器的基础 【第3讲】 掌握贴片多层陶瓷电容器的制作方法",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "从层叠结构解释 MLCC 如何在有限体积内提高容量，并概览从浆料、成型到烧成的制造流程与关键工序。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-3"
+    },
+    {
+      "id": "MURATA-026",
+      "title": "Basics of capacitors [Lesson 2] What kind of characteristics do capacitors exhibit?",
+      "titleZh": "电容器的基础 【第2讲】 电容器具有哪些特性？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "区分温度补偿型与高介电常数型 MLCC 的容量、温漂和用途，帮助初学者建立按介质特性选电容的框架。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-2"
+    },
+    {
+      "id": "MURATA-027",
+      "title": "Basics of Capacitors [Lesson 1] How do capacitors work?",
+      "titleZh": "电容器的基础 【第1讲】 电容器是如何工作的？",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "用水流与停车场类比解释电荷、电压、阻抗、储能及隔直通交，适合零基础建立电容器的物理直觉。",
+      "url": "https://article.murata.com/en-us/article/basics-of-capacitors-1"
+    },
+    {
+      "id": "MURATA-028",
+      "title": "OMEGA Capacitor [Developer's hot passion!]",
+      "titleZh": "欧米茄电容 开发者的热忱",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以超大容量欧米茄电容的开发轶事呈现工程师探索精神与跨部门协作，属文化故事而非可直接照搬的设计指南。",
+      "url": "https://article.murata.com/en-us/article/omega-capacitor-developers-hot-passion"
+    },
+    {
+      "id": "MURATA-029",
+      "title": "Mounting manual for small film type RF inductors",
+      "titleZh": "小型薄膜型RF电感器安装手册",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "说明超小薄膜 RF 电感 LQP03 贴装倾斜的机理与抑制措施，帮助高密度射频板控制焊接姿势和阻抗一致性。",
+      "url": "https://article.murata.com/en-us/article/rf-inductor-mounting-manual"
+    },
+    {
+      "id": "MURATA-030",
+      "title": "An Introduction to Inductors Used in NFC Circuits",
+      "titleZh": "介绍NFC电路所使用的电感器",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕 NFC 的 LC 滤波、阻抗匹配和天线回路，说明 NFC 用电感为何重视损耗、电感量公差、自谐振与电流能力。",
+      "url": "https://article.murata.com/en-us/article/an-introduction-to-inductors-used-in-nfc-circuits"
+    },
+    {
+      "id": "MURATA-031",
+      "title": "Wireless Communications / High-Frequency Inductors: Essential to Automated Driving",
+      "titleZh": "无人驾驶不可欠缺的无线通信-高频电感器",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以汽车无线通信和高频电感为切入点，说明车载雷达、摄像头与通信模块对高频电感小型化、高 Q 与可靠性的需求。",
+      "url": "https://article.murata.com/en-us/article/wireless-high-frequency-inductors-automated-driving"
+    },
+    {
+      "id": "MURATA-032",
+      "title": "Lineup of LQW Series of Wire Wound Type RF (Radio Frequency) Inductors",
+      "titleZh": "绕线型RF（高频）电感器LQW系列的产品阵容",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "按尺寸、Q 值、铁氧体材料和车载等级梳理 LQW 绕线 RF 电感阵容，帮助在小型化与射频性能之间选到合适型号。",
+      "url": "https://article.murata.com/en-us/article/lqw-series-of-wire-wound-type-radio-frequency-Inductors"
+    },
+    {
+      "id": "MURATA-033",
+      "title": "Characteristics of Murata's Compact, High-Current Metal Alloy Power Inductors [Basics]",
+      "titleZh": "小型且可大电流的金属合金功率电感器的特征[基础篇]",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "解释金属合金一体成型功率电感为何能兼顾大电流、软饱和、低噪声和抗冲击，是 DC-DC 选型的基础读物。",
+      "url": "https://article.murata.com/en-us/article/characteristics-of-compact-metal-alloy-power-inductors"
+    },
+    {
+      "id": "MURATA-034",
+      "title": "Types and Characteristics of RF (Radio Frequency) Inductors: Selecting the Optimum Components",
+      "titleZh": "RF（高频）电感器的种类和特征 [元件选择篇]",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "对比绕线、多层、薄膜三类 RF 电感的 Q 值、尺寸、频率与成本，是射频前端匹配和滤波选型的第一站。",
+      "url": "https://article.murata.com/en-us/article/types-and-characteristics-of-radio-frequency-inductors"
+    },
+    {
+      "id": "MURATA-035",
+      "title": "Inductors suited for the bias tee circuit of automotive cameras [wiring inductor room]",
+      "titleZh": "适用于车载摄像头的Bias Tee用途的电感器 [绕线型电感器篇]",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "说明车载摄像头用单线同轴同时传电和信号的 Bias Tee 原理，以及隔离电感为何要兼顾高频阻抗、直流电阻与电流。",
+      "url": "https://article.murata.com/en-us/article/inductors-for-bias-tee-circuit-of-automotive-cameras"
+    },
+    {
+      "id": "MURATA-036",
+      "title": "PA Power Supply Line Noise Suppression Technology",
+      "titleZh": "PA的电源线的噪声对策技术",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以 ACLR、SEM 等发射指标为牵引，说明 PA 电源线上的铁氧体磁珠与片状电感如何改善射频信号质量。",
+      "url": "https://article.murata.com/en-us/article/pa-power-supply-line-noise-suppression-technology"
+    },
+    {
+      "id": "MURATA-037",
+      "title": "Power line noise countermeasures using common mode choke coils",
+      "titleZh": "共模扼流线圈的电源线静噪对策",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "用 5V 转 1.8V、27W、500kHz 降压变换器实例，说明电源线共模扼流圈如何分别抑制传导和辐射噪声。",
+      "url": "https://article.murata.com/en-us/article/power-line-noise-countermeasures-using-cmcc"
+    },
+    {
+      "id": "MURATA-038",
+      "title": "Introduction to Noise Filters for Smart Phone Audio Circuits",
+      "titleZh": "智能手机音频电路用静噪滤波器的介绍",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "揭示手机音频 FPC 辐射如何降低无线接收灵敏度，以及音频滤波器怎样同时兼顾射频抑制与音质。",
+      "url": "https://article.murata.com/en-us/article/introduction-noisefilters-smartphone-audio-circuits"
+    },
+    {
+      "id": "MURATA-039",
+      "title": "Introducing high temperature guaranteed chip ferrite beads for automotive devices",
+      "titleZh": "车载设备用高温保证片状铁氧体磁珠的提案",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "面向发动机舱高温与 CISPR25 严苛车载 EMC，说明为何选用 -55°C 至 +150°C 保证的片状铁氧体磁珠及其电流降额。",
+      "url": "https://article.murata.com/en-us/article/hightemperature-guaranteed-chip-ferritebeads-automotive"
+    },
+    {
+      "id": "MURATA-040",
+      "title": "Characteristics of common mode choke coils for signal lines and how to choose one",
+      "titleZh": "信号线用共模扼流线圈的特性和选择方法",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "从差模与共模传输讲起，说明信号线共模扼流圈的混合模 S 参数、阻抗和直流电阻如何影响高速信号完整性。",
+      "url": "https://article.murata.com/en-us/article/characteristics-cmcc-for-signal-lines-and-how-to-choose"
+    },
+    {
+      "id": "MURATA-041",
+      "title": "Noise suppression products that support the BroadR-Reach® in-car Ethernet networking standard [CMCC room]",
+      "titleZh": "对应车联网”Ethernet BroadR-Reach®”的静噪元件[CMCC篇]",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "针对车载 Ethernet BroadR-Reach 的长线束与严格传输规范，说明 CMCC 不能只看回波和插入损耗，还要控制平衡与模式转换。",
+      "url": "https://article.murata.com/en-us/article/noisesuppressionproducts-carethernetnetworking"
+    },
+    {
+      "id": "MURATA-042",
+      "title": "Performance of noise filters that do not impair signal quality [Part 1: DC superposition characteristics]",
+      "titleZh": "不降低信号质量的静噪滤波器 [直流重叠特性篇]",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "解释铁氧体磁珠等滤波器的直流重叠特性：偏置电流使阻抗下降，选型必须看实际工作电流下的有效阻抗。",
+      "url": "https://article.murata.com/en-us/article/noisefilter-performance-notimpair-signalquality"
+    },
+    {
+      "id": "MURATA-043",
+      "title": "How to mitigate the deterioration in the reception sensitivity of WLANs using noise suppression methods?",
+      "titleZh": "噪声对策中如何改善WLAN的接收灵敏度？",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "解释 WLAN 自干扰引起的接收灵敏度劣化，强调先找噪声源与耦合路径，再选滤波器并放在正确位置。",
+      "url": "https://article.murata.com/en-us/article/mitigate-deterioration-in-reception-sensitivity-of-WLAN"
+    },
+    {
+      "id": "MURATA-044",
+      "title": "Engineers Explain Noise Suppression Techniques – Noise Suppression Solutions for Wireless Power Transfer (Part 2) –",
+      "titleZh": "由工程师来介绍噪声对策方法 -无线充电的噪声对策解决方案（后编）-",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "给出无线充电器辐射与接收灵敏度两类噪声的具体滤波方案和量测效果，说明共模扼流圈与低 ESL 电容应放在哪一段。",
+      "url": "https://article.murata.com/en-us/article/noisesuppression-solutions-wireless-power-transfer-2"
+    },
+    {
+      "id": "MURATA-045",
+      "title": "Engineers Explain Noise Suppression Techniques – Noise Suppression Solutions for Wireless Power Transfer (Part 1) –",
+      "titleZh": "由工程师来介绍噪声对策方法 -无线充电的噪声对策解决方案（前篇）-",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "由研发工程师解释无线充电器噪声从何而来、怎样传播到天线，强调先理解干扰机理再选对策，避免盲目堆滤波器。",
+      "url": "https://article.murata.com/en-us/article/noisesuppression-solutions-wireless-power-transfer-1"
+    },
+    {
+      "id": "MURATA-046",
+      "title": "Basics of Noise Countermeasures [Lesson 14] Using Common Mode Choke Coils for Power Supply Lines",
+      "titleZh": "噪声对策的基础 【第14讲】 电源线用共模扼流圈的使用方法",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "说明电源线用共模扼流圈为何有时需要保留差模电感，以及大差模电流造成磁饱和的风险和 AC 输入滤波器的组成。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-14"
+    },
+    {
+      "id": "MURATA-047",
+      "title": "Basics of Noise Countermeasures [Lesson 13] Using Common Mode Choke Coils for Signal Lines",
+      "titleZh": "噪声对策的基础 【第13讲】 信号线用共模扼流圈的使用方法",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "解释信号线共模扼流圈除抑制共模噪声外，还能利用变压器作用补偿差分线对内偏斜，改善高速眼图。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-13"
+    },
+    {
+      "id": "MURATA-048",
+      "title": "Basics of Noise Countermeasures [Lesson 12] How to Make the Best Use of LC Compound-type EMI filters",
+      "titleZh": "噪声对策的基础 【第12讲】 LC复合型EMI静噪滤波器的使用方法",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "按源端和负载阻抗解释 LC 复合滤波器为何有 π、T、L 等结构，以及手机内部近场噪声为何要求更完整的滤波。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-12"
+    },
+    {
+      "id": "MURATA-049",
+      "title": "Basics of Noise Countermeasures [Lesson 11] Notes on the Use of Chip 3-Terminal Capacitors",
+      "titleZh": "噪声对策的基础 【第11讲】 片状三端子电容器的使用注意事项",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "指出片状三端子电容的低 ESL 优势只有在接地端短而宽、过孔合理时才成立，并介绍不切断电源线的非贯穿接法。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-11"
+    },
+    {
+      "id": "MURATA-050",
+      "title": "Basics of Noise Countermeasures [Lesson 10] Precautions for Using Chip Ferrite Beads",
+      "titleZh": "噪声对策的基础 【第10讲】 使用片状铁氧体磁珠的注意事项",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "提醒磁珠在大电流下会饱和、在数字线上可能引起过冲和下冲，选型要留电流余量并关注波形与阻尼。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-10"
+    },
+    {
+      "id": "MURATA-051",
+      "title": "Why is differential transmission used for high-speed transmission?",
+      "titleZh": "为何高速传输是差分传输？",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "从磁通抵消与抗共模噪声解释高速接口为何采用差分传输，并说明残余共模噪声为何仍需共模扼流圈处理。",
+      "url": "https://article.murata.com/en-us/article/why-is-differential-transmission-used-for-high-speed"
+    },
+    {
+      "id": "MURATA-052",
+      "title": "Birth of the BLM_E series chip ferrite beads:Entering unexplored BLM territory",
+      "titleZh": "片状铁氧体磁珠 BLM_E系列的诞生 -挑战BLM的全新领域-",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "回顾 BLM_E 如何以粗线宽多层结构填补高频、大电流磁珠的空白，展示从产品矩阵找技术机会的方法。",
+      "url": "https://article.murata.com/en-us/article/birth-of-the-blm_e-series-chip-ferrite-beads"
+    },
+    {
+      "id": "MURATA-053",
+      "title": "How can the mounting area be reduced? －Methods of using low-ESL capacitors－",
+      "titleZh": "如何减少贴装面积？－低ESL电容器的活用方法－",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "比较长宽逆转电容与三端子电容两种低 ESL 结构，说明如何通过缩短回路和增加接地路径来减少旁路 MLCC 数量与占板面积。",
+      "url": "https://article.murata.com/en-us/article/methods-of-using-low-esl-capacitors"
+    },
+    {
+      "id": "MURATA-054",
+      "title": "Anecdote of multilayer ferrite bead development: Horizontally wound-type ferrite beads that support GHz frequencies",
+      "titleZh": "片状铁氧体磁珠研发秘闻 -横绕线结构GHz对应铁氧体磁珠-",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "回顾横绕线结构 GHz 磁珠如何把叠层方向旋转 90° 以增大高频阻抗并降低杂散电容，呈现高频材料与结构协同的研发思路。",
+      "url": "https://article.murata.com/en-us/article/anecdote-of-multilayer-ferrite-bead-development"
+    },
+    {
+      "id": "MURATA-055",
+      "title": "The secret story behind the birth of chip ferrite beads (part 2/2)",
+      "titleZh": "片状铁氧体磁珠的诞生秘史（后篇）",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "记录 BLM 系列命名、首批客户导入及焊接吃电极投诉的改进，说明新产品可靠性问题如何推动电镀与端电极规格变更。",
+      "url": "https://article.murata.com/en-us/article/secret-story-behind-birth-of-chip-ferritebeads-part-2"
+    },
+    {
+      "id": "MURATA-056",
+      "title": "The secret story behind the birth of chip ferrite beads (part 1/2)",
+      "titleZh": "片状铁氧体磁珠的诞生秘史（前篇）",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "回顾片状铁氧体磁珠的起源：低 Q 多层铁氧体从线圈材料转向噪声吸收元件，说明材料损耗也能成为功能优势。",
+      "url": "https://article.murata.com/en-us/article/secret-story-behind-birth-of-chip-ferritebeads-part-1"
+    },
+    {
+      "id": "MURATA-057",
+      "title": "What is inrush current?",
+      "titleZh": "什么是突入电流？",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "解释通电瞬间电容充电等引起的突入电流，并提醒磁珠选型不能只看稳态电流，还要校核峰值与脉冲宽度。",
+      "url": "https://article.murata.com/en-us/article/what-is-inrush-current"
+    },
+    {
+      "id": "MURATA-058",
+      "title": "Basics of Noise Countermeasures [Lesson 9] Microwave Absorber Sheets",
+      "titleZh": "噪声对策的基础 【第9讲】 电波吸收薄片",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "区分磁性损耗型与相位抵消型电波吸收薄片，指导在共振、腔体反射或近场噪声场景按频段选择。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-9"
+    },
+    {
+      "id": "MURATA-059",
+      "title": "Basics of noise countermeasures [Lesson 8] Ferrite Cores",
+      "titleZh": "噪声对策的基础 【第8讲】 铁氧体磁芯",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "说明钳式铁氧体磁芯如何在不改板的情况下追加共模抑制，以及 Mn-Zn、Ni-Zn 材料和高频损耗的作用。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-8"
+    },
+    {
+      "id": "MURATA-060",
+      "title": "Case Study of AVN Car Navigation System Noise Countermeasure with common mode choke coil \"PLT10HH\"series",
+      "titleZh": "PLT10HH系列 AVN汽车导航系统的噪声对策实例",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以 AVN 汽车导航系统电源端口为例，说明大电流共模扼流圈 PLT10HH 如何抑制沿线缆进出的噪声，属应用案例。",
+      "url": "https://article.murata.com/en-us/article/avn-carnavigation-system-noise-countermeasure-with-cmcc"
+    },
+    {
+      "id": "MURATA-061",
+      "title": "Basics of Noise Countermeasures [Lesson 7] LC Compound-type EMI Filters",
+      "titleZh": "噪声对策的基础 【第7讲】 LC复合型EMI滤波器",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "解释 LC 复合滤波器为何比单体电容或磁珠具有更陡的插入损耗斜率，以及如何按信号与噪声间隔选择滤波器级数和结构。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-7"
+    },
+    {
+      "id": "MURATA-062",
+      "title": "Featured products! Case Study of Onboard Motor Noise Countermeasure with PLT10HH",
+      "titleZh": "PLT10HH系列的车载电机静噪效果实例",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "用有刷直流电机案例说明换向火花产生的宽频噪声如何分差模、共模处理，以及何时需要 PLT10HH 共模扼流圈。",
+      "url": "https://article.murata.com/en-us/article/onboard-motor-noise-countermeasure-with-plt10hh"
+    },
+    {
+      "id": "MURATA-063",
+      "title": "Pick Up Products! Common Mode Choke Coils for Automotive",
+      "titleZh": "面向汽车的大电流SMD共模扼流线圈PLT10H系列",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "介绍面向汽车辅助设备的大电流 SMD 共模扼流圈 PLT10H：最大 10A、多档电感、兼顾差模阻抗与宽温。",
+      "url": "https://article.murata.com/en-us/article/common-mode-choke-coils-for-automotive"
+    },
+    {
+      "id": "MURATA-064",
+      "title": "Basics of Noise Countermeasures [Lesson 6] Common mode choke coils",
+      "titleZh": "噪声对策的基础 【第6讲】 片状共模扼流线圈",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "从共模与差模的电流回路讲起，说明共模扼流圈为何只针对共模噪声，以及漏感和磁饱和如何影响实际使用。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-6"
+    },
+    {
+      "id": "MURATA-065",
+      "title": "Basics of Noise Countermeasures [Lesson 5] Chip 3 terminal capacitors",
+      "titleZh": "噪声对策的基础 【第5讲】 片状三端子电容器",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "从二端子电容的残余电感讲起，解释片状三端子电容如何通过低阻抗接地端降低 ESL、改善高频旁路。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-5"
+    },
+    {
+      "id": "MURATA-066",
+      "title": "Basics of Noise Countermeasures [Lesson 4] Chip ferrite beads",
+      "titleZh": "噪声对策的基础 【第4讲】 噪声滤片状铁氧体磁珠",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "从穿心磁珠到叠层片式结构，解释铁氧体磁珠为何兼有电感和电阻损耗，并按噪声频段选择阻抗曲线。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-4"
+    },
+    {
+      "id": "MURATA-067",
+      "title": "Basics of Noise Countermeasures [Lesson 3] Principles of Noise Filters",
+      "titleZh": "噪声对策的基础 【第3讲】 噪声滤波器的原理",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "用阻抗公式解释电感串联、电容并联如何构成低通噪声滤波器，以及元件级数为何决定过渡带陡峭程度。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-3"
+    },
+    {
+      "id": "MURATA-068",
+      "title": "Basics of Noise Countermeasures [Lesson 2] How noise may be countered",
+      "titleZh": "噪声对策的基础 【第2讲】 噪声对策的考虑方式",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "从数字方波由大量谐波叠加讲起，说明噪声不可避免，工程上应追查噪声源、耦合路径和受害设备后再对策。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-2"
+    },
+    {
+      "id": "MURATA-069",
+      "title": "Basics of Noise Countermeasures [Lesson 1] What is an EMI filter?",
+      "titleZh": "噪声对策的基础 【第1讲】 什么是EMI滤波器？",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "开篇建立 EMI、EMC、发射与抗扰度等基本概念，并用噪声源—耦合路径—受害设备的框架统领整个噪声对策系列。",
+      "url": "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-1"
+    }
+  ]
+}

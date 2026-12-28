@@ -1,0 +1,704 @@
+{
+  "vendor": "Silicon Labs",
+  "vendorFull": "Silicon Laboratories",
+  "site": "https://www.silabs.com",
+  "intro": "Silicon Labs 官方无线硬件应用笔记索引覆盖 EFR32 Series 1/2/3、模块、SiWx917 与通用射频设计；从最小系统、匹配、布局、功耗测量到量产测试，适合无线产品从原型到认证的完整硬件流程。",
+  "docs": [
+    {
+      "id": "SIL-001",
+      "title": "EFM32 and EFR32 Wireless Gecko Series 1 Hardware Design Considerations",
+      "titleZh": "EFM32 与 EFR32 Wireless Gecko Series 1 硬件设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把 Series 1 的供电、去耦、复位、时钟、调试与 RF 布局放进同一套板级规则，适合原理图评审和新板首轮排查。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN0002.1"
+    },
+    {
+      "id": "SIL-002",
+      "title": "EFR32 Series 1 Layout Design Guide",
+      "titleZh": "EFR32 Series 1 布局设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕 Series 1 的层叠、地平面、匹配网络和天线净空给出可执行布局规则，直接用于 RF 板评审和 EMI 排障。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN928.1"
+    },
+    {
+      "id": "SIL-003",
+      "title": "EFR32 Series 1 2.4 GHz Matching Guide",
+      "titleZh": "EFR32 Series 1 2.4 GHz 匹配指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "从 PA/LNA 阻抗、π 型匹配和谐波抑制出发，给出 2.4 GHz 前端元件计算与布局方法，适合无线板匹配调试。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN930.1"
+    },
+    {
+      "id": "SIL-004",
+      "title": "EFR32 Series 1 sub-GHz Matching Guide",
+      "titleZh": "EFR32 Series 1 sub-GHz 匹配指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把 sub-GHz 前端匹配、输出功率和谐波控制串成完整流程，适合 434/868/915 MHz 无线产品的原理图与布局设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN923.1"
+    },
+    {
+      "id": "SIL-005",
+      "title": "EFR32 Series 1 sub-GHz Discrete Matching Solutions",
+      "titleZh": "EFR32 Series 1 sub-GHz 分立匹配方案",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "比较分立元件与集成无源器件的匹配方案，说明寄生、容差和可制造性取舍，适合低成本无线板选型。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1180"
+    },
+    {
+      "id": "SIL-006",
+      "title": "EFR32 Series 1 Minimal BOM",
+      "titleZh": "EFR32 Series 1 最小 BOM",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "用 BOM 优化视角展示 Series 1 最小可用外围，帮助判断哪些元件必需、哪些可省以及省掉后的风险。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN933.1"
+    },
+    {
+      "id": "SIL-007",
+      "title": "Debugging and Programming Interfaces for Custom Designs",
+      "titleZh": "定制设计的调试与编程接口",
+      "type": "应用笔记",
+      "topics": [
+        "测试测量",
+        "MCU与嵌入式",
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "把 SWD/JTAG、调试连接器、信号完整性和 EMI 放在一起讲，适合自建设备、量产板和调试夹具。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN958"
+    },
+    {
+      "id": "SIL-008",
+      "title": "Measuring Power Consumption on Wireless Gecko Devices",
+      "titleZh": "测量 Wireless Gecko 器件的功耗",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "测试测量",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "从电流探头、采样电阻到占空比和平均功耗，建立可复现的低功耗测量流程，适合电池产品功耗评估。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN969"
+    },
+    {
+      "id": "SIL-009",
+      "title": "EFR32 Receive and Transmit Current Measurements",
+      "titleZh": "EFR32 接收与发送电流测量",
+      "type": "应用笔记",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "给出 EFR32 收发电流的测试条件、波形读取和结果对比方法，适合评估射频配置对续航的影响。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1082"
+    },
+    {
+      "id": "SIL-010",
+      "title": "Manufacturing Test Overview",
+      "titleZh": "制造测试概览",
+      "type": "官方指南",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "把原型验证过渡到量产测试，讲清 RF 校准、功能和法规测试如何嵌入产线，适合制定制造测试流程。",
+      "url": "https://docs.silabs.com/zigbee/9.0.3/mfg-test-overview"
+    },
+    {
+      "id": "SIL-011",
+      "title": "Integrated Passive Devices for EFR32 Series 1 Sub-GHz RF Matching",
+      "titleZh": "用于 EFR32 Series 1 sub-GHz RF 匹配的集成无源器件",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "说明集成无源器件如何简化 sub-GHz 匹配与 BOM，并分析其寄生、容差和布局限制，适合高密度无线板。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1081"
+    },
+    {
+      "id": "SIL-012",
+      "title": "Johanson 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "titleZh": "Johanson 434 MHz IPD：EFR32 Series 1 无线 SoC",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "给出 Johanson 434 MHz 集成匹配器件的选型、参考原理图和布局，适合快速落地 434 MHz 无线设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1146"
+    },
+    {
+      "id": "SIL-013",
+      "title": "Murata 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "titleZh": "Murata 434 MHz IPD：EFR32 Series 1 无线 SoC",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "给出 Murata 434 MHz 集成匹配器件的参考设计，说明物料差异、布局和测试验证的注意事项。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1147"
+    },
+    {
+      "id": "SIL-014",
+      "title": "Johanson 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "titleZh": "Johanson 868 MHz IPD：EFR32 Series 1 无线 SoC",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "提供 Johanson 868 MHz IPD 的参考匹配与布局，帮助在 EFR32 Series 1 上快速完成欧洲频段前端设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1148"
+    },
+    {
+      "id": "SIL-015",
+      "title": "Murata 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "titleZh": "Murata 868 MHz IPD：EFR32 Series 1 无线 SoC",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "分立器件"
+      ],
+      "level": "进阶",
+      "why": "给出 Murata 868 MHz IPD 的参考设计和验证流程，适合比较不同物料方案对 RF 一致性的影响。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1149"
+    },
+    {
+      "id": "SIL-016",
+      "title": "Development Phase Overview",
+      "titleZh": "Z-Wave 开发阶段概览",
+      "type": "官方指南",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟与射频",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "作为 Z-Wave 硬件开发的官方资源入口，把集成指南、晶振校准、RAILtest 和认证资料串成可执行路线。",
+      "url": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview"
+    },
+    {
+      "id": "SIL-017",
+      "title": "EFM32 and EFR32 Wireless Gecko Series 2 Hardware Design Considerations",
+      "titleZh": "EFM32 与 EFR32 Wireless Gecko Series 2 硬件设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "覆盖 Series 2 的电源域、去耦、时钟、调试和 RF 布局，适合新架构原理图评审与首板问题定位。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0002.2"
+    },
+    {
+      "id": "SIL-018",
+      "title": "EFR32 Series 2 sub-GHz Matching Guide",
+      "titleZh": "EFR32 Series 2 sub-GHz 匹配指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "针对 Series 2 讲解 sub-GHz 匹配、功率与谐波优化，适合新平台无线前端设计和法规预测试。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN923.2"
+    },
+    {
+      "id": "SIL-019",
+      "title": "EFR32 Series 2 2.4 GHz Matching Guide",
+      "titleZh": "EFR32 Series 2 2.4 GHz 匹配指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "给出 Series 2 的 2.4 GHz PA/LNA 匹配流程，帮助平衡输出功率、效率、杂散和接收性能。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN930.2"
+    },
+    {
+      "id": "SIL-020",
+      "title": "EFR32 Series 2 Layout Design Guide",
+      "titleZh": "EFR32 Series 2 布局设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把 Series 2 的层叠、地平面、RF 走线、天线和晶振布局整理成规则，适合高密度无线 PCB 评审。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN928.2"
+    },
+    {
+      "id": "SIL-021",
+      "title": "EFR32 Series 2 Minimal BOM",
+      "titleZh": "EFR32 Series 2 最小 BOM",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "展示 Series 2 最小外围与 BOM 优化边界，帮助在成本、功耗和可靠性之间做有依据的裁剪。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN933.2"
+    },
+    {
+      "id": "SIL-022",
+      "title": "Oscillator Design Considerations",
+      "titleZh": "振荡器设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从晶振选型、负载电容、ESR、驱动能力到起振和布局，建立可测量的时钟设计方法。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0016.2"
+    },
+    {
+      "id": "SIL-023",
+      "title": "EFR32 RF Evaluation Guide",
+      "titleZh": "EFR32 射频评估指南",
+      "type": "官方指南",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "用 RAILtest 完成发射、接收、输出功率和灵敏度评估，形成从开发板到自建硬件的可复现 RF 测试流程。",
+      "url": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide"
+    },
+    {
+      "id": "SIL-024",
+      "title": "Antenna Design Guidelines for BLE Channel Sounding",
+      "titleZh": "BLE Channel Sounding 天线设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "围绕多天线相位、阵列布局、地面和校准给出 Channel Sounding 设计方法，适合高精度测距产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1493"
+    },
+    {
+      "id": "SIL-025",
+      "title": "Antenna Array Design Guidelines for Direction Finding",
+      "titleZh": "用于 Direction Finding 的天线阵列设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "从阵列几何、相位中心、天线切换和校准解释 AoA/AoD 测向，适合蓝牙定位与资产追踪硬件。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1195"
+    },
+    {
+      "id": "SIL-026",
+      "title": "RF Performance with Bluetooth Low Energy Simultaneous Scanning",
+      "titleZh": "BLE 同时扫描时的射频性能",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "分析 BLE 同时扫描对收发时序和射频性能的影响，适合多连接、扫描与广播并存的低功耗产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1382"
+    },
+    {
+      "id": "SIL-027",
+      "title": "SiXG30x Hardware Design Considerations",
+      "titleZh": "SiXG30x 硬件设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "覆盖 SiXG30x 的供电、复位、时钟、调试和无线前端，适合 Series 3 新平台的原理图与首板设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1520"
+    },
+    {
+      "id": "SIL-028",
+      "title": "Series 3 Layout Design Guide",
+      "titleZh": "Series 3 布局设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "为 Series 3 提供层叠、RF 走线、天线净空和时钟布局规则，适合新一代无线 PCB 设计评审。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN928.3"
+    },
+    {
+      "id": "SIL-029",
+      "title": "Series 3 2.4 GHz Matching Guide",
+      "titleZh": "Series 3 2.4 GHz 匹配指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "针对 Series 3 给出 2.4 GHz 匹配网络、元件和布局的完整流程，适合新平台射频前端调试。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN930.3"
+    },
+    {
+      "id": "SIL-030",
+      "title": "Oscillator Design Considerations",
+      "titleZh": "振荡器设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "把 Series 3 晶振选型、负载电容、起振裕量和布局要求整理成可执行流程，适合时钟稳定性调试。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN0016.3"
+    },
+    {
+      "id": "SIL-031",
+      "title": "Series 3 Minimal BOM",
+      "titleZh": "Series 3 最小 BOM",
+      "type": "应用笔记",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "展示 Series 3 最小系统与 BOM 优化示例，帮助在性能、成本和开发便利性之间做清晰取舍。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN933.3"
+    },
+    {
+      "id": "SIL-032",
+      "title": "Using SiMG301 with a +20 dBm Front End Module",
+      "titleZh": "SiMG301 与 +20 dBm 前端模块的使用",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "电源",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "讲解外部 PA/LNA 的匹配、滤波、供电和线性度验证，适合高功率、远距离 sub-GHz 产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1512"
+    },
+    {
+      "id": "SIL-033",
+      "title": "SiMG301 Single-layer Hardware Design Example",
+      "titleZh": "SiMG301 单层硬件设计示例",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用单层板实例说明高功率无线设计的回流、匹配和布局取舍，适合成本敏感的远程控制产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1511"
+    },
+    {
+      "id": "SIL-034",
+      "title": "Regulatory RF Module Certifications",
+      "titleZh": "射频模块法规认证",
+      "type": "应用笔记",
+      "topics": [
+        "EMC与信号完整性",
+        "时钟与射频",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "解释模块认证如何简化整机合规，并说明主机集成、天线和发射功率仍需承担哪些验证责任。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1048"
+    },
+    {
+      "id": "SIL-035",
+      "title": "LGA Manufacturing Guidance",
+      "titleZh": "LGA 制造指南",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "测试测量",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "把 LGA 模块的焊盘、钢网、回流焊和检验要求讲清楚，适合降低虚焊、连锡和量产良率问题。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1223"
+    },
+    {
+      "id": "SIL-036",
+      "title": "RS9116 and SiWx917 Crystal Selection Guide",
+      "titleZh": "RS9116 与 SiWx917 晶振选型指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "从晶振规格、负载电容、ESR 和布局解释无线 SoC 的时钟选型，适合解决起振、频偏和射频问题。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1335"
+    },
+    {
+      "id": "SIL-037",
+      "title": "SiWx917 RF Matching and Layout Design Guide",
+      "titleZh": "SiWx917 射频匹配与布局设计指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖 SiWx917 的 2.4 GHz 匹配、天线、层叠和布局，适合 Wi-Fi/蓝牙双模板的射频设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1423"
+    },
+    {
+      "id": "SIL-038",
+      "title": "SiWx917 Power Supply Architecture and Configurations",
+      "titleZh": "SiWx917 电源架构与配置",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "MCU与嵌入式",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "比较单电源、双电源、LDO 与 DC/DC 方案，帮助平衡噪声、效率、成本和 PCB 面积。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1448"
+    },
+    {
+      "id": "SIL-039",
+      "title": "SiWx917 External Flash and PSRAM Application Note",
+      "titleZh": "SiWx917 外部 Flash 与 PSRAM 应用笔记",
+      "type": "应用笔记",
+      "topics": [
+        "接口",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "讲清外部存储器接口、电压、时序和布局约束，适合扩展固件容量或缓冲数据的无线产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1494"
+    },
+    {
+      "id": "SIL-040",
+      "title": "SiWx917 QMS Crystal Calibration Application Note",
+      "titleZh": "SiWx917 QMS 晶振校准应用笔记",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "测试测量",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "给出晶振频率偏移测量和校准参数写入流程，适合量产环节提升无线时钟一致性。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1436"
+    },
+    {
+      "id": "SIL-041",
+      "title": "SiWx917M RF Regulatory Testing",
+      "titleZh": "SiWx917M 射频法规测试",
+      "type": "应用笔记",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把 SiWx917M 的认证测试项目、设置和结果判据串起来，适合法规预测试与量产抽检。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1437"
+    },
+    {
+      "id": "SIL-042",
+      "title": "SiWx917 Hardware Debugging Guidelines",
+      "titleZh": "SiWx917 硬件调试指南",
+      "type": "设计指南",
+      "topics": [
+        "测试测量",
+        "MCU与嵌入式",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "覆盖供电、调试口、复位、RF 和常见启动问题，形成从裸板到无线功能的系统排障顺序。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1439"
+    },
+    {
+      "id": "SIL-043",
+      "title": "SiWx917 Gain Offset Calibration",
+      "titleZh": "SiWx917 增益偏移校准",
+      "type": "应用笔记",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "说明射频增益与偏移校准的测量、参数写入和验证流程，适合提升发射功率与接收一致性。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1440"
+    },
+    {
+      "id": "SIL-044",
+      "title": "SiWx917 RF Transmit & Receive Measurements",
+      "titleZh": "SiWx917 射频发射与接收测量",
+      "type": "应用笔记",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "给出传导和空口 RF 测量方法，帮助量化发射功率、EVM、灵敏度和接收性能。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1491"
+    },
+    {
+      "id": "SIL-045",
+      "title": "Optimizing RF Performance for the SiWx917 Wireless-MCU Family",
+      "titleZh": "优化 SiWx917 无线 MCU 系列的射频性能",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "从匹配、天线、供电、布局和共存角度系统优化 SiWx917，适合无线性能不达标的整机排查。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1495"
+    },
+    {
+      "id": "SIL-046",
+      "title": "Neutral-less Dimmer Hardware Design",
+      "titleZh": "无中线调光器硬件设计",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "分析无中线取电、待机功耗、EMI 与安全边界，适合智能照明和 Wi-Fi 调光产品。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1510"
+    },
+    {
+      "id": "SIL-047",
+      "title": "Single-ended Antenna Matrix Design Guide",
+      "titleZh": "单端天线矩阵设计指南",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "MCU与嵌入式",
+        "PCB Layout",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕 Si108x 单端电容感应电极的布局、寄生和噪声给出设计方法，适合触摸与接近感应板。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN853"
+    },
+    {
+      "id": "SIL-048",
+      "title": "Designing with an Inverted-F 2.4 GHz PCB Antenna",
+      "titleZh": "2.4 GHz 倒 F 型 PCB 天线设计",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "从馈点、地平面、尺寸和净空解释倒 F 天线设计，适合自制 2.4 GHz 无线 PCB。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1088"
+    },
+    {
+      "id": "SIL-049",
+      "title": "Impedance Matching Network Architectures",
+      "titleZh": "阻抗匹配网络架构",
+      "type": "应用笔记",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "比较 L、π、T 等匹配拓扑的阻抗变换、Q 值和滤波取舍，适合射频与宽带放大器设计。",
+      "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1275"
+    }
+  ]
+}

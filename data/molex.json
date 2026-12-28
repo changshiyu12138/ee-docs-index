@@ -1,0 +1,339 @@
+{
+  "vendor": "Molex",
+  "vendorFull": "Molex, LLC",
+  "site": "https://www.molex.com",
+  "intro": "全球领先的电子连接器与线缆组件厂商，产品覆盖数据中心、汽车、工业、医疗和消费电子。",
+  "docs": [
+    {
+      "id": "MOLEX-001",
+      "title": "Cable Assembly Design Guide",
+      "titleZh": "线缆组件设计指南",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex 线缆组件设计指南，围绕压接端子、连接器外壳、线材与装配工艺说明线束组件的设计、选型和验证要点。",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/design-guides/987652-0361.pdf"
+    },
+    {
+      "id": "MOLEX-002",
+      "title": "Design Guide for Impulse Interconnect Systems",
+      "titleZh": "Impulse 互连系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "Molex Impulse 高速背板互连系统设计指南，覆盖连接器选型、机械布局、PCB 设计与装配工艺的关键规范。",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/173/173510/1735109997-AS-000.pdf"
+    },
+    {
+      "id": "MOLEX-003",
+      "title": "Design Guide for Impel Plus Interconnect Systems",
+      "titleZh": "Impel Plus 互连系统设计指南",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "Molex Impel Plus 互连系统设计指南，说明高速连接器选型、机械布局、PCB 封装与装配要求，适合背板和高速板间设计。",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/172/172730/1727309992-AS-000.pdf"
+    },
+    {
+      "id": "MOLEX-004",
+      "title": "Connector Fundamentals: Gender, Polarization, Keying and Coding",
+      "titleZh": "连接器基础：公母、极性、键位与编码",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "可靠性",
+        "选型指南"
+      ],
+      "level": "入门",
+      "why": "Molex 工程洞察文章，系统解释连接器公母、极性、键位与颜色编码如何保证正确对配，减少装配错误和现场故障。",
+      "url": "https://www.molex.com/en-us/trends-insights/engineering-insights/connector-mating"
+    },
+    {
+      "id": "MOLEX-005",
+      "title": "Connector Contact Retention Guide",
+      "titleZh": "连接器接触件保持力指南",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "可靠性",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "Molex 接触件保持力指南，说明端子保持结构、TPA 与压接/壳体设计如何影响连接器抗振、抗拉脱和长期可靠性。",
+      "url": "https://www.molex.com/en-us/trends-insights/engineering-insights/connector-contact-retention"
+    },
+    {
+      "id": "MOLEX-006",
+      "title": "Connector Design Innovation for Space-Saving, High-Performance Solutions",
+      "titleZh": "面向节省空间与高性能的连接器设计创新",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "Molex 技术文章，介绍四排连接器如何在移动与可穿戴设备的有限 PCB 空间内兼顾高速信号、供电、散热和机械可靠性。",
+      "url": "https://www.molex.com/en-us/industries-applications/mobile-devices/connector-design-quad-row"
+    },
+    {
+      "id": "MOLEX-007",
+      "title": "Next-Generation Connector Strategies for HVAC Systems",
+      "titleZh": "HVAC 系统的下一代连接器策略",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "可靠性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "Molex 行业技术文章，介绍暖通空调系统中传感器、可维护性与严苛环境对连接器选型和密封可靠性的影响。",
+      "url": "https://www.molex.com/en-us/blog/connectors-for-hvac"
+    },
+    {
+      "id": "MOLEX-008",
+      "title": "Designing Battery Energy Storage Systems (BESS)",
+      "titleZh": "电池储能系统（BESS）设计",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "电源",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex 技术文章，面向电池储能系统说明高电压、大电流与热管理条件下的互连选型和系统设计考虑。",
+      "url": "https://www.molex.com/en-us/industries-applications/battery-energy-storage-systems-bess"
+    },
+    {
+      "id": "MOLEX-009",
+      "title": "Going Modular: Empowering Data Center Transformation",
+      "titleZh": "走向模块化：赋能数据中心转型",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "热与封装",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「走向模块化：赋能数据中心转型」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/going-modular-empowering-data-center-transformation/"
+    },
+    {
+      "id": "MOLEX-010",
+      "title": "Workbench Wednesday with Molex’s Zach Bradford Focuses on High-Speed Connectors",
+      "titleZh": "Workbench Wednesday：高速连接器要点",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「Workbench Wednesday：高速连接器要点」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/workbench-wednesday-with-molexs-zach-bradford-focuses-on-high-speed-connectors/"
+    },
+    {
+      "id": "MOLEX-011",
+      "title": "5G Testing Technologies—Precision and Optimization Realized",
+      "titleZh": "5G 测试技术：精度与优化",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「5G 测试技术：精度与优化」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/5g-testing-technologies-precision-and-optimization-realized/"
+    },
+    {
+      "id": "MOLEX-012",
+      "title": "An Adaptive Approach: Challenges and Proposed Solutions",
+      "titleZh": "自适应驾驶：挑战与解决方案",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "接口",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「自适应驾驶：挑战与解决方案」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/an-adaptive-approach-challenges-and-proposed-solutions/"
+    },
+    {
+      "id": "MOLEX-013",
+      "title": "Understanding the Rewards – and Risks – of PoE",
+      "titleZh": "理解 PoE 的收益与风险",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「理解 PoE 的收益与风险」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/understanding-the-rewards-and-risks-of-poe/"
+    },
+    {
+      "id": "MOLEX-014",
+      "title": "Optimizing the Driver Experience With Active Noise Cancellation",
+      "titleZh": "主动降噪优化驾乘体验",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「主动降噪优化驾乘体验」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/optimizing-the-driver-experience-with-active-noise-cancellation/"
+    },
+    {
+      "id": "MOLEX-015",
+      "title": "Advanced Circuitry and Interface Solutions for Oxygen concentrators",
+      "titleZh": "制氧机的先进电路与接口方案",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "电源",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「制氧机的先进电路与接口方案」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/advanced-circuitry-and-interface-solutions-for-oxygen-concentrators/"
+    },
+    {
+      "id": "MOLEX-016",
+      "title": "A Commitment to Innovation",
+      "titleZh": "对创新的承诺",
+      "type": "行业文章",
+      "topics": [
+        "其他"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「对创新的承诺」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/a-commitment-to-innovation/"
+    },
+    {
+      "id": "MOLEX-017",
+      "title": "Optical Fiber – The Backbone of Today’s Digital Economy",
+      "titleZh": "光纤：今日数字经济的骨干",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「光纤：今日数字经济的骨干」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/optical-fiber-the-backbone-of-todays-digital-economy/"
+    },
+    {
+      "id": "MOLEX-018",
+      "title": "Big Growth Trend for Small Connectors",
+      "titleZh": "小型连接器的巨大增长趋势",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「小型连接器的巨大增长趋势」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/big-growth-trend-for-small-connectors/"
+    },
+    {
+      "id": "MOLEX-019",
+      "title": "Press-Fit Technology: A Great Fit for the Connected Vehicle",
+      "titleZh": "压接技术：适配智能网联汽车",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "接口",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「压接技术：适配智能网联汽车」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/press-fit-technology-a-great-fit-for-the-connected-vehicle/"
+    },
+    {
+      "id": "MOLEX-020",
+      "title": "Don’t Sacrifice Space for Power",
+      "titleZh": "不要为功率牺牲空间",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「不要为功率牺牲空间」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/dont-sacrifice-space-for-power/"
+    },
+    {
+      "id": "MOLEX-021",
+      "title": "Lesson Learned!",
+      "titleZh": "经验之谈：连接器选型中的权衡",
+      "type": "行业文章",
+      "topics": [
+        "接口",
+        "可靠性",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「经验之谈：连接器选型中的权衡」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/lesson-learned/"
+    },
+    {
+      "id": "MOLEX-022",
+      "title": "Effective Shielding of Cables Part 3",
+      "titleZh": "电缆的有效屏蔽（三）：铝箔屏蔽",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「电缆的有效屏蔽（三）：铝箔屏蔽」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/effective-shielding-of-cables-part-3/"
+    },
+    {
+      "id": "MOLEX-023",
+      "title": "Effective Shielding of Cables Part 2",
+      "titleZh": "电缆的有效屏蔽（二）：编织屏蔽",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「电缆的有效屏蔽（二）：编织屏蔽」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/effective-shielding-of-cables-part-2/"
+    },
+    {
+      "id": "MOLEX-024",
+      "title": "Effective Shielding of Cables",
+      "titleZh": "电缆的有效屏蔽（一）：原理与选择",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "Molex Connectors 101 官方栏目文章，围绕「电缆的有效屏蔽（一）：原理与选择」解释相关互连技术、应用需求与设计权衡。",
+      "url": "https://experience.molex.com/effective-shielding-of-cables/"
+    }
+  ]
+}

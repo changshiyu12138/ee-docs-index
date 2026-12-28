@@ -1,0 +1,668 @@
+{
+  "vendor": "Cirrus Logic",
+  "vendorFull": "Cirrus Logic, Inc.",
+  "site": "https://www.cirrus.com",
+  "intro": "Cirrus Logic 的官方应用笔记覆盖音频 ADC/DAC、时钟与数字接口、DSP、电源时序、封装焊接和电能计量；本批按官网 Resource Library 的 Application Note 精选索引全量收录 47 篇，并保留官方索引映射。",
+  "docs": [
+    {
+      "id": "CL-001",
+      "title": "Decoupling and Layout Methodology for Wolfson DACs, ADCs and Codecs",
+      "titleZh": "Wolfson DAC、ADC 与 Codec 的去耦和布局方法",
+      "type": "设计指南",
+      "topics": [
+        "数据转换",
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从地平面、供电去耦、高速走线和混合信号回流路径建立板级设计框架，是音频转换器布局与噪声排查的通用入口。",
+      "url": "https://www.cirrus.com/docs/an/decoupling-and-layout-methodology-for-wolfson-dacs-adcs-and-codecs.pdf"
+    },
+    {
+      "id": "CL-002",
+      "title": "Audio Conversion Systems Noise Calculations and Requirements",
+      "titleZh": "音频转换系统的噪声计算与需求",
+      "type": "应用笔记",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "用均方根叠加把输入缓冲、ADC、DAC 和输出滤波的噪声统一到系统动态范围预算，适合方案阶段分配各级噪声指标。",
+      "url": "https://www.cirrus.com/docs/an/audio-conversion-systems-noise-calculations-and-requirements.pdf"
+    },
+    {
+      "id": "CL-003",
+      "title": "Analog Input Buffer Architectures",
+      "titleZh": "模拟输入缓冲电路架构",
+      "type": "设计指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "系统比较全差分、单端转差分和共享参考等输入缓冲拓扑，把噪声、偏置、开关电容隔离与抗混叠放在同一设计框架。",
+      "url": "https://www.cirrus.com/docs/an/analog-input-buffer-architectures.pdf"
+    },
+    {
+      "id": "CL-004",
+      "title": "Design Notes for a 2-Pole Filter with Differential Input",
+      "titleZh": "差分输入二阶滤波器设计笔记",
+      "type": "应用笔记",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "把差分输入转单端与二阶低通合并设计，给出从增益、输入阻抗到极点和元件值的完整推导，适合 DAC 输出重建。",
+      "url": "https://www.cirrus.com/docs/an/design-notes-for-a-2-pole-filter-with-differential-input.pdf"
+    },
+    {
+      "id": "CL-005",
+      "title": "Increasing ADC Dynamic Range with Channel Summation",
+      "titleZh": "通过通道求和提升 ADC 动态范围",
+      "type": "应用笔记",
+      "topics": [
+        "数据转换",
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "解释相关信号叠加与不相关噪声叠加的差异，并比较求和、反相相减两种实现，为低电平采集提升动态范围提供系统方法。",
+      "url": "https://www.cirrus.com/docs/an/increasing-adc-dynamic-range-with-channel-summation.pdf"
+    },
+    {
+      "id": "CL-006",
+      "title": "Audio A/D Conversion with an Asynchronous Decimation Filter",
+      "titleZh": "采用异步抽取滤波器的音频模数转换",
+      "type": "应用笔记",
+      "topics": [
+        "数据转换",
+        "时钟",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "用本地时钟域和异步抽取隔离网络抖动，说明如何在不依赖低抖动远传主时钟时保持音频转换性能。",
+      "url": "https://www.cirrus.com/docs/an/audio-a-d-conversion-with-an-asynchronous-decimation-filter.pdf"
+    },
+    {
+      "id": "CL-007",
+      "title": "Overview of Digital Audio Interface Data Structures",
+      "titleZh": "数字音频接口数据结构概览",
+      "type": "应用笔记",
+      "topics": [
+        "接口",
+        "数据转换",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "讲清 AES/EBU 与 IEC958 的子帧、块、前导码、用户位和通道状态位，是理解专业音频接口时序与解析的基础。",
+      "url": "https://www.cirrus.com/docs/an/overview-of-digital-audio-interface-data-structures.pdf"
+    },
+    {
+      "id": "CL-008",
+      "title": "AES and SPDIF Recommended Transformers",
+      "titleZh": "AES 与 S/PDIF 推荐变压器",
+      "type": "应用笔记",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "从共模抑制、隔离、阻抗匹配和绕组电容解释数字音频变压器选型，帮助避免地环路和高频耦合破坏模拟性能。",
+      "url": "https://www.cirrus.com/docs/an/aes-and-spdif-recommended-transformers.pdf"
+    },
+    {
+      "id": "CL-009",
+      "title": "Wolfson Frequency Locked Loop (FLL)",
+      "titleZh": "Wolfson 频率锁定环（FLL）",
+      "type": "应用笔记",
+      "topics": [
+        "时钟",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "解释 FLL 如何在参考时钟不理想时生成高质量音频系统时钟，并把抖动、带宽、功耗和软件重构纳入同一时钟架构。",
+      "url": "https://www.cirrus.com/docs/an/wolfson-frequency-locked-loop-fll.pdf"
+    },
+    {
+      "id": "CL-010",
+      "title": "Speaker Selection for Class D Output Drivers",
+      "titleZh": "Class D 输出驱动器的扬声器选型",
+      "type": "应用笔记",
+      "topics": [
+        "放大器",
+        "电源",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "把扬声器阻抗、谐振和 LC 重建滤波器一起考虑，说明如何用器件选型减少输出滤波、损耗和电磁辐射。",
+      "url": "https://www.cirrus.com/docs/an/speaker-selection-for-class-d-output-drivers.pdf"
+    },
+    {
+      "id": "CL-011",
+      "title": "Impedance Compensation for Ground Referenced Outputs",
+      "titleZh": "地参考输出的阻抗补偿",
+      "type": "应用笔记",
+      "topics": [
+        "放大器",
+        "数据转换",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "解释地参考耳机输出为何需要 Zobel 网络，以及电荷泵开关频率如何通过负载耦合到音频，适合排查底噪和稳定性。",
+      "url": "https://www.cirrus.com/docs/an/impedance-compensation-for-ground-referenced-outputs.pdf"
+    },
+    {
+      "id": "CL-012",
+      "title": "External Component Requirements for Ground Referenced Outputs",
+      "titleZh": "地参考输出的外部元件要求",
+      "type": "应用指南",
+      "topics": [
+        "放大器",
+        "电源",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "给出电荷泵正负轨储能电容、反馈电容和去耦电容的选型要求，帮助把地参考输出架构真正落到原理图。",
+      "url": "https://www.cirrus.com/docs/an/external-component-requirements-for-ground-referenced-outputs.pdf"
+    },
+    {
+      "id": "CL-013",
+      "title": "AC Coupling Capacitor Selection for Wolfson AFE Devices",
+      "titleZh": "Wolfson AFE 器件的交流耦合电容选择",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "针对 CCD/CIS 传感器的直流偏移，解释交流耦合后为何仍需复位钳位，并给出电容容量与转换质量的关系。",
+      "url": "https://www.cirrus.com/docs/an/ac-coupling-capacitor-selection-for-wolfson-afe-devices.pdf"
+    },
+    {
+      "id": "CL-014",
+      "title": "CS530xP Hybrid Gain Control",
+      "titleZh": "CS530xP 混合增益控制",
+      "type": "应用手册",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "MCU与嵌入式"
+      ],
+      "level": "深水区",
+      "why": "从模拟增益、数字增益和增益切换时序解释 HGC 如何降低噪声与瞬态，并给出硬件设计和主机控制流程。",
+      "url": "https://www.cirrus.com/docs/an/cs530xp-hybrid-gain-control.pdf"
+    },
+    {
+      "id": "CL-015",
+      "title": "CS530x Input Buffer/Filter Circuits",
+      "titleZh": "CS530x 输入缓冲与滤波电路",
+      "type": "设计指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "比较多种差分和单端输入缓冲滤波拓扑，帮助在噪声、偏置、开关电容隔离、失真和抗混叠之间做折中。",
+      "url": "https://www.cirrus.com/docs/an/cs530x-input-buffer-filter-circuits.pdf"
+    },
+    {
+      "id": "CL-016",
+      "title": "CS430xx Output Buffer/Filter Circuits",
+      "titleZh": "CS430xx 输出缓冲与滤波电路",
+      "type": "设计指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "覆盖电流模式 DAC 的差分、单端和线路驱动输出方案，说明 I-V 转换、滤波与 BOM 之间的取舍。",
+      "url": "https://www.cirrus.com/docs/an/cs430xx-output-buffer-filter-circuits.pdf"
+    },
+    {
+      "id": "CL-017",
+      "title": "CS4304P/8P DAC Output Summing Guide",
+      "titleZh": "CS4304P/8P DAC 输出求和指南",
+      "type": "应用指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "说明多通道 DAC 求和后的 I-V 转换、元件缩放和性能收益，适合用通道合并改善动态范围或降低模拟前端负担。",
+      "url": "https://www.cirrus.com/docs/an/cs4304p-8p-dac-output-summing-guide.pdf"
+    },
+    {
+      "id": "CL-018",
+      "title": "CS5304P/8P DNR Improvements and ADC Input Channel Summing",
+      "titleZh": "CS5304P/8P 动态范围改善与 ADC 输入通道求和",
+      "type": "应用指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "把输入缓冲噪声优化与 ADC 通道求和结合，给出提高动态范围所需的寄存器设置和外部元件配置。",
+      "url": "https://www.cirrus.com/docs/an/cs5304p-8p-dnr-improvements-and-adc-input-channel-summing.pdf"
+    },
+    {
+      "id": "CL-019",
+      "title": "DRC Operation in Wolfson Audio Codecs",
+      "titleZh": "Wolfson Audio Codec 的 DRC 工作原理",
+      "type": "应用笔记",
+      "topics": [
+        "音频与DSP",
+        "MCU与嵌入式",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "系统解释压缩、扩展、限幅、膝点、噪声门和瞬态处理，是配置动态范围控制器和理解语音增强链路的基础。",
+      "url": "https://www.cirrus.com/docs/an/drc-operation-in-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-020",
+      "title": "DRC Attack and Decay Times for Real Audio Signals",
+      "titleZh": "真实音频信号下的 DRC 攻击与衰减时间",
+      "type": "应用笔记",
+      "topics": [
+        "音频与DSP",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "指出真实音频中攻击与衰减会相互重叠，帮助设计者按听感和动态行为选择参数，而不是迷信孤立时间常数。",
+      "url": "https://www.cirrus.com/docs/an/drc-attack-and-decay-times-for-real-audio-signals.pdf"
+    },
+    {
+      "id": "CL-021",
+      "title": "Implementing ReTune with Wolfson Audio Codecs",
+      "titleZh": "在 Wolfson Audio Codec 中实现 ReTune",
+      "type": "应用指南",
+      "topics": [
+        "音频与DSP",
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "把扬声器、麦克风和声学腔体的频响补偿落到测量、系数生成和烧录流程，适合量产前的声学校准。",
+      "url": "https://www.cirrus.com/docs/an/implementing-retune-with-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-022",
+      "title": "Setting the 3D-Stereo Enhancement Block in Wolfson Codecs",
+      "titleZh": "Wolfson Codec 的 3D 立体声增强配置",
+      "type": "应用笔记",
+      "topics": [
+        "音频与DSP",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "解释立体声展宽和波束转向的延迟与滤波原理，并说明如何限制起效频段以避免单声道兼容和音色问题。",
+      "url": "https://www.cirrus.com/docs/an/setting-the-3d-stereo-enhancement-block-in-wolfson-codecs.pdf"
+    },
+    {
+      "id": "CL-023",
+      "title": "HD Bass Operation in Wolfson Audio Codecs",
+      "titleZh": "Wolfson Audio Codec 的 HD Bass 工作原理",
+      "type": "应用笔记",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "说明动态低音增强如何改善小扬声器听感，并解释其与 DRC、多段压缩、EQ 和高通滤波的兼容关系。",
+      "url": "https://www.cirrus.com/docs/an/hd-bass-operation-in-wolfson-audio-codecs.pdf"
+    },
+    {
+      "id": "CL-024",
+      "title": "I²S USB Audio Streaming",
+      "titleZh": "I²S USB 音频流",
+      "type": "应用指南",
+      "topics": [
+        "接口",
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "介绍评估板 USB 音频流的固件要求、硬件配置和软件设置，适合快速建立可控的音频测试与调试链路。",
+      "url": "https://www.cirrus.com/docs/an/i-s-usb-audio-streaming.pdf"
+    },
+    {
+      "id": "CL-025",
+      "title": "CS5480/84/90 Energy Measurement IC Calibration",
+      "titleZh": "CS5480/84/90 电能计量 IC 校准",
+      "type": "应用手册",
+      "topics": [
+        "测试测量",
+        "数据转换",
+        "MCU与嵌入式"
+      ],
+      "level": "深水区",
+      "why": "把系统缩放、模拟前端校准、MCU 校准和补偿流程串成可执行步骤，是电能计量设计从原型走向量产的关键。",
+      "url": "https://www.cirrus.com/docs/an/cs5480-84-90-energy-measurement-ic-calibration.pdf"
+    },
+    {
+      "id": "CL-026",
+      "title": "Using CS5480/84/90 with Rogowski Coil Current Sensors",
+      "titleZh": "CS5480/84/90 与 Rogowski 线圈电流传感器配合使用",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "测试测量",
+        "放大器"
+      ],
+      "level": "深水区",
+      "why": "说明 Rogowski 线圈的微分输出、积分条件和校准方法，并给出宽动态范围下的实测精度证据。",
+      "url": "https://www.cirrus.com/docs/an/using-cs5480-84-90-with-rogowski-coil-current-sensors.pdf"
+    },
+    {
+      "id": "CL-027",
+      "title": "CS5480/84/90 Measurement Accuracy vs. IEC Standards",
+      "titleZh": "CS5480/84/90 测量精度与 IEC 标准",
+      "type": "测试报告",
+      "topics": [
+        "测试测量",
+        "数据转换",
+        "传感器"
+      ],
+      "level": "深水区",
+      "why": "用 Rogowski、CT 和分流器三种传感器对比有功、无功和 RMS 性能，并对应 IEC 62053 等级，适合计量方案合规评估。",
+      "url": "https://www.cirrus.com/docs/an/cs5480-84-90-measurement-accuracy-vs-iec-standards.pdf"
+    },
+    {
+      "id": "CL-028",
+      "title": "Surface Mount Assembly Considerations for WLCSP Devices",
+      "titleZh": "WLCSP 器件的表面贴装注意事项",
+      "type": "应用指南",
+      "topics": [
+        "封装与焊接",
+        "PCB Layout",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "从 WLCSP 结构、PCB 材料、焊盘设计和回流工艺解释可靠性风险，适合微型图像 AFE 等器件的封装落地。",
+      "url": "https://www.cirrus.com/docs/an/surface-mount-assembly-considerations-for-wlcsp-devices.pdf"
+    },
+    {
+      "id": "CL-029",
+      "title": "QFN Package PCB Footprint and Soldering Guidelines",
+      "titleZh": "QFN 封装使用与 PCB 焊盘创建指南",
+      "type": "设计指南",
+      "topics": [
+        "封装与焊接",
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "覆盖 QFN 焊盘、钢网、阻焊、散热焊盘和焊接工艺，是把细间距无引脚封装可靠落到 PCB 的实用参考。",
+      "url": "https://www.cirrus.com/docs/an/qfn-package-pcb-footprint-and-soldering-guidelines.pdf"
+    },
+    {
+      "id": "CL-030",
+      "title": "Guidelines for Using W-CSP Packages and PCB Footprints",
+      "titleZh": "W-CSP 封装使用与 PCB 焊盘创建指南",
+      "type": "设计指南",
+      "topics": [
+        "封装与焊接",
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "针对 W-CSP 的焊球节距、NSMD 焊盘和钢网设计给出板级规则，帮助降低微间距封装的开路、桥连和焊点疲劳。",
+      "url": "https://www.cirrus.com/docs/an/guidelines-for-using-w-csp-packages-and-pcb-footprints.pdf"
+    },
+    {
+      "id": "CL-031",
+      "title": "CS47L35 Example Power Up Timing",
+      "titleZh": "CS47L35 上电时序示例",
+      "type": "技术说明",
+      "topics": [
+        "电源",
+        "音频与DSP",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "给出多电源轨的上电顺序、上升时间和复位约束，帮助避免 Codec 启动失败、异常电流或 pop-click。",
+      "url": "https://www.cirrus.com/docs/an/cs47l35-example-power-up-timing.pdf"
+    },
+    {
+      "id": "CL-032",
+      "title": "WM1824 Recommended Power Sequence",
+      "titleZh": "WM1824 推荐电源时序",
+      "type": "技术说明",
+      "topics": [
+        "电源",
+        "音频与DSP",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "把供电、VMID、时钟、静音和复位组织成可验证的启动流程，并给出不同采样率下的上电到音频输出时间。",
+      "url": "https://www.cirrus.com/docs/an/wm1824-recommended-power-sequence.pdf"
+    },
+    {
+      "id": "CL-033",
+      "title": "WM8524 Recommended Power Sequence",
+      "titleZh": "WM8524 推荐电源时序",
+      "type": "技术说明",
+      "topics": [
+        "电源",
+        "音频与DSP",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "提供 WM8524 的电源、时钟、静音和 POR 时序及启动延时表，可用于软件状态机和掉电可靠性设计。",
+      "url": "https://www.cirrus.com/docs/an/wm8524-recommended-power-sequence.pdf"
+    },
+    {
+      "id": "CL-034",
+      "title": "CS2600 OTP Programming Guide",
+      "titleZh": "CS2600 OTP 编程指南",
+      "type": "应用指南",
+      "topics": [
+        "MCU与嵌入式",
+        "时钟",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "覆盖原型与量产两种 OTP 编程方法、开发平台连接和校验流程，适合把时钟器件配置固化到生产环节。",
+      "url": "https://www.cirrus.com/docs/an/cs2600-otp-programming-guide.pdf"
+    },
+    {
+      "id": "CL-035",
+      "title": "CS2600 Migration Document",
+      "titleZh": "CS2000/CS2100/CS2200/CS2300 迁移到 CS2600",
+      "type": "迁移指南",
+      "topics": [
+        "时钟",
+        "接口",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "逐项比较封装、寄存器、供电和新增功能，帮助时钟系统升级时识别硬件、固件和验证工作的变化。",
+      "url": "https://www.cirrus.com/docs/an/cs2600-migration-document.pdf"
+    },
+    {
+      "id": "CL-036",
+      "title": "CS2501 Migration Document",
+      "titleZh": "CS2100/CS2300 迁移到 CS2501",
+      "type": "迁移指南",
+      "topics": [
+        "时钟",
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "说明 CS2501 与旧器件同封装、同引脚和同寄存器映射，可快速评估升级带来的性能与温度等级收益。",
+      "url": "https://www.cirrus.com/docs/an/cs2501-migration-document.pdf"
+    },
+    {
+      "id": "CL-037",
+      "title": "CS2500 Migration Document",
+      "titleZh": "CS2000/CS2200 迁移到 CS2500",
+      "type": "迁移指南",
+      "topics": [
+        "时钟",
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "明确 CS2500 的封装、引脚和软件兼容边界，并列出性能与新增功能，适合旧时钟方案的平滑升级。",
+      "url": "https://www.cirrus.com/docs/an/cs2500-migration-document.pdf"
+    },
+    {
+      "id": "CL-038",
+      "title": "CS2XXX Device ID Compatibility",
+      "titleZh": "CS2000、CS2100、CS2200 与 CS2300 的 Device_ID 兼容",
+      "type": "技术说明",
+      "topics": [
+        "时钟",
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "说明 CS2500/CS2501 如何通过兼容寄存器返回旧器件 ID，避免升级后主机软件误判或拒绝初始化。",
+      "url": "https://www.cirrus.com/docs/an/cs2xxx-device-id-compatibility.pdf"
+    },
+    {
+      "id": "CL-039",
+      "title": "WM8962 to WM8962B Migration Document",
+      "titleZh": "WM8962 迁移到 WM8962B",
+      "type": "迁移指南",
+      "topics": [
+        "音频与DSP",
+        "接口",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "对比封装、外部元件、寄存器和功能变化，列出可直接兼容与需要调整的部分，降低 Codec 升级的回归风险。",
+      "url": "https://www.cirrus.com/docs/an/wm8962-to-wm8962b-migration-document.pdf"
+    },
+    {
+      "id": "CL-040",
+      "title": "CS8416 Delivers Performance Gains Over CS8413/14",
+      "titleZh": "CS8416 相对 CS8413/14 的性能提升",
+      "type": "应用笔记",
+      "topics": [
+        "接口",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "从 S/PDIF 接收、恢复时钟抖动和音频测量比较器件代际差异，适合数字输入升级时的性能与替代评估。",
+      "url": "https://www.cirrus.com/docs/an/cs8416-delivers-performance-gains-over-cs8413-14.pdf"
+    },
+    {
+      "id": "CL-041",
+      "title": "AK5394A to CS5381 Conversion",
+      "titleZh": "AK5394A 转换为 CS5381",
+      "type": "迁移指南",
+      "topics": [
+        "数据转换",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "给出两款音频 ADC 的规格、典型连接和外围差异，帮助替换器件时同步处理电源、接口和模拟输入。",
+      "url": "https://www.cirrus.com/docs/an/ak5394a-to-cs5381-conversion.pdf"
+    },
+    {
+      "id": "CL-042",
+      "title": "AK5393 to CS5361/81 Conversion",
+      "titleZh": "AK5393 转换为 CS5361/81",
+      "type": "迁移指南",
+      "topics": [
+        "数据转换",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "对比 AK5393 与 CS5361/CS5381 的输入、电源、接口和性能，给出替换时的外围改动与验证重点。",
+      "url": "https://www.cirrus.com/docs/an/ak5393-to-cs5361-81-conversion.pdf"
+    },
+    {
+      "id": "CL-043",
+      "title": "CS5361/CS5381 Compatibility",
+      "titleZh": "CS5361/CS5381 兼容性",
+      "type": "应用指南",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "说明两款 ADC 可共用的差分输入缓冲和参考电容要求，并指出运放噪声与低频失真对性能的影响。",
+      "url": "https://www.cirrus.com/docs/an/cs5361-cs5381-compatibility.pdf"
+    },
+    {
+      "id": "CL-044",
+      "title": "CS82L44 Equivalent IO Circuits",
+      "titleZh": "CS82L44 等效 IO 电路",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "逐引脚给出内部等效电路，帮助判断 ESD、驱动能力、上拉下拉和电源域等板级接口约束。",
+      "url": "https://www.cirrus.com/docs/an/cs82l44-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-045",
+      "title": "CS82L41 Equivalent IO Circuits",
+      "titleZh": "CS82L41 等效 IO 电路",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "提供 CS82L41 每个 IO 的片上等效结构，便于检查传感器时序、LED 驱动和控制接口的电气兼容性。",
+      "url": "https://www.cirrus.com/docs/an/cs82l41-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-046",
+      "title": "CS82L46 Equivalent IO Circuits",
+      "titleZh": "CS82L46 等效 IO 电路",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "逐项展示 CS82L46 的 IO 等效电路和供电关系，帮助多通道 AFE 的传感器、时钟和高速输出接口设计。",
+      "url": "https://www.cirrus.com/docs/an/cs82l46-equivalent-io-circuits.pdf"
+    },
+    {
+      "id": "CL-047",
+      "title": "CS82L44/CS82L46 Input Impedance Calculation",
+      "titleZh": "CS82L44/CS82L46 输入阻抗计算",
+      "type": "应用笔记",
+      "topics": [
+        "传感器",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "用开关电容等效电阻模型估算模拟输入阻抗，帮助判断传感器驱动能力、建立时间和前端负载误差。",
+      "url": "https://www.cirrus.com/docs/an/cs82l44-cs82l46-input-impedance-calculation.pdf"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "vendor": "Molex",
+  "indexName": "Molex — Connectors 101 archive + Engineering Insights + Design Guides",
+  "indexBoundary": "Official Molex Connectors 101 tutorial archive (experience.molex.com WordPress API, category 543; 16 published articles returned, category count metadata reports 19, difference recorded) collected in full, plus 2 Engineering Insights articles and 3 official design guides (Cable Assembly, Impulse, Impel Plus), plus 3 additional Molex application/industry technical articles already included. Some Connectors 101 entries are industry/culture articles and are labeled as such. Not the entire Molex product document library.",
+  "retrievedAt": "2026-12-28T05:18:39.548Z",
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "MOLEX-001",
+      "title": "Cable Assembly Design Guide",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/design-guides/987652-0361.pdf",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-002",
+      "title": "Design Guide for Impulse Interconnect Systems",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/173/173510/1735109997-AS-000.pdf",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-003",
+      "title": "Design Guide for Impel Plus Interconnect Systems",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/172/172730/1727309992-AS-000.pdf",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-004",
+      "title": "Connector Fundamentals: Gender, Polarization, Keying and Coding",
+      "url": "https://www.molex.com/en-us/trends-insights/engineering-insights/connector-mating",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-005",
+      "title": "Connector Contact Retention Guide",
+      "url": "https://www.molex.com/en-us/trends-insights/engineering-insights/connector-contact-retention",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-006",
+      "title": "Connector Design Innovation for Space-Saving, High-Performance Solutions",
+      "url": "https://www.molex.com/en-us/industries-applications/mobile-devices/connector-design-quad-row",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-007",
+      "title": "Next-Generation Connector Strategies for HVAC Systems",
+      "url": "https://www.molex.com/en-us/blog/connectors-for-hvac",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-008",
+      "title": "Designing Battery Energy Storage Systems (BESS)",
+      "url": "https://www.molex.com/en-us/industries-applications/battery-energy-storage-systems-bess",
+      "verified": "search-index-only; official PDF/article URL found via public search"
+    },
+    {
+      "id": "MOLEX-009",
+      "title": "Going Modular: Empowering Data Center Transformation",
+      "url": "https://experience.molex.com/going-modular-empowering-data-center-transformation/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-010",
+      "title": "Workbench Wednesday with Molex’s Zach Bradford Focuses on High-Speed Connectors",
+      "url": "https://experience.molex.com/workbench-wednesday-with-molexs-zach-bradford-focuses-on-high-speed-connectors/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-011",
+      "title": "5G Testing Technologies—Precision and Optimization Realized",
+      "url": "https://experience.molex.com/5g-testing-technologies-precision-and-optimization-realized/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-012",
+      "title": "An Adaptive Approach: Challenges and Proposed Solutions",
+      "url": "https://experience.molex.com/an-adaptive-approach-challenges-and-proposed-solutions/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-013",
+      "title": "Understanding the Rewards – and Risks – of PoE",
+      "url": "https://experience.molex.com/understanding-the-rewards-and-risks-of-poe/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-014",
+      "title": "Optimizing the Driver Experience With Active Noise Cancellation",
+      "url": "https://experience.molex.com/optimizing-the-driver-experience-with-active-noise-cancellation/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-015",
+      "title": "Advanced Circuitry and Interface Solutions for Oxygen concentrators",
+      "url": "https://experience.molex.com/advanced-circuitry-and-interface-solutions-for-oxygen-concentrators/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-016",
+      "title": "A Commitment to Innovation",
+      "url": "https://experience.molex.com/a-commitment-to-innovation/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-017",
+      "title": "Optical Fiber – The Backbone of Today’s Digital Economy",
+      "url": "https://experience.molex.com/optical-fiber-the-backbone-of-todays-digital-economy/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-018",
+      "title": "Big Growth Trend for Small Connectors",
+      "url": "https://experience.molex.com/big-growth-trend-for-small-connectors/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-019",
+      "title": "Press-Fit Technology: A Great Fit for the Connected Vehicle",
+      "url": "https://experience.molex.com/press-fit-technology-a-great-fit-for-the-connected-vehicle/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-020",
+      "title": "Don’t Sacrifice Space for Power",
+      "url": "https://experience.molex.com/dont-sacrifice-space-for-power/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-021",
+      "title": "Lesson Learned!",
+      "url": "https://experience.molex.com/lesson-learned/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-022",
+      "title": "Effective Shielding of Cables Part 3",
+      "url": "https://experience.molex.com/effective-shielding-of-cables-part-3/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-023",
+      "title": "Effective Shielding of Cables Part 2",
+      "url": "https://experience.molex.com/effective-shielding-of-cables-part-2/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    },
+    {
+      "id": "MOLEX-024",
+      "title": "Effective Shielding of Cables",
+      "url": "https://experience.molex.com/effective-shielding-of-cables/",
+      "verified": "official WordPress API returned; 8 of 16 current molex.com addresses verified HTTP 200 via browser same-origin request"
+    }
+  ],
+  "accessNotes": [
+    "www.molex.com timed out or returned connection failure from this environment; legacy official experience.molex.com WordPress API was reachable and returned all 16 published Connectors 101 posts. Current molex.com addresses should be re-verified from a network that can reach molex.com.",
+    "Molex logo host was unreachable; using text monogram."
+  ],
+  "logo": {
+    "path": "",
+    "note": "Official Molex logo could not be downloaded because molex.com and Wikimedia were unreachable; using text monogram."
+  },
+  "indexApi": "https://experience.molex.com/wp-json/wp/v2/posts?categories=543&per_page=100",
+  "archiveTotal": 16
+}

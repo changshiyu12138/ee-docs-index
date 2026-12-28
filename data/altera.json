@@ -1,0 +1,382 @@
+{
+  "vendor": "Intel Altera",
+  "vendorFull": "Intel Altera",
+  "site": "https://www.intel.com/content/www/us/en/products/details/fpga.html",
+  "intro": "Intel Altera 官方 PCB 与电源专题索引覆盖叠层、信号完整性、电源分配、热设计和器件迁移，强调板级与 FPGA 协同设计。",
+  "docs": [
+    {
+      "id": "ALTERA-001",
+      "title": "AN 114: Board Design Guidelines for Altera Programmable Device Packages",
+      "titleZh": "AN 114：Altera 可编程器件封装的板级设计指南",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕复杂 BGA 封装的扇出、回流、去耦和过孔布置给出板级规则，帮助把器件封装约束转化为可制造的 PCB 布局。",
+      "url": "https://docs.altera.com/docs/683481/current/an-114-board-design-guidelines-for-altera-programmable-device-packages"
+    },
+    {
+      "id": "ALTERA-002",
+      "title": "AN 613: PCB Stackup Design Considerations for Altera FPGAs",
+      "titleZh": "AN 613：Altera FPGA 的 PCB 叠层设计考虑",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "从叠层、平面阻抗和回流路径解释信号完整性与电源完整性，帮助在原理图之前确定层叠、介质厚度和铜厚。",
+      "url": "https://docs.altera.com/docs/683883/current/an-613-pcb-stackup-design-considerations-for-altera-fpgas"
+    },
+    {
+      "id": "ALTERA-003",
+      "title": "AN 692: Power Sequencing Considerations for Cyclone 10 GX, Arria 10, Stratix 10, Agilex 7, and Agilex 5 Devices",
+      "titleZh": "AN 692：多系列器件的电源时序考虑",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "FPGA与可编程逻辑",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "说明上电、掉电时各电源轨、I/O 和钳位路径的约束，帮助避免闩锁、过流和 I/O 反向供电。",
+      "url": "https://docs.altera.com/docs/683725/current/an-692-power-sequencing-considerations-for-cyclone-10-gx-arria-10-stratix-10-agilextm-7-and-agilextm-5-devices"
+    },
+    {
+      "id": "ALTERA-004",
+      "title": "AN 711: Power Reduction Features in Arria 10 Devices",
+      "titleZh": "AN 711：Arria 10 器件的降功耗特性",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "FPGA与可编程逻辑",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "介绍 Arria 10 的静态与动态功耗来源及器件级省电特性，帮助在架构、RTL 和配置之间选择可验证的优化组合。",
+      "url": "https://docs.altera.com/docs/683566/current/an-711-power-reduction-features-in-arria-10-devices"
+    },
+    {
+      "id": "ALTERA-005",
+      "title": "AN 71: Guidelines for Handling J-Lead, QFP, BGA, FBGA, and Lidless FBGA Devices",
+      "titleZh": "AN 71：J 型引脚、QFP、BGA 与 FBGA 器件操作指南",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "热与封装",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "覆盖器件存储、运输、拿取、焊接和防潮操作，减少 ESD、受潮和机械损伤导致的早期失效与焊点可靠性问题。",
+      "url": "https://docs.altera.com/docs/683255/current/an-71-guidelines-for-handling-j-lead-qfp-bga-fbga-and-lidless-fbga-devices"
+    },
+    {
+      "id": "ALTERA-006",
+      "title": "AN 721: Creating an FPGA Power Tree",
+      "titleZh": "AN 721：创建 FPGA 电源树",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "PCB Layout",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "用电源树统一表达系统供电架构、电压轨、负载和时序关系，帮助在原理图设计前发现缺轨、电流预算和上电顺序问题。",
+      "url": "https://docs.altera.com/docs/683564/current/an-721-creating-an-fpga-power-tree"
+    },
+    {
+      "id": "ALTERA-007",
+      "title": "AN 750: Using the Altera PDN Tool to Optimize Your Power Delivery Network Design",
+      "titleZh": "AN 750：使用 Altera PDN 工具优化电源分配网络",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "把目标阻抗、平面电容和去耦电容放在同一模型中迭代，帮助在满足电源完整性的同时减少板载电容数量。",
+      "url": "https://docs.altera.com/docs/683155/current/an-750-using-the-altera-pdn-tool-to-optimize-your-power-delivery-network-design"
+    },
+    {
+      "id": "ALTERA-008",
+      "title": "AN 769: Altera FPGA Remote Temperature Sensing Diode Implementation Guide",
+      "titleZh": "AN 769：Altera FPGA 远程温度二极管实现指南",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "模拟与射频",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "介绍外部温度传感器与 FPGA 热二极管的连接、校准和布局方法，帮助提高结温测量精度并支持热保护。",
+      "url": "https://docs.altera.com/docs/683139/current/an-769-altera-fpga-remote-temperature-sensing-diode-implementation-guide"
+    },
+    {
+      "id": "ALTERA-009",
+      "title": "AN 775: Generating Initial I/O Timing Data and I/O Element Delays for Altera FPGAs",
+      "titleZh": "AN 775：生成 Altera FPGA 的初始 I/O 时序数据与单元延迟",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "在 RTL 完成前导出初始 I/O 时序，用于早期引脚规划和 PCB 可行性分析，减少后期因接口时序不符导致的大改。",
+      "url": "https://docs.altera.com/docs/683103/current"
+    },
+    {
+      "id": "ALTERA-010",
+      "title": "AN 787: Intel Stratix 10 Thermal Modeling and Management",
+      "titleZh": "AN 787：Intel Stratix 10 热建模与管理",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "深水区",
+      "why": "结合器件热模型、封装、铜层、散热器和气流评估结温，帮助把热设计从经验判断变成可计算的闭环验证。",
+      "url": "https://docs.altera.com/docs/683083/current/an-787-intel-stratix-10-thermal-modeling-and-management"
+    },
+    {
+      "id": "ALTERA-011",
+      "title": "AN 821: Interface Planning for Intel Stratix 10 FPGAs",
+      "titleZh": "AN 821：Intel Stratix 10 FPGA 接口规划",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "把高速收发器、存储接口和硬 IP 的引脚与板级连接纳入统一规划，帮助在架构阶段平衡速率、布线资源和信号质量。",
+      "url": "https://docs.altera.com/docs/683307/current"
+    },
+    {
+      "id": "ALTERA-012",
+      "title": "AN 872: Thermal and Power Guidelines for Intel Programmable Acceleration Card with Intel Arria 10 GX FPGA",
+      "titleZh": "AN 872：Arria 10 GX 加速卡的热与电源指南",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "电源",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "面向加速功能单元给出功耗估算与热性能验证流程，帮助硬件、固件和系统团队使用一致的功耗模型。",
+      "url": "https://docs.altera.com/docs/683795/current/an-872-thermal-and-power-guidelines-for-intel-programmable-acceleration-card-with-intel-arria-10-gx-fpga"
+    },
+    {
+      "id": "ALTERA-013",
+      "title": "AN 875: Intel Stratix 10 E-Tile PCB Design Guidelines",
+      "titleZh": "AN 875：Intel Stratix 10 E-Tile PCB 设计指南",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "针对高速串行接口补充叠层、阻抗、过孔、回流和布局规则，帮助降低插入损耗、反射和串扰。",
+      "url": "https://docs.altera.com/docs/683262/current/an-875-intel-stratix-10-e-tile-pcb-design-guidelines"
+    },
+    {
+      "id": "ALTERA-014",
+      "title": "AN 896: Multi-Rail Power Sequencer and Monitor Reference Design",
+      "titleZh": "AN 896：多轨电源排序与监控参考设计",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "通过 MAX 10 参考设计展示多路上电、下电排序与电压监控的实现，适合需要可靠启动和故障保护的板卡。",
+      "url": "https://docs.altera.com/docs/683778/current/an-896-multi-rail-power-sequencer-and-monitor-reference-design"
+    },
+    {
+      "id": "ALTERA-015",
+      "title": "AN 943: Thermal Modeling for Intel Stratix 10 FPGAs with the Intel FPGA Power and Thermal Calculator",
+      "titleZh": "AN 943：用功耗与热计算器进行 Stratix 10 热建模",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "电源",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "说明如何把功耗估算、热模型和板级条件输入计算器，并解释结果边界，帮助在散热器与气流设计前做方案比较。",
+      "url": "https://docs.altera.com/docs/683387/current"
+    },
+    {
+      "id": "ALTERA-016",
+      "title": "AN 944: Thermal Modeling for Agilex 7 FPGAs with the Power and Thermal Calculator",
+      "titleZh": "AN 944：用功耗与热计算器进行 Agilex 7 热建模",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "电源",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "面向 Agilex 7 介绍功耗与热计算器的输入、模型和结果解读，帮助在项目早期验证热预算并优化器件与散热方案。",
+      "url": "https://docs.altera.com/docs/683810/current"
+    },
+    {
+      "id": "ALTERA-017",
+      "title": "AN 950: Temperature Excursions for Stratix 10 and Agilex 7 F-Series/I-Series Device Families",
+      "titleZh": "AN 950：Stratix 10 与 Agilex 7 系列的温度越界",
+      "type": "应用笔记",
+      "topics": [
+        "热与封装",
+        "电源",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "界定特定器件允许的有限温度越界条件，帮助区分正常热设计与可能影响可靠性、时序和寿命的异常温漂。",
+      "url": "https://docs.altera.com/docs/713583/current/an-950-temperature-excursions-for-stratix-10-and-agilextm-7-f-series/i-series-device-families"
+    },
+    {
+      "id": "ALTERA-018",
+      "title": "AN 958: Board Design Guidelines",
+      "titleZh": "AN 958：板级设计指南",
+      "type": "应用笔记",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "汇总高速 PCB 的板级资源与设计流程，把器件、封装、叠层、布线和仿真检查组织成可执行的工程清单。",
+      "url": "https://docs.altera.com/docs/683073/current/an-958-board-design-guidelines"
+    },
+    {
+      "id": "ALTERA-019",
+      "title": "Agilex 7 FPGAs and SoC FPGAs Package, Pinout, and PCB Design User Guide",
+      "titleZh": "Agilex 7 FPGA 与 SoC FPGA 封装、引脚与 PCB 设计用户指南",
+      "type": "设计指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "提供 Agilex 7 板级设计资源索引与通用规则，帮助把封装引脚、高速接口和电源规划落实到具体板卡。",
+      "url": "https://docs.altera.com/docs/814028/current/agilex-7-fpgas-and-soc-fpgas-package-pinout-and-pcb-design-user-guide"
+    },
+    {
+      "id": "ALTERA-020",
+      "title": "Cyclone V SoC Power Optimization",
+      "titleZh": "Cyclone V SoC 功耗优化",
+      "type": "应用笔记",
+      "topics": [
+        "电源",
+        "MCU与嵌入式",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "围绕 Cyclone V SoC 的处理器、FPGA 逻辑、存储和外设分析功耗来源，帮助用软硬件协同策略降低系统功耗。",
+      "url": "https://docs.altera.com/docs/683713/current/cyclone-v-soc-power-optimization"
+    },
+    {
+      "id": "ALTERA-021",
+      "title": "Cyclone V to Agilex 3 Device Migration Guide",
+      "titleZh": "Cyclone V 到 Agilex 3 器件迁移指南",
+      "type": "设计指南",
+      "topics": [
+        "设计方法",
+        "PCB Layout",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "比较两代器件的架构、I/O、时钟、配置、IP 与软件流程，帮助制定迁移计划并提前识别引脚和功耗变化。",
+      "url": "https://docs.altera.com/docs/857720/current/cyclone-v-to-agilextm-3-device-migration-guide"
+    },
+    {
+      "id": "ALTERA-022",
+      "title": "Cyclone V to Agilex 5 Device Migration Guide",
+      "titleZh": "Cyclone V 到 Agilex 5 器件迁移指南",
+      "type": "设计指南",
+      "topics": [
+        "设计方法",
+        "PCB Layout",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "从逻辑资源、接口、存储、HPS 和工具流程对比迁移差异，帮助复用现有设计并控制重新验证范围。",
+      "url": "https://docs.altera.com/docs/787947/current"
+    },
+    {
+      "id": "ALTERA-023",
+      "title": "MAX 10 FPGA Signal Integrity Design Guidelines",
+      "titleZh": "MAX 10 FPGA 信号完整性设计指南",
+      "type": "设计指南",
+      "topics": [
+        "EMC与信号完整性",
+        "PCB Layout",
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "覆盖 I/O 放置、板级布线、电源引脚和 GPIO/ADC 使用规则，帮助低成本 FPGA 也获得稳定的信号与抗噪能力。",
+      "url": "https://docs.altera.com/docs/683572/current/max-10-fpga-signal-integrity-design-guidelines"
+    },
+    {
+      "id": "ALTERA-024",
+      "title": "PCB Design Guidelines",
+      "titleZh": "PCB 设计指南（Agilex 3）",
+      "type": "设计指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "给出 Agilex 3 的 VPBGA/MBGA、EMIF、MIPI、差分 I/O 与 PDN 布局建议，帮助高速板卡平衡布通性和信号质量。",
+      "url": "https://docs.altera.com/docs/853726/current/pcb-design-guidelines-agilex-3-fpgas-and-socs"
+    },
+    {
+      "id": "ALTERA-025",
+      "title": "PCB Design Guidelines (HSSI, EMIF, MIPI, True Differential, PDN) User Guide Agilex 5 FPGAs and SoCs",
+      "titleZh": "Agilex 5 FPGA 与 SoC 的 HSSI、EMIF、MIPI、差分 I/O 与 PDN PCB 设计指南",
+      "type": "设计指南",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "电源",
+        "接口"
+      ],
+      "level": "深水区",
+      "why": "针对 Agilex 5 变节距 BGA 提供高速接口和电源网络实现建议，帮助处理高密度封装下的扇出、回流与阻抗控制。",
+      "url": "https://docs.altera.com/docs/821801/current"
+    },
+    {
+      "id": "ALTERA-026",
+      "title": "The Automotive-Grade Device Handbook",
+      "titleZh": "汽车级器件手册",
+      "type": "设计指南",
+      "topics": [
+        "MCU与嵌入式",
+        "电源",
+        "EMC与信号完整性",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "汇总 AEC-Q100 汽车级 CPLD、FPGA、SoC 与电源器件的可靠性要求，帮助在选型和板级设计中考虑温度、寿命与合规。",
+      "url": "https://docs.altera.com/docs/683121/current/the-automotive-grade-device-handbook"
+    }
+  ]
+}

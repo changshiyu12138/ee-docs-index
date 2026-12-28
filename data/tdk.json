@@ -1,0 +1,78 @@
+{
+  "vendor": "TDK",
+  "vendorFull": "TDK Corporation",
+  "site": "https://www.tdk.com",
+  "intro": "TDK Electronics（含 EPCOS 产品）官方 Tech Library 的 Application Guides 专题，面向控制电路、建筑能效、工业电力电子、床旁医疗与电路保护，以系统框图和选型表把电容、磁性元件、保护器件及传感器放入具体工程场景。",
+  "docs": [
+    {
+      "id": "TDK-001",
+      "title": "Basic Control Circuits",
+      "titleZh": "基础控制电路",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "面向电机控制、DC-DC、PWM 与通信接口，按电路功能组织电容、电感、变压器和保护器件的简明选型指南。",
+      "url": "https://www.tdk-electronics.tdk.com/en/180380/tech-library/publications/application-guides/ag-basic-control-circuits/2802778"
+    },
+    {
+      "id": "TDK-002",
+      "title": "Efficient Building",
+      "titleZh": "高效建筑：高能效系统无源解决方案",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "无源元件",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "把建筑能效拆成 UPS、暖通、照明、安防、电能质量与光伏场景，按功率流组织无源与保护器件选型。",
+      "url": "https://www.tdk-electronics.tdk.com/en/180380/tech-library/publications/application-guides/ag-efficient-building/1890710"
+    },
+    {
+      "id": "TDK-003",
+      "title": "Products for Industrial Applications",
+      "titleZh": "工业应用产品：电力电子解决方案",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "无源元件",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "以变频器与开关电源的功率链路为主线，把铝电解、薄膜电容、磁性元件、传感器和保护器件放到原理图位置中理解。",
+      "url": "https://www.tdk-electronics.tdk.com/en/180380/tech-library/publications/application-guides/ag-industrial-applications/1890716"
+    },
+    {
+      "id": "TDK-004",
+      "title": "Point of Care Devices",
+      "titleZh": "床旁检测设备：医疗诊断与个人保健的无源方案",
+      "type": "应用简报",
+      "topics": [
+        "无源元件",
+        "传感器",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "用通用床旁检测框图标出生物传感、主控、电源、无线和用户接口，为便携医疗设备梳理低噪声、低功耗与保护用器件。",
+      "url": "https://www.tdk-electronics.tdk.com/en/180380/tech-library/publications/application-guides/piezobrush/3145438"
+    },
+    {
+      "id": "TDK-005",
+      "title": "Solutions for Circuit Protection",
+      "titleZh": "电路保护解决方案",
+      "type": "设计指南",
+      "topics": [
+        "无源元件",
+        "分立器件",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "用一张总表把 ESD、过压、过流和过温保护器件按工作机理分类，并映射到汽车、工业、照明、安防、能源、医疗与通信场景。",
+      "url": "https://www.tdk-electronics.tdk.com/en/180380/tech-library/publications/application-guides/protection-solutions/1628194"
+    }
+  ]
+}

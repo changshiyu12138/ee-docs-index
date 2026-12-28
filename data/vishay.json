@@ -1,0 +1,188 @@
+{
+  "vendor": "Vishay",
+  "vendorFull": "Vishay Intertechnology, Inc.",
+  "site": "https://www.vishay.com",
+  "intro": "Vishay 官方 Published Articles 专题汇集电阻、电容、电感、熔断器、HDI 与红外接收等跨产品工程文章，适合补充热设计、EMI、可靠性与布局方法。",
+  "docs": [
+    {
+      "id": "VISHAY-001",
+      "title": "New Performance Requirements for Resistors in Aeronautics Applications",
+      "titleZh": "航空应用对电阻器的新性能要求",
+      "type": "技术文章",
+      "topics": ["无源元件", "热与封装", "可靠性"],
+      "level": "进阶",
+      "why": "从航空高温场景出发，把电阻结温、PCB热阻、功耗与长期漂移联系起来，帮助设计者用热模型而不是单看额定功率选型。",
+      "url": "https://www.vishay.com/docs/48089/_a010_performance_requirements_resistors_dv_elektor_jun13_uploaded.pdf"
+    },
+    {
+      "id": "VISHAY-002",
+      "title": "Taking a look at electrical properties of thin film chip resistor arrays",
+      "titleZh": "薄膜片式电阻阵列的电特性解析",
+      "type": "技术文章",
+      "topics": ["无源元件", "模拟与精度", "热与封装"],
+      "level": "进阶",
+      "why": "用反馈放大器例子说明绝对公差、比值匹配、TCR跟踪与相对漂移的区别，指导高精度比例电路选阵列而非分立电阻。",
+      "url": "https://www.vishay.com/docs/48090/_a011_electrical_properties_resistor_arrays_sw_electronicproducts_jan13.pdf"
+    },
+    {
+      "id": "VISHAY-003",
+      "title": "Behavior of thick film technology at high temperatures",
+      "titleZh": "厚膜电阻技术在高温下的表现",
+      "type": "技术文章",
+      "topics": ["无源元件", "热与封装", "可靠性"],
+      "level": "进阶",
+      "why": "结合负载寿命、TCR、PCB失效与降额曲线，说明高温电阻设计必须同时控制 resistive layer 温度、封装和基板可靠性。",
+      "url": "https://www.vishay.com/docs/48091/_a013_thickfilm_behaviour_high_temperatures_dv_saeinternational_apr14.pdf"
+    },
+    {
+      "id": "VISHAY-004",
+      "title": "Increased Performance with Cost-Effective HDI Technology",
+      "titleZh": "用高性价比 HDI 技术提升性能",
+      "type": "技术文章",
+      "topics": ["PCB Layout", "热与封装", "无源元件"],
+      "level": "进阶",
+      "why": "系统介绍薄膜多层HDI的基板、导体、电阻、过孔与交叉布线取舍，适合在混合电路、微波板和高温板设计前建立选型框架。",
+      "url": "https://www.vishay.com/docs/48092/_a014_increased_performance_hdi_technology_wc_mar13.pdf"
+    },
+    {
+      "id": "VISHAY-005",
+      "title": "Functions and properties of film and aluminum electrolytic caps in power converters and capacitor banks for voltage stabilization in high-voltage grids",
+      "titleZh": "功率变换器与高压电网稳压中的薄膜电容和铝电解电容",
+      "type": "技术文章",
+      "topics": ["电源", "无源元件", "热与封装"],
+      "level": "进阶",
+      "why": "按直流母线、AC滤波、无功补偿和高压电网说明电容功能与失效模式，帮助比较薄膜和铝电解的体积、寿命、纹波与成本。",
+      "url": "https://www.vishay.com/docs/48097/_a032_film_alu_caps_hvgrids_ol_tvds_am_np_edn_nov13.pdf"
+    },
+    {
+      "id": "VISHAY-006",
+      "title": "Top Functionalities for Traction Application Capacitors",
+      "titleZh": "轨道交通牵引应用电容的关键功能",
+      "type": "技术文章",
+      "topics": ["电源", "无源元件", "热与封装"],
+      "level": "进阶",
+      "why": "从牵引逆变器的能量缓冲与纹波电流切入，讲清铝电解电容的冷却、低ESL、串联均压和最小容量要求，适合轨交电源设计。",
+      "url": "https://www.vishay.com/docs/48129/_a081_top_functionality_for_traction_application_caps_tvds_js_hvd_ecn_mar16.pdf"
+    },
+    {
+      "id": "VISHAY-007",
+      "title": "Custom Magnetics: What Are They & When Do You Need Them?",
+      "titleZh": "定制磁性器件是什么，何时需要它",
+      "type": "技术文章",
+      "topics": ["磁性器件", "电源", "产品与供应链"],
+      "level": "进阶",
+      "why": "区分标准磁件与定制磁件，说明NRE、NDA以及build-to-print和黑箱需求，帮助电源团队在成本、周期和性能间做早期决策。",
+      "url": "https://www.vishay.com/docs/48131/_a098_custom_magnetics_what_are_they_and_when_do_you_need_them_ts_ebn_sep16.pdf"
+    },
+    {
+      "id": "VISHAY-008",
+      "title": "The heat is on: high-power surface-mount resistors",
+      "titleZh": "高热耗散：高功率贴片电阻",
+      "type": "技术文章",
+      "topics": ["无源元件", "热与封装", "PCB Layout"],
+      "level": "进阶",
+      "why": "拆解高功率SMD电阻的重铜走线、热背板、油浸和主动冷却方案，强调数据表功率背后的热边界、成本与板级代价。",
+      "url": "https://www.vishay.com/docs/49012/_a100_the-heat-is-on_dg_electronicproducts_jan17.pdf"
+    },
+    {
+      "id": "VISHAY-009",
+      "title": "High-Voltage Tantalum Capacitors for +28 V Applications",
+      "titleZh": "面向 +28 V 应用的高压钽电容",
+      "type": "技术文章",
+      "topics": ["无源元件", "电源", "可靠性"],
+      "level": "进阶",
+      "why": "解释钽电容的电压降额、介质形成与高可靠应用选型，并比较铝电解、堆叠陶瓷和聚合物电容的寿命、ESR与漏电取舍。",
+      "url": "https://www.vishay.com/docs/49040/_z013_hv-tantalum-capacitors-28v-applications_cp_powerelectronicstechnology_oct10.pdf"
+    },
+    {
+      "id": "VISHAY-010",
+      "title": "Coping with the Risk of Board Flexure Damage to Multilayer Ceramic Capacitors",
+      "titleZh": "应对多层陶瓷电容的板弯损伤风险",
+      "type": "技术文章",
+      "topics": ["无源元件", "PCB Layout", "可靠性"],
+      "level": "进阶",
+      "why": "从MLCC板弯裂纹机理讲到板边距离、焊盘、去板化和应变测试，帮助在制造与布局阶段降低隐蔽的漏电和短路风险。",
+      "url": "https://www.vishay.com/docs/49088/49088_technicalpaper.pdf"
+    },
+    {
+      "id": "VISHAY-011",
+      "title": "Selecting Capacitors for the Energy Buffer in Solar Inverters",
+      "titleZh": "为太阳能逆变器选择能量缓冲电容",
+      "type": "技术文章",
+      "topics": ["电源", "无源元件", "热与封装"],
+      "level": "进阶",
+      "why": "用能量缓冲时长、工作剖面、纹波、寿命和失效模式比较薄膜与铝电解，指导光伏逆变器在体积、成本与20年可靠性间取舍。",
+      "url": "https://www.vishay.com/docs/49279/_z029_selecting_caps_for_energy_buffer_in_solar_inverters_tvds_interpv_dec12.pdf"
+    },
+    {
+      "id": "VISHAY-012",
+      "title": "Auswahl des Kondensators für Solarwechselrichter",
+      "titleZh": "为太阳能逆变器选择电容器（德文）",
+      "type": "技术文章",
+      "topics": ["电源", "无源元件", "热与封装"],
+      "level": "进阶",
+      "why": "官方索引中的德文版本，系统讨论光伏能量缓冲的容量、寿命、纹波、体积与保护成本，可与英文版对照核对术语和结论。",
+      "url": "https://www.vishay.com/docs/49280/_z029_auswahl_des_kondensators_fuer_solarwechselrichter_tvds_elektronikpraxis_mar12.pdf"
+    },
+    {
+      "id": "VISHAY-013",
+      "title": "Applications and Technical Consideration for Metallized Film Capacitors",
+      "titleZh": "金属化薄膜电容的应用与技术考量",
+      "type": "技术文章",
+      "topics": ["无源元件", "EMC与信号完整性", "电源"],
+      "level": "进阶",
+      "why": "覆盖聚酯、聚丙烯、AC/脉冲电容及X/Y安规电容的选型，把介质、自愈、EMI滤波、封装和特殊测试要求串成设计流程。",
+      "url": "https://www.vishay.com/docs/49320/49320.pdf"
+    },
+    {
+      "id": "VISHAY-014",
+      "title": "Fundamentals: Inductors 101",
+      "titleZh": "电感器基础 101",
+      "type": "技术文章",
+      "topics": ["磁性器件", "电源", "EMC与信号完整性"],
+      "level": "入门",
+      "why": "从磁芯材料、DCR、饱和电流、额定电流、SRF、Q和损耗讲清电感参数，适合电源与滤波设计者补齐可复用的选型基础。",
+      "url": "https://www.vishay.com/docs/49349/_z016_fundamentals-inductors-101_dl_electronicproducts_jul11.pdf"
+    },
+    {
+      "id": "VISHAY-015",
+      "title": "Precision resistor arrays stabilize and enable miniaturization of electronic circuits",
+      "titleZh": "精密电阻阵列提升稳定性并推动电路小型化",
+      "type": "技术文章",
+      "topics": ["无源元件", "模拟与精度", "热与封装"],
+      "level": "进阶",
+      "why": "以分压器为例推导比值匹配与TCR跟踪，说明集成电阻如何减少热梯度、节省板面积并提高反馈网络的长期比例稳定性。",
+      "url": "https://www.vishay.com/docs/49398/_z026_precision-resistor-arrays-miniaturization-of-circuits_cb_automotivedesignline_jun10.pdf"
+    },
+    {
+      "id": "VISHAY-016",
+      "title": "Meet the Demands of High-Temperature Applications With Thin Film Resistors",
+      "titleZh": "用薄膜电阻满足高温应用需求",
+      "type": "技术文章",
+      "topics": ["无源元件", "热与封装", "可靠性"],
+      "level": "进阶",
+      "why": "给出Rth(j-sp)、Rth(sp-a)与Rth(j-a)的完整热模型和降额算例，指导设计者控制电阻层与焊点温度以降低漂移。",
+      "url": "https://www.vishay.com/docs/49400/_z037_hitemp-apps-with-thin-film-resistors_cf_ecn_sep10.pdf"
+    },
+    {
+      "id": "VISHAY-017",
+      "title": "Bolster Overcurrent Protection With Chip Fuses",
+      "titleZh": "用片式熔断器加强过流保护",
+      "type": "技术文章",
+      "topics": ["保护与可靠性", "电源", "无源元件"],
+      "level": "进阶",
+      "why": "解释I²t、浪涌、预弧时间和熔断特性稳定性，指导设计者根据启动脉冲与故障电流选择芯片熔断器并避免误动作。",
+      "url": "https://www.vishay.com/docs/49453/_z040_using-chip-fuses-for-overcurrent-protection_oh_electronicdesign_may09.pdf"
+    },
+    {
+      "id": "VISHAY-018",
+      "title": "Choosing an Infrared Receiver Based on AGC Type",
+      "titleZh": "根据 AGC 类型选择红外接收器",
+      "type": "技术文章",
+      "topics": ["光电与传感", "EMC与信号完整性", "可靠性"],
+      "level": "进阶",
+      "why": "用荧光灯、等离子显示和日光噪声说明自动增益控制算法对接收距离与误码的影响，指导遥控与红外数据链路的器件选择。",
+      "url": "https://www.vishay.com/docs/49860/0811wd_d.pdf"
+    }
+  ]
+}

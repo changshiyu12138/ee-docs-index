@@ -1,0 +1,92 @@
+{
+  "vendor": "TE Connectivity",
+  "vendorFull": "TE Connectivity Ltd.",
+  "site": "https://www.te.com",
+  "intro": "全球领先的连接与传感器厂商，连接器、线缆组件、热缩管与传感器覆盖汽车、工业、家电和数据通信。",
+  "docs": [
+    {
+      "id": "TE-001",
+      "title": "POWER INTERCONNECT DESIGN NAVIGATOR",
+      "titleZh": "电源互连设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "电源",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE 电源连接器选型导航，按间距、额定电流、电压、线径和阻燃等级对比 MATE-N-LOK、GRACE INERTIA、Power Versa-Lock 等系列。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/power-interconnect-navigator-v5.pdf"
+    },
+    {
+      "id": "TE-002",
+      "title": "SIGNAL INTERCONNECT DESIGN NAVIGATOR",
+      "titleZh": "信号互连设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE 信号连接器选型导航，覆盖 GRACE INERTIA、Signal Double Lock、MTA、CST、FPC/FFC 等系列，对比间距、电流、位数与结构。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/signal-interconnect-navigator-v4.pdf"
+    },
+    {
+      "id": "TE-003",
+      "title": "SEALED CONNECTOR DESIGN NAVIGATOR",
+      "titleZh": "密封连接器设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "热与封装",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE 密封连接器选型导航，对比 Sealed Signal Double Lock、Mini-Universal MATE-N-LOK、Power Versa-Lock 与 Universal MATE-N-LOK 的防护等级和载流。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/sealed-design-navigator-en-final.pdf"
+    },
+    {
+      "id": "TE-004",
+      "title": "GRACE INERTIA CONNECTOR DESIGN NAVIGATOR",
+      "titleZh": "GRACE INERTIA 连接器设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "电源",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE GRACE INERTIA 连接器设计导航，介绍线对线、线对板系统的惯性锁扣与防错结构，帮助选择间距、位数和载流规格。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/grace-inertia-design-navigator.pdf"
+    },
+    {
+      "id": "TE-005",
+      "title": "MATE-N-LOK CONNECTOR DESIGN NAVIGATOR",
+      "titleZh": "MATE-N-LOK 连接器设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "电源",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE MATE-N-LOK 连接器设计导航，梳理这一经典电源连接器家族的结构、锁扣与选型参数，覆盖线对线、线对板和面板安装。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/mate-n-lok-design-nav-en.pdf"
+    },
+    {
+      "id": "TE-006",
+      "title": "RAST CONNECTORS DESIGN NAVIGATOR",
+      "titleZh": "RAST 连接器设计导航",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "电源",
+        "选型指南"
+      ],
+      "level": "进阶",
+      "why": "TE RAST 连接器设计导航，介绍符合 RAST 标准的线对板连接方案，对比间距、载流、位数、键位编码和家电安全要求。",
+      "url": "https://www.te.com/content/dam/te-com/documents/appliances/global/rast-connectors-design-navigator.pdf"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "TE-001": {
+    "summary": "TE Connectivity 电源互连设计导航，以表格化方式比较 Micro MATE-N-LOK、GRACE INERTIA、Economy Power & EP II、MTA、SL、Power Double Lock、Mini-Universal MATE-N-LOK、VAL-U-LOK、Power Key、Power Versa-Lock、Commercial MATE-N-LOK、POWER TRIPLE LOCK 与 Universal MATE-N-LOK 等电源连接器系列的关键参数。",
+    "points": [
+      "按中心距、额定电流、额定电压、工作温度、线规和端子位数快速筛选电源连接器。",
+      "同时列出 UL 94 阻燃等级、IEC 60335-1 灼热丝要求与 UL/CSA/VDE 认证信息。",
+      "不同系列覆盖从信号级小电流到 19 A 级功率连接，需结合线径与回路数量选择。",
+      "可用于家电、工业设备和电源分配接口的初步选型与替代系列比较。"
+    ],
+    "glossary": [
+      {
+        "en": "centerline",
+        "zh": "中心距/间距"
+      },
+      {
+        "en": "current rating",
+        "zh": "额定电流"
+      },
+      {
+        "en": "glow wire",
+        "zh": "灼热丝"
+      },
+      {
+        "en": "wire size",
+        "zh": "线规"
+      }
+    ],
+    "howto": [
+      "先按电流与电压锁定候选系列，再核对线径、位数、阻燃与认证要求。"
+    ]
+  },
+  "TE-002": {
+    "summary": "TE Connectivity 信号互连设计导航，汇总 Signal GRACE INERTIA、Economy Power 2.5、Signal Double Lock、MTA 100、CST II-100、FPC 与 FFC 等信号连接器系列的间距、额定电流、电压、工作温度、线规、位数及可选配置。",
+    "points": [
+      "信号连接器选型需同时看中心距、额定电流、额定电压、工作温度与线规。",
+      "比较了线对线、线对板、IDC、压接以及 FPC/FFC 等端接和结构形式。",
+      "GRACE INERTIA 与 Signal Double Lock 等系列提供颜色防错、键位与 TPA 端子保持选项。",
+      "FPC/FFC 连接器适用于 0.5 mm 间距的柔性排线，需关注芯数与电压范围。"
+    ],
+    "glossary": [
+      {
+        "en": "FPC",
+        "zh": "柔性印刷电路"
+      },
+      {
+        "en": "FFC",
+        "zh": "柔性扁平电缆"
+      },
+      {
+        "en": "TPA",
+        "zh": "端子位置保证"
+      },
+      {
+        "en": "IDC",
+        "zh": "绝缘置换连接"
+      }
+    ],
+    "howto": [
+      "先按信号/电源与线对板/线对线确定类别，再用表格比对间距、电流和位数。"
+    ]
+  },
+  "TE-003": {
+    "summary": "TE Connectivity 密封连接器设计导航，面向潮湿、多尘等严苛环境的连接需求，比较 Sealed Signal Double Lock、Mini-Universal MATE-N-LOK、Power Versa-Lock 与 Universal MATE-N-LOK 四个密封连接器系列的间距、载流、电压、密封等级、温度范围和可配置方式。",
+    "points": [
+      "四个密封系列覆盖 3 A 到 19 A 电流、2.50 mm 到 6.35 mm 间距。",
+      "防护等级包括 IP67 与 IP57，需根据防水防尘等级和安装方向选择。",
+      "工作温度覆盖 -55°C 到 +105°C，部分系列可选更高温度版本。",
+      "Power Versa-Lock 与 Universal MATE-N-LOK 支持颜色/键位防错，减少错配。"
+    ],
+    "glossary": [
+      {
+        "en": "IP rating",
+        "zh": "防护等级"
+      },
+      {
+        "en": "ingress protection",
+        "zh": "防尘防水"
+      },
+      {
+        "en": "sealed connector",
+        "zh": "密封连接器"
+      },
+      {
+        "en": "keying",
+        "zh": "键位防错"
+      }
+    ],
+    "howto": [
+      "先确定 IP 等级与载流，再核对温度、线径、位数和安装方向。"
+    ]
+  },
+  "TE-004": {
+    "summary": "TE GRACE INERTIA 连接器设计导航，介绍该系列线对线、线对板连接系统的核心结构与选型维度。其特点是通过惯性锁扣帮助确认完全插合，降低连接器未插到位导致接触不良或松脱的风险。",
+    "points": [
+      "GRACE INERTIA 系列覆盖线对线和线对板连接系统。",
+      "惯性锁扣结构用于确认连接器完全插合，提升装配可靠性。",
+      "选型需关注中心距、额定电流、额定电压、线径和位数。",
+      "提供颜色防错与键位选项，适用于多回路装配的防呆。"
+    ],
+    "glossary": [
+      {
+        "en": "inertia lock",
+        "zh": "惯性锁扣"
+      },
+      {
+        "en": "wire-to-board",
+        "zh": "线对板"
+      },
+      {
+        "en": "wire-to-wire",
+        "zh": "线对线"
+      },
+      {
+        "en": "positive locking",
+        "zh": "主动锁扣"
+      }
+    ],
+    "howto": [
+      "先了解惯性锁扣结构，再按电流、间距和线规筛选具体系列。"
+    ]
+  },
+  "TE-005": {
+    "summary": "TE MATE-N-LOK 连接器设计导航，介绍 MATE-N-LOK 系列作为家电、机械和设备电源连接行业标准的结构特点与选型方法，帮助工程师按电流、间距、位数、线径和安装方式选择合适的产品。",
+    "points": [
+      "MATE-N-LOK 是家电、机械和工业设备中广泛使用的电源连接器系列。",
+      "支持线对线、线对板和面板安装等配置。",
+      "选型需核对中心距、额定电流、额定电压、线径和回路数。",
+      "锁扣、阻燃等级与认证决定其在电源输入和功率分配中的适用性。"
+    ],
+    "glossary": [
+      {
+        "en": "MATE-N-LOK",
+        "zh": "MATE-N-LOK 连接器系列"
+      },
+      {
+        "en": "panel mount",
+        "zh": "面板安装"
+      },
+      {
+        "en": "circuit count",
+        "zh": "回路数"
+      },
+      {
+        "en": "locking latch",
+        "zh": "锁扣"
+      }
+    ],
+    "howto": [
+      "先按应用电流和安装方式选择系列，再核对间距、位数和认证。"
+    ]
+  },
+  "TE-006": {
+    "summary": "TE Connectivity RAST 连接器设计导航，面向家电和工业设备的线对板连接，梳理 RAST 标准连接器的间距、额定电流、额定电压、位数、键位防错和应用选型要点。",
+    "points": [
+      "RAST 是面向家电线对板连接的标准体系，强调标准化接口和装配可靠性。",
+      "选型需关注中心距、额定电流、额定电压、工作温度和位数。",
+      "键位、颜色编码和防呆结构用于避免多连接器装配时插错。",
+      "灼热丝与阻燃要求是家电类产品选型时的重要合规指标。"
+    ],
+    "glossary": [
+      {
+        "en": "RAST",
+        "zh": "RAST 连接器标准"
+      },
+      {
+        "en": "wire-to-board",
+        "zh": "线对板"
+      },
+      {
+        "en": "keying",
+        "zh": "键位防错"
+      },
+      {
+        "en": "glow wire",
+        "zh": "灼热丝"
+      }
+    ],
+    "howto": [
+      "先确认家电应用的安全标准，再按间距、载流、位数与键位选择。"
+    ]
+  }
+}

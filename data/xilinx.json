@@ -1,0 +1,260 @@
+{
+  "vendor": "AMD Xilinx",
+  "vendorFull": "AMD Xilinx",
+  "site": "https://www.amd.com/en/products/fpga.html",
+  "intro": "AMD Xilinx 官方教程覆盖 Vivado 设计流程、IP 复用、约束、实现、功耗与板级规划，适合从架构到实现的系统学习。",
+  "docs": [
+    {
+      "id": "XILINX-001",
+      "title": "Vivado Design Suite Tutorial: Designing with IP",
+      "titleZh": "Vivado 设计套件教程：IP 设计",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "从 IP Catalog 选型、定制、例化到验证，建立可复用的 IP 集成流程，避免只靠示例代码拼接而忽略接口与约束。",
+      "url": "https://docs.amd.com/r/en-US/ug939-vivado-designing-with-ip-tutorial"
+    },
+    {
+      "id": "XILINX-002",
+      "title": "Vivado Design Suite Tutorial: Design Flows Overview",
+      "titleZh": "Vivado 设计套件教程：设计流程概览",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "对比 Project Mode 与 Non-Project Mode 的适用场景，用一个小设计贯穿输入、仿真、综合、实现和比特流生成。",
+      "url": "https://docs.amd.com/r/en-US/ug888-vivado-design-flows-overview-tutorial"
+    },
+    {
+      "id": "XILINX-003",
+      "title": "Vivado Design Suite Tutorial: Implementation",
+      "titleZh": "Vivado 设计套件教程：实现",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "把网表落实到器件资源并满足时序约束，覆盖综合、布局、布线、时序报告和迭代收敛的完整实现路径。",
+      "url": "https://docs.amd.com/r/en-US/ug986-vivado-tutorial-implementation"
+    },
+    {
+      "id": "XILINX-004",
+      "title": "Creating and Packaging IP Tutorial",
+      "titleZh": "创建与封装 IP 教程",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "讲解如何把自有 RTL 封装成可分发 IP，包括接口、参数、目录结构、打包脚本和复用验证，适合团队沉淀设计资产。",
+      "url": "https://docs.amd.com/r/en-US/ug1119-vivado-creating-packaging-ip-tutorial"
+    },
+    {
+      "id": "XILINX-005",
+      "title": "Using Constraints Tutorial",
+      "titleZh": "使用约束教程",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "系统介绍 XDC 的时钟、I/O、时序和物理约束，帮助把设计意图准确传给综合与实现工具，减少时序收敛中的盲目试错。",
+      "url": "https://docs.amd.com/r/en-US/ug945-vivado-using-constraints-tutorial"
+    },
+    {
+      "id": "XILINX-006",
+      "title": "IP Subsystems Tutorials",
+      "titleZh": "IP 子系统教程",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "MCU与嵌入式",
+        "接口",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "围绕块设计、子系统连接、仿真和调试展开，强调 IP 之间的接口契约与层次管理，适合复杂 SoC 设计入门。",
+      "url": "https://docs.amd.com/r/en-US/ug995-vivado-ip-subsystems-tutorial"
+    },
+    {
+      "id": "XILINX-007",
+      "title": "Power Analysis Optimization Tutorial",
+      "titleZh": "功耗分析与优化教程",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "电源",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "从功耗估计、报告解读到优化策略，帮助在架构与 RTL 阶段识别动态功耗大头，并用仿真和约束验证优化效果。",
+      "url": "https://docs.amd.com/r/en-US/ug997-vivado-power-analysis-optimization-tutorial"
+    },
+    {
+      "id": "XILINX-008",
+      "title": "Introduction to FPGAs",
+      "titleZh": "FPGA 入门",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "介绍 FPGA 的 LUT、触发器、存储、DSP 和 I/O 等基本资源，建立可编程逻辑与固定处理器的能力边界认知。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-fpgas/story.html"
+    },
+    {
+      "id": "XILINX-009",
+      "title": "FPGA & Adaptive SoC Portfolio",
+      "titleZh": "FPGA 与自适应 SoC 产品组合",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "MCU与嵌入式",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "从架构和应用维度比较 7 系列、UltraScale、Zynq 与 Versal，帮助在项目早期选择合适器件类别和开发流程。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/fpga-adpative-soc-families/story.html"
+    },
+    {
+      "id": "XILINX-010",
+      "title": "Introduction to the Vivado Design Suite",
+      "titleZh": "Vivado 设计套件入门",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "说明 Vivado IDE 在设计流程中的角色和主要视图，帮助新用户理解工程、源文件、约束、报告与运行管理之间的关系。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/intro-to-vivado-design-suite/story.html"
+    },
+    {
+      "id": "XILINX-011",
+      "title": "Vivado Design Suite Project-based Mode",
+      "titleZh": "Vivado 设计套件：基于工程模式",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "通过创建工程、添加文件、探索 IDE 和仿真设计，掌握工具自动管理运行与依赖的工程化开发方式。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-project-based-mode/story.html"
+    },
+    {
+      "id": "XILINX-012",
+      "title": "Vivado Design Suite Non-Project Based Mode",
+      "titleZh": "Vivado 设计套件：非工程模式",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "介绍批处理和脚本驱动的非工程流程，适合自动化构建、CI 和需要精细控制每一步输入输出的团队。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-non-project-mode/story.html"
+    },
+    {
+      "id": "XILINX-013",
+      "title": "UltraFast Design Methodology: Board and Device Planning",
+      "titleZh": "UltraFast 设计方法学：板级与器件规划",
+      "type": "教程",
+      "topics": [
+        "PCB Layout",
+        "电源",
+        "EMC与信号完整性",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "把器件、封装、引脚、电源和 PCB 规划放在设计前端，强调先做预算与检查表再进入 RTL 与布局，降低后期返工。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/ufdm-board-device-planning/story.html"
+    },
+    {
+      "id": "XILINX-014",
+      "title": "RTL Development",
+      "titleZh": "RTL 开发",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "覆盖 RTL 编码风格、控制信号、复位和流水线等可综合设计实践，帮助把算法意图转成可验证、可收敛的硬件结构。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/rtl-development/story.html"
+    },
+    {
+      "id": "XILINX-015",
+      "title": "Behavioral Simulation",
+      "titleZh": "行为仿真",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "测试测量",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "介绍 Vivado 仿真流程、测试平台和波形观察，强调在综合前验证功能与边界条件，避免把简单错误带入实现阶段。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/behavioral-simulation/story.html"
+    },
+    {
+      "id": "XILINX-016",
+      "title": "Vivado Synthesis, Implementation, and Bitstream Generation",
+      "titleZh": "Vivado 综合、实现与比特流生成",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "设计方法",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "从时序约束到综合、实现和下载比特流，串联设计场景、报告检查与问题定位，形成完整的闭环验证流程。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-synthesis-implementation-bitgen/story.html"
+    },
+    {
+      "id": "XILINX-017",
+      "title": "Vivado Design Suite I/O Pin Planning",
+      "titleZh": "Vivado 设计套件 I/O 引脚规划",
+      "type": "教程",
+      "topics": [
+        "PCB Layout",
+        "EMC与信号完整性",
+        "接口",
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "使用 I/O Pin Planning 布局完成引脚分配，并同步检查 I/O 标准、 bank 电压、高速接口和 PCB 连接的可行性。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-design-suite-io-pin-planning/story.html"
+    },
+    {
+      "id": "XILINX-018",
+      "title": "Vivado IP Flow",
+      "titleZh": "Vivado IP 流程",
+      "type": "教程",
+      "topics": [
+        "FPGA与可编程逻辑",
+        "接口",
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "覆盖 IP 定制、例化与设计层次验证，帮助理解 IP 集成后的连接、参数传递和调试定位方法。",
+      "url": "https://download.amd.com/adaptive-computing-training/ondemand/vivado-ip-flow/story.html"
+    }
+  ]
+}

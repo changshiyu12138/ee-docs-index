@@ -1,0 +1,1535 @@
+{
+  "vendor": "Silicon Labs",
+  "index": {
+    "title": "Wireless Hardware Application Notes",
+    "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/",
+    "version": "2.0.1",
+    "publisher": "Silicon Labs Developer Documentation",
+    "scope": "Official topical index for wireless hardware application notes. Includes all entries from its six subpages; does not ingest the full Silicon Labs Document Library, data sheets, product pages, or the 705-item Application Notes resource search.",
+    "selectionRule": "All 58 index occurrences were captured. Repeated documents were deduplicated by normalized source URL, yielding 49 unique indexed documents. No topical subsection was truncated.",
+    "sections": [
+      {
+        "id": "series-1-soc",
+        "title": "EFR32 Series 1 Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/"
+      },
+      {
+        "id": "series-2-soc",
+        "title": "EFR32 Series 2 Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/"
+      },
+      {
+        "id": "series-3-soc",
+        "title": "Series 3 Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/"
+      },
+      {
+        "id": "efr-modules",
+        "title": "Module Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules/"
+      },
+      {
+        "id": "si917-soc",
+        "title": "SiWx917 Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/"
+      },
+      {
+        "id": "general",
+        "title": "General Application Notes",
+        "url": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general/"
+      }
+    ],
+    "entryCount": 58,
+    "uniqueDocumentCount": 49
+  },
+  "urlPolicy": {
+    "dataUrl": "Uses the official docs.silabs.com HTML entry point for each indexed item. Query parameter ?an=<code> keeps each card URL unique while the page remains the authoritative official index section.",
+    "reason": "The original www.silabs.com PDF links returned HTTP 403 from this environment. The official HTML index and its linked entries were reachable and are used for the clickable data URL; original PDF URLs remain recorded here for traceability.",
+    "replacements": {
+      "AN718": "Official docs page states that it replaces AN718.",
+      "AN972": "Official docs page states that it replaces AN972.",
+      "Z-Wave Developer's Guide": "Official HTML resource hub linked directly by the index."
+    }
+  },
+  "entries": [
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN0002.1",
+      "indexTitle": "EFM32 and EFR32 Wireless Gecko Series 1 Hardware Design Considerations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf",
+      "mappedId": "SIL-001"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN928.1",
+      "indexTitle": "EFR32 Series 1 Layout Design Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an928.1-efr32-series1-layout-design-guide.pdf",
+      "mappedId": "SIL-002"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN930.1",
+      "indexTitle": "EFR32 Series 1 2.4 GHz Matching Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an930.1-efr32-series-1.pdf",
+      "mappedId": "SIL-003"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN923.1",
+      "indexTitle": "EFR32 Series 1 sub-GHz Matching Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an923.1-subghz-matching.pdf",
+      "mappedId": "SIL-004"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1180",
+      "indexTitle": "EFR32 Series 1 sub-GHz Discrete Matching Solutions",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1180-efr32-series-1-sub-ghz-discrete-matching-solutions.pdf",
+      "mappedId": "SIL-005"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN933.1",
+      "indexTitle": "EFR32 Series 1 Minimal BOM",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an933.1-efr32-series-1-minimal-bom.pdf",
+      "mappedId": "SIL-006"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN958",
+      "indexTitle": "Debugging and Programming Interfaces for Custom Designs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf",
+      "mappedId": "SIL-007"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN969",
+      "indexTitle": "Measuring Power Consumption on Wireless Gecko Devices",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an969-measuring-power-consumption.pdf",
+      "mappedId": "SIL-008"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1082",
+      "indexTitle": "EFR32 Receive and Transmit Current Measurements",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1082-current-measurements.pdf",
+      "mappedId": "SIL-009"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN718",
+      "indexTitle": "Manufacturing Test Overview",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an718-mfg-test-overview.pdf",
+      "mappedId": "SIL-010"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1081",
+      "indexTitle": "Integrated Passive Devices for EFR32 Series 1 Sub-GHz RF Matching",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1081-ipd-for-efr.pdf",
+      "mappedId": "SIL-011"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1146",
+      "indexTitle": "Johanson 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1146-johanson-434mhz-ipds.pdf",
+      "mappedId": "SIL-012"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1147",
+      "indexTitle": "Murata 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1147-murata-434mhz-ipds.pdf",
+      "mappedId": "SIL-013"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1148",
+      "indexTitle": "Johanson 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1148-johanson-868mhz-ipds.pdf",
+      "mappedId": "SIL-014"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "AN1149",
+      "indexTitle": "Murata 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1149-murata-868mhz-ipds.pdf",
+      "mappedId": "SIL-015"
+    },
+    {
+      "section": "series-1-soc",
+      "sectionTitle": "EFR32 Series 1 Application Notes",
+      "indexLabel": "Z-Wave Developer's Guide",
+      "indexTitle": "For Z-Wave specific hardware guidance, see this page.",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc/",
+      "sourceUrl": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview",
+      "mappedId": "SIL-016"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN0002.2",
+      "indexTitle": "EFM32 and EFR32 Wireless Gecko Series 2 Hardware Design Considerations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an0002.2-efr32-efm32-series-2-hardware-design-considerations.pdf",
+      "mappedId": "SIL-017"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN923.2",
+      "indexTitle": "EFR32 Series 2 sub-GHz Matching Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an923-2-series-2-subghz-matching-guide.pdf",
+      "mappedId": "SIL-018"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN930.2",
+      "indexTitle": "EFR32 Series 2 2.4 GHz Matching Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an930.2-efr32-series-2.pdf",
+      "mappedId": "SIL-019"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN928.2",
+      "indexTitle": "EFR32 Series 2 Layout Design Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an928.2-efr32-series2-layout-design-guide.pdf",
+      "mappedId": "SIL-020"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN933.2",
+      "indexTitle": "EFR32 Series 2 Minimal BOM",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an933.2-efr32-series-2-minimal-bom.pdf",
+      "mappedId": "SIL-021"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN0016.2",
+      "indexTitle": "Oscillator Design Considerations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an0016.2-efr32-series-2-oscillator-design-considerations.pdf",
+      "mappedId": "SIL-022"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN958",
+      "indexTitle": "Debugging and Programming Interfaces for Custom Designs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf",
+      "mappedId": "SIL-007",
+      "duplicateOf": "AN958"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN972",
+      "indexTitle": "EFR32 RF Evaluation Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide",
+      "mappedId": "SIL-023"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN969",
+      "indexTitle": "Measuring Power Consumption on Wireless Gecko Devices",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an969-measuring-power-consumption.pdf",
+      "mappedId": "SIL-008",
+      "duplicateOf": "AN969"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN1082",
+      "indexTitle": "EFR32 Receive and Transmit Current Measurements",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1082-current-measurements.pdf",
+      "mappedId": "SIL-009",
+      "duplicateOf": "AN1082"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN718",
+      "indexTitle": "Manufacturing Test Overview",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an718-mfg-test-overview.pdf",
+      "mappedId": "SIL-010",
+      "duplicateOf": "AN718"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN1493",
+      "indexTitle": "Antenna Design Guidelines for BLE Channel Sounding",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1493-antenna-design-guidelines-for-ble-channel-sounding.pdf",
+      "mappedId": "SIL-024"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN1195",
+      "indexTitle": "Antenna Array Design Guidelines for Direction Finding",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1195-antenna-array-direction-finding.pdf",
+      "mappedId": "SIL-025"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "AN1382",
+      "indexTitle": "RF Performance with Bluetooth Low Energy Simultaneous Scanning",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1382-rf-performance-with-bluetooth-low-energy-simultaneous-scanning.pdf",
+      "mappedId": "SIL-026"
+    },
+    {
+      "section": "series-2-soc",
+      "sectionTitle": "EFR32 Series 2 Application Notes",
+      "indexLabel": "Z-Wave Developer's Guide",
+      "indexTitle": "For Z-Wave specific hardware guidance, see this page.",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc/",
+      "sourceUrl": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview",
+      "mappedId": "SIL-016",
+      "duplicateOf": "Z-Wave Developer's Guide"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN1520",
+      "indexTitle": "SiXG30x Hardware Design Considerations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1520-six30x-hardware-design-considerations.pdf",
+      "mappedId": "SIL-027"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN928.3",
+      "indexTitle": "Series 3 Layout Design Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an928-3-series3-layout-design-guide.pdf",
+      "mappedId": "SIL-028"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN930.3",
+      "indexTitle": "Series 3 2.4 GHz Matching Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/AN930.3_Series3_2.4_GHz_Matching_Guide.pdf",
+      "mappedId": "SIL-029"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN0016.3",
+      "indexTitle": "Oscillator Design Considerations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an0016.3-oscillator-design-considerations.pdf",
+      "mappedId": "SIL-030"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN933.3",
+      "indexTitle": "Series 3 Minimal BOM",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an933.3-efr32-series-3-minimal-bom.pdf",
+      "mappedId": "SIL-031"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN958",
+      "indexTitle": "Debugging and Programming Interfaces for Custom Designs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf",
+      "mappedId": "SIL-007",
+      "duplicateOf": "AN958"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN972",
+      "indexTitle": "EFR32 RF Evaluation Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide",
+      "mappedId": "SIL-023",
+      "duplicateOf": "AN972"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN718",
+      "indexTitle": "Manufacturing Test Overview",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an718-mfg-test-overview.pdf",
+      "mappedId": "SIL-010",
+      "duplicateOf": "AN718"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN1512",
+      "indexTitle": "Using SiMG301 with a +20 dBm Front End Module",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1512-simg301-front-end-module-high-power-implementation.pdf",
+      "mappedId": "SIL-032"
+    },
+    {
+      "section": "series-3-soc",
+      "sectionTitle": "Series 3 Application Notes",
+      "indexLabel": "AN1511",
+      "indexTitle": "SiMG301 Single-layer Hardware Design Example",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1511-simg301-single-layer-hardware-design-example.pdf",
+      "mappedId": "SIL-033"
+    },
+    {
+      "section": "efr-modules",
+      "sectionTitle": "Module Application Notes",
+      "indexLabel": "AN958",
+      "indexTitle": "Debugging and Programming Interfaces for Custom Designs",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf",
+      "mappedId": "SIL-007",
+      "duplicateOf": "AN958"
+    },
+    {
+      "section": "efr-modules",
+      "sectionTitle": "Module Application Notes",
+      "indexLabel": "AN1048",
+      "indexTitle": "Regulatory RF Module Certifications",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1048-regulatory-certifications.pdf",
+      "mappedId": "SIL-034"
+    },
+    {
+      "section": "efr-modules",
+      "sectionTitle": "Module Application Notes",
+      "indexLabel": "AN1223",
+      "indexTitle": "LGA Manufacturing Guidance",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1223-lga-manufacturing-guidance.pdf",
+      "mappedId": "SIL-035"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1335",
+      "indexTitle": "RS9116 and SiWx917 Crystal Selection Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/login/application-notes/an1335-rs9116w-crystal-selection-guide.pdf",
+      "mappedId": "SIL-036"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1423",
+      "indexTitle": "SiWx917 RF Matching and Layout Design Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1423-siwx917-rf-matching-guide.pdf",
+      "mappedId": "SIL-037"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1448",
+      "indexTitle": "SiWx917 Power Supply Architecture and Configurations",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1448-siwx917-power-supply-architecure.pdf",
+      "mappedId": "SIL-038"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1494",
+      "indexTitle": "SiWx917 External Flash and PSRAM Application Note",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1494-siwx917_external_flash-psram.pdf",
+      "mappedId": "SIL-039"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1436",
+      "indexTitle": "SiWx917 QMS Crystal Calibration Application Note",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1436-siwx917-qms-crystal-calibration-application-note.pdf",
+      "mappedId": "SIL-040"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1437",
+      "indexTitle": "SiWx917M RF Regulatory Testing",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1437-siwx917-rf-regulatory-testing.pdf",
+      "mappedId": "SIL-041"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1439",
+      "indexTitle": "SiWx917 Hardware Debugging Guidelines",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1439-siwx917-hardware-debugging-guidelines.pdf",
+      "mappedId": "SIL-042"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1440",
+      "indexTitle": "SiWx917 Gain Offset Calibration",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1440-siwx917-gain-offset-calibration.pdf",
+      "mappedId": "SIL-043"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1491",
+      "indexTitle": "SiWx917 RF Transmit & Receive Measurements",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1491-siwx917_tx_rx_measurements.pdf",
+      "mappedId": "SIL-044"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1495",
+      "indexTitle": "Optimizing RF Performance for the SiWx917 Wireless-MCU Family",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1495-optimizing-siw917-rf-performance.pdf",
+      "mappedId": "SIL-045"
+    },
+    {
+      "section": "si917-soc",
+      "sectionTitle": "SiWx917 Application Notes",
+      "indexLabel": "AN1510",
+      "indexTitle": "Neutral-less Dimmer Hardware Design",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1510-neutral-less_dimmer_hardware_design.pdf",
+      "mappedId": "SIL-046"
+    },
+    {
+      "section": "general",
+      "sectionTitle": "General Application Notes",
+      "indexLabel": "AN853",
+      "indexTitle": "Single-ended Antenna Matrix Design Guide",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/AN853.pdf",
+      "mappedId": "SIL-047"
+    },
+    {
+      "section": "general",
+      "sectionTitle": "General Application Notes",
+      "indexLabel": "AN1088",
+      "indexTitle": "Designing with an Inverted-F 2.4 GHz PCB Antenna",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1088-designing-with-pcb-antenna.pdf",
+      "mappedId": "SIL-048"
+    },
+    {
+      "section": "general",
+      "sectionTitle": "General Application Notes",
+      "indexLabel": "AN1275",
+      "indexTitle": "Impedance Matching Network Architectures",
+      "indexUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general/",
+      "sourceUrl": "https://www.silabs.com/documents/public/application-notes/an1275-imp-match-for-network-arch.pdf",
+      "mappedId": "SIL-049"
+    }
+  ],
+  "documents": [
+    {
+      "id": "SIL-001",
+      "indexLabel": "AN0002.1",
+      "title": "EFM32 and EFR32 Wireless Gecko Series 1 Hardware Design Considerations",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an0002.1-efr32-efm32-series-1-hardware-design-considerations.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN0002.1",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN0002.1",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-002",
+      "indexLabel": "AN928.1",
+      "title": "EFR32 Series 1 Layout Design Guide",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an928.1-efr32-series1-layout-design-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN928.1",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN928.1",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-003",
+      "indexLabel": "AN930.1",
+      "title": "EFR32 Series 1 2.4 GHz Matching Guide",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an930.1-efr32-series-1.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN930.1",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN930.1",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-004",
+      "indexLabel": "AN923.1",
+      "title": "EFR32 Series 1 sub-GHz Matching Guide",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an923.1-subghz-matching.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN923.1",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN923.1",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-005",
+      "indexLabel": "AN1180",
+      "title": "EFR32 Series 1 sub-GHz Discrete Matching Solutions",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1180-efr32-series-1-sub-ghz-discrete-matching-solutions.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1180",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1180",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-006",
+      "indexLabel": "AN933.1",
+      "title": "EFR32 Series 1 Minimal BOM",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an933.1-efr32-series-1-minimal-bom.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN933.1",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN933.1",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-007",
+      "indexLabel": "AN958",
+      "title": "Debugging and Programming Interfaces for Custom Designs",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an958-mcu-stk-wstk-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN958",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN958",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-008",
+      "indexLabel": "AN969",
+      "title": "Measuring Power Consumption on Wireless Gecko Devices",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an969-measuring-power-consumption.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN969",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN969",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-009",
+      "indexLabel": "AN1082",
+      "title": "EFR32 Receive and Transmit Current Measurements",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1082-current-measurements.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1082",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1082",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-010",
+      "indexLabel": "AN718",
+      "title": "Manufacturing Test Overview",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an718-mfg-test-overview.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/zigbee/9.0.3/mfg-test-overview",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/zigbee/9.0.3/mfg-test-overview/",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-011",
+      "indexLabel": "AN1081",
+      "title": "Integrated Passive Devices for EFR32 Series 1 Sub-GHz RF Matching",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1081-ipd-for-efr.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1081",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1081",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-012",
+      "indexLabel": "AN1146",
+      "title": "Johanson 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1146-johanson-434mhz-ipds.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1146",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1146",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-013",
+      "indexLabel": "AN1147",
+      "title": "Murata 434 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1147-murata-434mhz-ipds.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1147",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1147",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-014",
+      "indexLabel": "AN1148",
+      "title": "Johanson 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1148-johanson-868mhz-ipds.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1148",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1148",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-015",
+      "indexLabel": "AN1149",
+      "title": "Murata 868 MHz IPDs for EFR32 Series 1 Wireless SOCs",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1149-murata-868mhz-ipds.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1149",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-1-soc?an=AN1149",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-016",
+      "indexLabel": "Z-Wave Developer's Guide",
+      "title": "Development Phase Overview",
+      "indexSection": "series-1-soc",
+      "originalUrl": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview",
+      "originalUrlRequest": {
+        "status": 200,
+        "result": "official HTML"
+      },
+      "dataUrl": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/z-wave/8.0.2/zwave-development-phase-overview/#development-phase-overview",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-017",
+      "indexLabel": "AN0002.2",
+      "title": "EFM32 and EFR32 Wireless Gecko Series 2 Hardware Design Considerations",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an0002.2-efr32-efm32-series-2-hardware-design-considerations.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0002.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0002.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-018",
+      "indexLabel": "AN923.2",
+      "title": "EFR32 Series 2 sub-GHz Matching Guide",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an923-2-series-2-subghz-matching-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN923.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN923.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-019",
+      "indexLabel": "AN930.2",
+      "title": "EFR32 Series 2 2.4 GHz Matching Guide",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an930.2-efr32-series-2.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN930.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN930.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-020",
+      "indexLabel": "AN928.2",
+      "title": "EFR32 Series 2 Layout Design Guide",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an928.2-efr32-series2-layout-design-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN928.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN928.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-021",
+      "indexLabel": "AN933.2",
+      "title": "EFR32 Series 2 Minimal BOM",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an933.2-efr32-series-2-minimal-bom.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN933.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN933.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-022",
+      "indexLabel": "AN0016.2",
+      "title": "Oscillator Design Considerations",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an0016.2-efr32-series-2-oscillator-design-considerations.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0016.2",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN0016.2",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-023",
+      "indexLabel": "AN972",
+      "title": "EFR32 RF Evaluation Guide",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide",
+      "originalUrlRequest": {
+        "status": 200,
+        "result": "official HTML"
+      },
+      "dataUrl": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/rail/latest/efr32-rf-eval-guide/#efr32-rf-evaluation-guide",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-024",
+      "indexLabel": "AN1493",
+      "title": "Antenna Design Guidelines for BLE Channel Sounding",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1493-antenna-design-guidelines-for-ble-channel-sounding.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1493",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1493",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-025",
+      "indexLabel": "AN1195",
+      "title": "Antenna Array Design Guidelines for Direction Finding",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1195-antenna-array-direction-finding.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1195",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1195",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-026",
+      "indexLabel": "AN1382",
+      "title": "RF Performance with Bluetooth Low Energy Simultaneous Scanning",
+      "indexSection": "series-2-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1382-rf-performance-with-bluetooth-low-energy-simultaneous-scanning.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1382",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-2-soc?an=AN1382",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-027",
+      "indexLabel": "AN1520",
+      "title": "SiXG30x Hardware Design Considerations",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1520-six30x-hardware-design-considerations.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1520",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1520",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-028",
+      "indexLabel": "AN928.3",
+      "title": "Series 3 Layout Design Guide",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an928-3-series3-layout-design-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN928.3",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN928.3",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-029",
+      "indexLabel": "AN930.3",
+      "title": "Series 3 2.4 GHz Matching Guide",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/AN930.3_Series3_2.4_GHz_Matching_Guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN930.3",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN930.3",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-030",
+      "indexLabel": "AN0016.3",
+      "title": "Oscillator Design Considerations",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an0016.3-oscillator-design-considerations.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN0016.3",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN0016.3",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-031",
+      "indexLabel": "AN933.3",
+      "title": "Series 3 Minimal BOM",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an933.3-efr32-series-3-minimal-bom.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN933.3",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN933.3",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-032",
+      "indexLabel": "AN1512",
+      "title": "Using SiMG301 with a +20 dBm Front End Module",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1512-simg301-front-end-module-high-power-implementation.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1512",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1512",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-033",
+      "indexLabel": "AN1511",
+      "title": "SiMG301 Single-layer Hardware Design Example",
+      "indexSection": "series-3-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1511-simg301-single-layer-hardware-design-example.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1511",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/series-3-soc?an=AN1511",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-034",
+      "indexLabel": "AN1048",
+      "title": "Regulatory RF Module Certifications",
+      "indexSection": "efr-modules",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1048-regulatory-certifications.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1048",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1048",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-035",
+      "indexLabel": "AN1223",
+      "title": "LGA Manufacturing Guidance",
+      "indexSection": "efr-modules",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1223-lga-manufacturing-guidance.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1223",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/efr-modules?an=AN1223",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-036",
+      "indexLabel": "AN1335",
+      "title": "RS9116 and SiWx917 Crystal Selection Guide",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/login/application-notes/an1335-rs9116w-crystal-selection-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1335",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1335",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-037",
+      "indexLabel": "AN1423",
+      "title": "SiWx917 RF Matching and Layout Design Guide",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1423-siwx917-rf-matching-guide.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1423",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1423",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-038",
+      "indexLabel": "AN1448",
+      "title": "SiWx917 Power Supply Architecture and Configurations",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1448-siwx917-power-supply-architecure.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1448",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1448",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-039",
+      "indexLabel": "AN1494",
+      "title": "SiWx917 External Flash and PSRAM Application Note",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1494-siwx917_external_flash-psram.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1494",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1494",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-040",
+      "indexLabel": "AN1436",
+      "title": "SiWx917 QMS Crystal Calibration Application Note",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1436-siwx917-qms-crystal-calibration-application-note.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1436",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1436",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-041",
+      "indexLabel": "AN1437",
+      "title": "SiWx917M RF Regulatory Testing",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1437-siwx917-rf-regulatory-testing.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1437",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1437",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-042",
+      "indexLabel": "AN1439",
+      "title": "SiWx917 Hardware Debugging Guidelines",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1439-siwx917-hardware-debugging-guidelines.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1439",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1439",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-043",
+      "indexLabel": "AN1440",
+      "title": "SiWx917 Gain Offset Calibration",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1440-siwx917-gain-offset-calibration.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1440",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1440",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-044",
+      "indexLabel": "AN1491",
+      "title": "SiWx917 RF Transmit & Receive Measurements",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1491-siwx917_tx_rx_measurements.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1491",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1491",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-045",
+      "indexLabel": "AN1495",
+      "title": "Optimizing RF Performance for the SiWx917 Wireless-MCU Family",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1495-optimizing-siw917-rf-performance.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1495",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1495",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-046",
+      "indexLabel": "AN1510",
+      "title": "Neutral-less Dimmer Hardware Design",
+      "indexSection": "si917-soc",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1510-neutral-less_dimmer_hardware_design.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1510",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/si917-soc?an=AN1510",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-047",
+      "indexLabel": "AN853",
+      "title": "Single-ended Antenna Matrix Design Guide",
+      "indexSection": "general",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/AN853.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN853",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN853",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-048",
+      "indexLabel": "AN1088",
+      "title": "Designing with an Inverted-F 2.4 GHz PCB Antenna",
+      "indexSection": "general",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1088-designing-with-pcb-antenna.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1088",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1088",
+        "validHtml": true,
+        "validPdf": false
+      }
+    },
+    {
+      "id": "SIL-049",
+      "indexLabel": "AN1275",
+      "title": "Impedance Matching Network Architectures",
+      "indexSection": "general",
+      "originalUrl": "https://www.silabs.com/documents/public/application-notes/an1275-imp-match-for-network-arch.pdf",
+      "originalUrlRequest": {
+        "status": 403,
+        "result": "HTTP 403 from this environment (Akamai); retained as index source only"
+      },
+      "dataUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1275",
+      "dataUrlRequest": {
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "finalUrl": "https://docs.silabs.com/wireless-hardware/2.0.1/wh-application-notes-overview/general?an=AN1275",
+        "validHtml": true,
+        "validPdf": false
+      }
+    }
+  ],
+  "logo": {
+    "path": "assets/vendors/silabs.svg",
+    "sourceUrl": "https://docs.silabs.com/assets/images/logo.svg",
+    "request": {
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2226
+    },
+    "note": "Official Silicon Labs Developer Documentation wordmark; downloaded without modification."
+  },
+  "notes": [
+    "The index contains repeated AN958, AN969, AN1082, AN718, AN972 and Z-Wave Developer's Guide entries across product sections; each repeated occurrence is preserved in entries and mapped to one unique document.",
+    "AN1335 is linked from the official index through a login-path PDF. Its clickable data URL uses the official SiWx917 HTML index section instead.",
+    "Digest content is an engineering reading aid, not a full translation of the vendor documents."
+  ]
+}

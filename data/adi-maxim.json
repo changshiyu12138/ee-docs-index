@@ -1,0 +1,5399 @@
+{
+  "vendor": "ADI",
+  "vendorFull": "Analog Devices, Inc.",
+  "site": "https://www.analog.com",
+  "intro": "Maxim 官方精选文档，现归入 ADI",
+  "docs": [
+    {
+      "id": "MAXIM-001",
+      "title": "Maxim Wafer-Level Package Assembly Guide",
+      "titleZh": "Maxim 晶圆级封装组装指南",
+      "type": "应用手册",
+      "topics": [
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "以印制电路板与热阻为线索梳理热与封装设计要点，把概念、指标与实现条件串起来；可用于热设计与封装评估，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/maxim-waferlevel-package-assembly-guide.html"
+    },
+    {
+      "id": "MAXIM-002",
+      "title": "Matching Maxim's 300MHz to 450MHz Transmitters to Small Loop Antennas",
+      "titleZh": "将 Maxim 的 300MHz 至 450MHz 发射器与小环天线相匹配",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦天线与环形天线，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/matching-maxims-300mhz-to-450mhz-transmitters-to-small-loop-antennas.html"
+    },
+    {
+      "id": "MAXIM-003",
+      "title": "Explanation of Maxim RS-485 Features",
+      "titleZh": "Maxim RS-485 功能说明",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕RS-485 差分串行总线与静电放电，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/explanation-of-maxim-rs485-features.html"
+    },
+    {
+      "id": "MAXIM-004",
+      "title": "USB Battery Charging Overview",
+      "titleZh": "USB 电池充电概述",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "电源",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以通用串行总线与电池充电器为线索梳理电池管理设计要点，把概念、指标与实现条件串起来；可用于电池管理方案选型与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/usb-battery-charging-overview--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-005",
+      "title": "How to Work with Maxim's Spice Macromodels",
+      "titleZh": "如何使用 Maxim 的 Spice 宏模型",
+      "type": "技术文章",
+      "topics": [
+        "设计方法"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦电路仿真程序与宏模型，兼顾设计方法的理论依据与工程取舍；适合在方案评估与设计复盘对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-work-with-maxims-spice-macromodels.html"
+    },
+    {
+      "id": "MAXIM-006",
+      "title": "Guide to Industrial Motor Control System",
+      "titleZh": "工业电机控制系统指南",
+      "type": "技术文章",
+      "topics": [
+        "电机与控制",
+        "接口",
+        "传感器"
+      ],
+      "level": "入门",
+      "why": "围绕工业控制与电机控制，从官方技术文章提炼可复用的电机与控制工程方法；帮助工程师在电机驱动与控制设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-industrial-motor-control-system--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-007",
+      "title": "Cold Junction Compensation in Thermocouple Guide",
+      "titleZh": "热电偶指南中的冷接点补偿",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以热电偶与传感器为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cold-junction-compensation-in-thermocouple-guide.html"
+    },
+    {
+      "id": "MAXIM-008",
+      "title": "An Introduction to Preemphasis and Equalization in Maxim GMSL SerDes Devices",
+      "titleZh": "Maxim GMSL SerDes 器件中的预加重和均衡简介",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频",
+        "光电与显示"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦串行器/解串器与千兆多媒体串行链路，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/an-introduction-to-preemphasis-and-equalization-in-maxim-gmsl-serdes-devices.html"
+    },
+    {
+      "id": "MAXIM-009",
+      "title": "Connecting the Agere Ultramapper Device Family to Maxim T3/E3 LIUs",
+      "titleZh": "将 Agere Ultramapper 设备系列连接到 Maxim T3/E3 LIU",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕线路接口单元与接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/connecting-the-agere-ultramapper-device-family-to-maxim-t3e3-lius.html"
+    },
+    {
+      "id": "MAXIM-010",
+      "title": "HFAN-06.1: Input/Output Models for Maxim Fiber Components",
+      "titleZh": "HFAN-06.1：Maxim光纤元件的输入/输出模型",
+      "type": "技术文章",
+      "topics": [
+        "设计方法"
+      ],
+      "level": "进阶",
+      "why": "以光纤通信与输入/输出模型为线索梳理设计方法设计要点，把概念、指标与实现条件串起来；可用于方案评估与设计复盘，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/hfan061-inputoutput-models-for-maxim-fiber-components.html"
+    },
+    {
+      "id": "MAXIM-011",
+      "title": "IIoT and Its Impact on the Design of Automation Systems",
+      "titleZh": "工业物联网及其对自动化系统设计的影响",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦IO-Link 工业点对点通信与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/iiot-and-its-impact-on-the-design-of-automation-systems--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-012",
+      "title": "Enabling Future Innovations: Intermediate Bus Converter—Part 2: Performance",
+      "titleZh": "推动未来创新：中间母线变换器——第 2 部分：性能",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "测试测量",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕瞬态响应与印制电路板，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/enabling-future-innovations-part-2.html"
+    },
+    {
+      "id": "MAXIM-013",
+      "title": "Enhancing Personal Sound Amplification Product (PSAP) Audio Performance and Power Efficiency in Hearables with Anti-Noise",
+      "titleZh": "在具有降噪功能的助听器中提升个人声音放大产品 (PSAP) 的音频性能和能效",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "电源",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以音频信号与数字信号处理为线索梳理音频与DSP设计要点，把概念、指标与实现条件串起来；可用于音频电路设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/enhancing-personal-sound-amplification-product-psap-audio-performance.html"
+    },
+    {
+      "id": "MAXIM-014",
+      "title": "How to Double the Battery Life of Your Electrochemical Sensor Using a 1V Op-Amp for Longer Runtime",
+      "titleZh": "如何使用 1V 运算放大器将电化学传感器的电池续航时间延长一倍，从而实现更长的运行时间",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "电池管理",
+        "低功耗"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦运算放大器与传感器，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-double-the-battery-life-of-your-electrochemical-sensor-using-a-1v-opamp-for-longer-runtime.html"
+    },
+    {
+      "id": "MAXIM-015",
+      "title": "Examining Interbeat Interval Measurement Capability of Wearable Health-Monitoring Algorithms",
+      "titleZh": "检验可穿戴健康监测算法的“搏间期”测量能力",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "测试测量",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕医疗设备与生物信号，从官方技术文章提炼可复用的医疗电子工程方法；帮助工程师在医疗电子信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/examining-interbeat-interval-measurement-capability-of-wearable-healthmonitoring-algorithms.html"
+    },
+    {
+      "id": "MAXIM-016",
+      "title": "How to Transmit UART Packets Using a Home Bus System (HBS) Compatible Transceiver",
+      "titleZh": "如何使用与家庭总线系统 (HBS) 兼容的收发器传输 UART 数据包",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "以通用异步收发器与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/design-notes/how-to-transmit-uart-packets-using-a-home-bus-system-hbs-compatible-transceiver.html"
+    },
+    {
+      "id": "MAXIM-017",
+      "title": "Introduction to Home Bus",
+      "titleZh": "Home Bus 简介",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方设计笔记聚焦接口与串行通信，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/introduction-to-home-bus.html"
+    },
+    {
+      "id": "MAXIM-018",
+      "title": "How to Select a TVS Diode for IO-Link Devices",
+      "titleZh": "如何为 IO-Link 设备选择 TVS 二极管",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦瞬态电压抑制二极管与IO-Link 工业点对点通信，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-select-a-tvs-diode-for-maxims-iolink-devices.html"
+    },
+    {
+      "id": "MAXIM-019",
+      "title": "Power Management for the Smart Factory Design Guide",
+      "titleZh": "智能工厂电源管理设计指南",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "传感器"
+      ],
+      "level": "入门",
+      "why": "以降压型开关转换器与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-management-for-the-smart-factory-design-guide.html"
+    },
+    {
+      "id": "MAXIM-020",
+      "title": "Signal-to-Noise Ratio as a Quantitative Measure for Optical Biosensors",
+      "titleZh": "信噪比作为光学生物传感器的定量指标",
+      "type": "设计指南",
+      "topics": [
+        "传感器",
+        "医疗电子",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方设计笔记聚焦信噪比与光电容积脉搏波，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/signaltonoise-ratio-as-a-quantitative-measure-for-optical-biosensors.html"
+    },
+    {
+      "id": "MAXIM-021",
+      "title": "Switching Inductive Loads With Safe Demagnetization",
+      "titleZh": "通过安全消磁切换感性负载",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕信号完整性与接地，从官方技术文章提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/switching-inductive-loads-with-safe-demagnetization.html"
+    },
+    {
+      "id": "MAXIM-022",
+      "title": "Optimizing your Power Amplifier for Predistortion with RF PA Linearizer (RFPAL)",
+      "titleZh": "使用射频功率放大器线性化器 (RFPAL) 优化您的功率放大器以实现预失真",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "时钟与射频",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以功率放大器与射频为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/optimizing-your-power-amplifier-for-predistortion-with--rf-pa-linearizer-rfpal.html"
+    },
+    {
+      "id": "MAXIM-023",
+      "title": "The Fundamentals Of An Ecdsa Authentication System",
+      "titleZh": "ECDSA 身份验证系统的基本原理",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦椭圆曲线数字签名算法与身份认证，兼顾安全与加密的理论依据与工程取舍；适合在安全方案评估与固件开发对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/elliptic-curve-digital-signature-algorithm-explained.html"
+    },
+    {
+      "id": "MAXIM-024",
+      "title": "Temperature and Voltage Variation of Ceramic Capacitors, or Why Your 4.7µF Capacitor Becomes a 0.33µF Capacitor",
+      "titleZh": "陶瓷电容器的温度和电压变化，或者为什么您的 4.7µF 电容器会变成 0.33µF 电容器",
+      "type": "技术文章",
+      "topics": [
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕电容器与电感器，从官方技术文章提炼可复用的无源元件工程方法；帮助工程师在器件选型与寄生参数评估识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/temperature-and-voltage-variation-ceramic-capacitor.html"
+    },
+    {
+      "id": "MAXIM-025",
+      "title": "Accurate MEMS Real-Time Clocks",
+      "titleZh": "高精度 MEMS 实时时钟",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "时钟与射频",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "以微机电系统与传感器为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/accurate-mems-realtime-clocks.html"
+    },
+    {
+      "id": "MAXIM-026",
+      "title": "Understanding Noise, ENOB, and Effective Resolution in Analog-to-Digital Converters",
+      "titleZh": "了解模数转换器中的噪声、ENOB 和有效分辨率",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦有效位数与模数转换器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/noise-enob-and-effective-resoluition-in-analog-to-digital-converter-circuits--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-027",
+      "title": "RF Basics Guide",
+      "titleZh": "射频基础知识指南",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "电池管理",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "围绕射频与锁相环，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/rf-basics-guide.html"
+    },
+    {
+      "id": "MAXIM-028",
+      "title": "Employing a Single-Chip Transceiver in Femtocell Base-Station Applications",
+      "titleZh": "在 Femtocell 基站应用中使用单芯片收发器",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以发射机与接收机为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/employing-a-singlechip-transceiver-in-femtocell-basestation-applications.html"
+    },
+    {
+      "id": "MAXIM-029",
+      "title": "PCBs Layout Guidelines for RF & Mixed-Signal",
+      "titleZh": "适用于射频和混合信号的 PCB 布局指南",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦射频与印制电路板，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pcbs-layout-guidelines-for-rf--mixedsignal.html"
+    },
+    {
+      "id": "MAXIM-030",
+      "title": "Medical Device Sterilization Methods and Information",
+      "titleZh": "医疗器械灭菌方法及信息",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子"
+      ],
+      "level": "进阶",
+      "why": "围绕医疗设备与生物信号，从官方技术文章提炼可复用的医疗电子工程方法；帮助工程师在医疗电子信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/medical-device-sterilization-methods-and-information.html"
+    },
+    {
+      "id": "MAXIM-031",
+      "title": "Calibration Circuit Library",
+      "titleZh": "校准电路库",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "MCU与嵌入式",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "以数模转换器与电压基准为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/calibration-circuit-library.html"
+    },
+    {
+      "id": "MAXIM-032",
+      "title": "Pseudo Random Number Generation Using Linear Feedback Shift Registers",
+      "titleZh": "使用线性反馈移位寄存器生成伪随机数",
+      "type": "设计指南",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方设计笔记聚焦微控制器与固件，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/random-number-generation-using-lfsr.html"
+    },
+    {
+      "id": "MAXIM-033",
+      "title": "The Evolution of the RS-232 Transceivers",
+      "titleZh": "RS-232 收发器的演变",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与静电放电为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/the-evolution-of-the-rs232-transceivers.html"
+    },
+    {
+      "id": "MAXIM-034",
+      "title": "Introduction to Magnetic Resonance Imaging (MRI)",
+      "titleZh": "磁共振成像（MRI）简介",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "医疗电子"
+      ],
+      "level": "入门",
+      "why": "以视频信号与显示为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/introduction-to-magnetic-resonance-imaging-mri.html"
+    },
+    {
+      "id": "MAXIM-035",
+      "title": "Introduction to Dialysis Machines",
+      "titleZh": "透析机简介",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦透析机与医疗设备，兼顾医疗电子的理论依据与工程取舍；适合在医疗电子信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-how-does-a-dialysis-machine-works.html"
+    },
+    {
+      "id": "MAXIM-036",
+      "title": "Thermal Management Handbook",
+      "titleZh": "热管理手册",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "电机与控制",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕热阻与封装，从官方技术文章提炼可复用的热与封装工程方法；帮助工程师在热设计与封装评估识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/thermal-management-handbook.html"
+    },
+    {
+      "id": "MAXIM-037",
+      "title": "Reconstructing Analog Video with the Analog Devices Video Filter Family",
+      "titleZh": "使用模拟器件视频滤波器系列重建模拟视频",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "数据转换",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以滤波器与模数转换器为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/reconstructing-analog-video-with-the-analog-video-filter-family.html"
+    },
+    {
+      "id": "MAXIM-038",
+      "title": "Active High-Voltage Transient Protectors Trump Conventional Approaches in Automotive Electronics",
+      "titleZh": "有源高电压瞬态保护器超越了汽车电子领域的传统方法",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "EMC与信号完整性",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦汽车电子与瞬态保护，兼顾汽车电子的理论依据与工程取舍；适合在车载硬件设计与验证对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/active-highvoltage-transient-protectors-trump-conventional-approaches-in-automotive-electronics.html"
+    },
+    {
+      "id": "MAXIM-039",
+      "title": "Wafer-Level Packaging (WLP) and Its Applications",
+      "titleZh": "晶圆级封装 (WLP) 及其应用",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕印制电路板与走线布线，从官方技术文章提炼可复用的PCB Layout工程方法；帮助工程师在投板前的布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/waferlevel-packaging-wlp-and-its-applications.html"
+    },
+    {
+      "id": "MAXIM-040",
+      "title": "Switch Mode Power Supply Basics",
+      "titleZh": "开关模式电源基础知识",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "以降压型开关转换器与升压型开关转换器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/switch-mode-power-supply-basics.html"
+    },
+    {
+      "id": "MAXIM-041",
+      "title": "Thermal Characterization of IC Packages",
+      "titleZh": "集成电路封装的热表征",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦热阻与封装，兼顾热与封装的理论依据与工程取舍；适合在热设计与封装评估对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/thermal-characterization-of-ic-packages.html"
+    },
+    {
+      "id": "MAXIM-042",
+      "title": "Logging the Linear Digital Potentiometer",
+      "titleZh": "记录线性数字电位器",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "围绕数字电位器与电容器，从官方技术文章提炼可复用的无源元件工程方法；帮助工程师在器件选型与寄生参数评估识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/logging-the-linear-digital-potentiometer.html"
+    },
+    {
+      "id": "MAXIM-043",
+      "title": "Current-Source DAC with PIN Diode Provides RF Attenuation and Thermal Compensation",
+      "titleZh": "带 PIN 二极管的电流源 DAC 提供射频衰减和热补偿",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "无源元件",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "以射频与数模转换器为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/currentsource-dac-with-pin-diode-provides-rf-attenuation-and-thermal-compensation.html"
+    },
+    {
+      "id": "MAXIM-044",
+      "title": "Daisy-Chaining SPI Devices",
+      "titleZh": "菊花链式连接 SPI 设备",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦串行外设接口与数模转换器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/daisychaining-spi-devices.html"
+    },
+    {
+      "id": "MAXIM-045",
+      "title": "ALC Improves Sound Quality While Protecting Speakers",
+      "titleZh": "ALC 提升音质，同时保护扬声器",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕自动电平控制与D 类开关音频放大器，从官方技术文章提炼可复用的音频与DSP工程方法；帮助工程师在音频电路设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/improve-sound-quality-and-protect-speaks-with-automatic-level-control.html"
+    },
+    {
+      "id": "MAXIM-046",
+      "title": "How Far and How Fast Can You Go With RS-485?",
+      "titleZh": "使用 RS-485，您可以走多远、走多快？",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕RS-485 差分串行总线与RS-422 差分串行接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本。",
+      "url": "https://www.analog.com/en/resources/technical-articles/full-guide-to-serial-communication-protocol-and-our-rs485.html"
+    },
+    {
+      "id": "MAXIM-047",
+      "title": "Considerations for Selecting an RS-485 Transceiver in Electronic Power Meters",
+      "titleZh": "选择电子电能表 RS-485 收发器的注意事项",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "测试测量",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦RS-485 差分串行总线与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/considerations-for-selecting-an-rs485-transceiver-in-electronic-power-meters.html"
+    },
+    {
+      "id": "MAXIM-048",
+      "title": "Data Slicing Techniques for UHF ASK Receivers",
+      "titleZh": "用于 UHF ASK 接收器的数据切片技术",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕幅移键控与接收机，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/data-slicing-techniques-for-uhf-ask-receivers.html"
+    },
+    {
+      "id": "MAXIM-049",
+      "title": "Power Supply and Ground Design for a WiFi Transceiver",
+      "titleZh": "WiFi 收发器的电源和接地设计",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以地平面与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-supply-and-ground-design-for-a-wifi-transceiver.html"
+    },
+    {
+      "id": "MAXIM-050",
+      "title": "Power Amplifier Theory for High-Efficiency Low-Cost ISM-Band Transmitters",
+      "titleZh": "用于高效率低成本 ISM 频段发射机的功率放大器理论",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "时钟与射频",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦功率放大器与发射机，兼顾放大器的理论依据与工程取舍；适合在模拟前端设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-amplifier-theory-for-highefficiency-lowcost-ismband-transmitters.html"
+    },
+    {
+      "id": "MAXIM-051",
+      "title": "Requirements of Remote Keyless Entry (RKE) Systems",
+      "titleZh": "遥控钥匙进入（RKE）系统的要求",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "时钟与射频",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "围绕遥控无钥匙进入系统与发射机，从官方技术文章提炼可复用的汽车电子工程方法；帮助工程师在车载硬件设计与验证识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/requirements-of-remote-keyless-entry-systems.html"
+    },
+    {
+      "id": "MAXIM-052",
+      "title": "Resistive Bridge Basics: Part One",
+      "titleZh": "电阻式电桥基础知识：第一部分",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "以惠斯通电桥与Σ-Δ 过采样模数转换器为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/resistive-bridge-basics-part-one--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-053",
+      "title": "Logic-Level Translation",
+      "titleZh": "逻辑电平转换",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦逻辑电平转换与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/logiclevel-translation.html"
+    },
+    {
+      "id": "MAXIM-054",
+      "title": "Selecting Temperature Sensors for System Measurement and Protection",
+      "titleZh": "为系统测量和保护选择温度传感器",
+      "type": "设计指南",
+      "topics": [
+        "测试测量",
+        "传感器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕校准与测量，从官方设计笔记提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/selecting-temperature-sensors-for-system-measurement-and-protection.html"
+    },
+    {
+      "id": "MAXIM-055",
+      "title": "Guide to LED Circuit Designs and LED Basics & Operation",
+      "titleZh": "LED 电路设计指南以及 LED 基础知识和工作原理",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示"
+      ],
+      "level": "入门",
+      "why": "以视频信号与显示为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-led-circuit-designs-and-led-basics-operation.html"
+    },
+    {
+      "id": "MAXIM-056",
+      "title": "Digital-to-Analog Converters (DACs) for High-Performance Communications",
+      "titleZh": "用于高性能通信的数模转换器 (DAC)",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦数模转换器与量化，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/digitaltoanalog-converters-dacs-for-highperformance-communications.html"
+    },
+    {
+      "id": "MAXIM-057",
+      "title": "Source Resistance: The Efficiency Killer in DC-DC Converter Circuits",
+      "titleZh": "源电阻：DC-DC 转换器电路中的效率杀手",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕直流-直流变换与功率变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/source-resistance-the-efficiency-killer-in-dcdc-converter-circuits.html"
+    },
+    {
+      "id": "MAXIM-058",
+      "title": "Determining Clock Accuracy Requirements for UART Communications",
+      "titleZh": "确定 UART 通信的时钟精度要求",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕通用异步收发器与RS-485 差分串行总线，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并。",
+      "url": "https://www.analog.com/en/resources/technical-articles/determining-clock-accuracy-requirements-for-uart-communications.html"
+    },
+    {
+      "id": "MAXIM-059",
+      "title": "Analog Filter Design Demystified",
+      "titleZh": "揭秘模拟滤波器设计",
+      "type": "技术文章",
+      "topics": [
+        "滤波器与信号调理"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦滤波器与截止频率，兼顾滤波器与信号调理的理论依据与工程取舍；适合在滤波器选型与频响调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/analog-filter-design-demystified.html"
+    },
+    {
+      "id": "MAXIM-060",
+      "title": "MOSFET Power Dissipation Calculation in High-Power Supply",
+      "titleZh": "大功率电源中的 MOSFET 功耗计算",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕金属氧化物半导体场效应晶体管与功率变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/mosfet-power-dissipation-calculation-in-highpower-supply.html"
+    },
+    {
+      "id": "MAXIM-061",
+      "title": "USB On-the-Go Basics",
+      "titleZh": "USB On-the-Go 基础知识",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "以通用串行总线与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/usb-onthego-otg-uses-and-support.html"
+    },
+    {
+      "id": "MAXIM-062",
+      "title": "Using a UART to Implement a 1-Wire Bus Master",
+      "titleZh": "使用 UART 实现 1-Wire 总线主控器",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦通用异步收发器与单总线接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-a-uart-to-implement-a-1wire-bus-master.html"
+    },
+    {
+      "id": "MAXIM-063",
+      "title": "2-Wire Communication Using LabVIEW",
+      "titleZh": "使用 LabVIEW 的 2 线通信",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "PCB Layout",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕接口与串行通信，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/2wire-communication-using-labview.html"
+    },
+    {
+      "id": "MAXIM-064",
+      "title": "Impedance Matching and Smith Chart Impedance",
+      "titleZh": "阻抗匹配和史密斯圆图阻抗",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以阻抗匹配与史密斯圆图为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/impedance-matching-and-smith-chart-impedance-maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-065",
+      "title": "Switching Between Battery and External Power Sources",
+      "titleZh": "在电池和外部电源之间切换",
+      "type": "设计指南",
+      "topics": [
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "官方设计笔记聚焦电池充电器与荷电状态，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/switching-between-battery-and-external-power-sources.html"
+    },
+    {
+      "id": "MAXIM-066",
+      "title": "Using a PC's RS-232 Serial Port To Communicate with 2-Wire Devices",
+      "titleZh": "使用 PC 的 RS-232 串行端口与 2 线制设备通信",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与微控制器为线索梳理MCU与嵌入式设计要点，把概念、指标与实现条件串起来；可用于固件开发与系统集成，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-a-pcs-rs232-serial-port-to-communicate-with-2wire-devices.html"
+    },
+    {
+      "id": "MAXIM-067",
+      "title": "ADC Architectures",
+      "titleZh": "ADC 架构",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "接口",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "以模数转换器与LED 驱动器为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/adc-architectures.html"
+    },
+    {
+      "id": "MAXIM-068",
+      "title": "Data Pointer Decrement Feature Simplifies Copy Operation for Overlapping Memory Buffers",
+      "titleZh": "数据指针递减功能简化了重叠内存缓冲区的复制操作",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方应用笔记聚焦微控制器与固件，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/app-notes/data-pointer-decrement-feature-simplifies-copy-operation-for-overlapping-memory-buffers.html"
+    },
+    {
+      "id": "MAXIM-069",
+      "title": "Guide to Integrated Charge Pump DC-DC Conversion",
+      "titleZh": "集成式电荷泵 DC-DC 转换指南",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "围绕电荷泵与直流-直流变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-integrated-charge-pump-dcdc-conversion.html"
+    },
+    {
+      "id": "MAXIM-070",
+      "title": "EPOT Applications: Gain Adjustment in Op-Amp Circuits",
+      "titleZh": "EPOT 应用：运算放大器电路中的增益调节",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "无源元件",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "以数字电位器与运算放大器为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/epot-applications-gain-adjustment-in-opamp-circuits.html"
+    },
+    {
+      "id": "MAXIM-071",
+      "title": "Guidelines for Proper Wiring of an RS-485 (TIA/EIA-485-A) Network",
+      "titleZh": "RS-485 (TIA/EIA-485-A) 网络正确布线的指南",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "放大器",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦RS-485 差分串行总线与电磁干扰，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/rs485-cable-specification-guide--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-072",
+      "title": "Snubber Circuits Suppress Voltage Transient Spikes in Multiple Output DC-DC Flyback Converter Power Supplies",
+      "titleZh": "箝位电路抑制多路输出 DC-DC 囘式转换器电源中的电压瞬态尖峰",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕直流-直流变换与反激式转换器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/snubber-circuits-suppress-voltage-transient-spikes.html"
+    },
+    {
+      "id": "MAXIM-073",
+      "title": "Digitally Adjustable Voltage References",
+      "titleZh": "数字可调式电压基准",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "无源元件",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "以电压基准与数字电位器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/digitally-adjustable-voltagenbspreferences.html"
+    },
+    {
+      "id": "MAXIM-074",
+      "title": "Tiny IC Debounces Pushbutton Switch",
+      "titleZh": "微型集成电路消抖按钮开关",
+      "type": "设计指南",
+      "topics": [
+        "接口",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方设计笔记聚焦消抖与按钮开关，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/tiny-ic-debounces-pushbutton-switch.html"
+    },
+    {
+      "id": "MAXIM-075",
+      "title": "Using the High-Speed Microcontroller as a Bootstrap Loader",
+      "titleZh": "使用高速微控制器作为引导加载器",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕微控制器与固件，从官方技术文章提炼可复用的MCU与嵌入式工程方法；帮助工程师在固件开发与系统集成识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-the-highspeed-microcontroller-as-a-bootstrap-loader.html"
+    },
+    {
+      "id": "MAXIM-076",
+      "title": "Fundamentals of RS-232 Serial Communications",
+      "titleZh": "RS-232 串行通信基础知识",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/fundamentals-of-rs232-serial-communications.html"
+    },
+    {
+      "id": "MAXIM-077",
+      "title": "Fault-Tolerant Analog Switches",
+      "titleZh": "容错模拟开关",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "可靠性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦信号完整性与接地，兼顾EMC与信号完整性的理论依据与工程取舍；适合在EMC 整改与布局评审对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/faulttolerant-analog-switches.html"
+    },
+    {
+      "id": "MAXIM-078",
+      "title": "Reverse-Current Circuitry Protection",
+      "titleZh": "反向电流电路保护",
+      "type": "设计指南",
+      "topics": [
+        "EMC与信号完整性",
+        "电池管理",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕信号完整性与接地，从官方设计笔记提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/reversecurrent-circuitry-protection.html"
+    },
+    {
+      "id": "MAXIM-079",
+      "title": "Supervisor ICs Monitor Battery-Powered Equipment",
+      "titleZh": "监控器 IC 监测电池供电设备",
+      "type": "设计指南",
+      "topics": [
+        "电源",
+        "电池管理",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "以电源或处理器监控电路与电源正常指示为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/design-notes/supervisor-ics-monitor-batterypowered-equipment.html"
+    },
+    {
+      "id": "MAXIM-080",
+      "title": "ESD Protection for I/O Ports",
+      "titleZh": "I/O 端口的 ESD 防护",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕静电放电与RS-232 串行通信接口，从官方技术文章提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本。",
+      "url": "https://www.analog.com/en/resources/technical-articles/esd-protection-for-io-ports.html"
+    },
+    {
+      "id": "MAXIM-081",
+      "title": "PC Printer Port Controls Data Logger",
+      "titleZh": "PC打印机端口控制数据记录仪",
+      "type": "设计指南",
+      "topics": [
+        "测试测量",
+        "光电与显示",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕电荷泵与滤波器，从官方设计笔记提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/pc-printer-port-controls-data-logger.html"
+    },
+    {
+      "id": "MAXIM-082",
+      "title": "Is Your Application Protected from Glitches?",
+      "titleZh": "您的应用程序是否受到故障的保护？",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "电源",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源或处理器监控电路与微控制器，兼顾EMC与信号完整性的理论依据与工程取舍；适合在EMC 整改与布局评审对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/is-your-application-protected-from-glitches.html"
+    },
+    {
+      "id": "MAXIM-083",
+      "title": "Validation and Performance of a Wearable Heart-Rate Monitoring Algorithm",
+      "titleZh": "可穿戴心率监测算法的验证与性能",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦医疗设备与生物信号，兼顾医疗电子的理论依据与工程取舍；适合在医疗电子信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/validation-and-performance-of-a-wearable-heartrate-monitoring-algorithm.html"
+    },
+    {
+      "id": "MAXIM-084",
+      "title": "Guidelines on the Effects of Parasitic Capacitance on Clock Accuracy Due to Board Layout",
+      "titleZh": "关于电路板布局导致的寄生电容对时钟精度影响的指南",
+      "type": "设计指南",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕印制电路板与时钟，从官方设计笔记提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/guidelines-on-the-effects-of-parasitic-capacitance-on-clock-accuracy-due-to-board-layout.html"
+    },
+    {
+      "id": "MAXIM-085",
+      "title": "How to Level Shift 1-Wire Systems",
+      "titleZh": "如何对 1-Wire 系统进行电平转换",
+      "type": "设计指南",
+      "topics": [
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以单总线接口与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/design-notes/how-to-level-shift-1wire-systems.html"
+    },
+    {
+      "id": "MAXIM-086",
+      "title": "Power Management for ADAS Design Guide",
+      "titleZh": "ADAS 设计指南的电源管理",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦电磁干扰与降压型开关转换器，兼顾汽车电子的理论依据与工程取舍；适合在车载硬件设计与验证对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/power-management-for-adas-design-guide.html"
+    },
+    {
+      "id": "MAXIM-087",
+      "title": "Gigabit Multimedia Serial Links (GMSL) for ADAS Design Guide",
+      "titleZh": "用于 ADAS 的千兆多媒体串行链路 (GMSL) 设计指南",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "汽车电子",
+        "光电与显示"
+      ],
+      "level": "入门",
+      "why": "围绕千兆多媒体串行链路与串行器/解串器，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/gigabit-multimedia-serial-links-gmsl-for-adas-design-guide.html"
+    },
+    {
+      "id": "MAXIM-088",
+      "title": "MEMS Technology Provides Tangible Benefits for Real-Time Clocks",
+      "titleZh": "MEMS 技术为实时时钟带来切实益处",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "时钟与射频",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以微机电系统与传感器为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/mems-technology-provides-tangible-benefits-for-realtime-clocks.html"
+    },
+    {
+      "id": "MAXIM-089",
+      "title": "Obsolescence Mitigation—a Novel Approach Solves a Growing Problem",
+      "titleZh": "应对产品老化——一种新方法解决了日益严峻的问题",
+      "type": "技术文章",
+      "topics": [
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦可靠性与失效分析，兼顾可靠性的理论依据与工程取舍；适合在可靠性设计与失效分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/obsolescence-mitigation8212a-novel-approach-solves-a-growing-problem.html"
+    },
+    {
+      "id": "MAXIM-090",
+      "title": "Propagation Delay Measurements Using TDR (Time-Domain Reflectometry)",
+      "titleZh": "使用 TDR（时域反射法）的传播延迟测量",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "数据转换",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕时域反射计与印制电路板，从官方技术文章提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/propagation-delay-measurements-using-tdr-timedomain-reflectometry.html"
+    },
+    {
+      "id": "MAXIM-091",
+      "title": "Add Thermal Monitoring to Reduce Data Center Energy Consumption",
+      "titleZh": "添加热监测功能，以降低数据中心的能耗",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "以能耗与单总线接口为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/add-thermal-monitoring-to-reduce-data-center-energy-consumption.html"
+    },
+    {
+      "id": "MAXIM-092",
+      "title": "Designing an LED-Based Video-Display Board",
+      "titleZh": "设计基于 LED 的视频显示屏",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦低压差分信号与脉宽调制，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/designing-an-ledbased-videodisplay-board.html"
+    },
+    {
+      "id": "MAXIM-093",
+      "title": "Switching VGA Signals in a Notebook",
+      "titleZh": "在笔记本电脑中切换 VGA 信号",
+      "type": "设计指南",
+      "topics": [
+        "光电与显示",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕静电放电与视频信号，从官方设计笔记提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/switching-vga-signals-in-a-notebook.html"
+    },
+    {
+      "id": "MAXIM-094",
+      "title": "Energy Use Calculation Tutorial",
+      "titleZh": "能耗计算教程",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "以能耗与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/energy-use-calculation-tutorial.html"
+    },
+    {
+      "id": "MAXIM-095",
+      "title": "Thermal Design Considerations for Video Filters",
+      "titleZh": "视频滤波器热设计注意事项",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "热与封装",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦滤波器与视频信号，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/thermal-design-considerations-for-video-filters.html"
+    },
+    {
+      "id": "MAXIM-096",
+      "title": "Using Ethernet over PDH in SONET/SDH Networks",
+      "titleZh": "在SONET/SDH网络中使用基于PDH的以太网",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕接口与串行通信，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-ethernet-over-pdh-in-sonetsdh-networks.html"
+    },
+    {
+      "id": "MAXIM-097",
+      "title": "Class D Amplifiers: Fundamentals of Operation and Recent Developments",
+      "titleZh": "D 类放大器：工作原理和最新发展",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以D 类开关音频放大器与音频放大器为线索梳理音频与DSP设计要点，把概念、指标与实现条件串起来；可用于音频电路设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/fundamentals-of-class-d-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-098",
+      "title": "Spread-Spectrum-Modulation Mode Minimizes Electromagnetic Interference in Class D Amplifiers",
+      "titleZh": "扩频调制模式可最大限度地减少 D 类放大器中的电磁干扰",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦扩频技术与D 类开关音频放大器，兼顾音频与DSP的理论依据与工程取舍；适合在音频电路设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/spreadspectrummodulation-mode-minimizes-electromagnetic-interference-in-class-d-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-099",
+      "title": "PCB Layout Techniques to Achieve RF Immunity for Audio Amplifiers",
+      "titleZh": "实现音频放大器射频抗扰性的 PCB 布线技术",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "时钟与射频",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "围绕射频与印制电路板，从官方技术文章提炼可复用的PCB Layout工程方法；帮助工程师在投板前的布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pcb-layout-techniques-to-achieve-rf-immunity-for-audio-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-100",
+      "title": "An Overview of Automatic Level Control",
+      "titleZh": "自动电平控制（ALC）概述",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP"
+      ],
+      "level": "入门",
+      "why": "以自动电平控制与自动增益控制为线索梳理音频与DSP设计要点，把概念、指标与实现条件串起来；可用于音频电路设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/an-overview-of-automatic-level-control.html"
+    },
+    {
+      "id": "MAXIM-101",
+      "title": "Basics of Band-Limited Sampling and Aliasing",
+      "titleZh": "带限采样和混叠的基础知识",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦快速傅里叶变换与量化，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/basics-of-bandlimited-sampling-and-aliasing.html"
+    },
+    {
+      "id": "MAXIM-102",
+      "title": "Adding Extra Hysteresis to Comparators",
+      "titleZh": "为比较器添加额外的滞后",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕比较器与运算放大器，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-adding-extra-hysteresis-to-comparators.html"
+    },
+    {
+      "id": "MAXIM-103",
+      "title": "Measuring Return Loss on T3/E3/STS-1 LIUs",
+      "titleZh": "测量T3/E3/STS-1 LIU的返回损耗",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "测试测量",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以线路接口单元与回波损耗为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/measuring-return-loss-on-t3e3sts1-lius.html"
+    },
+    {
+      "id": "MAXIM-104",
+      "title": "Clock Generation with Spread Spectrum",
+      "titleZh": "具有展频的时钟生成",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦扩频技术与电磁干扰，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/clock-generation-with-spread-spectrum.html"
+    },
+    {
+      "id": "MAXIM-105",
+      "title": "Building a Low-Cost White-Noise Generator",
+      "titleZh": "打造低成本白噪声发生器",
+      "type": "设计指南",
+      "topics": [
+        "放大器",
+        "时钟与射频",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕低噪声放大器与运算放大器，从官方设计笔记提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/design-notes/building-a-lowcost-whitenoise-generator.html"
+    },
+    {
+      "id": "MAXIM-106",
+      "title": "Guidelines for Laying Out T3 and E3 Network Interfaces",
+      "titleZh": "T3 和 E3 网络接口布局指南",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "以线路接口单元与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/guidelines-for-laying-out-t3-and-e3-network-interfaces.html"
+    },
+    {
+      "id": "MAXIM-107",
+      "title": "Frequently Asked Questions (FAQs) for Automotive Electronics",
+      "titleZh": "汽车电子常见问题 (FAQ)",
+      "type": "设计指南",
+      "topics": [
+        "汽车电子",
+        "电池管理",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "官方设计笔记聚焦电磁干扰与微控制器，兼顾汽车电子的理论依据与工程取舍；适合在车载硬件设计与验证对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/design-notes/frequently-asked-questions-faqs-for-automotive-electronics.html"
+    },
+    {
+      "id": "MAXIM-108",
+      "title": "Clock (CLK) Jitter and Phase Noise Conversion",
+      "titleZh": "时钟 (CLK) 抖动和相位噪声转换",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕相位噪声与时钟或数据边沿的时间抖动，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/clock-clk-jitter-and-phase-noise-conversion.html"
+    },
+    {
+      "id": "MAXIM-109",
+      "title": "HFAN-04.5.3: A Stressed Source for Testing 4Gbps 850nm FC Receivers",
+      "titleZh": "HFAN-04.5.3：用于测试 4Gbps 850nm FC 接收机的应力源",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以接收机与时钟或数据边沿的时间抖动为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/hfan0453-a-stressed-source-for-testing-4gbps-850nm-fc-receivers.html"
+    },
+    {
+      "id": "MAXIM-110",
+      "title": "HFAN-06.2: IBIS Data for CML, PECL, and LVDS Interface Circuits",
+      "titleZh": "HFAN-06.2：CML、PECL 和 LVDS 接口电路的 IBIS 数据",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦低压差分信号与正射极耦合逻辑，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/hfan062-ibis-data-for-cml-pecl-and-lvds-interface-circuits.html"
+    },
+    {
+      "id": "MAXIM-111",
+      "title": "Understanding Analog Video Signals",
+      "titleZh": "了解模拟视频信号",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示"
+      ],
+      "level": "入门",
+      "why": "围绕视频信号与显示，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-analog-video-signals.html"
+    },
+    {
+      "id": "MAXIM-112",
+      "title": "Hitless Protection Switching with 1+1 Redundancy",
+      "titleZh": "具有 1+1 冗余的无中断保护切换",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以信号完整性与接地为线索梳理EMC与信号完整性设计要点，把概念、指标与实现条件串起来；可用于EMC 整改与布局评审，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/hitless-protection-switching-with-11-redundancy.html"
+    },
+    {
+      "id": "MAXIM-113",
+      "title": "Using the Dallas Tricklecharge Timekeeper",
+      "titleZh": "使用达拉斯Tricklecharge计时器",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦时钟与振荡器，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-the-dallas-tricklecharge-timekeeper.html"
+    },
+    {
+      "id": "MAXIM-114",
+      "title": "Video Basics",
+      "titleZh": "视频基础知识",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "围绕视频信号与显示，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/basics-of-analog-video.html"
+    },
+    {
+      "id": "MAXIM-115",
+      "title": "T1/E1 Network Interface Design",
+      "titleZh": "T1/E1 网络接口设计",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以线路接口单元与发射机为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/t1e1-network-interface-design.html"
+    },
+    {
+      "id": "MAXIM-116",
+      "title": "T1/E1 and T3/E3 Transformer Selection Guide",
+      "titleZh": "T1/E1 和 T3/E3 变压器选型指南",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "无源元件",
+        "隔离"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦线路接口单元与功率变换，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/t1e1-and-t3e3-transformer-selection-guide.html"
+    },
+    {
+      "id": "MAXIM-117",
+      "title": "Comparison of Two-Switch and Voltage-Clamp Forward Converters",
+      "titleZh": "双开关与箝位电压正激式转换器的比较",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "无源元件",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕正激式转换器与均方根，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/comparison-of-twoswitch-and-voltageclamp-forward-converters.html"
+    },
+    {
+      "id": "MAXIM-118",
+      "title": "HFAN-01.0: Introduction to LVDS, PECL, and CML",
+      "titleZh": "HFAN-01.0：LVDS、PECL 和 CML 简介",
+      "type": "应用手册",
+      "topics": [
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以低压差分信号与正射极耦合逻辑为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/hfan010-introduction-to-lvds-pecl-and-cml.html"
+    },
+    {
+      "id": "MAXIM-119",
+      "title": "Unlocking Superior Motion Control with an Isolated ADC—Part 2: Smoother Control",
+      "titleZh": "使用隔离式 ADC 实现卓越的运动控制——第 2 部分：更平稳的控制",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "电机与控制",
+        "隔离"
+      ],
+      "level": "深水区",
+      "why": "官方技术文章聚焦模数转换器与信噪比，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/unlocking-superior-motion-control-part-2.html"
+    },
+    {
+      "id": "MAXIM-120",
+      "title": "Simplifying Multirail Power System Monitoring and Sequencing",
+      "titleZh": "简化多轨电源系统的监测和排序",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕电源时序控制器与多轨电源，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/simplifying-multirail-power-system.html"
+    },
+    {
+      "id": "MAXIM-121",
+      "title": "Improving Industrial Functional Safety Compliance with High Performance Supervisory Circuits—Part 5: Sequencers Eliminate Systematic Failures",
+      "titleZh": "通过高性能监控电路提高工业功能安全合规性——第 5 部分：定序器消除系统性故障",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "可靠性",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以电源或处理器监控电路与电源时序控制器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/improving-industrial-functional-safety-compliance.html"
+    },
+    {
+      "id": "MAXIM-122",
+      "title": "How to Select Supply Topology for Processors, Microcontrollers, and High Power Devices",
+      "titleZh": "如何为处理器、微控制器和大功率器件选择供电拓扑结构",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦微控制器与低压差线性稳压器，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/supply-topology-high-power.html"
+    },
+    {
+      "id": "MAXIM-123",
+      "title": "A Comprehensive Guide to LDO Regulators: Navigating Noise, Compromise, Applications, and Trends",
+      "titleZh": "LDO 稳压器综合指南：了解噪声、折衷、应用和趋势",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "以低压差线性稳压器与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/a-comprehensive-guide-to-ldo-regulators.html"
+    },
+    {
+      "id": "MAXIM-124",
+      "title": "Hardware Conversion of Convolutional Neural Networks: What Is Machine Learning?—Part 3",
+      "titleZh": "卷积神经网络的硬件转换：什么是机器学习？——第 3 部分",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以微控制器与校准为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/hardware-conversion-of-cnns-what-is-machine-learning-part-3.html"
+    },
+    {
+      "id": "MAXIM-125",
+      "title": "The ABCs of Glitch-free Voltage Supervisors",
+      "titleZh": "无毛刺电压监测器的基础知识",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源或处理器监控电路与现场可编程门阵列，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/the-abcs-of-glitchfree-voltage-supervisors.html"
+    },
+    {
+      "id": "MAXIM-126",
+      "title": "New Features for an AISG v3.0 Physical Layer Modem",
+      "titleZh": "AISG v3.0 物理层调制解调器的新功能",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕射频与天线，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/new-features-for-an-aisg-v30-physical-layer-modem.html"
+    },
+    {
+      "id": "MAXIM-127",
+      "title": "Utilizing the Benefits of Coupled Inductors",
+      "titleZh": "利用耦合电感的优势",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以耦合电感与电容器为线索梳理无源元件设计要点，把概念、指标与实现条件串起来；可用于器件选型与寄生参数评估，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/utilizing-the-benefits-of-coupled-inductors.html"
+    },
+    {
+      "id": "MAXIM-128",
+      "title": "How to Maximize Battery Life Of Your Portable Device",
+      "titleZh": "如何最大限度地延长便携式设备电池的续航时间",
+      "type": "技术文章",
+      "topics": [
+        "低功耗",
+        "电池管理",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦低功耗与静态电流，兼顾低功耗的理论依据与工程取舍；适合在低功耗方案评估与优化对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-maximize-battery-life-of-your-portable-device.html"
+    },
+    {
+      "id": "MAXIM-129",
+      "title": "Using 1-Wire for Flexible Electro-Mechanical Contact Applications",
+      "titleZh": "使用 1-Wire 实现灵活的机电接触应用",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕单总线接口与接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-1wire-for-flexible-electromechanical-contact-applications.html"
+    },
+    {
+      "id": "MAXIM-130",
+      "title": "How a Tiny, Low-Power MCU Meets the Needs of an Optical Module Design",
+      "titleZh": "微型低功耗 MCU 如何满足光模块设计的需求",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "光电与显示",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "以微控制器与光纤通信为线索梳理MCU与嵌入式设计要点，把概念、指标与实现条件串起来；可用于固件开发与系统集成，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-a-tiny-lowpower-mcu-meets-the-needs-of-an-optical-module-design.html"
+    },
+    {
+      "id": "MAXIM-131",
+      "title": "Optimizing the Electronic Load for High-Current, Low-Voltage Power Supplies, Part 3",
+      "titleZh": "优化大电流低电压电源的电子负载，第 3 部分",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦功率变换与开关稳压器，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/optimizing-the-electronic-load-for-highcurrent-lowvoltage-power-supplies-part-3.html"
+    },
+    {
+      "id": "MAXIM-132",
+      "title": "How Secure Authenticators and Coprocessors Can Simplify Cryptography",
+      "titleZh": "安全身份验证器和协处理器如何简化加密",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕身份认证与加密密钥，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-secure-authenticators-and-coprocessors-can-simplify-cryptography.html"
+    },
+    {
+      "id": "MAXIM-133",
+      "title": "Cryptography: Is a Hardware or Software Implementation More Effective?",
+      "titleZh": "密码学：硬件还是软件实现更有效？",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以安全启动与身份认证为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cryptography-is-a-hardware-or-software-implementation-more-effective.html"
+    },
+    {
+      "id": "MAXIM-134",
+      "title": "Cryptography: Understanding the Benefits of the Physically Unclonable Function (PUF)",
+      "titleZh": "密码学：了解物理不可克隆函数 (PUF) 的益处",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦物理不可克隆函数与身份认证，兼顾安全与加密的理论依据与工程取舍；适合在安全方案评估与固件开发对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cryptography-understanding-the-benefits-of-the-physically-unclonable-function-puf.html"
+    },
+    {
+      "id": "MAXIM-135",
+      "title": "Cryptography: Fundamentals of the Modern Approach",
+      "titleZh": "密码学：现代方法的基础",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "围绕身份认证与加密密钥，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cryptography-fundamentals-of-the-modern-approach.html"
+    },
+    {
+      "id": "MAXIM-136",
+      "title": "Cryptography: How It Helps in Our Digital World",
+      "titleZh": "密码学：它如何助力我们的数字世界",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "以身份认证与加密密钥为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cryptography-how-it-helps-in-our-digital-world.html"
+    },
+    {
+      "id": "MAXIM-137",
+      "title": "Getting Started with ATE",
+      "titleZh": "ATE 自动测试设备入门",
+      "type": "技术文章",
+      "topics": [
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦自动测试设备与校准，兼顾测试测量的理论依据与工程取舍；适合在实验台搭建与数据分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/getting-started-with-ate.html"
+    },
+    {
+      "id": "MAXIM-138",
+      "title": "Considerations for Fuel Gauging Lithium-Iron-Phosphate Batteries",
+      "titleZh": "锂铁磷酸盐电池电量计的注意事项",
+      "type": "技术文章",
+      "topics": [
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "围绕电池电量计与电量计量，从官方技术文章提炼可复用的电池管理工程方法；帮助工程师在电池管理方案选型与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/considerations-for-fuel-gauging-lithiumironphosphate-batteries.html"
+    },
+    {
+      "id": "MAXIM-139",
+      "title": "Accurate Fuel Gauging Without Battery Characterization Using ModelGauge m5 EZ Algorithm",
+      "titleZh": "使用 ModelGauge m5 EZ 算法，无需电池表征即可实现精确的电量计测",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以电池电量计与电量计量为线索梳理电池管理设计要点，把概念、指标与实现条件串起来；可用于电池管理方案选型与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/accurate-fuel-gauging-without-battery-characterization-using-modelgauge-m5-ez-algorithm.html"
+    },
+    {
+      "id": "MAXIM-140",
+      "title": "Guidelines for the Opto-Mechanical Integration of Heart-Rate Monitors in Wearable Earbud Devices",
+      "titleZh": "可穿戴式入耳式耳机设备中心率监测器光机集成指南",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "传感器",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦光电容积脉搏波与血氧饱和度，兼顾医疗电子的理论依据与工程取舍；适合在医疗电子信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guidelines-for-the-optomechanical-integration-of-heartrate-monitors-in-wearable-earbud-devices.html"
+    },
+    {
+      "id": "MAXIM-141",
+      "title": "Get Enhanced Safety, Accurate State-of-Charge and Longer Runtime for Your Portable Device Battery",
+      "titleZh": "为您的便携式设备电池提供更高的安全性、更准确的电量状态和更长的续航时间",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "低功耗",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "围绕电池电量计与电池充电器，从官方技术文章提炼可复用的电池管理工程方法；帮助工程师在电池管理方案选型与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/get-enhanced-safety-accurate-stateofcharge-and-longer-runtime-for-your-portable-device-battery.html"
+    },
+    {
+      "id": "MAXIM-142",
+      "title": "Excel Add-In Functions for PMBus Number Formats",
+      "titleZh": "用于 PMBus 数字格式的 Excel 加载项函数",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以电源管理总线与集成电路互连总线为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/excel-addin-functions-for-pmbus-number-formats.html"
+    },
+    {
+      "id": "MAXIM-143",
+      "title": "Back to Basics: Secure Hash Algorithms",
+      "titleZh": "回归基础：安全哈希算法",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦集成电路互连总线与单总线接口，兼顾安全与加密的理论依据与工程取舍；适合在安全方案评估与固件开发对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/back-to-basics-secure-hash-algorithms.html"
+    },
+    {
+      "id": "MAXIM-144",
+      "title": "Choosing the Right Step-Up/Down Voltage Regulator for Portable Applications",
+      "titleZh": "为便携式应用选择合适的升压/降压稳压器",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕升压型开关转换器与降压型开关转换器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-the-right-stepupdown--voltage-regulator-for-portable-applications.html"
+    },
+    {
+      "id": "MAXIM-145",
+      "title": "Guidelines for the Opto-Mechanical Integration of Heart-Rate Monitors in Wearable Wrist Devices",
+      "titleZh": "可穿戴腕式设备中心率监测器光机电一体化指南",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "传感器",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "以光电容积脉搏波与血氧饱和度为线索梳理医疗电子设计要点，把概念、指标与实现条件串起来；可用于医疗电子信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guidelines-for-the-optomechanical-integration-of-heartrate-monitors-in-wearable-wrist-devices.html"
+    },
+    {
+      "id": "MAXIM-146",
+      "title": "Guidelines for SpO2 Measurement",
+      "titleZh": "血氧饱和度 (SpO2) 测量指南",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "医疗电子",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦血氧饱和度与光电容积脉搏波，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guidelines-for-spo2-measurement--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-147",
+      "title": "Guidelines to Enhancing the Heart-Rate Monitoring Performance of Biosensing Wearables",
+      "titleZh": "增强生物传感可穿戴设备心率监测性能的指南",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕光电容积脉搏波与医疗设备，从官方技术文章提炼可复用的医疗电子工程方法；帮助工程师在医疗电子信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guidelines-to-enhancing-the-heartrate-monitoring-performance-of-biosensing-wearables.html"
+    },
+    {
+      "id": "MAXIM-148",
+      "title": "How to Measure Body Temperature Using the Health Sensor Platform",
+      "titleZh": "如何使用健康传感器平台测量体温",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "传感器",
+        "医疗电子"
+      ],
+      "level": "入门",
+      "why": "以校准与测量为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-measure-body-temperature-using-the-health-sensor-platform.html"
+    },
+    {
+      "id": "MAXIM-149",
+      "title": "Addressing the Challenges of High-Voltage Automotive Power Applications",
+      "titleZh": "应对高电压汽车电源应用的挑战",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦降压型开关转换器与电磁干扰，兼顾汽车电子的理论依据与工程取舍；适合在车载硬件设计与验证对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/addressing-the-challenges-of-highvoltage-automotive-power-applications.html"
+    },
+    {
+      "id": "MAXIM-150",
+      "title": "How to Address Reference Long-Term Drift Performance",
+      "titleZh": "如何解决基准长期漂移性能问题",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "PCB Layout"
+      ],
+      "level": "入门",
+      "why": "围绕电压基准与印制电路板，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-address-reference-longterm-drift-performance.html"
+    },
+    {
+      "id": "MAXIM-151",
+      "title": "Addressing Power Supply Challenges for After-Market Electronics and Infrastructure",
+      "titleZh": "应对售后市场电子产品和基础设施的电源供应挑战",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以功率变换与开关稳压器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/addressing-power-supply-challenges-for-aftermarket-electronics-and-infrastructure.html"
+    },
+    {
+      "id": "MAXIM-152",
+      "title": "How to Build a High-Resolution Temperature Monitoring System",
+      "titleZh": "如何构建高分辨率温度监测系统",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "光电与显示"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦LED 驱动器与传感器，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-build-a-highresolution-temperature-monitoring-system.html"
+    },
+    {
+      "id": "MAXIM-153",
+      "title": "Designing Efficient Power Systems for E-Bikes",
+      "titleZh": "为电动自行车设计高效动力系统",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕直流-直流变换与汽车电子，从官方技术文章提炼可复用的汽车电子工程方法；帮助工程师在车载硬件设计与验证识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/designing-efficient-power-systems-for-ebikes.html"
+    },
+    {
+      "id": "MAXIM-154",
+      "title": "Choosing an Accurate Battery Management System for Automotive Designs",
+      "titleZh": "为汽车设计选择准确的电池管理系统",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "以电池充电器与荷电状态为线索梳理电池管理设计要点，把概念、指标与实现条件串起来；可用于电池管理方案选型与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-an-accurate-battery-management-system-for-automotive-designs.html"
+    },
+    {
+      "id": "MAXIM-155",
+      "title": "How to Achieve Greater Accuracy in Battery Capacity Readings for Portable Designs",
+      "titleZh": "如何提高便携式设计中电池容量读数的准确性",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "低功耗",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦全球定位系统与电池电量计，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-achieve-greater-accuracy-in-battery-capacity-readings-for-portable-designs.html"
+    },
+    {
+      "id": "MAXIM-156",
+      "title": "How to Collect Data from an Embedded System for Use in MATLAB",
+      "titleZh": "如何从嵌入式系统收集数据以在 MATLAB 中使用",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "围绕微控制器与固件，从官方应用笔记提炼可复用的MCU与嵌入式工程方法；帮助工程师在固件开发与系统集成识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/how-to-collect-data-from-an-embedded-system-for-use-in-matlab.html"
+    },
+    {
+      "id": "MAXIM-157",
+      "title": "Using Secure Companion ICs to Protect a TLS Implementation",
+      "titleZh": "使用安全伴侣 IC 保护 TLS 实现",
+      "type": "应用手册",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以传输层安全协议与微控制器为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/using-secure-companion-ics-to-protect-a-tls-implementation.html"
+    },
+    {
+      "id": "MAXIM-158",
+      "title": "How to Accurately Calculate Overcurrent in High-Side Current-Sense Amplifiers",
+      "titleZh": "如何准确计算高侧电流传感放大器中的过电流",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "传感器",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦电流检测放大器与运算放大器，兼顾放大器的理论依据与工程取舍；适合在模拟前端设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-accurately-calculate-overcurrent-in-highside-currentsense-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-159",
+      "title": "The Fundamentals of Secure Boot and Secure Download: How to Protect Firmware and Data within Embedded Devices",
+      "titleZh": "安全启动和安全下载的基础知识：如何保护嵌入式设备中的固件和数据",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "围绕安全启动与椭圆曲线数字签名算法，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/the-fundamentals-of-secure-boot-and-secure-download.html"
+    },
+    {
+      "id": "MAXIM-160",
+      "title": "Transform a LED Driver from Buck to Boost for Enhanced Flexibility, Reduced BOM",
+      "titleZh": "将 LED 驱动器从降压型转换为升压型，以提高灵活性、降低物料清单成本",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "以降压型开关转换器与升压型开关转换器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/transform-a-led-driver-from-buck-to-boost-for-enhanced-flexibility-reduced-bom.html"
+    },
+    {
+      "id": "MAXIM-161",
+      "title": "How to Get Data Out of Your Favorite Sensors",
+      "titleZh": "如何从您喜爱的传感器中获取数据",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦模数转换器与运算放大器，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-get-data-out-of-your-favorite-sensors.html"
+    },
+    {
+      "id": "MAXIM-162",
+      "title": "Linearization Of Wheatstone-bridge",
+      "titleZh": "惠斯通电桥的线性化",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "放大器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕惠斯通电桥与电阻温度检测器，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-linearize-wheatstonebridge-circuit-for-better-performance.html"
+    },
+    {
+      "id": "MAXIM-163",
+      "title": "Secure the IoT: Part 2, A Secure Boot, the \"Root of Trust\" for Embedded Devices",
+      "titleZh": "物联网安全（二）：安全启动——嵌入式设备的信任根",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "以安全启动与信任根为线索梳理MCU与嵌入式设计要点，把概念、指标与实现条件串起来；可用于固件开发与系统集成，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/secure-the-iot-part-2-a-secure-boot-the-root-of-trust-for-embedded-devices.html"
+    },
+    {
+      "id": "MAXIM-164",
+      "title": "Meeting the Integration Challenge in Programmable Logic Controllers",
+      "titleZh": "应对可编程逻辑控制器中的集成挑战",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦可编程逻辑控制器与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/meeting-the-integration-challenge-in-programmable-logic-controllers.html"
+    },
+    {
+      "id": "MAXIM-165",
+      "title": "RTD Measurement System Design Essentials",
+      "titleZh": "RTD测量系统设计要点",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕电阻温度检测器与传感器，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/rtd-measurement-system-design-essentials.html"
+    },
+    {
+      "id": "MAXIM-166",
+      "title": "Choose the Right Regulator for the Right Job: Part 3, Component Selection",
+      "titleZh": "为合适的工作选择合适的调节器：第3部分，元件选择",
+      "type": "应用手册",
+      "topics": [
+        "电源",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以功率变换与开关稳压器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/choose-the-right-regulator-for-the-right-job-part-3-component-selection.html"
+    },
+    {
+      "id": "MAXIM-167",
+      "title": "Choose the Right Regulator for the Job: Part 2, Primary Regulator Control Schemes",
+      "titleZh": "为工作选择合适的调节器：第2部分，主调节器控制方案",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦脉宽调制与功率变换，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choose-the-right-regulator-for-the-job-part-2-primary-regulator-control-schemes.html"
+    },
+    {
+      "id": "MAXIM-168",
+      "title": "Synchronous or Nonsynchronous Topology? Boost System Performance with the Right DC-DC Converter",
+      "titleZh": "同步拓扑还是非同步拓扑？使用合适的 DC-DC 转换器提升系统性能",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕直流-直流变换与升压型开关转换器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/synchronous-or-nonsynchronous-topology-boost-system-performance-with-the-right-dcdc-converter.html"
+    },
+    {
+      "id": "MAXIM-169",
+      "title": "Realizing Industry 4.0: Essential System Considerations",
+      "titleZh": "实现工业 4.0：关键的系统考量",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦可编程逻辑控制器与IO-Link 工业点对点通信，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/realizing-industry-40-essential-system-considerations.html"
+    },
+    {
+      "id": "MAXIM-170",
+      "title": "Selecting the Right ADC for Your Application",
+      "titleZh": "为您的应用选择合适的 ADC",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "MCU与嵌入式",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与微控制器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-the-right-adc-for-your-application.html"
+    },
+    {
+      "id": "MAXIM-171",
+      "title": "Passive Components Aren’t Really So Passive (Part 3): Printed Circuit Boards",
+      "titleZh": "被动元件并不那么“被动”（第 3 部分）：印刷电路板",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "围绕印制电路板与走线布线，从官方技术文章提炼可复用的PCB Layout工程方法；帮助工程师在投板前的布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passive-components-arent-really-so-passive-part-3-printed-circuit-boards.html"
+    },
+    {
+      "id": "MAXIM-172",
+      "title": "The Benefits of the Coupled Inductor Technology",
+      "titleZh": "耦合电感器技术的好处",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以耦合电感与降压型开关转换器为线索梳理无源元件设计要点，把概念、指标与实现条件串起来；可用于器件选型与寄生参数评估，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/the-benefits-of-the-coupled-inductor-technology.html"
+    },
+    {
+      "id": "MAXIM-173",
+      "title": "A Method of Demonstrating Transmission-Line Behavior on a Dual-Channel Oscilloscope",
+      "titleZh": "在双通道示波器上演示传输线行为的方法",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "EMC与信号完整性",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦数模转换器与校准，兼顾测试测量的理论依据与工程取舍；适合在实验台搭建与数据分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-method-of-demonstrating-transmissionline-behavior-on-a-dualchannel-oscilloscope.html"
+    },
+    {
+      "id": "MAXIM-174",
+      "title": "Lightning Bolts, Defibrillators, and Protection Circuitry Save Lives",
+      "titleZh": "闪电、除颤器和保护电路拯救生命",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "传感器",
+        "医疗电子"
+      ],
+      "level": "进阶",
+      "why": "围绕电磁干扰与静电放电，从官方技术文章提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/lightning-bolts-defibrillators-and-protection-circuitry-save-lives.html"
+    },
+    {
+      "id": "MAXIM-175",
+      "title": "Device Authentication Thwarts Counterfeiting",
+      "titleZh": "设备认证可阻止仿冒行为",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "可靠性",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以安全散列算法与椭圆曲线数字签名算法为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/device-authentication-thwarts-counterfeiting.html"
+    },
+    {
+      "id": "MAXIM-176",
+      "title": "Cleanly Elegant? Overfeatured? Too Expensive? Is a General-Purpose Analog Front-End Practical?",
+      "titleZh": "简洁优雅？功能过多？价格过高？通用模拟前端是否实用？",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "传感器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与数模转换器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cleanly-elegant-overfeatured-too-expensive-is-a-generalpurpose-analog-frontend-practical.html"
+    },
+    {
+      "id": "MAXIM-177",
+      "title": "Overcoming Disorientation: Practical Ways to Assemble MEMS Inertial Sensors",
+      "titleZh": "克服方向迷失：组装 MEMS 惯性传感器的实用方法",
+      "type": "技术文章",
+      "topics": [
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕微机电系统与传感器，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/overcoming-disorientation-practical-ways-to-assemble-mems-inertial-sensors.html"
+    },
+    {
+      "id": "MAXIM-178",
+      "title": "Understanding Multidrop Address Assignments for Thermal Sensors",
+      "titleZh": "了解热敏传感器的多点地址分配",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "热与封装",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以集成电路互连总线与传感器为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-multidrop-address-assignments-for-thermal-sensors.html"
+    },
+    {
+      "id": "MAXIM-179",
+      "title": "The Industrial Automation Power Dilemma: Part 2 - Synchronous Regulators Improve the Power System",
+      "titleZh": "工业自动化电源难题：第 2 部分 - 同步稳压器改善电源系统",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦同步整流与工业自动化，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/the-industrial-automation-power-dilemma-part-2--synchronous-regulators-improve-the-power-system.html"
+    },
+    {
+      "id": "MAXIM-180",
+      "title": "Ensuring the Complete Life-Cycle Security of Smart Meters",
+      "titleZh": "确保智能电表的整个生命周期安全",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "测试测量",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕射频与可编程逻辑控制器，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/ensuring-the-complete-lifecycle-security-of-smart-meters.html"
+    },
+    {
+      "id": "MAXIM-181",
+      "title": "Enhance PA Performance and System Efficiency with Bypass Mode in Hysteretic Step-Down Converters",
+      "titleZh": "通过滞后降压转换器的旁路模式提高功率放大器性能和系统效率",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "电池管理",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "以功率放大器与低压差线性稳压器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/enhance-pa-performance-and-system-efficiency-with-bypass-mode-in-hysteretic-stepdown-converters.html"
+    },
+    {
+      "id": "MAXIM-182",
+      "title": "Passive Components Aren’t Really So Passive (Part 1): Capacitors",
+      "titleZh": "被动元件并不那么“被动”（第 1 部分）：电容器",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "EMC与信号完整性",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电容器与电感器，兼顾无源元件的理论依据与工程取舍；适合在器件选型与寄生参数评估对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passives-arent-really-so-passive-part-1-capacitors.html"
+    },
+    {
+      "id": "MAXIM-183",
+      "title": "Direct-Sampling DACs in Theory and Application",
+      "titleZh": "直接采样 DAC 的理论与应用",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕数模转换器与射频，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/directsampling-dacs-in-theory-and-application.html"
+    },
+    {
+      "id": "MAXIM-184",
+      "title": "PCB Design Considerations and Guidelines for 0.4mm and 0.5mm WLPs",
+      "titleZh": "0.4 mm 和 0.5 mm WLP 的 PCB 设计注意事项和指南",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "以印制电路板与走线布线为线索梳理PCB Layout设计要点，把概念、指标与实现条件串起来；可用于投板前的布局评审，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pcb-design-considerations-and-guidelines-for-04mm-and-05mm-wlps.html"
+    },
+    {
+      "id": "MAXIM-185",
+      "title": "DC Error Budget Calculator Simplifies Selection of Optimal Current-Sense Amplifiers",
+      "titleZh": "直流误差预算计算器简化了最佳电流传感放大器的选择",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "传感器",
+        "无源元件"
+      ],
+      "level": "深水区",
+      "why": "官方技术文章聚焦电流检测放大器与电源抑制比，兼顾放大器的理论依据与工程取舍；适合在模拟前端设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/dc-error-budget-calculator-simplifies-selection-of-optimal-currentsense-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-186",
+      "title": "MR16 LED Driver Makes MR16 LED Lamps Compatible with Most Electronic Transformers",
+      "titleZh": "MR16 LED驱动器使MR16 LED灯与大多数电子变压器兼容",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "光电与显示",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕LED 驱动器与功率变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/mr16-led-driver-makes-mr16-led-lamps-compatible-with-most-electronic-transformers.html"
+    },
+    {
+      "id": "MAXIM-187",
+      "title": "Getting Started with a Radio Design",
+      "titleZh": "无线电设计入门",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "电源",
+        "医疗电子"
+      ],
+      "level": "入门",
+      "why": "以射频与天线为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/getting-started-with-a-radio-design.html"
+    },
+    {
+      "id": "MAXIM-188",
+      "title": "Analyzing Audio DAC Jitter Sensitivity",
+      "titleZh": "分析音频 DAC 抖动敏感性",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "深水区",
+      "why": "官方技术文章聚焦数模转换器与时钟或数据边沿的时间抖动，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/analyzing-audio-dac-jitter-sensitivity.html"
+    },
+    {
+      "id": "MAXIM-189",
+      "title": "Choose the Right Power Supply for Your FPGA",
+      "titleZh": "为您的 FPGA 选择合适的电源",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕现场可编程门阵列与功率变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choose-the-right-power-supply-for-your-fpga.html"
+    },
+    {
+      "id": "MAXIM-190",
+      "title": "State Machine Logic in Binary-Coded Decimal (BCD)-Formatted Real-Time Clocks",
+      "titleZh": "采用二进制编码十进制 (BCD) 格式的实时时钟中的状态机逻辑",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以中频与时钟为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/state-machine-logic-in-binarycoded-decimal-bcdformatted-realtime-clocks.html"
+    },
+    {
+      "id": "MAXIM-191",
+      "title": "Digital Power Solution Optimizes Base-Station Operation",
+      "titleZh": "数字电源解决方案优化基站运行",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦功率变换与开关稳压器，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/digital-power-solution-optimizes-basestation-operation.html"
+    },
+    {
+      "id": "MAXIM-192",
+      "title": "Characterizing a Battery for Use with a Fuel Gauge",
+      "titleZh": "表征用于电量计的电池",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕电池电量计与电池充电器，从官方技术文章提炼可复用的电池管理工程方法；帮助工程师在电池管理方案选型与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/battery-gauge--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-193",
+      "title": "Squelch in ISM-RF Receivers",
+      "titleZh": "ISM-RF 接收机中的静噪",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "医疗电子"
+      ],
+      "level": "进阶",
+      "why": "以接收机与射频为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/squelch-in-ismrf-receivers.html"
+    },
+    {
+      "id": "MAXIM-194",
+      "title": "Baseband Calculations for ISM-RF Receivers",
+      "titleZh": "ISM-RF 接收器的基带计算",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "滤波器与信号调理",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦射频与接收机，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/baseband-calculations-for-ismrf-receivers.html"
+    },
+    {
+      "id": "MAXIM-195",
+      "title": "Cryptography in Software or Hardware - It Depends on the Need",
+      "titleZh": "软件或硬件中的加密技术——取决于需求",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕身份认证与加密密钥，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cryptography-in-software-or-hardware--it-depends-on-the-need.html"
+    },
+    {
+      "id": "MAXIM-196",
+      "title": "Layout Considerations for High-Power Circuits",
+      "titleZh": "大功率电路的布局注意事项",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "热与封装",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "以印制电路板与走线布线为线索梳理PCB Layout设计要点，把概念、指标与实现条件串起来；可用于投板前的布局评审，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/layout-considerations-for-highpower-circuits.html"
+    },
+    {
+      "id": "MAXIM-197",
+      "title": "New Equalized SATA I/II/III Redriver Improves eSATA Cable Drive",
+      "titleZh": "新型均衡型 SATA I/II/III 重驱动器提升 eSATA 电缆驱动器性能",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦串行高级技术附件与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/new-equalized-sata-iiiiii-redriver-improves-esata-cable-drive.html"
+    },
+    {
+      "id": "MAXIM-198",
+      "title": "Understanding Voltage-Reference Temperature Drift",
+      "titleZh": "了解基准电压温度漂移",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "数据转换",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "围绕电压基准与数模转换器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-voltagereference-temperature-drift.html"
+    },
+    {
+      "id": "MAXIM-199",
+      "title": "Interface, Happy or Sad Face?",
+      "titleZh": "界面，笑脸还是哭脸？",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "以串行外设接口与数模转换器为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/interface-happy-or-sad-face.html"
+    },
+    {
+      "id": "MAXIM-200",
+      "title": "G3-PLC Technology Finally Makes Charging an Electric Vehicle Smart",
+      "titleZh": "G3-PLC 技术终于让电动汽车充电变得智能化",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "汽车电子",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦可编程逻辑控制器与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/g3plc-technology-finally-makes-charging-an-electric-vehicle-smart.html"
+    },
+    {
+      "id": "MAXIM-201",
+      "title": "Energy Harvesting Systems Power the Powerless",
+      "titleZh": "能量采集系统为无电地区供电",
+      "type": "技术文章",
+      "topics": [
+        "低功耗",
+        "安全与加密",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕能量采集与射频，从官方技术文章提炼可复用的低功耗工程方法；帮助工程师在低功耗方案评估与优化识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/energy-harvesting-systems-power-the-powerless.html"
+    },
+    {
+      "id": "MAXIM-202",
+      "title": "How Signal Chains and PLCs Impact Our Lives",
+      "titleZh": "信号链和 PLC 如何影响我们的生活",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "电机与控制",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "以可编程逻辑控制器与模数转换器为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-signal-chains-and-plcs-impact-our-lives.html"
+    },
+    {
+      "id": "MAXIM-203",
+      "title": "Improve Magnetic Card Reading in the Presence of Noise",
+      "titleZh": "在有噪声的情况下改善磁卡读取",
+      "type": "应用手册",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方应用笔记聚焦磁条与读卡器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/app-notes/improve-magnetic-card-reading-in-the-presence-of-noise.html"
+    },
+    {
+      "id": "MAXIM-204",
+      "title": "Stabilize Your Transimpedance Amplifier",
+      "titleZh": "稳定您的跨阻放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "接口",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕跨阻放大器与压电换能器，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/stabilize-transimpedance-amplifier-circuit-design.html"
+    },
+    {
+      "id": "MAXIM-205",
+      "title": "ISM Transmitter Has Constant Transmitter Power for Varying Supply Voltage",
+      "titleZh": "ISM 发射机具有恒定的发射机功率，可适应不同的电源电压",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "电源",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "以发射机与射频为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/ism-transmitter-has-constant-transmitter-power-for-varying-supply-voltage.html"
+    },
+    {
+      "id": "MAXIM-206",
+      "title": "Protecting 5V 1-Wire® Slaves from Overvoltage Exposure",
+      "titleZh": "保护 5V 1-Wire® 从设备免受过电压影响",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦单总线接口与中频，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/protecting-5v-1wirereg-slaves-from-overvoltage-exposure.html"
+    },
+    {
+      "id": "MAXIM-207",
+      "title": "Designing Next-Generation Payment Terminals That Meet PCI PTS 3.x Requirements",
+      "titleZh": "设计符合PCI PTS 3.x要求的下一代支付终端",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "围绕身份认证与加密密钥，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/designing-nextgeneration-payment-terminals-that-meet-pci-pts-3x-requirements.html"
+    },
+    {
+      "id": "MAXIM-208",
+      "title": "Avoid PC-Layout \"Gotchas\" in ISM-RF Products",
+      "titleZh": "避免 ISM 射频产品 PCB 布局中的常见陷阱",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "PCB Layout",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以射频与印制电路板为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/avoid-pclayout-gotchas-in-ismrf-products.html"
+    },
+    {
+      "id": "MAXIM-209",
+      "title": "Reduce the Chances of Human Error: Part 2, Super Amps and Filters for Analog Interface",
+      "titleZh": "降低人为错误的几率：第 2 部分，用于模拟接口的超级放大器和滤波器",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "数据转换",
+        "滤波器与信号调理"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦滤波器与模数转换器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/reduce-the-chances-of-human-error-part-2-super-amps-and-filters-for-analog-interface.html"
+    },
+    {
+      "id": "MAXIM-210",
+      "title": "Tactile Feedback Solutions Using Piezoelectric Actuators",
+      "titleZh": "使用压电致动器的触觉反馈解决方案",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "音频与DSP",
+        "电机与控制"
+      ],
+      "level": "进阶",
+      "why": "围绕压电换能器与传感器，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/tactile-feedback-solutions-using-piezoelectric-actuators.html"
+    },
+    {
+      "id": "MAXIM-211",
+      "title": "Achieve ISO 11898-2-Compliant 5V HS-CAN Communication from a 3.3V Supply",
+      "titleZh": "如何用 3.3V 电源实现符合 ISO 11898-2 的 5V 高速 CAN 通信",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "汽车电子",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以控制器局域网与静电放电为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/achieve-iso-118982compliant-5v-hscan-communication-from-a-33v-supply.html"
+    },
+    {
+      "id": "MAXIM-212",
+      "title": "Digital Calibration Makes Automated Test Easy; Calibration FAQs",
+      "titleZh": "数字校准让自动测试更简单：校准常见问答",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦自动测试设备与校准，兼顾测试测量的理论依据与工程取舍；适合在实验台搭建与数据分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/digital-calibration-makes-automated-test-easy-calibration-faqs.html"
+    },
+    {
+      "id": "MAXIM-213",
+      "title": "Overview of Sensor Signal Paths",
+      "titleZh": "传感器信号路径概述",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "热与封装"
+      ],
+      "level": "入门",
+      "why": "围绕传感器与信号调理，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/overview-of-sensor-signal-paths.html"
+    },
+    {
+      "id": "MAXIM-214",
+      "title": "How Continuous Positive Airway Pressure (CPAP) Respiratory Ventilation Systems Function",
+      "titleZh": "持续气道正压（CPAP）呼吸机的工作原理",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "电机与控制",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以医疗设备与生物信号为线索梳理医疗电子设计要点，把概念、指标与实现条件串起来；可用于医疗电子信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-continuous-positive-airway-pressure-cpap-respiratory-ventilation-systems-function.html"
+    },
+    {
+      "id": "MAXIM-215",
+      "title": "Important Considerations for Insulin Pump and Portable Medical Designs",
+      "titleZh": "胰岛素泵与便携医疗设备设计的重要考虑",
+      "type": "技术文章",
+      "topics": [
+        "低功耗",
+        "医疗电子",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦低功耗与静态电流，兼顾低功耗的理论依据与工程取舍；适合在低功耗方案评估与优化对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/important-considerations-for-insulin-pump-and-portable-medical-designs.html"
+    },
+    {
+      "id": "MAXIM-216",
+      "title": "A Proposed Framework for Measuring, Identifying, and Eliminating Clock and Data Jitter on High-Speed Serial Communication Links",
+      "titleZh": "高速串行链路时钟与数据抖动的测量、定位和消除框架",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦时钟或数据边沿的时间抖动与串行器/解串器，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-proposed-framework-for-measuring-identifying-and-eliminating-clock-and-data-jitter.html"
+    },
+    {
+      "id": "MAXIM-217",
+      "title": "Selecting High-Linearity Mixers for Wireless Base Stations",
+      "titleZh": "无线基站高线性度混频器的选型",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以噪声系数与动态范围压缩为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-highlinearity-mixers-for-wireless-base-stations.html"
+    },
+    {
+      "id": "MAXIM-218",
+      "title": "Use Thermal Analysis to Predict an IC's Transient Behavior and Avoid Overheating",
+      "titleZh": "用热分析预测 IC 瞬态行为并避免过热",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦瞬态响应与热阻，兼顾热与封装的理论依据与工程取舍；适合在热设计与封装评估对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/use-thermal-analysis-to-predict-an-ics-transient-behavior-and-avoid-overheating.html"
+    },
+    {
+      "id": "MAXIM-219",
+      "title": "Integrated solutions make analog filter design easy",
+      "titleZh": "集成方案让模拟滤波器设计更简单",
+      "type": "技术文章",
+      "topics": [
+        "滤波器与信号调理",
+        "无源元件",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "围绕滤波器与截止频率，从官方技术文章提炼可复用的滤波器与信号调理工程方法；帮助工程师在滤波器选型与频响调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/integrated-solutions-make-analog-filter-design-easy.html"
+    },
+    {
+      "id": "MAXIM-220",
+      "title": "Adjusting and Calibrating Out Offset and Gain Error in a Precision DAC",
+      "titleZh": "校准精密 DAC 的失调误差与增益误差",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以数模转换器与模数转换器为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/adjust-and-calibrate-offsetgain-error-in-precision-dac-calculation--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-221",
+      "title": "Improve Two-Phase Buck Converter Performance with a Coupled-Choke Topology",
+      "titleZh": "用耦合电感拓扑改善两相降压转换器性能",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦降压型开关转换器与耦合电感，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/improve-twophase-buck-converter-performance-with-a-coupledchoke-topology.html"
+    },
+    {
+      "id": "MAXIM-222",
+      "title": "Overcome the Challenges of Integrating High-Brightness (HB) LEDs in Automotive Systems",
+      "titleZh": "克服汽车系统集成高亮度 LED 的挑战",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "光电与显示",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕LED 驱动器与脉宽调制，从官方技术文章提炼可复用的汽车电子工程方法；帮助工程师在车载硬件设计与验证识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/overcome-the-challenges-of-integrating-highbrightness-hb-leds-in-automotive-systems.html"
+    },
+    {
+      "id": "MAXIM-223",
+      "title": "Assess Power-Supply Noise Rejection in Low-Jitter PLL Clock Generators",
+      "titleZh": "评估低抖动 PLL 时钟发生器的电源噪声抑制",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以锁相环与时钟或数据边沿的时间抖动为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/assess-powersupply-noise-rejection-in-lowjitter-pll-clock-generators.html"
+    },
+    {
+      "id": "MAXIM-224",
+      "title": "Understand Thermal Derating Aspects of PWM ICs to Ensure the Best System Performance",
+      "titleZh": "理解 PWM IC 的热降额以确保系统性能",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "电源",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦脉宽调制与热降额，兼顾热与封装的理论依据与工程取舍；适合在热设计与封装评估对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understand-thermal-derating-aspects-of-pwm-ics-to-ensure-the-best-system-performance.html"
+    },
+    {
+      "id": "MAXIM-225",
+      "title": "Improve Stereo Performance with Active Biasing",
+      "titleZh": "用有源偏置改善立体声音频性能",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕数字电位器与音频信号，从官方技术文章提炼可复用的音频与DSP工程方法；帮助工程师在音频电路设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/improve-stereo-performance-with-active-biasing.html"
+    },
+    {
+      "id": "MAXIM-226",
+      "title": "An Efficiency Primer for Switch-Mode, DC-DC Converter Power Supplies",
+      "titleZh": "开关型 DC-DC 电源效率入门",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "电池管理",
+        "低功耗"
+      ],
+      "level": "入门",
+      "why": "以直流-直流变换与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/an-efficiency-primer-for-switchmode-dcdc-converter-power-supplies.html"
+    },
+    {
+      "id": "MAXIM-227",
+      "title": "Well Grounded, Digital Is Analog",
+      "titleZh": "做好接地：数字本质上是模拟",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "无源元件",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与数模转换器，兼顾EMC与信号完整性的理论依据与工程取舍；适合在EMC 整改与布局评审对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/well-grounded-digital-is-analog.html"
+    },
+    {
+      "id": "MAXIM-228",
+      "title": "Calculating the Error Budget in Precision Digital-to-Analog Converter (DAC) Applications",
+      "titleZh": "精密 DAC 应用中的误差预算计算",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "围绕数模转换器与电压基准，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/calculating-the-error-budget-in-precision-dac-apps.html"
+    },
+    {
+      "id": "MAXIM-229",
+      "title": "Creating a Fast Load Transient",
+      "titleZh": "产生快速负载瞬态",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "EMC与信号完整性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以负载瞬态与直流-直流变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/creating-a-fast-load-transient.html"
+    },
+    {
+      "id": "MAXIM-230",
+      "title": "1-Wire Software Resource Guide Device Description",
+      "titleZh": "1-Wire 软件资源指南：器件描述",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦单总线接口与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/1wire-software-resource-guide-device-description.html"
+    },
+    {
+      "id": "MAXIM-231",
+      "title": "Overview of 1-Wire Technology and Its Use",
+      "titleZh": "1-Wire 技术及其应用概述",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "安全与加密",
+        "EMC与信号完整性"
+      ],
+      "level": "入门",
+      "why": "围绕单总线接口与静态随机存取存储器，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-1wire-communication.html"
+    },
+    {
+      "id": "MAXIM-232",
+      "title": "Addressing the Physical Security of Encryption Keys",
+      "titleZh": "保障加密密钥的物理安全",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "电源",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦静态随机存取存储器与电源或处理器监控电路，兼顾安全与加密的理论依据与工程取舍；适合在安全方案评估与固件开发对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/addressing-the-physical-security-of-encryption-keys.html"
+    },
+    {
+      "id": "MAXIM-233",
+      "title": "Calculating Temperature Coefficient (Tempco) and Initial Accuracy for Voltage References",
+      "titleZh": "计算电压基准的温漂系数与初始精度",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电压基准与模数转换器，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/calculating-temperature-coefficient-tempco-and-initial-accuracy-for-voltage-references.html"
+    },
+    {
+      "id": "MAXIM-234",
+      "title": "Embedded Security Going Forward",
+      "titleZh": "嵌入式安全的演进方向",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "MCU与嵌入式",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "围绕静态随机存取存储器与身份认证，从官方技术文章提炼可复用的安全与加密工程方法；帮助工程师在安全方案评估与固件开发识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/embedded-security-going-forward.html"
+    },
+    {
+      "id": "MAXIM-235",
+      "title": "±15V or ±12V Output Switch-Mode Power Supply Has Wide Input-Voltage Range",
+      "titleZh": "宽输入范围、±15V 或 ±12V 输出的开关电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以运算放大器与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/plusmn15v-or-plusmn12v-output-switchmode-power-supply-has-wide-inputvoltage-range.html"
+    },
+    {
+      "id": "MAXIM-236",
+      "title": "Network Enable Your Old Computer Peripherals",
+      "titleZh": "让旧式计算机外设接入网络",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦接口与串行通信，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/network-enable-your-old-computer-peripherals.html"
+    },
+    {
+      "id": "MAXIM-237",
+      "title": "Creating a Bidirectional Current-Sense Amplifier from Two Unidirectional Current-Sense Amplifiers",
+      "titleZh": "用两个单向电流检测放大器构成双向检测",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕电流检测放大器与运算放大器，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/creating-a-bidirectional-currentsense-amplifier-from-two-unidirectional-currentsense-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-238",
+      "title": "Simple Characterization Circuit for Rechargeable AA Cells",
+      "titleZh": "可充电 AA 电池的简易特性测试电路",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "测试测量",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以通用串行总线与电池电量计为线索梳理电池管理设计要点，把概念、指标与实现条件串起来；可用于电池管理方案选型与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/simple-characterization-circuit-for-rechargeable-aa-cells.html"
+    },
+    {
+      "id": "MAXIM-239",
+      "title": "FCC and ETSI Requirements for Short-Range UHF ASK-Modulated Transmitters",
+      "titleZh": "短距离 UHF ASK 发射器的 FCC 与 ETSI 要求",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "汽车电子",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦发射机与幅移键控，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/fcc-and-etsi-requirements-for-shortrange-uhf-askmodulated-transmitters.html"
+    },
+    {
+      "id": "MAXIM-240",
+      "title": "Analog ICs for Low Voltage Systems",
+      "titleZh": "低电压系统的模拟 IC",
+      "type": "技术文章",
+      "topics": [
+        "低功耗",
+        "数据转换",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕数模转换器与RS-485 差分串行总线，从官方技术文章提炼可复用的低功耗工程方法；帮助工程师在低功耗方案评估与优化识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/analog-ics-for-low-voltage-systems.html"
+    },
+    {
+      "id": "MAXIM-241",
+      "title": "IR and RS-485 Communication Channels for an Electricity Meter",
+      "titleZh": "电表的红外与 RS-485 通信通道",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以RS-485 差分串行总线与校准为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/ir-and-rs485-communication-channels-for-an-electricity-meter.html"
+    },
+    {
+      "id": "MAXIM-242",
+      "title": "Integrated DC Logarithmic Amplifiers",
+      "titleZh": "集成直流对数放大器",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦运算放大器与反馈，兼顾放大器的理论依据与工程取舍；适合在模拟前端设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/integrated-dc-logarithmic-amplifiers.html"
+    },
+    {
+      "id": "MAXIM-243",
+      "title": "\"Stitch\" Your Way Out of Logic-Analyzer Memory Limitations",
+      "titleZh": "用拼接法突破逻辑分析仪的存储深度限制",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕积分非线性与微分非线性，从官方应用笔记提炼可复用的MCU与嵌入式工程方法；帮助工程师在固件开发与系统集成识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/stitch-your-way-out-of-logicanalyzer-memory-limitations.html"
+    },
+    {
+      "id": "MAXIM-244",
+      "title": "IrDA and RS-232: A Match Made in Silicon",
+      "titleZh": "IrDA 与 RS-232：硅片上的结合",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与通用异步收发器为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/irda-and-rs232-a-match-made-in-silicon.html"
+    },
+    {
+      "id": "MAXIM-245",
+      "title": "Characterizing the S-Parameters of 75Ω Circuits using 50Ω Lab Equipment",
+      "titleZh": "用 50Ω 实验室仪器测量 75Ω 电路的 S 参数",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦散射参数与校准，兼顾测试测量的理论依据与工程取舍；适合在实验台搭建与数据分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/characterizing-the-sparameters-of-75937-circuits-using-50937-lab-equipment.html"
+    },
+    {
+      "id": "MAXIM-246",
+      "title": "Dynamic Performance Requirements for High-Performance ADCs and RF Components in Digital Receiver Applications",
+      "titleZh": "数字接收机中高性能 ADC 与射频器件的动态性能要求",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "数据转换",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "围绕模数转换器与接收机，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/dynamic-performance-requirements-for-highperformance-adcs.html"
+    },
+    {
+      "id": "MAXIM-247",
+      "title": "How to Use a PC's Parallel Port to Communicate with 2-Wire Devices",
+      "titleZh": "如何用 PC 并口与两线制器件通信",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "以集成电路互连总线与微控制器为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-use-a-pcs-parallel-port-to-communicate-with-2wire-devices.html"
+    },
+    {
+      "id": "MAXIM-248",
+      "title": "HFTA-09.0: T3/E3/STS-1 Fiber Optic Extension",
+      "titleZh": "HFTA-09.0：T3/E3/STS-1 光纤延伸",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦光纤通信与视频信号，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/hfta090-t3e3sts1-fiber-optic-extension.html"
+    },
+    {
+      "id": "MAXIM-249",
+      "title": "Noise Figure Measurement Methods and Formulas",
+      "titleZh": "噪声系数测量方法与公式",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕噪声系数与射频，从官方技术文章提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/noise-figure-measurement-methods-and-formulas--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-250",
+      "title": "Characterizing a Li+ Cell for Use with a Fuel Gauge",
+      "titleZh": "为电量计应用表征锂离子电池",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以电池电量计与锂离子电池为线索梳理电池管理设计要点，把概念、指标与实现条件串起来；可用于电池管理方案选型与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/characterizing-a-li-cell-for-use-with-a-fuel-gauge.html"
+    },
+    {
+      "id": "MAXIM-251",
+      "title": "Understanding Integral Non-Linearity Errors",
+      "titleZh": "理解积分非线性误差",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "音频与DSP"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦积分非线性与模数转换器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-integral-nonlinearity-errors.html"
+    },
+    {
+      "id": "MAXIM-252",
+      "title": "Consider Overall Cascaded Performance When Comparing Integrated RF Frequency Mixers to Passive Mixer Solutions",
+      "titleZh": "比较集成射频混频器与无源方案时应关注整体级联性能",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕射频与中频，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cascaded-performance-when-comparing-integrated-rf-frequencyrnmixers.html"
+    },
+    {
+      "id": "MAXIM-253",
+      "title": "Introduction to GSM and GSM Mobile RF Transceiver Derivation",
+      "titleZh": "GSM 及移动射频收发机原理导论",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以全球移动通信系统与射频为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/introduction-to-gsm-and-gsm-mobile-rf-transceiver-derivation.html"
+    },
+    {
+      "id": "MAXIM-254",
+      "title": "1-Wire Communication with a Microchip PICmicro Microcontroller",
+      "titleZh": "用 Microchip PICmicro 单片机实现 1-Wire 通信",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦单总线接口与微控制器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/1wire-communication-with-a-microchip-picmicro-microcontroller.html"
+    },
+    {
+      "id": "MAXIM-255",
+      "title": "Using MxTNI's Serial Ports",
+      "titleZh": "使用 MxTNI 的串口",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕接口与串行通信，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-mxtnis-serial-ports.html"
+    },
+    {
+      "id": "MAXIM-256",
+      "title": "Understanding Common-Mode Signals",
+      "titleZh": "理解共模信号",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "围绕共模信号与RS-485 差分串行总线，从官方技术文章提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-commonmode-signals.html"
+    },
+    {
+      "id": "MAXIM-257",
+      "title": "A Simple ADC Comparison Matrix",
+      "titleZh": "简洁的 ADC 比较矩阵",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦模数转换器与量化，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-simple-adc-comparison-matrix.html"
+    },
+    {
+      "id": "MAXIM-258",
+      "title": "Histogram Testing Determines DNL and INL Errors",
+      "titleZh": "用直方图测试确定 DNL 与 INL 误差",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "数据转换",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕积分非线性与微分非线性，从官方技术文章提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/histogram-testing-determines-dnl-and-inl-errors.html"
+    },
+    {
+      "id": "MAXIM-259",
+      "title": "Simple Methods Reduce Input Ripple for All Charge Pumps",
+      "titleZh": "降低各类电荷泵输入纹波的简易方法",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "无源元件",
+        "低功耗"
+      ],
+      "level": "入门",
+      "why": "以电荷泵与直流-直流变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/simple-methods-reduce-input-ripple-for-all-charge-pumps.html"
+    },
+    {
+      "id": "MAXIM-260",
+      "title": "Buffer Amplifiers Solve VCO Problems",
+      "titleZh": "用缓冲放大器解决 VCO 驱动问题",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "放大器",
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦压控振荡器与功率放大器，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/buffer-amplifiers-solve-vco-problems.html"
+    },
+    {
+      "id": "MAXIM-261",
+      "title": "Choosing the Right RS-232 Transceiver",
+      "titleZh": "选对 RS-232 收发器",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕RS-232 串行通信接口与静电放电，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-the-right-rs232-transceiver.html"
+    },
+    {
+      "id": "MAXIM-262",
+      "title": "Analysis of ADC System Distortion Caused by Source Resistance",
+      "titleZh": "信号源电阻引起 ADC 系统失真的分析",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "电源",
+        "无源元件"
+      ],
+      "level": "深水区",
+      "why": "以模数转换器与量化为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/analysis-of-adc-system-distortion-caused-by-source-resistance.html"
+    },
+    {
+      "id": "MAXIM-263",
+      "title": "Increasing the Fuel Gauge Dynamic Range",
+      "titleZh": "提高电量计的动态范围",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电池电量计与电池充电器，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/increasing-the-fuel-gauge-dynamic-range.html"
+    },
+    {
+      "id": "MAXIM-264",
+      "title": "Building a DC-DC Power Supply that Works",
+      "titleZh": "构建真正可用的 DC-DC 电源",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕直流-直流变换与金属氧化物半导体场效应晶体管，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-build-a-dcdc-power-supply.html"
+    },
+    {
+      "id": "MAXIM-265",
+      "title": "Applying HSTL Signals to PECL Input Devices",
+      "titleZh": "将 HSTL 信号接入 PECL 输入器件",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以正射极耦合逻辑与高速收发器逻辑为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/applying-hstl-signals-to-pecl-input-devices.html"
+    },
+    {
+      "id": "MAXIM-266",
+      "title": "Asynchronous Serial-to-Ethernet Device Servers",
+      "titleZh": "异步串口转以太网设备服务器",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方应用笔记聚焦微控制器与RS-232 串行通信接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/app-notes/asynchronous-serialtoethernet-device-servers.html"
+    },
+    {
+      "id": "MAXIM-267",
+      "title": "A Beginner's Guide to Filter Topologies",
+      "titleZh": "滤波器拓扑入门指南",
+      "type": "技术文章",
+      "topics": [
+        "滤波器与信号调理"
+      ],
+      "level": "入门",
+      "why": "围绕滤波器与滤波器拓扑，从官方技术文章提炼可复用的滤波器与信号调理工程方法；帮助工程师在滤波器选型与频响调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-beginners-guide-to-filter-topologies.html"
+    },
+    {
+      "id": "MAXIM-268",
+      "title": "Circuit Drives Mixed Types and Quantities of LEDs",
+      "titleZh": "可驱动混合类型与不同数量 LED 的电路",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "电源",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以升压型开关转换器与LED 驱动器为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/circuit-drives-mixed-types-and-quantities-of-leds.html"
+    },
+    {
+      "id": "MAXIM-269",
+      "title": "PWM Outputs Enhance Sensor Signal Conditioners",
+      "titleZh": "PWM 输出增强传感器信号调理器",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "音频与DSP",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦脉宽调制与惠斯通电桥，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pwm-outputs-enhance-sensor-signal-conditioners.html"
+    },
+    {
+      "id": "MAXIM-270",
+      "title": "Pass Transistor Boosts Current from Negative Linear Regulator",
+      "titleZh": "用调整管提升负压线性稳压器的输出电流",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕低压差线性稳压器与功率变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pass-transistor-boosts-current-from-negative-linear-regulator.html"
+    },
+    {
+      "id": "MAXIM-271",
+      "title": "Choosing the Right DC-DC Converter for Automotive Applications",
+      "titleZh": "为汽车应用选择合适的 DC-DC 转换器",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "以直流-直流变换与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-the-right-dcdc-converter-for-automotive-applications.html"
+    },
+    {
+      "id": "MAXIM-272",
+      "title": "Using RS-485/RS-422 Transceivers in Fieldbus Networks",
+      "titleZh": "在现场总线网络中使用 RS-485/RS-422 收发器",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕RS-485 差分串行总线与RS-422 差分串行接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-rs485rs422-transceivers-in-fieldbus-networks.html"
+    },
+    {
+      "id": "MAXIM-273",
+      "title": "Sensor Temperature Compensation Using the Four DAC Signal Conditioning Architecture",
+      "titleZh": "用四 DAC 信号调理架构实现传感器温度补偿",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "数据转换",
+        "音频与DSP"
+      ],
+      "level": "深水区",
+      "why": "围绕数模转换器与传感器，从官方技术文章提炼可复用的传感器工程方法；帮助工程师在传感器选型与信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/sensor-temperature-compensation-using-the-four-dac-signal-conditioning-architecture.html"
+    },
+    {
+      "id": "MAXIM-274",
+      "title": "Lower the Supply Current in Your RS-232 System",
+      "titleZh": "降低 RS-232 系统的供电电流",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "低功耗",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与电荷泵为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/lower-the-supply-current-in-your-rs232-system.html"
+    },
+    {
+      "id": "MAXIM-275",
+      "title": "Audio Gain Control Using Digital Potentiometers",
+      "titleZh": "用数字电位器实现音频增益控制",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦数字电位器与音频信号，兼顾音频与DSP的理论依据与工程取舍；适合在音频电路设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/audio-gain-control-using-digital-potentiometers.html"
+    },
+    {
+      "id": "MAXIM-276",
+      "title": "Selecting the Optimum Test Tones and Test Equipment for Successful High-Speed ADC Sinewave Testing",
+      "titleZh": "高速 ADC 正弦波测试的音调与仪器选择",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "测试测量",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕模数转换器与相位噪声，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-the-optimum-test-tones-and-test-equipment-for-successful-highspeed-adc-sinewave-testing.html"
+    },
+    {
+      "id": "MAXIM-277",
+      "title": "Delay Lines Comparison",
+      "titleZh": "延时线方案比较",
+      "type": "技术文章",
+      "topics": [
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以电容器与电感器为线索梳理无源元件设计要点，把概念、指标与实现条件串起来；可用于器件选型与寄生参数评估，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/delay-lines-comparison.html"
+    },
+    {
+      "id": "MAXIM-278",
+      "title": "Interfacing Digitally Controlled Pots and Resistors to Laser Drivers",
+      "titleZh": "数字电位器与电阻网络同激光驱动器的接口",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "无源元件",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦激光驱动器与数字电位器，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/interfacing-digitally-controlled-pots-and-resistors-to-laser-drivers.html"
+    },
+    {
+      "id": "MAXIM-279",
+      "title": "Behind the Light Show in Optical Transceivers",
+      "titleZh": "光收发机光路背后的原理",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕数字电位器与激光驱动器，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/behind-the-light-show-in-optical-transceivers.html"
+    },
+    {
+      "id": "MAXIM-280",
+      "title": "Designing Remote Keyless Entry (RKE) Systems",
+      "titleZh": "遥控无钥匙进入（RKE）系统设计",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "低功耗",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "以遥控无钥匙进入系统与汽车电子为线索梳理汽车电子设计要点，把概念、指标与实现条件串起来；可用于车载硬件设计与验证，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/designing-remote-keyless-entry-rke-systems.html"
+    },
+    {
+      "id": "MAXIM-281",
+      "title": "Selecting LDO Linear Regulators for Cellphone Designs",
+      "titleZh": "手机设计中的 LDO 线性稳压器选型",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "时钟与射频",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦低压差线性稳压器与电源抑制比，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-ldo-linear-regulators-for-cellphone-designs.html"
+    },
+    {
+      "id": "MAXIM-282",
+      "title": "A Filter Primer",
+      "titleZh": "滤波器入门",
+      "type": "技术文章",
+      "topics": [
+        "滤波器与信号调理"
+      ],
+      "level": "入门",
+      "why": "围绕滤波器与截止频率，从官方技术文章提炼可复用的滤波器与信号调理工程方法；帮助工程师在滤波器选型与频响调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-filter-primer.html"
+    },
+    {
+      "id": "MAXIM-283",
+      "title": "Dynamic Testing of High-Speed ADCs, Part 2",
+      "titleZh": "高速 ADC 的动态测试（下）",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "测试测量",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以模数转换器与信噪比为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/dynamic-testing-of-highspeed-adcs-part-2.html"
+    },
+    {
+      "id": "MAXIM-284",
+      "title": "How to Design Battery Charger Applications that Require External Microcontrollers and Related System-Level Issues",
+      "titleZh": "需外接 MCU 的电池充电器设计及系统级问题",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "电池管理",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦微控制器与直流-直流变换，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-design-battery-charger-applications-that-require-external-microcontrollers.html"
+    },
+    {
+      "id": "MAXIM-285",
+      "title": "Selecting the Right Series Voltage Reference for Absolute-Accuracy Voltage-Output DAC Designs",
+      "titleZh": "绝对精度电压输出 DAC 的串联电压基准选型",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "电源"
+      ],
+      "level": "深水区",
+      "why": "围绕数模转换器与电压基准，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-the-right-series-voltage-reference-for-absoluteaccuracy-voltageoutput-dac-designs.html"
+    },
+    {
+      "id": "MAXIM-286",
+      "title": "3V/5V DACs Support Intelligent Current Loop",
+      "titleZh": "用 3V/5V DAC 支持智能电流环",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以数模转换器与电流环为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/3v5v-dacs-support-intelligent-current-loop.html"
+    },
+    {
+      "id": "MAXIM-287",
+      "title": "Design a Low-Jitter Clock for High-Speed Data Converters",
+      "titleZh": "为高速数据转换器设计低抖动时钟",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "数据转换",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦时钟或数据边沿的时间抖动与锁相环，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/design-a-lowjitter-clock-for-highspeed-data-converters.html"
+    },
+    {
+      "id": "MAXIM-288",
+      "title": "Reference Voltage for Multiple ADCs",
+      "titleZh": "多个 ADC 的基准电压方案",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "光电与显示",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕模数转换器与电压基准，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/reference-voltage-for-multiple-adcs.html"
+    },
+    {
+      "id": "MAXIM-289",
+      "title": "Fault Protection Saves Multiplexers, Switches, and Downstream Circuitry",
+      "titleZh": "故障保护可挽救多路复用器、开关与下游电路",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "可靠性"
+      ],
+      "level": "进阶",
+      "why": "以故障保护与信号完整性为线索梳理EMC与信号完整性设计要点，把概念、指标与实现条件串起来；可用于EMC 整改与布局评审，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/fault-protection-saves-multiplexers-switches-and-downstream-circuitry.html"
+    },
+    {
+      "id": "MAXIM-290",
+      "title": "Choosing Supervisor Outputs",
+      "titleZh": "选择监控器的输出类型",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源或处理器监控电路与监控器输出，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-supervisor-outputs.html"
+    },
+    {
+      "id": "MAXIM-291",
+      "title": "Using Programmable Oscillators to Generate and Control System Clocks",
+      "titleZh": "用可编程振荡器产生并控制系统时钟",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "MCU与嵌入式",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕时钟与振荡器，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-programmable-oscillators-to-generate-and-control-system-clocks.html"
+    },
+    {
+      "id": "MAXIM-292",
+      "title": "Simplify Isolated Temperature Sensing With Single Wire Sensors",
+      "titleZh": "用单线传感器简化隔离测温",
+      "type": "技术文章",
+      "topics": [
+        "隔离",
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以电气隔离与隔离器为线索梳理隔离设计要点，把概念、指标与实现条件串起来；可用于隔离方案选型与安规设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/simplify-isolated-temperature-sensing-with-single-wire-sensors.html"
+    },
+    {
+      "id": "MAXIM-293",
+      "title": "QPSK Modulation Demystified",
+      "titleZh": "揭开 QPSK 调制的面纱",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦正交相移键控与电路仿真程序，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/gpsk-modulino-definition--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-294",
+      "title": "Class D Audio Amplifier Output Filter Optimization",
+      "titleZh": "D 类音频放大器输出滤波器优化",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "围绕D 类开关音频放大器与滤波器，从官方技术文章提炼可复用的音频与DSP工程方法；帮助工程师在音频电路设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/class-d-audio-amplifier-output-filter-optimization.html"
+    },
+    {
+      "id": "MAXIM-295",
+      "title": "Supervisory Circuits Keep Your Microprocessor Under Control",
+      "titleZh": "监控电路让微处理器保持可控",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "电池管理",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以电源或处理器监控电路与复位超时为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/supervisory-circuits-keep-your-microprocessor-under-control.html"
+    },
+    {
+      "id": "MAXIM-296",
+      "title": "Digital-to-Analog Converters Are a \"Bit\" Analog",
+      "titleZh": "DAC：数字之外仍是模拟",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "接口",
+        "电机与控制"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦数模转换器与积分非线性，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/digitaltoanalog-converters-are-a-bit-analog.html"
+    },
+    {
+      "id": "MAXIM-297",
+      "title": "Sense Resistor Power Dissipation",
+      "titleZh": "检流电阻的功耗",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕电容器与电感器，从官方技术文章提炼可复用的无源元件工程方法；帮助工程师在器件选型与寄生参数评估识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/sense-resistor-power-dissipation.html"
+    },
+    {
+      "id": "MAXIM-298",
+      "title": "1-Wire Search Algorithm",
+      "titleZh": "1-Wire 搜索算法",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以单总线接口与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/1wire-search-algorithm.html"
+    },
+    {
+      "id": "MAXIM-299",
+      "title": "Lithium Coin-Cell Batteries: Predicting an Application Lifetime",
+      "titleZh": "锂纽扣电池：预测应用寿命",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "可靠性",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电池充电器与荷电状态，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/lithium-coincell-batteries-predicting-an-application-lifetime.html"
+    },
+    {
+      "id": "MAXIM-300",
+      "title": "Implementing a Serial Port FIFO Using Dual Data Pointers",
+      "titleZh": "用双数据指针实现串口 FIFO",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "MCU与嵌入式",
+        "PCB Layout"
+      ],
+      "level": "进阶",
+      "why": "围绕先进先出缓冲器与RS-232 串行通信接口，从官方应用笔记提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/implementing-a-serial-port-fifo-using-dual-data-pointers.html"
+    },
+    {
+      "id": "MAXIM-301",
+      "title": "Making Low Power and Low Voltages Work in Analog Design",
+      "titleZh": "在模拟设计中兼顾低功耗与低电压",
+      "type": "技术文章",
+      "topics": [
+        "低功耗",
+        "数据转换",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "以模数转换器与电源抑制比为线索梳理低功耗设计要点，把概念、指标与实现条件串起来；可用于低功耗方案评估与优化，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/making-low-power-and-low-voltages-work-in-analog-design.html"
+    },
+    {
+      "id": "MAXIM-302",
+      "title": "Comparator/DAC Combinations Solve Data-Acquisition Problems",
+      "titleZh": "比较器与 DAC 组合解决数据采集难题",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "放大器",
+        "测试测量"
+      ],
+      "level": "深水区",
+      "why": "官方技术文章聚焦数模转换器与比较器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/comparatordac-combinations-solve-dataacquisition-problems.html"
+    },
+    {
+      "id": "MAXIM-303",
+      "title": "Creating Global Identifiers Using 1-Wire® Devices",
+      "titleZh": "用 1-Wire 器件创建全局标识符",
+      "type": "应用手册",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕单总线接口与接口，从官方应用笔记提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/creating-global-identifiers-using-1wirereg-devices.html"
+    },
+    {
+      "id": "MAXIM-304",
+      "title": "Filter Basics: Anti-Aliasing",
+      "titleZh": "滤波器基础：抗混叠",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "滤波器与信号调理"
+      ],
+      "level": "入门",
+      "why": "以抗混叠滤波器与滤波器为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guide-to-antialiasing-filter-basics.html"
+    },
+    {
+      "id": "MAXIM-305",
+      "title": "Fan Control Advances: Consider Fan-Speed Regulation",
+      "titleZh": "风扇控制进展：关注转速调节",
+      "type": "技术文章",
+      "topics": [
+        "电机与控制",
+        "传感器",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电机控制与执行器，兼顾电机与控制的理论依据与工程取舍；适合在电机驱动与控制设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/fan-control-advances-consider-fanspeed-regulation.html"
+    },
+    {
+      "id": "MAXIM-306",
+      "title": "High-Speed Signal Distribution Using Low-Voltage Differential Signaling (LVDS)",
+      "titleZh": "用低压差分信号（LVDS）高速分配信号",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "低功耗",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕低压差分信号与电磁干扰，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/highspeed-signal-distribution-using-lowvoltage-differential-signaling-lvds.html"
+    },
+    {
+      "id": "MAXIM-307",
+      "title": "Choosing the Right Power-Supply IC for your Application",
+      "titleZh": "为应用选择合适的电源 IC",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "隔离",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "以电荷泵与直流-直流变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-the-right-powersupply-ic-for-your-application.html"
+    },
+    {
+      "id": "MAXIM-308",
+      "title": "Keep the Product Working—Microprocessor Supervisors Offer Big Insurance in Small Packages",
+      "titleZh": "小封装大保障：用微处理器监控器保持产品可靠运行",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源或处理器监控电路与复位超时，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/keep-the-product-working8212microprocessor-supervisors-offer-big-insurance-in-small-packages.html"
+    },
+    {
+      "id": "MAXIM-309",
+      "title": "DC to DC Buck Converter Tutorial & Diagram",
+      "titleZh": "DC-DC 降压转换器教程与图示",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "入门",
+      "why": "围绕降压型开关转换器与脉宽调制，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/dc-to-dc-buck-converter-tutorial.html"
+    },
+    {
+      "id": "MAXIM-310",
+      "title": "Properties of the Charge-Pump Voltage Splitter",
+      "titleZh": "电荷泵分压器的特性",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "以电荷泵与电荷泵分压器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/properties-of-the-chargepump-voltage-splitter.html"
+    },
+    {
+      "id": "MAXIM-311",
+      "title": "Pipeline ADCs Come of Age",
+      "titleZh": "流水线型 ADC 走向成熟",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "MCU与嵌入式",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与流水线型模数转换器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/pipeline-adcs-come-of-age.html"
+    },
+    {
+      "id": "MAXIM-312",
+      "title": "Generating Switched-Capacitor-Filter Clocks",
+      "titleZh": "产生开关电容滤波器时钟",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕滤波器与开关电容滤波器，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/generating-switchedcapacitorfilter-clocks.html"
+    },
+    {
+      "id": "MAXIM-313",
+      "title": "High-Side Current-Sense Measurement: Circuits and Principles",
+      "titleZh": "高端电流检测：电路与原理",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以电池电量计与运算放大器为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/highside-currentsense-measurement-circuits-and-principles.html"
+    },
+    {
+      "id": "MAXIM-314",
+      "title": "Defining and Testing Dynamic Parameters in High-Speed ADCs, Part 1",
+      "titleZh": "高速 ADC 动态参数的定义与测试（上）",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与信噪比，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/defining-and-testing-dynamic-parameters-in-highspeed-adcs-part-1.html"
+    },
+    {
+      "id": "MAXIM-315",
+      "title": "Design Considerations for Data-Lump Cables",
+      "titleZh": "数据传输线缆的设计考虑",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕静电放电与RS-232 串行通信接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/design-considerations-for-datalump-cables.html"
+    },
+    {
+      "id": "MAXIM-316",
+      "title": "Force/Sense DAC Applications",
+      "titleZh": "加压/检测 DAC 的应用",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "传感器",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以数模转换器与数字电位器为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/forcesense-dac-applications.html"
+    },
+    {
+      "id": "MAXIM-317",
+      "title": "Understanding Flash ADCs",
+      "titleZh": "理解闪速型 ADC",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与闪速型模数转换器，兼顾数据转换的理论依据与工程取舍；适合在器件选型与前端设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-flash-adcs.html"
+    },
+    {
+      "id": "MAXIM-318",
+      "title": "Understanding Pipelined ADCs",
+      "titleZh": "理解流水线型 ADC",
+      "type": "技术文章",
+      "topics": [
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "围绕模数转换器与流水线型模数转换器，从官方技术文章提炼可复用的数据转换工程方法；帮助工程师在器件选型与前端设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/understanding-pipelined-adcs.html"
+    },
+    {
+      "id": "MAXIM-319",
+      "title": "Using Power Management with High-Speed Microcontrollers",
+      "titleZh": "高速微控制器的电源管理",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "MCU与嵌入式",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "以微控制器与石英晶体振荡器为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-power-management-with-highspeed-microcontrollers.html"
+    },
+    {
+      "id": "MAXIM-320",
+      "title": "High-Speed Micro Memory Interface Timing",
+      "titleZh": "高速微控制器的存储器接口时序",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦微控制器与静态随机存取存储器，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/highspeed-micro-memory-interface-timing.html"
+    },
+    {
+      "id": "MAXIM-321",
+      "title": "Reading and Writing 1-Wire® Devices Through Serial Interfaces",
+      "titleZh": "通过串行接口读写 1-Wire 器件",
+      "type": "应用手册",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕单总线接口与通用异步收发器，从官方应用笔记提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/reading-and-writing-1wirereg-devices-through-serial-interfaces.html"
+    },
+    {
+      "id": "MAXIM-322",
+      "title": "Selecting and using RS-232 Interface Parts for Your Power Supply Voltages",
+      "titleZh": "按供电电压选择并使用 RS-232 接口器件",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "电源",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以RS-232 串行通信接口与电荷泵为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-and-using-rs232-interface-parts-for-your-power-supply-voltages.html"
+    },
+    {
+      "id": "MAXIM-323",
+      "title": "Battery Chargers Fulfill System Power Requirements and Charge Batteries",
+      "titleZh": "电池充电器满足系统供电并完成充电",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电池充电器与荷电状态，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/battery-chargers-fulfill-system-power-requirements-and-charge-batteries.html"
+    },
+    {
+      "id": "MAXIM-324",
+      "title": "Switch Bounce and Other Dirty Little Secrets",
+      "titleZh": "开关抖动及其他容易被忽略的细节",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "EMC与信号完整性",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕开关抖动与消抖，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/switch-bounce-and-other-dirty-little-secrets.html"
+    },
+    {
+      "id": "MAXIM-325",
+      "title": "Tech Tips: Getting the Most from Your Sensor and Conditioning Electronics",
+      "titleZh": "技术提示：充分发挥传感器与调理电路性能",
+      "type": "应用手册",
+      "topics": [
+        "传感器",
+        "EMC与信号完整性",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以电磁干扰与静电放电为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/app-notes/tech-tips-getting-the-most-from-your-sensor-and-conditioning-electronics.html"
+    },
+    {
+      "id": "MAXIM-326",
+      "title": "How to Simplify the Interface between Microcontroller and Temperature Sensor",
+      "titleZh": "简化微控制器与温度传感器的接口",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "传感器",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦微控制器与模数转换器，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-simplify-the-interface-between-microcontroller-and-temperature-sensor.html"
+    },
+    {
+      "id": "MAXIM-327",
+      "title": "Analog-Signal Data Acquisition in Industrial Automation Systems",
+      "titleZh": "工业自动化系统中的模拟信号数据采集",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "数据转换",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "围绕工业自动化与模数转换器，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/analogsignal-data-acquisition-in-industrial-automation-systems.html"
+    },
+    {
+      "id": "MAXIM-328",
+      "title": "How to Integrate an lwIP TCP/IP Stack into Embedded Applications",
+      "titleZh": "如何将 lwIP TCP/IP 协议栈集成到嵌入式应用",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "围绕轻量级 TCP/IP 协议栈与传输控制协议/网际协议，从官方技术文章提炼可复用的MCU与嵌入式工程方法；帮助工程师在固件开发与系统集成识别关键约束、权衡性。",
+      "url": "https://www.analog.com/en/resources/technical-articles/integrate-lwip-tcp-ip-stack-embedded-apps.html"
+    },
+    {
+      "id": "MAXIM-329",
+      "title": "Remote Radio Head Power Supplies",
+      "titleZh": "远端射频单元的电源方案",
+      "type": "技术文章",
+      "topics": [
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源时序控制器与功率变换，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/remote-radio-head-power-supplies.html"
+    },
+    {
+      "id": "MAXIM-330",
+      "title": "Isolated Power Supplies for Telecom Applications",
+      "titleZh": "通信应用的隔离电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "隔离",
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "围绕功率变换与开关稳压器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/isolated-power-supplies-telecom-applications.html"
+    },
+    {
+      "id": "MAXIM-331",
+      "title": "A Triple-Output ±5% Regulated High Efficiency POE (Power over Ethernet) Supply",
+      "titleZh": "高效率三路输出 ±5% 稳压 PoE 电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以以太网供电与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/triple-output-regulated-high-efficiency-power-over-ethernet-supply.html"
+    },
+    {
+      "id": "MAXIM-332",
+      "title": "Wireless Backhaul Power Supplies",
+      "titleZh": "无线回传设备电源",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电源时序控制器与时钟，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/wireless-backhaul-power-supplies.html"
+    },
+    {
+      "id": "MAXIM-333",
+      "title": "Create a 1-Wire Master with Xilinx PicoBlaze",
+      "titleZh": "用 Xilinx PicoBlaze 实现 1-Wire 主机",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕单总线接口与微控制器，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/create-1-wire-master-xilinx-picoblaze.html"
+    },
+    {
+      "id": "MAXIM-334",
+      "title": "PoE+ Circuit Delivers 13W to 70W for Powered Devices (PDs)",
+      "titleZh": "为受电设备提供 13W 至 70W 的 PoE+ 电路",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以以太网供电与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/poe-circuit-delivers-13w-70w-powered-devices.html"
+    },
+    {
+      "id": "MAXIM-335",
+      "title": "Proven Implementations of the I²C Bus",
+      "titleZh": "I²C 总线的可靠实现",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "PCB Layout",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦集成电路互连总线与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/proven-implementations-i2c-bus.html"
+    },
+    {
+      "id": "MAXIM-336",
+      "title": "Design of a Nonisolated, Flyback LED Driver Circuit",
+      "titleZh": "非隔离反激式 LED 驱动电路设计",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "电源",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕反激式转换器与LED 驱动器，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/design-nonisolated-flyback-led-driver-circuit.html"
+    },
+    {
+      "id": "MAXIM-337",
+      "title": "112W Boost Driver for Long Strings of LEDs Using All Ceramic Capacitors",
+      "titleZh": "全陶瓷电容的 112W 长串 LED 升压驱动器",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "电源",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "以升压型开关转换器与LED 驱动器为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/112w-boost-driver-long-strings-leds-using-all-ceramic-capacitors.html"
+    },
+    {
+      "id": "MAXIM-338",
+      "title": "Portable Devices Need High-Performance Battery Chargers",
+      "titleZh": "便携设备需要高性能电池充电器",
+      "type": "技术文章",
+      "topics": [
+        "电池管理",
+        "电源",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电池充电器与荷电状态，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/portable-devices-need-high-performance-battery-chargers.html"
+    },
+    {
+      "id": "MAXIM-339",
+      "title": "Boost Driver for Long LED Strings Using Aluminum Electrolytic Capacitors",
+      "titleZh": "用铝电解电容的长串 LED 升压驱动器",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "电源",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "围绕升压型开关转换器与LED 驱动器，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/boost-driver-long-led-strings-using-aluminum-electrolytic-capacitors.html"
+    },
+    {
+      "id": "MAXIM-340",
+      "title": "Modern Thermocouples and a High-Resolution Delta-Sigma ADC Enable High-Precision Temperature Measurement",
+      "titleZh": "现代热电偶与高分辨率 Σ-Δ ADC 实现高精度测温",
+      "type": "技术文章",
+      "topics": [
+        "数据转换",
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "以模数转换器与热电偶为线索梳理数据转换设计要点，把概念、指标与实现条件串起来；可用于器件选型与前端设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/modern-thermocouples-high-resolution-delta-sigma-adc-enable-high-precision-temperature-measurement.html"
+    },
+    {
+      "id": "MAXIM-341",
+      "title": "Choosing the Right 1-Wire Master for the Embedded Applications",
+      "titleZh": "为嵌入式应用选择合适的 1-Wire 主机",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦单总线接口与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choosing-right-1-wire-master-for-embedded-applications.html"
+    },
+    {
+      "id": "MAXIM-342",
+      "title": "How to Measure the Efficiency of a Multiphase Buck Converter Integrated Circuit",
+      "titleZh": "如何测量多相降压转换器芯片的效率",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "围绕降压型开关转换器与直流-直流变换，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-measure-the-efficiency-of-a-multiphase-buck-converter-integrated-circuit.html"
+    },
+    {
+      "id": "MAXIM-343",
+      "title": "Calculating the Maximum Number of Nodes on an RS-485 Bus",
+      "titleZh": "计算 RS-485 总线的最大节点数",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "放大器",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以RS-485 差分串行总线与接收机为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/calculating-the-maximum-number-of-nodes-on-an-rs485-bus.html"
+    },
+    {
+      "id": "MAXIM-344",
+      "title": "Choose the Right Buck Converter for Your USB 3.1 Type-C Powered Devices",
+      "titleZh": "为 USB 3.1 Type-C 受电设备选择降压转换器",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "接口",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦通用串行总线与降压型开关转换器，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/choose-the-right-buck-converter-for-your-usb-31-typec-powered-devices.html"
+    },
+    {
+      "id": "MAXIM-345",
+      "title": "Guidelines for Using Contact Temperature Sensors to Add Temperature Measurement to Wearable Products",
+      "titleZh": "可穿戴产品增加接触式测温的设计指南",
+      "type": "技术文章",
+      "topics": [
+        "医疗电子",
+        "传感器",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕医疗设备与生物信号，从官方技术文章提炼可复用的医疗电子工程方法；帮助工程师在医疗电子信号链设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/guidelines-for-using-contact-temperature-sensors-to-add-temperature-measurement-to-wearable-products.html"
+    },
+    {
+      "id": "MAXIM-346",
+      "title": "Optimized Design for MEMS-Based Automotive Laser Pico Projectors",
+      "titleZh": "车载 MEMS 激光微投影仪的优化设计",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "汽车电子",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "以微机电系统与视频信号为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/optimized-design-for-memsbased-automotive-laser-pico-projectors.html"
+    },
+    {
+      "id": "MAXIM-347",
+      "title": "Simulation and Correlation of Flow-Rate Measurement in an Ultrasonic Time-of-Flight Heat Meter",
+      "titleZh": "超声时差法热量表流量测量的仿真与实测关联",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦校准与测量，兼顾测试测量的理论依据与工程取舍；适合在实验台搭建与数据分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/simulation-and-correlation-of-flowrate-measurement-in-an-ultrasonic-timeofflight-heat-meter.html"
+    },
+    {
+      "id": "MAXIM-348",
+      "title": "How to Build a 1-Wire® Evaluation Kit",
+      "titleZh": "如何搭建 1-Wire 评估套件",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "测试测量"
+      ],
+      "level": "入门",
+      "why": "围绕单总线接口与通用串行总线，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-build-a-1wirereg-evaluation-kit.html"
+    },
+    {
+      "id": "MAXIM-349",
+      "title": "Reduce EMI and Maintain High Efficiency with Class D Amplifiers in Portable Applications",
+      "titleZh": "便携应用中用 D 类放大器降低 EMI 并保持高效率",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "低功耗",
+        "音频与DSP"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电磁干扰与D 类开关音频放大器，兼顾EMC与信号完整性的理论依据与工程取舍；适合在EMC 整改与布局评审对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/reduce-emi-and-maintain-high-efficiency-with-class-d-amplifiers-in-portable-applications.html"
+    },
+    {
+      "id": "MAXIM-350",
+      "title": "Tin Whiskers Are Real and Complex",
+      "titleZh": "锡须问题真实存在且机理复杂",
+      "type": "技术文章",
+      "topics": [
+        "可靠性",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦可靠性与失效分析，兼顾可靠性的理论依据与工程取舍；适合在可靠性设计与失效分析对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/tin-whiskers-are-real-and-complex.html"
+    },
+    {
+      "id": "MAXIM-351",
+      "title": "Firmware for Safe Power Mode Transitions",
+      "titleZh": "实现安全电源模式切换的固件",
+      "type": "应用手册",
+      "topics": [
+        "MCU与嵌入式",
+        "测试测量",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕电磁干扰与微控制器，从官方应用笔记提炼可复用的MCU与嵌入式工程方法；帮助工程师在固件开发与系统集成识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/app-notes/firmware-for-safe-power-mode-transitions.html"
+    },
+    {
+      "id": "MAXIM-352",
+      "title": "Application of Serializers with Camera Chips",
+      "titleZh": "串行器在摄像头芯片中的应用",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "接口",
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以现场可编程门阵列与串行器/解串器为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/application-of-serializers-with-camera-chips.html"
+    },
+    {
+      "id": "MAXIM-353",
+      "title": "IEEE 1451.4 Class 1 MMI Smart Transducer Digital Driver Circuit",
+      "titleZh": "IEEE 1451.4 一类 MMI 智能变送器数字驱动电路",
+      "type": "技术文章",
+      "topics": [
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦微控制器与固件，兼顾MCU与嵌入式的理论依据与工程取舍；适合在固件开发与系统集成对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/ieee-14514-class-1-mmi-smart-transducer-digital-driver-circuit.html"
+    },
+    {
+      "id": "MAXIM-354",
+      "title": "Upgrade Panel-Meter Range and Precision",
+      "titleZh": "提升面板仪表的量程与精度",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "光电与显示",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕串行外设接口与校准，从官方技术文章提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/upgrade-panelmeter-range-and-precision.html"
+    },
+    {
+      "id": "MAXIM-355",
+      "title": "How to Apply Additional PWM Intensity Control to LED Drivers",
+      "titleZh": "如何为 LED 驱动器增加 PWM 调光控制",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "时钟与射频",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "以脉宽调制与LED 驱动器为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-apply-additional-pwm-intensity-control-to-led-drivers.html"
+    },
+    {
+      "id": "MAXIM-356",
+      "title": "Advantages of Internet Protocol (IP) Cameras and H.264 Compression for Security and Surveillance Video",
+      "titleZh": "IP 摄像机与 H.264 压缩在安防监控视频中的优势",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦动态范围压缩与视频信号，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/advantages-of-internet-protocol-ip-cameras-and-h264-compression-for-security-and-surveillance-video.html"
+    },
+    {
+      "id": "MAXIM-357",
+      "title": "How to Use High-Voltage and High-Current-Drive Op Amps in ±20mA or 4–20mA Current-Loop Systems",
+      "titleZh": "在 ±20mA 或 4–20mA 电流环中使用高压大电流运放",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "电源",
+        "数据转换"
+      ],
+      "level": "入门",
+      "why": "围绕运算放大器与电流环，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-to-use-highvoltage-and-highcurrentdrive-op-amps-in-plusmn20ma-or-4821120ma-currentloop-systems.html"
+    },
+    {
+      "id": "MAXIM-358",
+      "title": "Autozero Noise Filtering Improves Instrumentation Amplifier Output",
+      "titleZh": "自动归零噪声滤波改善仪表放大器输出",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以仪表放大器与运算放大器为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/autozero-noise-filtering-improves-instrumentation-amplifier-output.html"
+    },
+    {
+      "id": "MAXIM-359",
+      "title": "OneWireViewer and iButton Quick Start Guide",
+      "titleZh": "OneWireViewer 与 iButton 快速入门",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦单总线接口与接口，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/onewireviewer-and-ibutton-quick-start-guide.html"
+    },
+    {
+      "id": "MAXIM-360",
+      "title": "Selecting HB LED Drivers for Automotive Lighting Applications",
+      "titleZh": "汽车照明用高亮度 LED 驱动器选型",
+      "type": "技术文章",
+      "topics": [
+        "汽车电子",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "围绕LED 驱动器与汽车电子，从官方技术文章提炼可复用的汽车电子工程方法；帮助工程师在车载硬件设计与验证识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-hb-led-drivers-for-automotive-lighting-applications.html"
+    },
+    {
+      "id": "MAXIM-361",
+      "title": "Keep Power Consumption in Check with Low-Power Comparators that Autosense Plugged-In Accessories",
+      "titleZh": "用自动检测接入附件的低功耗比较器控制功耗",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "以比较器与运算放大器为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/keep-power-consumption-in-check-with-lowpower-comparators-that-autosense-pluggedin-accessories.html"
+    },
+    {
+      "id": "MAXIM-362",
+      "title": "Cable-Loss Solutions",
+      "titleZh": "线缆损耗补偿方案",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "测试测量",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦自动测试设备与比较器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cableloss-solutions.html"
+    },
+    {
+      "id": "MAXIM-363",
+      "title": "Use a Margining Oscillator as a Spread-Spectrum Clock Generator to Reduce EMI",
+      "titleZh": "将裕量振荡器用作扩频时钟发生器以降低 EMI",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕电磁干扰与扩频技术，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/use-a-margining-oscillator-as-a-spreadspectrum-clock-generator-to-reduce-emi.html"
+    },
+    {
+      "id": "MAXIM-364",
+      "title": "Cookbook for Analog Video Filtering in Camera Systems",
+      "titleZh": "摄像机系统模拟视频滤波实用手册",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "以视频信号与显示为线索梳理光电与显示设计要点，把概念、指标与实现条件串起来；可用于视频或光电器件链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/cookbook-for-analog-video-filtering-in-camera-systems.html"
+    },
+    {
+      "id": "MAXIM-365",
+      "title": "Amplifier Considerations in Ceramic Speaker Applications",
+      "titleZh": "陶瓷扬声器应用中的放大器设计考虑",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "电源"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦压电换能器与音频信号，兼顾音频与DSP的理论依据与工程取舍；适合在音频电路设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/amplifier-considerations-in-ceramic-speaker-applications.html"
+    },
+    {
+      "id": "MAXIM-366",
+      "title": "Improving USB 2.0 Switched-System Response",
+      "titleZh": "改善 USB 2.0 开关系统的响应",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "时钟与射频",
+        "低功耗"
+      ],
+      "level": "进阶",
+      "why": "围绕通用串行总线与接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/improving-usb-20-switchedsystem-response.html"
+    },
+    {
+      "id": "MAXIM-367",
+      "title": "High-Frequency Automotive Power Supplies",
+      "titleZh": "高频汽车开关电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "汽车电子"
+      ],
+      "level": "进阶",
+      "why": "以中频与功率变换为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/highfrequency-automotive-power-supplies.html"
+    },
+    {
+      "id": "MAXIM-368",
+      "title": "Overview of 2.1 (Satellite/Subwoofer) Speaker Systems",
+      "titleZh": "2.1 声道（卫星箱/低音炮）扬声器系统概述",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "放大器",
+        "电源"
+      ],
+      "level": "入门",
+      "why": "官方技术文章聚焦电磁干扰与脉宽调制，兼顾音频与DSP的理论依据与工程取舍；适合在音频电路设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/overview-of-21-satellitesubwoofer-speaker-systems.html"
+    },
+    {
+      "id": "MAXIM-369",
+      "title": "Understanding Flip-Chip and Chip-Scale Package Technologies and Their Applications",
+      "titleZh": "理解倒装芯片与芯片级封装技术及其应用",
+      "type": "技术文章",
+      "topics": [
+        "热与封装",
+        "PCB Layout",
+        "可靠性"
+      ],
+      "level": "入门",
+      "why": "围绕热阻与封装，从官方技术文章提炼可复用的热与封装工程方法；帮助工程师在热设计与封装评估识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/flipchip--chipscale-package-tech--applications.html"
+    },
+    {
+      "id": "MAXIM-370",
+      "title": "Selecting a Serial Bus",
+      "titleZh": "串行总线选型",
+      "type": "技术文章",
+      "topics": [
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "以集成电路互连总线与串行外设接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-a-serial-bus.html"
+    },
+    {
+      "id": "MAXIM-371",
+      "title": "Characteristics of Manganese Lithium (ML) Batteries",
+      "titleZh": "锰锂（ML）电池的特性",
+      "type": "技术文章",
+      "topics": [
+        "电池管理"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电池充电器与荷电状态，兼顾电池管理的理论依据与工程取舍；适合在电池管理方案选型与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/characteristics-of-manganese-lithium-ml-batteries.html"
+    },
+    {
+      "id": "MAXIM-372",
+      "title": "EMI/EMC Suppression in Audio/Video Interfaces",
+      "titleZh": "音视频接口的 EMI/EMC 抑制",
+      "type": "技术文章",
+      "topics": [
+        "EMC与信号完整性",
+        "音频与DSP",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "围绕电磁干扰与电磁兼容，从官方技术文章提炼可复用的EMC与信号完整性工程方法；帮助工程师在EMC 整改与布局评审识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/emiemc-suppression-in-audiovideo-interfaces.html"
+    },
+    {
+      "id": "MAXIM-373",
+      "title": "Class D Amplifiers Guide",
+      "titleZh": "D 类放大器指南",
+      "type": "技术文章",
+      "topics": [
+        "放大器",
+        "音频与DSP",
+        "时钟与射频"
+      ],
+      "level": "入门",
+      "why": "以D 类开关音频放大器与电磁兼容为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/class-d-amplifiers-guide.html"
+    },
+    {
+      "id": "MAXIM-374",
+      "title": "Switching Video Using Analog Switches",
+      "titleZh": "用模拟开关切换视频信号",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "接口",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦模数转换器与高清多媒体接口，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/switching-video-using-analog-switches.html"
+    },
+    {
+      "id": "MAXIM-375",
+      "title": "DVD Formats and How to Drive Laser Diodes to Record and Rewrite DVDs",
+      "titleZh": "DVD 格式及用激光二极管刻录与擦写的方法",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "无源元件"
+      ],
+      "level": "入门",
+      "why": "围绕数字多功能光盘与激光二极管，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/dvd-formats-and-how-to-drive-laser-diodes-to-record-and-rewrite-dvds.html"
+    },
+    {
+      "id": "MAXIM-376",
+      "title": "Conditioning A/V Signals for RF Modulation",
+      "titleZh": "为射频调制调理音视频信号",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频"
+      ],
+      "level": "进阶",
+      "why": "以射频与时钟为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/conditioning-av-signals-for-rf-modulation.html"
+    },
+    {
+      "id": "MAXIM-377",
+      "title": "A 50 Watt Internal Bus Architecture (IBA) Power Supply",
+      "titleZh": "50W 内部总线架构（IBA）电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "隔离"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦正激式转换器与同步整流，兼顾电源的理论依据与工程取舍；适合在方案选型与电源调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-50-watt-internal-bus-architecture-iba-power-supply.html"
+    },
+    {
+      "id": "MAXIM-378",
+      "title": "Automotive Applications for Silicon Spread-Spectrum Oscillators",
+      "titleZh": "硅扩频振荡器在汽车中的应用",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "汽车电子",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕扩频技术与电磁干扰，从官方技术文章提炼可复用的时钟与射频工程方法；帮助工程师在时钟规划与射频链路设计识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/automotive-applications-for-silicon-spreadspectrum-oscillators.html"
+    },
+    {
+      "id": "MAXIM-379",
+      "title": "Schematic and Layout Guidelines for High-Speed Data Converters",
+      "titleZh": "高速数据转换器的原理图与布局指南",
+      "type": "技术文章",
+      "topics": [
+        "PCB Layout",
+        "数据转换",
+        "滤波器与信号调理"
+      ],
+      "level": "进阶",
+      "why": "以模数转换器与低压差分信号为线索梳理PCB Layout设计要点，把概念、指标与实现条件串起来；可用于投板前的布局评审，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/schematic-and-layout-guidelines-for-highspeed-data-converters.html"
+    },
+    {
+      "id": "MAXIM-380",
+      "title": "Using a VCXO (Voltage-Controlled Crystal Oscillator) as a Clock (CLK) Generator",
+      "titleZh": "用压控晶振（VCXO）作为时钟发生器",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "无源元件",
+        "数据转换"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦压控晶体振荡器与石英晶体振荡器，兼顾时钟与射频的理论依据与工程取舍；适合在时钟规划与射频链路设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-a-vcxo-voltagecontrolled-crystal-oscillator-as-a-clock-clk-generator.html"
+    },
+    {
+      "id": "MAXIM-381",
+      "title": "A Compact 36-72V DC Input, 3.3V/10A Output Power Supply",
+      "titleZh": "紧凑型 36–72V 输入、3.3V/10A 输出电源",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕脉宽调制与正激式转换器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-compact-3672v-dc-input-33v10a-output-power-supplyrn.html"
+    },
+    {
+      "id": "MAXIM-382",
+      "title": "A Compact, Isolated Power Supply, 48V to 3.3V at 7A",
+      "titleZh": "紧凑型隔离电源：48V 转 3.3V/7A",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "隔离",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "以正激式转换器与脉宽调制为线索梳理电源设计要点，把概念、指标与实现条件串起来；可用于方案选型与电源调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/a-compact-isolated-power-supply-48v-to-33v-at-7a.html"
+    },
+    {
+      "id": "MAXIM-383",
+      "title": "Charlieplexing - Reduced Pin-Count LED Display Multiplexing",
+      "titleZh": "Charlieplexing：减少引脚数的 LED 显示复用",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦LED 驱动器与视频信号，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/charlieplexing--reduced-pincount-led-display-multiplexing.html"
+    },
+    {
+      "id": "MAXIM-384",
+      "title": "Measuring Telecom Systems Against a Pulse Mask Template",
+      "titleZh": "用脉冲模板测量通信系统",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "时钟与射频",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "围绕脉冲模板与校准，从官方技术文章提炼可复用的测试测量工程方法；帮助工程师在实验台搭建与数据分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/measuring-telecom-systems-against-a-pulse-mask-template.html"
+    },
+    {
+      "id": "MAXIM-385",
+      "title": "White Paper 8: 1-Wire® SHA-1 Overview",
+      "titleZh": "白皮书 8：1-Wire SHA-1 概述",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "接口"
+      ],
+      "level": "入门",
+      "why": "以单总线接口与安全散列算法为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/white-paper-8-1wirereg-sha1-overview.html"
+    },
+    {
+      "id": "MAXIM-386",
+      "title": "How Delay Lines Work",
+      "titleZh": "延时线的工作原理",
+      "type": "技术文章",
+      "topics": [
+        "无源元件",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦电容器与电感器，兼顾无源元件的理论依据与工程取舍；适合在器件选型与寄生参数评估对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/how-delay-lines-work.html"
+    },
+    {
+      "id": "MAXIM-387",
+      "title": "Driving Video Lines",
+      "titleZh": "驱动视频传输线",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示",
+        "时钟与射频",
+        "EMC与信号完整性"
+      ],
+      "level": "进阶",
+      "why": "围绕静电放电与接收机，从官方技术文章提炼可复用的光电与显示工程方法；帮助工程师在视频或光电器件链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/driving-video-lines.html"
+    },
+    {
+      "id": "MAXIM-388",
+      "title": "Curve Fitting the Error of a Bandgap-Based Digital Temperature Sensor",
+      "titleZh": "拟合带隙型数字温度传感器的误差曲线",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "以传感器与信号调理为线索梳理传感器设计要点，把概念、指标与实现条件串起来；可用于传感器选型与信号链设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/curve-fitting-the-error-of-a-bandgapbased-digital-temperature-sensor.html"
+    },
+    {
+      "id": "MAXIM-389",
+      "title": "White Paper 3: Why are 1-Wire SHA-1 Devices Secure?",
+      "titleZh": "白皮书 3：为什么 1-Wire SHA-1 器件是安全的？",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密",
+        "接口"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦安全散列算法与单总线接口，兼顾安全与加密的理论依据与工程取舍；适合在安全方案评估与固件开发对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/white-paper-3-why-are-1wire-sha1-devices-secure.html"
+    },
+    {
+      "id": "MAXIM-390",
+      "title": "1-Wire® Tagging with XML",
+      "titleZh": "用 XML 进行 1-Wire 标签标记",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "围绕单总线接口与接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/1wire-tagging-with-xml.html"
+    },
+    {
+      "id": "MAXIM-391",
+      "title": "1-Wire Communication Through Software",
+      "titleZh": "用软件实现 1-Wire 通信",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "以单总线接口与接口为线索梳理接口设计要点，把概念、指标与实现条件串起来；可用于接口选型与链路调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/1wire-communication-through-software.html"
+    },
+    {
+      "id": "MAXIM-392",
+      "title": "Driving Audio Piezoelectric Transducers",
+      "titleZh": "驱动音频压电换能器",
+      "type": "技术文章",
+      "topics": [
+        "音频与DSP",
+        "传感器"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦压电换能器与压电驱动器，兼顾音频与DSP的理论依据与工程取舍；适合在音频电路设计与调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/driving-audio-piezoelectric-transducers.html"
+    },
+    {
+      "id": "MAXIM-393",
+      "title": "Challenge and Response with 1-Wire® SHA Devices",
+      "titleZh": "1-Wire SHA 器件的质询—响应认证",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "安全与加密",
+        "MCU与嵌入式"
+      ],
+      "level": "进阶",
+      "why": "围绕安全散列算法与单总线接口，从官方技术文章提炼可复用的接口工程方法；帮助工程师在接口选型与链路调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/challenge-and-response-with-1wirereg-sha-devices.html"
+    },
+    {
+      "id": "MAXIM-394",
+      "title": "Passwords in SHA Authentication",
+      "titleZh": "SHA 认证中的密码使用",
+      "type": "技术文章",
+      "topics": [
+        "安全与加密"
+      ],
+      "level": "进阶",
+      "why": "以安全散列算法与身份认证为线索梳理安全与加密设计要点，把概念、指标与实现条件串起来；可用于安全方案评估与固件开发，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/passwords-in-sha-authentication.html"
+    },
+    {
+      "id": "MAXIM-395",
+      "title": "Designing Large Video-Crosspoint Systems Just Got Easier",
+      "titleZh": "大型视频交叉点系统设计变得更简单",
+      "type": "技术文章",
+      "topics": [
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦视频信号与显示，兼顾光电与显示的理论依据与工程取舍；适合在视频或光电器件链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/designing-large-videocrosspoint-systems-just-got-easier.html"
+    },
+    {
+      "id": "MAXIM-396",
+      "title": "Selecting the Right Comparator",
+      "titleZh": "选择合适的比较器",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "围绕比较器与运算放大器，从官方技术文章提炼可复用的放大器工程方法；帮助工程师在模拟前端设计与调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/selecting-the-right-comparator.html"
+    },
+    {
+      "id": "MAXIM-397",
+      "title": "Design Trade-Offs for Single-Supply Op Amps",
+      "titleZh": "单电源运放设计的权衡",
+      "type": "技术文章",
+      "topics": [
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以运算放大器与压摆率为线索梳理放大器设计要点，把概念、指标与实现条件串起来；可用于模拟前端设计与调试，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/design-tradeoffs-for-singlesupply-op-amps.html"
+    },
+    {
+      "id": "MAXIM-398",
+      "title": "Adjustment-Free Inclinometer Operates On +2.7V",
+      "titleZh": "无需调节、可在 +2.7V 工作的倾角计",
+      "type": "技术文章",
+      "topics": [
+        "传感器",
+        "测试测量",
+        "无源元件"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦传感器与信号调理，兼顾传感器的理论依据与工程取舍；适合在传感器选型与信号链设计对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/adjustmentfree-inclinometer-operates-on-27v.html"
+    },
+    {
+      "id": "MAXIM-399",
+      "title": "IC Troubleshooting and Failure Analysis: Find the Facts and Avoid the Guesswork",
+      "titleZh": "IC 排障与失效分析：用事实代替猜测",
+      "type": "技术文章",
+      "topics": [
+        "可靠性",
+        "测试测量"
+      ],
+      "level": "进阶",
+      "why": "围绕失效分析与自动测试设备，从官方技术文章提炼可复用的可靠性工程方法；帮助工程师在可靠性设计与失效分析识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/en/resources/technical-articles/ic-failure-analysis-techniques--troubleshooting--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-400",
+      "title": "An Introduction to Spread-Spectrum Communications",
+      "titleZh": "扩频通信导论",
+      "type": "技术文章",
+      "topics": [
+        "时钟与射频",
+        "接口",
+        "MCU与嵌入式"
+      ],
+      "level": "入门",
+      "why": "以扩频技术与射频为线索梳理时钟与射频设计要点，把概念、指标与实现条件串起来；可用于时钟规划与射频链路设计，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/introduction-to-spreadspectrum-communications--maxim-integrated.html"
+    },
+    {
+      "id": "MAXIM-401",
+      "title": "Using Analog Devices SPI-compatible Display Drivers with other SPI Peripherals",
+      "titleZh": "将 ADI 的 SPI 兼容显示驱动器与其他 SPI 外设共用",
+      "type": "技术文章",
+      "topics": [
+        "接口",
+        "光电与显示"
+      ],
+      "level": "进阶",
+      "why": "官方技术文章聚焦串行外设接口与LED 驱动器，兼顾接口的理论依据与工程取舍；适合在接口选型与链路调试对照阅读，快速定位影响指标的关键因素。",
+      "url": "https://www.analog.com/en/resources/technical-articles/using-maxim-spicompatible-display-drivers-with-other-spi-peripherals.html"
+    },
+    {
+      "id": "MAXIM-402",
+      "title": "Meeting the Efficiency and Power Dissipation Needs of Space Constrained Applications",
+      "titleZh": "满足空间受限应用的效率与功耗要求",
+      "type": "技术文章",
+      "topics": [
+        "电源",
+        "热与封装"
+      ],
+      "level": "进阶",
+      "why": "围绕功率变换与开关稳压器，从官方技术文章提炼可复用的电源工程方法；帮助工程师在方案选型与电源调试识别关键约束、权衡性能与成本并减少试错。",
+      "url": "https://www.analog.com/media/en/technical-documentation/technical-articles/maxim-meeting-the-efficiency-and-power-dissipation-needs-of-space-constrained-applications.pdf"
+    },
+    {
+      "id": "MAXIM-403",
+      "title": "Quantitative Analysis Yields Objective Measurement for Audio Amplifier Click and Pop",
+      "titleZh": "用定量分析客观测量音频放大器的咔嗒声与噗噗声",
+      "type": "技术文章",
+      "topics": [
+        "测试测量",
+        "音频与DSP",
+        "放大器"
+      ],
+      "level": "进阶",
+      "why": "以音频放大器与校准为线索梳理测试测量设计要点，把概念、指标与实现条件串起来；可用于实验台搭建与数据分析，帮助工程师建立可核对的判断依据。",
+      "url": "https://www.analog.com/en/resources/technical-articles/quantitative-analysis-yields-objective-measurement-for-audio-amplifier-click-and-pop.html"
+    }
+  ]
+}
