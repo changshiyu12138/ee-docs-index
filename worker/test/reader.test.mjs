@@ -62,6 +62,32 @@ test('pdf proxy rejects disallowed hosts and non-PDF URLs', async () => {
   }
 });
 
+test('pdf proxy accepts newly added vendor PDF hosts and leading bytes before %PDF-', async () => {
+  const originalFetch = globalThis.fetch;
+  const seen = [];
+  globalThis.fetch = async (url, init) => {
+    seen.push({ url: String(url), referer: init && init.headers && init.headers.Referer });
+    return new Response(new TextEncoder().encode('\n  %PDF-1.7\n%%EOF'), { status: 200 });
+  };
+  try {
+    const urls = [
+      'https://www.ti.com.cn/lit/an/slyt867/slyt867.pdf',
+      'https://statics.cirrus.com/pubs/appNote/AN321.pdf',
+      'https://www.vishay.com/docs/12345/appnote.pdf',
+      'https://www.te.com/content/dam/te-com/documents/guide.pdf',
+      'https://www.molex.com/content/dam/molex/guide.pdf'
+    ];
+    for (const u of urls) {
+      const res = await worker.fetch(request(`/api/pdf?id=TEST&url=${encodeURIComponent(u)}`), env);
+      assert.equal(res.status, 200, `Expected 200 for ${u}`);
+    }
+    assert.equal(seen.length, urls.length);
+    assert.equal(seen[0].referer, 'https://www.ti.com.cn/');
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test('translation aggregation falls back to MyMemory when Google fails', async () => {
   const originalFetch = globalThis.fetch;
   globalThis.fetch = async url => {

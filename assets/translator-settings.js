@@ -10,29 +10,59 @@
   const taskWindows = new Map();
   const notifiedTasks = new Set();
 
+  const MT_MODEL_RE = /(?:hunyuan[-_]?translation|hunyuan[-_]?mt|hy[-_]?mt|hy[-_]?simulmt|nllb|m2m100|opus[-_]?mt)/i;
+  const PRESETS = {
+    hunyuan: {
+      baseUrl: 'https://api.hunyuan.cloud.tencent.com/v1',
+      model: 'hunyuan-translation',
+      translationMode: 'auto',
+      models: ['hunyuan-translation', 'hunyuan-translation-lite', 'hunyuan-turbos-latest', 'hy-mt2-pro', 'hy-mt2-lite', 'hy-mt1.5-7b']
+    },
+    openai: {
+      baseUrl: 'https://api.openai.com/v1',
+      model: 'gpt-4o-mini',
+      translationMode: 'html',
+      models: ['gpt-4o-mini', 'gpt-4o']
+    }
+  };
+
   function defaults() {
-    return { baseUrl: '', apiKey: '', model: '', vision: false };
+    return { baseUrl: '', apiKey: '', model: '', vision: false, translationMode: 'auto' };
+  }
+
+  function isMtModel(model) {
+    return MT_MODEL_RE.test(String(model || '').trim());
+  }
+
+  function resolveMode(settings) {
+    const mode = settings && settings.translationMode || 'auto';
+    if (mode === 'html' || mode === 'mt-text') return mode;
+    return isMtModel(settings && settings.model) ? 'mt-text' : 'html';
   }
 
   function getSettings() {
     try {
       const raw = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
       if (!raw || typeof raw !== 'object') return defaults();
+      const mode = raw.translationMode;
       return {
         baseUrl: String(raw.baseUrl || raw.custom && raw.custom.baseUrl || ''),
         apiKey: String(raw.apiKey || raw.custom && raw.custom.apiKey || ''),
         model: String(raw.model || raw.custom && raw.custom.model || ''),
-        vision: !!raw.vision
+        vision: !!raw.vision,
+        translationMode: mode === 'html' || mode === 'mt-text' ? mode : 'auto'
       };
     } catch (e) { return defaults(); }
   }
 
   function saveSettings(settings) {
+    const mode = settings.translationMode;
     const value = {
       baseUrl: String(settings.baseUrl || '').trim(),
       apiKey: String(settings.apiKey || '').trim(),
       model: String(settings.model || '').trim(),
-      vision: !!settings.vision
+      vision: !!settings.vision,
+      translationMode: mode === 'html' || mode === 'mt-text' ? mode : 'auto'
     };
     try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(value)); } catch (e) {}
     window.dispatchEvent(new CustomEvent('eeidx:translator-settings-change', { detail: value }));
@@ -69,6 +99,7 @@
       status: 'queued',
       model: settings.model,
       vision: settings.vision,
+      translationMode: resolveMode(settings),
       totalPages: existing && existing.totalPages || 0,
       completed: existing && existing.model === settings.model && Array.isArray(existing.completed) ? existing.completed : [],
       failed: existing && existing.model === settings.model && Array.isArray(existing.failed) ? existing.failed : [],
@@ -94,23 +125,42 @@
     return updateTask(id, { status: 'cancelled', failed: [] });
   }
 
+  function taskLabel(task, bundled, compact) {
+    if (bundled) return task && task.status === 'completed' ? '查看译文' : (compact ? '翻译' : '加载译文');
+    if (!task) return compact ? '翻译' : '中英对照';
+    if (task.status === 'queued' || task.status === 'running') {
+      const done = Array.isArray(task.completed) ? task.completed.length : 0;
+      const total = Number(task.totalPages) || 0;
+      return total ? `翻译中 ${done}/${total}` : '翻译中…';
+    }
+    if (task.status === 'completed') return '查看译文';
+    if (task.status === 'failed') return '重试翻译';
+    if (task.status === 'cancelled') return '重新翻译';
+    return compact ? '翻译' : '中英对照';
+  }
+
+  function taskStateClass(task, bundled) {
+    if (bundled && (!task || task.status !== 'completed')) return 'is-bundled';
+    if (!task) return '';
+    if (task.status === 'queued' || task.status === 'running') return 'is-running';
+    if (task.status === 'completed') return 'is-done';
+    if (task.status === 'failed') return 'is-failed';
+    return '';
+  }
+
   function syncBilingualControls() {
     document.querySelectorAll('[data-bilingual-control]').forEach(el => {
       const id = el.dataset.bilingualControl;
       const task = getTask(id);
       const bundled = el.dataset.bundled === 'true';
+      const compact = el.dataset.compact === 'true';
       const main = el.querySelector('[data-bilingual-main]');
       const cancel = el.querySelector('[data-bilingual-cancel]');
       if (!main) return;
-      let text = '中英对照';
-      if (bundled) text = task && task.status === 'completed' ? '查看译文' : '加载译文';
-      else if (task) {
-        if (task.status === 'queued' || task.status === 'running') text = '翻译中';
-        else if (task.status === 'completed') text = '查看译文';
-        else if (task.status === 'failed') text = '重试翻译';
-        else if (task.status === 'cancelled') text = '重新翻译';
-      }
-      main.textContent = text;
+      main.textContent = taskLabel(task, bundled, compact);
+      main.classList.remove('is-running', 'is-done', 'is-failed', 'is-bundled');
+      const stateCls = taskStateClass(task, bundled);
+      if (stateCls) main.classList.add(stateCls);
       if (cancel) cancel.hidden = !(task && (task.status === 'queued' || task.status === 'running'));
     });
   }
@@ -166,7 +216,8 @@
       baseUrl: modal.querySelector('#translator-base-url').value.trim(),
       apiKey: modal.querySelector('#translator-api-key').value.trim(),
       model: modal.querySelector('#translator-model').value.trim(),
-      vision: modal.querySelector('#translator-vision').checked
+      vision: modal.querySelector('#translator-vision').checked,
+      translationMode: modal.querySelector('#translator-mode').value
     };
   }
 
@@ -220,16 +271,20 @@
     const button = modal.querySelector('[data-translator-test-model]');
     button.disabled = true;
     button.textContent = '测试中…';
-    setModelStatus('正在测试模型…');
+    const mode = resolveMode(current);
+    setModelStatus(`正在测试模型（${mode === 'mt-text' ? '专用翻译模式' : '结构化 HTML 模式'}）…`);
     try {
       const endpoint = apiRoot(current.baseUrl) + '/chat/completions';
+      const testPrompt = mode === 'mt-text'
+        ? '将以下英文翻译为简体中文，只输出译文：\nOn-resistance is 5 Ω typ at VCC = 3.3 V.'
+        : 'Reply with OK only.';
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${current.apiKey}` },
         body: JSON.stringify({
           model: current.model,
           temperature: 0,
-          messages: [{ role: 'user', content: 'Reply with OK only.' }]
+          messages: [{ role: 'user', content: testPrompt }]
         }),
         cache: 'no-store',
         signal: AbortSignal.timeout(60000)
@@ -238,7 +293,7 @@
       const data = await res.json();
       const reply = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
       if (!reply) throw new Error('接口未返回消息内容');
-      setModelStatus(`测试成功：${String(reply).trim().slice(0, 80)}`, 'success');
+      setModelStatus(`测试成功（${mode === 'mt-text' ? 'MT 模式' : 'HTML 模式'}）：${String(reply).trim().slice(0, 80)}`, 'success');
       toast('模型测试成功', 'success');
     } catch (e) {
       setModelStatus('测试失败：' + e.message, 'error');
@@ -292,6 +347,18 @@
     if (list) list.hidden = true;
   }
 
+  function applyPreset(name) {
+    const preset = PRESETS[name];
+    if (!preset || !modal) return;
+    modal.querySelector('#translator-base-url').value = preset.baseUrl;
+    modal.querySelector('#translator-model').value = preset.model;
+    modal.querySelector('#translator-mode').value = preset.translationMode;
+    modelOptions = [...preset.models];
+    renderModelList('');
+    hideModelList();
+    setModelStatus(`已应用预设：${name === 'hunyuan' ? '腾讯混元' : 'OpenAI'}，请填写 API Key 后点击测试模型`, 'success');
+  }
+
   function ensureModal() {
     if (modal) return modal;
     modal = document.createElement('div');
@@ -305,9 +372,14 @@
           <button type="button" data-translator-close aria-label="关闭">×</button>
         </header>
         <div class="translator-body">
-          <p class="translator-help">填写任意 OpenAI 兼容的大模型接口。配置只保存在当前浏览器，点击「中英对照」后会创建后台翻译任务。</p>
+          <p class="translator-help">支持腾讯混元翻译模型（<code>hunyuan-translation</code> / <code>HY-MT</code> 等）及任意 OpenAI 兼容接口。配置只保存在当前浏览器。</p>
+          <div class="translator-presets">
+            <span>快速预设：</span>
+            <button type="button" data-translator-preset="hunyuan">腾讯混元（推荐）</button>
+            <button type="button" data-translator-preset="openai">OpenAI 兼容</button>
+          </div>
           <label class="translator-field">API Base URL
-            <input id="translator-base-url" type="url" placeholder="https://api.openai.com/v1" autocomplete="off">
+            <input id="translator-base-url" type="url" placeholder="https://api.hunyuan.cloud.tencent.com/v1" autocomplete="off">
           </label>
           <label class="translator-field">API Key
             <input id="translator-api-key" type="password" placeholder="sk-..." autocomplete="off">
@@ -316,7 +388,7 @@
             <span>模型</span>
             <div class="translator-model-row">
               <div class="translator-model-input">
-                <input id="translator-model" type="text" placeholder="gpt-4o-mini / deepseek-chat / ..." autocomplete="off">
+                <input id="translator-model" type="text" placeholder="hunyuan-translation / hunyuan-turbos-latest / gpt-4o-mini" autocomplete="off">
                 <button type="button" data-translator-toggle-models aria-label="展开模型列表">▾</button>
               </div>
               <button type="button" data-translator-fetch-models>获取模型</button>
@@ -325,8 +397,15 @@
             <div id="translator-model-list" class="translator-model-list" hidden></div>
             <div id="translator-model-status" class="translator-model-status"></div>
           </div>
-          <label class="translator-check"><input id="translator-vision" type="checkbox"> 发送页面图像（仅视觉模型）</label>
-          <p class="translator-help">API Key 不会上传到本站服务器。若接口不允许浏览器跨域，请使用支持 CORS 的服务。</p>
+          <label class="translator-field">翻译模式
+            <select id="translator-mode">
+              <option value="auto">自动识别（混元翻译/HY-MT 用纯文本模式，其余用结构化 HTML）</option>
+              <option value="html">结构化 HTML 模式（适合通用/指令大模型，保留真实表格）</option>
+              <option value="mt-text">专用翻译模型模式（无 system 提示，适配 hunyuan-translation / HY-MT）</option>
+            </select>
+          </label>
+          <label class="translator-check"><input id="translator-vision" type="checkbox"> 发送页面图像（仅视觉模型，纯文本 MT 模式自动忽略）</label>
+          <p class="translator-help">API Key 不会上传到本站服务器。PDF 通过 Cloudflare Worker 代理拉取官网原文后送入你配置的模型；若接口不允许浏览器跨域，请使用支持 CORS 的代理或中转服务。</p>
         </div>
         <footer>
           <button type="button" class="translator-primary" data-translator-save>保存设置</button>
@@ -336,16 +415,13 @@
     document.body.appendChild(modal);
     modal.addEventListener('click', e => {
       if (e.target.closest('[data-translator-close]')) closeSettings();
+      const presetBtn = e.target.closest('[data-translator-preset]');
+      if (presetBtn) applyPreset(presetBtn.dataset.translatorPreset);
       if (e.target.closest('[data-translator-toggle-models]')) toggleModelList();
       if (e.target.closest('[data-translator-fetch-models]')) fetchModels();
       if (e.target.closest('[data-translator-test-model]')) testModel();
       if (e.target.closest('[data-translator-save]')) {
-        const settings = saveSettings({
-          baseUrl: modal.querySelector('#translator-base-url').value,
-          apiKey: modal.querySelector('#translator-api-key').value,
-          model: modal.querySelector('#translator-model').value,
-          vision: modal.querySelector('#translator-vision').checked
-        });
+        const settings = saveSettings(formSettings());
         if (!settings.baseUrl || !settings.apiKey || !settings.model) {
           toast('请完整填写 Base URL、API Key 和模型', 'error');
           return;
@@ -366,6 +442,7 @@
     m.querySelector('#translator-base-url').value = settings.baseUrl;
     m.querySelector('#translator-api-key').value = settings.apiKey;
     m.querySelector('#translator-model').value = settings.model;
+    m.querySelector('#translator-mode').value = settings.translationMode || 'auto';
     m.querySelector('#translator-vision').checked = settings.vision;
     setModelStatus('');
     hideModelList();
@@ -387,16 +464,17 @@
     const start = e.target.closest('[data-bilingual-start]');
     if (!start) return;
     e.preventDefault();
-    if (!isConfigured() && !BUNDLED_DOCS.has(start.dataset.bilingualStart)) {
+    const id = start.dataset.bilingualStart;
+    if (!isConfigured() && !BUNDLED_DOCS.has(id)) {
       toast('请先配置翻译模型 API', 'error');
       openSettings();
       return;
     }
-    const id = start.dataset.bilingualStart;
     const task = createTask(id);
     if (!task) return;
     if (task.status === 'completed') {
-      toast('翻译已完成', 'success', { href: start.href, label: '打开阅读' });
+      const reader = window.open(start.href, '_blank');
+      if (!reader) toast('翻译已完成', 'success', { href: start.href, label: '打开阅读' });
       return;
     }
     const existing = taskWindows.get(id);
@@ -446,6 +524,8 @@
     getSettings,
     saveSettings,
     isConfigured,
+    isMtModel,
+    resolveMode,
     openSettings,
     closeSettings,
     toast,

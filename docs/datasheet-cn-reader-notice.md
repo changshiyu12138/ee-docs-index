@@ -7,7 +7,14 @@
 - 许可：MIT License
 - 版权：Copyright (c) 2026 datasheet-cn-reader contributors
 
-参考内容主要包括逐页中文 HTML 阅读、真实表格保留、技术参数保护、待人工确认标记与失败即停止的 QA 理念。本站使用独立实现，并未直接打包该项目的 Python CLI 或 MCP Server。
+本项目的中英对照阅读、混元/通用 AI 网页翻译与离线 HTML 导入导出功能提取并固化了 `datasheet-cn-reader` 的以下有效内容（保留 MIT 许可声明）：
+
+- 规则与术语表：[docs/datasheet-cn-reader/references/](datasheet-cn-reader/references/)（`translation-rules.md`、`technical-terms.md`、`qa-contract.md`、`universal-prompt.md`）
+- 离线自包含 HTML 模板：[assets/datasheet-cn-reader-template.html](../assets/datasheet-cn-reader-template.html)
+- 浏览器与 Node 共用的核心引擎：[assets/datasheet-cn-core.js](../assets/datasheet-cn-core.js)（Prompt 构建、混元 MT 纯文本模式还原、SHA-256 校验、受保护 token 提取、页面分类、fail-closed QA 校验、HTML 导入与导出）
+- 校验测试脚本：[tools/validate-reader-core.mjs](../tools/validate-reader-core.mjs)
+
+本站使用独立 JS 实现，并未直接打包该项目的 Python CLI 或 MCP Server。
 
 ## MIT License
 

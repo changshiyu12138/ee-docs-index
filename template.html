@@ -147,9 +147,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   body{background:#fff}
 }
 </style>
-<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/theme.css?v=theme-2">
 <link rel="stylesheet" href="assets/achievements.css?v=achv-2">
-<link rel="stylesheet" href="assets/translator-settings.css?v=translator-6">
+<link rel="stylesheet" href="assets/translator-settings.css?v=translator-7">
 </head>
 <body>
 
@@ -219,7 +219,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/theme.js"></script>
 <script src="assets/achievements.js?v=achv-2"></script>
-<script src="assets/translator-settings.js?v=translator-6"></script>
+<script src="assets/translator-settings.js?v=translator-7"></script>
 <script src="assets/sync-config.js?v=oauth-2"></script>
 <script src="assets/sync.js?v=oauth-2"></script>
 <script src="assets/sync-pat.js?v=oauth-2"></script>
@@ -434,7 +434,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <div class="tags">${(d.topics||[]).map(t=>`<span class="tg">${esc(t)}</span>`).join('')}</div>
         <div class="foot">
           <a href="${esc(d.url)}" target="_blank" rel="noopener">${d.gated?'登录后下载 ↗':'打开原文 ↗'}</a>
-          ${d.bilingualUrl?`<a class="bilingual-link" href="${esc(d.bilingualUrl)}" data-bilingual-start="${esc(d.id)}">中英对照</a>`:''}
+          ${d.translatedHtmlUrl
+            ? `<a class="card-translate-btn is-done" href="${esc(d.translatedHtmlUrl)}" target="_blank" rel="noopener" title="打开预置的 datasheet-cn-reader 中文网页阅读版">查看译文 ↗</a>`
+            : d.bilingualUrl
+              ? `<span class="card-translate-wrap" data-bilingual-control="${esc(d.id)}" data-bundled="${d.bundledBilingual?'true':'false'}" data-compact="true"><a class="card-translate-btn" data-bilingual-main data-bilingual-start="${esc(d.id)}" href="${esc(d.bilingualUrl)}" title="${d.bundledBilingual?'打开内置 AI 中文对照阅读版':'使用已配置模型后台翻译此 PDF 并生成中英对照'}">翻译</a><button type="button" class="card-translate-cancel" data-bilingual-cancel="${esc(d.id)}" hidden title="取消翻译" aria-label="取消翻译">×</button></span>`
+              : `<a class="card-translate-btn is-muted" href="reader.html?id=${encodeURIComponent(d.id)}&local=1" target="_blank" rel="noopener" title="${d.gated?'该 PDF 需登录厂商账号下载，点击可导入本地 PDF 或 HTML 翻译':'当前链接为官网网页而非 PDF 直链，点击可导入本地 PDF 或 datasheet-cn-reader HTML'}">本地翻译</a>`}
           ${d.gated&&d.gateNote?`<span style="color:var(--ink-3);font-size:11.5px">${esc(d.gateNote)}</span>`:''}
           <span class="sp"></span>
           <label class="done"><input type="checkbox" data-u="${esc(d.url)}" ${isRead?'checked':''}> 已读</label>
@@ -445,6 +449,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     document.getElementById('empty').hidden = rows.length>0;
     document.getElementById('count').textContent =
       rows.length===DOCS.length ? `全部 ${DOCS.length} 篇` : `筛出 ${rows.length} / ${DOCS.length} 篇`;
+    if (window.EEIdxTranslator && window.EEIdxTranslator.syncBilingualControls) {
+      window.EEIdxTranslator.syncBilingualControls();
+    }
     updateProgress();
   }
   listEl.addEventListener('change', e=>{

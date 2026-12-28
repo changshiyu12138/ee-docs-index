@@ -3,8 +3,9 @@ import { BILINGUAL_DOCS } from './bilingual-config.js';
 const MAX_TRANSLATE_CHARS = 12000;
 const MAX_PDF_BYTES = 20 * 1024 * 1024;
 const ALLOWED_PDF_HOSTS = [
-  'ti.com', 'analog.com', 'st.com', 'nxp.com', 'renesas.com', 'microchip.com',
-  'infineon.com', 'onsemi.com', 'wolfspeed.com', 'rohm.com', 'monolithicpower.com', 'nexperia.com'
+  'ti.com', 'ti.com.cn', 'analog.com', 'st.com', 'nxp.com', 'renesas.com', 'microchip.com',
+  'infineon.com', 'onsemi.com', 'wolfspeed.com', 'rohm.com', 'monolithicpower.com',
+  'nexperia.com', 'cirrus.com', 'vishay.com', 'te.com', 'molex.com'
 ];
 
 function safePdfUrl(value) {
@@ -144,10 +145,12 @@ async function handlePdf(request, env, url) {
   if (!upstreamUrl) return json({ message: 'Document is not enabled for bilingual reading' }, 404, env);
 
   try {
+    const upstreamOrigin = new URL(upstreamUrl).origin + '/';
     const upstream = await fetch(upstreamUrl, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
-        Accept: 'application/pdf,*/*'
+        Accept: 'application/pdf,*/*',
+        Referer: upstreamOrigin
       },
       redirect: 'follow',
       signal: AbortSignal.timeout(30000),
@@ -156,8 +159,8 @@ async function handlePdf(request, env, url) {
     if (!upstream.ok) return json({ message: 'PDF source returned HTTP ' + upstream.status }, upstream.status, env);
     const buffer = await upstream.arrayBuffer();
     if (buffer.byteLength > MAX_PDF_BYTES) return json({ message: 'PDF is too large for the MVP reader' }, 413, env);
-    const head = new TextDecoder('latin1').decode(buffer.slice(0, 5));
-    if (head !== '%PDF-') return json({ message: 'PDF source did not return a valid PDF' }, 502, env);
+    const head = new TextDecoder('latin1').decode(buffer.slice(0, 1024));
+    if (!head.includes('%PDF-')) return json({ message: 'PDF source did not return a valid PDF' }, 502, env);
     return new Response(buffer, {
       status: 200,
       headers: {

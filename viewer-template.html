@@ -117,7 +117,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/theme.js"></script>
 <script src="assets/achievements.js?v=achv-2"></script>
-<script src="assets/translator-settings.js?v=translator-6"></script>
+<script src="assets/translator-settings.js?v=translator-7"></script>
 <script src="assets/sync-config.js?v=oauth-2"></script>
 <script src="assets/sync.js?v=oauth-2"></script>
 <script src="assets/sync-pat.js?v=oauth-2"></script>
@@ -195,6 +195,7 @@ ul.how li::before{content:"→";position:absolute;left:0;color:var(--ink-3)}
         + '<a class="btn" href="' + esc(doc.url) + '" target="_blank" rel="noopener">'
         + (doc.gated ? '登录后下载英文原版 ↗' : '打开英文原版 PDF ↗') + '</a>'
         + (doc.translationUrl ? '<a class="btn" style="background:#0b6b62" href="' + esc(doc.translationUrl) + '" target="_blank" rel="noopener">打开中文译版 PDF ↗</a>' : '')
+        + (doc.translatedHtmlUrl ? '<a class="btn" style="background:#1754b8" href="' + esc(doc.translatedHtmlUrl) + '" target="_blank" rel="noopener">打开中文 HTML 阅读版 ↗</a>' : '')
         + (doc.bilingualUrl ? '<a class="btn" style="background:#0b6b62" href="' + esc(doc.bilingualUrl) + '" data-bilingual-start="' + esc(doc.id) + '">中英对照阅读 ↗</a>' : '')
         + (doc.previewUrl ? '<a class="btn" style="background:#4a4f5a" href="' + esc(doc.previewUrl) + '" target="_blank" rel="noopener">打开预览 PDF ↗</a>' : '')
         + '<label class="done"><input type="checkbox" id="rd" ' + (isRead?'checked':'') + '> 标记为已读</label>'

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="source-sha256" content="{{SOURCE_SHA256}}">
+<meta name="source-pages" content="{{PAGE_COUNT}}">
+<title>{{TITLE}}</title>
+<style>
+:root{--ink:#172033;--muted:#5e6878;--line:#c7d0de;--soft:#f4f7fb;--brand:#1754b8;--warn:#fff0d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#eef2f7;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif;line-height:1.6}
+.top{background:linear-gradient(135deg,#0d2d66,#1754b8);color:#fff;padding:30px max(20px,calc((100vw - 1480px)/2))}
+.top h1{margin:0 0 8px;font-size:clamp(26px,3vw,40px)}.top p{margin:5px 0}.hash{font-family:Consolas,monospace;overflow-wrap:anywhere;font-size:12px;opacity:.82}
+.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);padding:9px max(20px,calc((100vw - 1480px)/2));display:flex;gap:7px;flex-wrap:wrap}
+.nav a{color:var(--brand);text-decoration:none;border:1px solid #b9c9e7;border-radius:7px;min-width:31px;padding:3px 8px;text-align:center}
+main{max-width:1480px;margin:24px auto;padding:0 18px 60px}.page-card{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 28px;overflow:hidden;box-shadow:0 4px 18px #1f325112;scroll-margin-top:60px}
+.page-title{display:flex;gap:13px;align-items:center;padding:13px 18px;background:var(--soft);border-bottom:1px solid var(--line)}.page-title span{background:var(--brand);color:#fff;border-radius:6px;padding:3px 9px;font-size:13px}.page-title h2{margin:0;font-size:20px}
+.page-grid{display:grid;grid-template-columns:minmax(380px,43%) 1fr;align-items:start}.source-wrap{margin:0;padding:18px;background:#f8fafc;border-right:1px solid var(--line);position:sticky;top:55px}.source-page{display:block;width:100%;height:auto;background:#fff;box-shadow:0 2px 10px #0002}
+figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}.translation{padding:20px 24px 30px;min-width:0}
+h3{color:#173e7a;border-left:4px solid var(--brand);padding-left:9px;margin:20px 0 9px;font-size:19px}h3:first-child{margin-top:0}h4{margin:14px 0 6px}p{margin:8px 0}ul{margin:7px 0 12px;padding-left:23px}
+.split,.term-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.note,.warning,.condition{padding:10px 13px;border-radius:7px;margin:12px 0}.note,.condition{background:#e9f1ff;border-left:4px solid var(--brand)}.warning{background:var(--warn);border-left:4px solid #d78100}.small{font-size:13px;color:var(--muted)}
+.table-scroll{overflow-x:auto;margin:10px 0 16px}table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}th,td{border:1px solid #8f99a8;padding:6px 7px;vertical-align:middle}th{background:#e9eef6;text-align:center;white-space:nowrap}.compact td,.compact th{text-align:center}.spec{min-width:920px;font-size:12.5px}.spec td:nth-last-child(-n+5){text-align:center;white-space:nowrap}.over{text-decoration:overline}
+.footer{text-align:center;color:var(--muted);padding:0 18px 40px}
+@media(max-width:980px){.page-grid{grid-template-columns:1fr}.source-wrap{position:static;border-right:0;border-bottom:1px solid var(--line)}.source-page{max-height:75vh;object-fit:contain}}
+@media(max-width:640px){.split,.term-grid{grid-template-columns:1fr}.translation{padding:16px 14px 24px}}
+@media print{.nav{display:none}body{background:#fff}.page-card{break-after:page;border:0;box-shadow:none}.source-wrap{position:static}}
+</style>
+</head>
+<body>
+<header class="top"><h1>{{TITLE}}</h1><p>左侧为上传 PDF 的逐页原图，右侧为中文结构化内容。参数、型号、引脚、符号、数值、单位和测试条件以源 PDF 为准。</p><p class="hash">源文件：{{SOURCE_FILENAME}} · SHA-256：{{SOURCE_SHA256}}</p></header>
+<nav class="nav" aria-label="页码跳转">{{NAV}}</nav>
+<main>{{PAGES}}</main>
+<footer class="footer">共 {{PAGE_COUNT}} 页 · 离线自包含阅读版</footer>
+</body>
+</html>

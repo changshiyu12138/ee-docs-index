@@ -7,9 +7,9 @@
 <script>
 (function(){try{var t=localStorage.getItem('eeidx.theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
 </script>
-<link rel="stylesheet" href="assets/theme.css">
-<link rel="stylesheet" href="assets/translator-settings.css?v=translator-6">
-<link rel="stylesheet" href="assets/reader.css?v=reader-ai-3">
+<link rel="stylesheet" href="assets/theme.css?v=theme-2">
+<link rel="stylesheet" href="assets/translator-settings.css?v=translator-7">
+<link rel="stylesheet" href="assets/reader.css?v=reader-ai-4">
 </head>
 <body>
 <header class="reader-hero">
@@ -24,8 +24,11 @@
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
       </button>
+      <button class="reader-tool-btn" type="button" id="import-pdf-btn" title="上传本地 PDF 进行翻译">选择本地 PDF</button>
+      <button class="reader-tool-btn" type="button" id="import-html-btn" title="导入 datasheet-cn-reader 生成的自包含 HTML">导入 HTML</button>
+      <button class="reader-tool-btn" type="button" id="export-html-btn" hidden title="导出兼容 datasheet-cn-reader 的离线自包含 HTML">导出 HTML</button>
       <button class="translator-settings-button" type="button" data-translator-settings>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1.6 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
         <span>翻译设置</span>
       </button>
       <a class="reader-original" id="original-link" href="#" target="_blank" rel="noopener">英文原版 ↗</a>
@@ -33,20 +36,36 @@
   </div>
   <div class="reader-taskbar">
     <span id="task-status">准备翻译任务…</span>
+    <span id="mode-badge" class="reader-mode-badge" hidden></span>
     <div class="reader-task-progress"><i id="task-progress"></i></div>
     <span id="task-count">0 / 0</span>
+    <button type="button" id="qa-report-btn" class="reader-qa-btn" hidden>QA 报告</button>
     <button type="button" id="retry-failed" hidden>重试失败页</button>
+    <button type="button" id="cancel-task-btn" hidden>取消</button>
   </div>
 </header>
+
+<input type="file" id="import-pdf-input" accept="application/pdf,.pdf" hidden>
+<input type="file" id="import-html-input" accept=".html,.htm,text/html" hidden>
 
 <nav class="reader-page-nav" id="page-nav" aria-label="页码跳转"></nav>
 <main class="reader-pages" id="reader-pages"></main>
 <div class="reader-message" id="reader-message" hidden></div>
 
+<div class="qa-modal" id="qa-modal" hidden>
+  <div class="qa-dialog" role="dialog" aria-modal="true" aria-labelledby="qa-dialog-title">
+    <header>
+      <div><span class="translator-eyebrow">datasheet-cn-reader QA</span><h2 id="qa-dialog-title">翻译质量核验报告</h2></div>
+      <button type="button" id="qa-close-btn" aria-label="关闭">×</button>
+    </header>
+    <div class="qa-body" id="qa-body"></div>
+  </div>
+</div>
+
 <script id="doc-data" type="application/json">__DATA__</script>
 <script src="assets/sync-config.js"></script>
 <script src="assets/theme.js"></script>
-<script src="assets/translator-settings.js?v=translator-6"></script>
-<script type="module" src="assets/reader.js?v=reader-ai-3"></script>
+<script src="assets/translator-settings.js?v=translator-7"></script>
+<script type="module" src="assets/reader.js?v=reader-ai-4"></script>
 </body>
 </html>

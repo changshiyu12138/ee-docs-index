@@ -135,7 +135,12 @@ for (const f of files) {
       fs.existsSync(path.join(DIR, 'assets', 'translations', name))
     );
     const translationUrl = translationName ? `assets/translations/${translationName}` : '';
-    if (translationUrl) translationCount++;
+    const translatedHtmlNames = d.id ? [`${d.id}.html`, `${d.id}_中文网页阅读版.html`, `${d.id}_reader.html`] : [];
+    const translatedHtmlName = translatedHtmlNames.find(name =>
+      fs.existsSync(path.join(DIR, 'assets', 'translations', name))
+    );
+    const translatedHtmlUrl = translatedHtmlName ? `assets/translations/${translatedHtmlName}` : '';
+    if (translationUrl || translatedHtmlUrl) translationCount++;
     const bilingualPdf = d.id ? (BILINGUAL_DOCS[d.id] || pdfSource(d)) : '';
     docs.push({
       vendor: raw.vendor,
@@ -151,6 +156,7 @@ for (const f of files) {
       gateNote: d.gateNote || '',
       previewUrl: d.previewUrl || '',
       translationUrl,
+      translatedHtmlUrl,
       ...(bilingualPdf ? { bilingualUrl: `reader.html?id=${encodeURIComponent(d.id)}`, bundledBilingual: !!BILINGUAL_DOCS[d.id] } : {}),
       digestDepth: d.digestDepth || '',
       pick: null
@@ -207,7 +213,7 @@ const viewerJson = JSON.stringify(viewerPayload).replace(/<\//g, '<\\/');
 const viewerHtml = viewerTpl.replace('__DATA__', () => viewerJson);
 fs.writeFileSync(path.join(DIR, 'viewer.html'), viewerHtml, 'utf8');
 
-const readerDocs = docs.filter(d => d.bilingualUrl).map(({ digest, ...rest }) => rest);
+const readerDocs = docs.filter(d => d.id).map(({ digest, ...rest }) => rest);
 const readerPayload = { builtAt, vendors, docs: readerDocs };
 const readerTpl = fs.readFileSync(path.join(DIR, 'reader-template.html'), 'utf8');
 const readerJson = JSON.stringify(readerPayload).replace(/<\//g, '<\\/');

@@ -127,37 +127,31 @@
 - SLYT740（7 页）
 - MT-092（9 页）
 
-这 5 篇已内置 AI 翻译版，阅读器会优先加载内置译文；其余约 633 篇可访问 PDF 的文章支持按需后台翻译。文章详情页右下角有悬浮「中英对照」按钮，翻译中会显示「取消翻译」。
+这 5 篇已内置 AI 翻译版，阅读器会优先加载内置译文；其余 **708 篇** 可访问直链 PDF 的文章（共 **713 篇**）支持通过 Cloudflare Worker 代理拉取官网原 PDF 后后台翻译，其余 **745 篇** 网页或需登录条目也在主页卡片提供 **「本地翻译」** 按钮（可上传本地 PDF 或直接导入 `datasheet-cn-reader` 生成的离线 HTML）。
 
 ### 使用流程
 
 1. 点击主页右上角 **「翻译设置」**
-2. 填写 OpenAI 兼容的 Base URL 和 API Key，并可点击 **「获取模型」** 拉取可用模型列表
-3. 选择或输入模型后，点击 **「测试模型」** 验证接口是否可用
-4. 回到文章卡片，点击 **「中英对照」**
-5. 当前页右上角提示 **「翻译任务已启动，正在后台处理」**，翻译在后台标签页进行
-6. 完成后原页面右上角出现 **「翻译完成」** 提醒，点击 **「打开阅读」** 即可查看
+2. 可一键点击 **「腾讯混元（推荐）」** 预设（自动填入 `https://api.hunyuan.cloud.tencent.com/v1` 和 `hunyuan-translation`），或填写任意 OpenAI 兼容的 Base URL、API Key 与模型
+3. **翻译模式** 默认为「自动识别」：检测到 `hunyuan-translation` / `HY-MT` 等专用翻译模型时自动切换为纯文本 MT 模式（不发送 `system` role，按段分块翻译后还原表格、标题、列表与注意框）；通用/指令模型则使用结构化 JSON HTML 模式
+4. 点击 **「测试模型」** 验证接口可用后保存
+5. 回到任意文章卡片，点击 **「翻译」** 按钮即可启动后台翻译，卡片上会实时同步 `翻译中 x/y`、`查看译文`、`重试翻译` 和取消按钮
+6. 在阅读页可点击 **「QA 报告」** 查看 fail-closed 质量核验结果，点击 **「导出 HTML」** 下载兼容 `datasheet-cn-reader` 规范的单文件离线 HTML，或点击 **「导入 HTML」** 直接打开 `datasheet-cn-reader` 生成的 HTML
 
-### 阅读器布局
+### 预置 `datasheet-cn-reader` HTML
 
-- 采用逐页卡片布局：左侧原始 PDF 页面，右侧结构化中文 HTML
-- 顶部显示任务状态、进度条和页码导航
-- 已翻译页面可直接阅读，未完成页面显示等待状态
-- 任务进度保存在本地，关闭页面后重新打开可继续
-- 失败页面会标记，并可点击「重试失败页」
+将 `datasheet-cn-reader` 生成的自包含 HTML 放在 `assets/translations/<文档id>.html`（也支持 `<文档id>_中文网页阅读版.html` 或 `<文档id>_reader.html`），重新运行 `node build.mjs` 后，主页卡片和详情页会自动识别并提供 **「查看译文 ↗」** 直达链接。
 
-### 翻译规则
+### 固化的 `datasheet-cn-reader` 规则与引擎
 
-- 仅使用用户配置的大模型，不使用免费 Google 翻译
-- 逐页生成 `{title, html}` 结构化中文内容
-- 保留真实 HTML 表格、标题、列表、参数符号与 MIN/TYP/MAX 顺序
-- 可选发送页面图像给视觉模型，帮助恢复表格布局
-- 生成结果经过 HTML 白名单清洗，移除脚本、事件句柄与外部危险资源
-- 生成结果按文档、页码、模型和源文本哈希缓存
+已从 [datasheet-cn-reader](https://github.com/yitengchun833-gif/datasheet-cn-reader) 提取并固化以下有效内容（保留 MIT 许可声明，见 [第三方说明](docs/datasheet-cn-reader-notice.md)）：
 
-设计参考了 [datasheet-cn-reader](https://github.com/yitengchun833-gif/datasheet-cn-reader) 的逐页中文 HTML 与 fail-closed QA 理念，并保留其 MIT 许可声明，见 [第三方说明](docs/datasheet-cn-reader-notice.md)。
+- 规则、术语表与 QA 契约：`docs/datasheet-cn-reader/references/`
+- 离线自包含 HTML 模板：`assets/datasheet-cn-reader-template.html`
+- 核心引擎：`assets/datasheet-cn-core.js`（浏览器与 Node 共用：规则 Prompt、16 组专业术语表、混元 MT 适配、受保护型号/数值/单位/MIN-TYP-MAX 顺序校验、HTML 白名单清洗、离线 HTML 导入/导出）
+- 测试校验：`node tools/validate-reader-core.mjs`
 
-PDF 由 Cloudflare Worker 的白名单代理读取，仅允许首批 5 篇，避免形成开放代理。
+PDF 由 Cloudflare Worker 按白名单代理读取，覆盖全部 17 个已收录厂商 PDF 域名（`ti.com`、`ti.com.cn`、`analog.com`、`st.com`、`nxp.com`、`renesas.com`、`microchip.com`、`infineon.com`、`onsemi.com`、`wolfspeed.com`、`rohm.com`、`monolithicpower.com`、`nexperia.com`、`cirrus.com`、`vishay.com`、`te.com`、`molex.com`），避免形成开放代理。
 
 ## GitHub 已读与成就同步
 
