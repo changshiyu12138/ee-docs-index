@@ -43,7 +43,6 @@ a{color:inherit}
 header.top{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfaf7,#f6f5f2)}
 header.top .wrap{padding-top:38px;padding-bottom:0}
 h1{margin:0 0 6px;font-size:27px;letter-spacing:-.02em;font-weight:650}
-h1 .tag{font-size:12px;font-weight:500;vertical-align:super;color:var(--ink-3);letter-spacing:.06em;margin-left:8px}
 .sub{margin:0;color:var(--ink-2);font-size:14px;max-width:820px}
 .hbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;font-size:13px;color:var(--ink-3)}
 .hbar b{color:var(--ink);font-weight:600}
@@ -170,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       </button>
       <span id="sync-widget"></span>
     </div>
-    <h1>硬件设计文档索引<span class="tag" id="vendor-tag"></span></h1>
+    <h1>硬件设计文档索引</h1>
     <p class="sub">从 <span id="s-vendors">多家</span> 官网里筛出来的设计指南、应用手册与工程方法论文献。剔掉了 datasheet、产品页和营销材料，只留"读完能改变你画板子方式"的那一类。</p>
     <div class="hbar">
       <span><b id="s-docs">0</b> 篇文档</span>
@@ -231,7 +230,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   const VENDORS = DATA.vendors;
   const vendorLabel = VENDORS.map(v => v.vendor).join(' · ');
   document.title = `硬件设计文档索引 · ${vendorLabel}`;
-  document.getElementById('vendor-tag').textContent = vendorLabel;
   document.getElementById('s-vendors').textContent = `${VENDORS.length} 家`;
   const LEVELS = [['入门','l1'],['进阶','l2'],['深水区','l3']];
   const KEY = 'eeidx.read.v1';
@@ -379,19 +377,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     document.querySelectorAll('#f-type .chip').forEach(b=> b.classList.toggle('on', st.ty.has(b.dataset.ty)));
   }
   buildFilters();
+  function toggleSingle(set, val){
+    if(set.has(val)) set.clear();
+    else { set.clear(); set.add(val); }
+  }
   document.getElementById('f-vendor').addEventListener('click', e=>{
     const b = e.target.closest('[data-v]'); if(!b) return;
-    st.v.has(b.dataset.v) ? st.v.delete(b.dataset.v) : st.v.add(b.dataset.v);
+    toggleSingle(st.v, b.dataset.v);
     syncChips(); render();
   });
   document.getElementById('f-topic').addEventListener('click', e=>{
     const b = e.target.closest('[data-t]'); if(!b) return;
-    st.t.has(b.dataset.t) ? st.t.delete(b.dataset.t) : st.t.add(b.dataset.t);
+    toggleSingle(st.t, b.dataset.t);
     syncChips(); render();
   });
   document.getElementById('f-type').addEventListener('click', e=>{
     const b = e.target.closest('[data-ty]'); if(!b) return;
-    st.ty.has(b.dataset.ty) ? st.ty.delete(b.dataset.ty) : st.ty.add(b.dataset.ty);
+    toggleSingle(st.ty, b.dataset.ty);
     syncChips(); render();
   });
 
