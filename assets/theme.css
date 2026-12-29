@@ -103,31 +103,27 @@ html[data-theme="dark"] .card-translate-btn.is-done:hover{background:#28513b;col
 html[data-theme="dark"] .card-translate-btn.is-failed{border-color:#7d2e33;background:#2d1619;color:#ff9494!important}
 html[data-theme="dark"] .card-translate-btn.is-muted{border-color:var(--line);background:var(--soft);color:var(--ink-2)!important}
 
-/* Download PDF button on homepage article cards (icon-only, synced with .card-translate-btn) */
+/* Download PDF button on homepage article cards (bare icon, no pill) */
 .card-download-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  height:24px;min-width:34px;padding:0 10px;border-radius:999px;
-  border:1px solid #0b6b62;background:#eef6f4;color:#0b6b62;
-  font:inherit;font-size:11.5px;font-weight:650;line-height:1;
-  white-space:nowrap;cursor:pointer;
-  transition:background .15s,border-color .15s,color .15s;
+  width:24px;height:24px;padding:0;border:0;border-radius:6px;
+  background:transparent;color:var(--ink-3);
+  cursor:pointer;line-height:1;
+  transition:color .15s,background .15s;
 }
 .card-download-btn svg{width:13px;height:13px;display:block;flex:0 0 auto}
 .card-download-btn .dl-spin{animation:dl-spin .9s linear infinite}
 @keyframes dl-spin{to{transform:rotate(360deg)}}
-.card-download-btn:hover{background:#0b6b62;border-color:#0b6b62;color:#fff}
+.card-download-btn:hover{color:var(--vc,var(--ink));background:var(--soft)}
 .card-download-btn:focus-visible{outline:2px solid var(--line-strong);outline-offset:2px}
-.card-download-btn:disabled{cursor:wait;opacity:.9}
-.card-download-btn.is-downloading{border-color:#a87922;background:#fdf6e7;color:#8a5a00}
-.card-download-btn.is-done{border-color:#1a6b3c;background:#eef6f1;color:#1a6b3c}
-.card-download-btn.is-done:hover{background:#1a6b3c;border-color:#1a6b3c;color:#fff}
-.card-download-btn.is-failed{border-color:#b3121b;background:#fdf1f2;color:#b3121b}
-html[data-theme="dark"] .card-download-btn{border-color:#3ea89c;background:#132a27;color:#7de0d4}
-html[data-theme="dark"] .card-download-btn:hover{background:#2d8c82;border-color:#3ea89c;color:#fff}
-html[data-theme="dark"] .card-download-btn.is-downloading{border-color:#b5862e;background:#2a2315;color:#f0c674}
-html[data-theme="dark"] .card-download-btn.is-done{border-color:#28513b;background:#16281f;color:#7bd3a0}
-html[data-theme="dark"] .card-download-btn.is-done:hover{background:#28513b;border-color:#28513b;color:#fff}
-html[data-theme="dark"] .card-download-btn.is-failed{border-color:#7d2e33;background:#2d1619;color:#ff9494}
+.card-download-btn:disabled{cursor:wait}
+.card-download-btn.is-downloading{color:#8a5a00;background:transparent}
+.card-download-btn.is-done{color:#1a6b3c;background:transparent}
+.card-download-btn.is-failed{color:#b3121b;background:transparent}
+html[data-theme="dark"] .card-download-btn:hover{color:var(--ink);background:var(--soft)}
+html[data-theme="dark"] .card-download-btn.is-downloading{color:#f0c674}
+html[data-theme="dark"] .card-download-btn.is-done{color:#7bd3a0}
+html[data-theme="dark"] .card-download-btn.is-failed{color:#ff9494}
 
 /* Dark-mode replacements for the few literal light surfaces in page CSS. */
 html[data-theme="dark"] header.top{background:linear-gradient(180deg,#181b21,var(--bg))}
