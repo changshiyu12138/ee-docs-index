@@ -103,6 +103,26 @@ html[data-theme="dark"] .card-translate-btn.is-done:hover{background:#28513b;col
 html[data-theme="dark"] .card-translate-btn.is-failed{border-color:#7d2e33;background:#2d1619;color:#ff9494!important}
 html[data-theme="dark"] .card-translate-btn.is-muted{border-color:var(--line);background:var(--soft);color:var(--ink-2)!important}
 
+/* Download PDF button on homepage article cards */
+.card-download-btn{
+  display:inline-flex;align-items:center;gap:4px;
+  height:24px;padding:0 8px;border-radius:999px;
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);
+  font:inherit;font-size:11.5px;font-weight:550;line-height:1;
+  white-space:nowrap;cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.card-download-btn svg{width:12.5px;height:12.5px;flex:0 0 auto}
+.card-download-btn:hover{border-color:var(--vc,var(--line-strong));color:var(--vc,var(--ink));background:var(--panel-2)}
+.card-download-btn:focus-visible{outline:2px solid var(--line-strong);outline-offset:2px}
+.card-download-btn:disabled{cursor:wait;opacity:.72}
+.card-download-btn.is-downloading{border-color:var(--line-strong);background:var(--soft);color:var(--ink-2)}
+.card-download-btn.is-done{border-color:#1a6b3c;background:#eef6f1;color:#1a6b3c}
+.card-download-btn.is-failed{border-color:#b3121b;background:#fdf1f2;color:#b3121b}
+html[data-theme="dark"] .card-download-btn:hover{border-color:var(--line-strong);color:var(--ink);background:var(--soft)}
+html[data-theme="dark"] .card-download-btn.is-done{border-color:#28513b;background:#16281f;color:#7bd3a0}
+html[data-theme="dark"] .card-download-btn.is-failed{border-color:#7d2e33;background:#2d1619;color:#ff9494}
+
 /* Dark-mode replacements for the few literal light surfaces in page CSS. */
 html[data-theme="dark"] header.top{background:linear-gradient(180deg,#181b21,var(--bg))}
 html[data-theme="dark"] .prog{background:var(--track)}

@@ -336,6 +336,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 
   function vc(v){ const f = VENDORS.find(x=>x.vendor===v); return f? f.color : '#16181d'; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function pdfDownloadUrl(d){
+    if(d.gated && !d.previewUrl) return '';
+    const candidate = [d.url, d.previewUrl].find(u=>{
+      if(!u) return false;
+      try{ return new URL(u).pathname.toLowerCase().endsWith('.pdf'); }
+      catch(e){ return false; }
+    });
+    return candidate ? candidate.replace(/^http:/i, 'https:') : '';
+  }
+  function sanitizeFileName(name){
+    return String(name||'').replace(/[<>:"/\\|?*\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/\.+$/,'');
+  }
+  function pdfFileName(d, pdfUrl){
+    const title = sanitizeFileName(d.titleZh || d.title);
+    const id = sanitizeFileName(d.id);
+    if(id && title){
+      const base = `${id}_${title}`.slice(0, 96).replace(/\s+$/,'');
+      return `${base}.pdf`;
+    }
+    if(id) return `${id}.pdf`;
+    if(title) return `${title.slice(0, 96)}.pdf`;
+    try{
+      const seg = decodeURIComponent(new URL(pdfUrl).pathname.split('/').pop() || '');
+      if(seg && seg.toLowerCase().endsWith('.pdf')) return sanitizeFileName(seg) || 'document.pdf';
+    }catch(e){}
+    return 'document.pdf';
+  }
 
   // ---- 筛选器 ----
   function buildFilters(){
@@ -419,6 +446,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     listEl.innerHTML = rows.map(d=>{
       const isRead = read.has(d.url);
       const lv = LEVELS.find(l=> l[0]===d.level);
+      const pdfUrl = pdfDownloadUrl(d);
+      const dlName = pdfUrl ? pdfFileName(d, pdfUrl) : '';
       return `<article class="card ${isRead?'read':''}" style="--vc:${vc(d.vendor)}">
         <div class="head">
           <span class="badge">${esc(d.vendor)}</span>
@@ -434,6 +463,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <div class="tags">${(d.topics||[]).map(t=>`<span class="tg">${esc(t)}</span>`).join('')}</div>
         <div class="foot">
           <a href="${esc(d.url)}" target="_blank" rel="noopener">${d.gated?'登录后下载 ↗':'打开原文 ↗'}</a>
+          ${pdfUrl
+            ? `<button type="button" class="card-download-btn" data-download-pdf="${esc(pdfUrl)}" data-download-name="${esc(dlName)}" data-download-id="${esc(d.bundledBilingual?d.id:'')}" title="一键下载保存 PDF（${esc(dlName)}）" aria-label="下载 ${esc(dlName)}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11"/></svg><span>下载</span></button>`
+            : ''}
           ${d.translatedHtmlUrl
             ? `<a class="card-translate-btn is-done" href="${esc(d.translatedHtmlUrl)}" target="_blank" rel="noopener" title="打开预置的 datasheet-cn-reader 中文网页阅读版">查看译文 ↗</a>`
             : d.bilingualUrl
@@ -459,6 +491,71 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     c.checked ? read.add(c.dataset.u) : read.delete(c.dataset.u);
     saveRead(); render();
     if(c.checked && window.EEIdxAchievements) window.EEIdxAchievements.recordStudy();
+  });
+  function notifyToast(msg, type, action){
+    if(window.EEIdxTranslator && typeof window.EEIdxTranslator.toast === 'function'){
+      window.EEIdxTranslator.toast(msg, type, action);
+    }
+  }
+  function triggerBlobDownload(blob, filename){
+    const blobUrl = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = blobUrl;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(blobUrl), 2500);
+  }
+  listEl.addEventListener('click', async e=>{
+    const btn = e.target.closest('button[data-download-pdf]');
+    if(!btn || btn.disabled) return;
+    const pdfUrl = btn.dataset.downloadPdf;
+    const filename = btn.dataset.downloadName || 'document.pdf';
+    const docId = btn.dataset.downloadId || '';
+    const workerBase = (window.EEIDX_SYNC_CONFIG && window.EEIDX_SYNC_CONFIG.workerUrl || '').replace(/\/$/, '');
+    const labelEl = btn.querySelector('span');
+    const origText = labelEl ? labelEl.textContent : '下载';
+    btn.disabled = true;
+    btn.classList.remove('is-done', 'is-failed');
+    btn.classList.add('is-downloading');
+    if(labelEl) labelEl.textContent = '下载中…';
+    try{
+      if(!workerBase) throw new Error('未配置 PDF 下载代理');
+      const params = new URLSearchParams(docId ? { id: docId } : { url: pdfUrl });
+      const res = await fetch(`${workerBase}/api/pdf?${params.toString()}`, { mode: 'cors' });
+      if(!res.ok){
+        let detail = `HTTP ${res.status}`;
+        try{
+          const errData = await res.json();
+          if(errData && errData.message) detail = errData.message;
+        }catch(ignore){}
+        throw new Error(detail);
+      }
+      const blob = await res.blob();
+      if(!blob.size) throw new Error('返回文件为空');
+      triggerBlobDownload(blob, filename);
+      btn.classList.remove('is-downloading');
+      btn.classList.add('is-done');
+      if(labelEl) labelEl.textContent = '已下载';
+      notifyToast(`已保存：${filename}`, 'success');
+      setTimeout(()=>{
+        btn.classList.remove('is-done');
+        if(labelEl) labelEl.textContent = origText;
+      }, 2200);
+    }catch(err){
+      btn.classList.remove('is-downloading');
+      btn.classList.add('is-failed');
+      if(labelEl) labelEl.textContent = '失败';
+      const msg = err && err.message ? err.message : '无法下载';
+      notifyToast(`PDF 下载失败（${msg}），可点击右侧链接直接打开`, 'error', { href: pdfUrl, label: '打开原文' });
+      setTimeout(()=>{
+        btn.classList.remove('is-failed');
+        if(labelEl) labelEl.textContent = origText;
+      }, 2600);
+    }finally{
+      btn.disabled = false;
+    }
   });
   function updateProgress(){
     document.getElementById('s-read').textContent = read.size;
