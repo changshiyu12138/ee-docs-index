@@ -42,6 +42,16 @@
         : null;
     } catch (e) { return null; }
   }
+  function getLocalTranslator() {
+    try {
+      return window.EEIdxTranslator && window.EEIdxTranslator.getSyncData
+        ? window.EEIdxTranslator.getSyncData()
+        : null;
+    } catch (e) { return null; }
+  }
+  function emitAuthChange() {
+    window.dispatchEvent(new CustomEvent('eeidx:auth-change', { detail: { user: state.user } }));
+  }
 
   async function api(path, options) {
     if (!WORKER) {
@@ -79,13 +89,14 @@
     return res.json();
   }
 
-  function progressContent(read, meta) {
+  function progressContent(read, meta, translator) {
     const data = {
       version: 2,
       updatedAt: new Date().toISOString(),
       read: [...read]
     };
     if (meta) data.achievements = meta;
+    if (translator) data.translator = translator;
     return JSON.stringify(data, null, 2);
   }
 
@@ -99,36 +110,37 @@
     return null;
   }
 
-  async function createGist(read, meta) {
+  async function createGist(read, meta, translator) {
     return api('/api/gists', {
       method: 'POST',
       body: JSON.stringify({
         description: GIST_DESCRIPTION,
         public: false,
-        files: { [GIST_FILE]: { content: progressContent(read, meta) } }
+        files: { [GIST_FILE]: { content: progressContent(read, meta, translator) } }
       })
     });
   }
 
-  async function updateGist(gist, read, meta) {
+  async function updateGist(gist, read, meta, translator) {
     return api('/api/gists/' + gist.id, {
       method: 'PATCH',
       body: JSON.stringify({
-        files: { [GIST_FILE]: { content: progressContent(read, meta) } }
+        files: { [GIST_FILE]: { content: progressContent(read, meta, translator) } }
       })
     });
   }
 
   function parseGist(gist) {
     const file = gist && gist.files && gist.files[GIST_FILE];
-    if (!file || !file.content) return { read: new Set(), achievements: null };
+    if (!file || !file.content) return { read: new Set(), achievements: null, translator: null };
     try {
       const data = JSON.parse(file.content);
       return {
         read: new Set(Array.isArray(data.read) ? data.read : []),
-        achievements: data.achievements && typeof data.achievements === 'object' ? data.achievements : null
+        achievements: data.achievements && typeof data.achievements === 'object' ? data.achievements : null,
+        translator: data.translator && typeof data.translator === 'object' ? data.translator : null
       };
-    } catch (e) { return { read: new Set(), achievements: null }; }
+    } catch (e) { return { read: new Set(), achievements: null, translator: null }; }
   }
 
   async function pullRemote() {
@@ -142,10 +154,17 @@
       if (window.EEIdxAchievements && window.EEIdxAchievements.mergeRemote) {
         window.EEIdxAchievements.mergeRemote(remote.achievements);
       }
+      if (window.EEIdxTranslator && window.EEIdxTranslator.applyRemoteSettings) {
+        window.EEIdxTranslator.applyRemoteSettings(remote.translator, state.user && state.user.login);
+      }
     } else {
-      state.gist = await createGist(getLocalRead(), getLocalMeta());
+      state.gist = await createGist(getLocalRead(), getLocalMeta(), getLocalTranslator());
+      if (window.EEIdxTranslator && window.EEIdxTranslator.applyRemoteSettings) {
+        window.EEIdxTranslator.applyRemoteSettings(null, state.user && state.user.login);
+      }
     }
     state.status = 'synced';
+    emitAuthChange();
     emit();
   }
 
@@ -157,9 +176,10 @@
     pushTimer = setTimeout(async () => {
       try {
         const meta = getLocalMeta();
+        const translator = getLocalTranslator();
         if (!state.gist) state.gist = await findGist();
-        if (!state.gist) state.gist = await createGist(read, meta);
-        else state.gist = await updateGist(state.gist, read, meta);
+        if (!state.gist) state.gist = await createGist(read, meta, translator);
+        else state.gist = await updateGist(state.gist, read, meta, translator);
         state.status = 'synced';
         state.error = '';
       } catch (e) {
@@ -187,6 +207,10 @@
     state.gist = null;
     state.status = 'local';
     state.error = '';
+    if (window.EEIdxTranslator && window.EEIdxTranslator.clearLocalSettings) {
+      window.EEIdxTranslator.clearLocalSettings();
+    }
+    emitAuthChange();
     emit();
   }
 
@@ -260,6 +284,9 @@
   });
   window.addEventListener('eeidx:achievement-change', e => {
     if (state.user && (!e.detail || e.detail.source !== 'cloud')) pushRead(getLocalRead());
+  });
+  window.addEventListener('eeidx:translator-settings-change', e => {
+    if (state.user && e.detail && e.detail.source === 'local') pushRead(getLocalRead());
   });
   window.addEventListener('online', () => { if (state.user) pushRead(getLocalRead()); });
 

@@ -3,10 +3,12 @@
   'use strict';
 
   const SETTINGS_KEY = 'eeidx.translator.settings.v1';
+  const USER_SETTINGS_PREFIX = 'eeidx.translator.user.';
   const TASK_PREFIX = 'eeidx.translate.task.';
   const BUNDLED_DOCS = new Set(['SLYT799', 'SLYT638', 'SLYT614', 'SLYT740', 'MT-092']);
   let modal = null;
   let modelOptions = [];
+  let activeSettings = null;
   const taskWindows = new Map();
   const notifiedTasks = new Set();
 
@@ -40,36 +42,104 @@
     return isMtModel(settings && settings.model) ? 'mt-text' : 'html';
   }
 
+  function currentUserLogin() {
+    const sync = window.EEIdxSync;
+    const user = sync && sync.state && sync.state.user;
+    return user && user.login ? String(user.login) : '';
+  }
+
+  function isLoggedIn() {
+    return !!currentUserLogin();
+  }
+
+  function userStorageKey(login) {
+    return USER_SETTINGS_PREFIX + String(login || '').toLowerCase();
+  }
+
+  function normalizeSettings(raw) {
+    if (!raw || typeof raw !== 'object') return defaults();
+    const mode = raw.translationMode;
+    return {
+      baseUrl: String(raw.baseUrl || raw.custom && raw.custom.baseUrl || '').trim(),
+      apiKey: String(raw.apiKey || raw.custom && raw.custom.apiKey || '').trim(),
+      model: String(raw.model || raw.custom && raw.custom.model || '').trim(),
+      vision: !!raw.vision,
+      translationMode: mode === 'html' || mode === 'mt-text' ? mode : 'auto'
+    };
+  }
+
+  function clearLegacyGlobalKey() {
+    try { localStorage.removeItem(SETTINGS_KEY); } catch (e) {}
+  }
+
   function getSettings() {
+    const login = currentUserLogin();
+    if (!login) return defaults();
+    if (activeSettings) return { ...activeSettings };
     try {
-      const raw = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
-      if (!raw || typeof raw !== 'object') return defaults();
-      const mode = raw.translationMode;
-      return {
-        baseUrl: String(raw.baseUrl || raw.custom && raw.custom.baseUrl || ''),
-        apiKey: String(raw.apiKey || raw.custom && raw.custom.apiKey || ''),
-        model: String(raw.model || raw.custom && raw.custom.model || ''),
-        vision: !!raw.vision,
-        translationMode: mode === 'html' || mode === 'mt-text' ? mode : 'auto'
-      };
-    } catch (e) { return defaults(); }
+      const raw = JSON.parse(localStorage.getItem(userStorageKey(login)) || 'null');
+      if (raw && typeof raw === 'object') {
+        activeSettings = normalizeSettings(raw);
+        return { ...activeSettings };
+      }
+    } catch (e) {}
+    return defaults();
+  }
+
+  function getSyncData() {
+    const s = getSettings();
+    return s.baseUrl || s.apiKey || s.model ? s : null;
+  }
+
+  function applyRemoteSettings(raw, login) {
+    clearLegacyGlobalKey();
+    const user = login || currentUserLogin();
+    const value = normalizeSettings(raw);
+    activeSettings = value;
+    if (user) {
+      try {
+        if (value.baseUrl || value.apiKey || value.model) {
+          localStorage.setItem(userStorageKey(user), JSON.stringify(value));
+        } else {
+          localStorage.removeItem(userStorageKey(user));
+        }
+      } catch (e) {}
+    }
+    window.dispatchEvent(new CustomEvent('eeidx:translator-settings-change', { detail: { ...value, source: 'cloud' } }));
+    return value;
+  }
+
+  function clearLocalSettings() {
+    clearLegacyGlobalKey();
+    const login = currentUserLogin();
+    if (login) {
+      try { localStorage.removeItem(userStorageKey(login)); } catch (e) {}
+    }
+    try {
+      Object.keys(localStorage).forEach(k => {
+        if (k.startsWith(USER_SETTINGS_PREFIX)) localStorage.removeItem(k);
+      });
+    } catch (e) {}
+    activeSettings = null;
+    window.dispatchEvent(new CustomEvent('eeidx:translator-settings-change', { detail: { ...defaults(), source: 'logout' } }));
   }
 
   function saveSettings(settings) {
-    const mode = settings.translationMode;
-    const value = {
-      baseUrl: String(settings.baseUrl || '').trim(),
-      apiKey: String(settings.apiKey || '').trim(),
-      model: String(settings.model || '').trim(),
-      vision: !!settings.vision,
-      translationMode: mode === 'html' || mode === 'mt-text' ? mode : 'auto'
-    };
-    try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(value)); } catch (e) {}
-    window.dispatchEvent(new CustomEvent('eeidx:translator-settings-change', { detail: value }));
+    const login = currentUserLogin();
+    if (!login) {
+      toast('请先登录 GitHub 后再配置翻译 API', 'error');
+      return null;
+    }
+    clearLegacyGlobalKey();
+    const value = normalizeSettings(settings);
+    activeSettings = value;
+    try { localStorage.setItem(userStorageKey(login), JSON.stringify(value)); } catch (e) {}
+    window.dispatchEvent(new CustomEvent('eeidx:translator-settings-change', { detail: { ...value, source: 'local' } }));
     return value;
   }
 
   function isConfigured() {
+    if (!isLoggedIn()) return false;
     const s = getSettings();
     return !!(s.baseUrl && s.apiKey && s.model);
   }
@@ -372,7 +442,12 @@
           <button type="button" data-translator-close aria-label="关闭">×</button>
         </header>
         <div class="translator-body">
-          <p class="translator-help">支持腾讯混元翻译模型（<code>hunyuan-translation</code> / <code>HY-MT</code> 等）及任意 OpenAI 兼容接口。配置只保存在当前浏览器。</p>
+          <div class="translator-login-gate" id="translator-login-gate" hidden>
+            <p>翻译配置绑定你的 GitHub 登录账号，未登录无法使用。<br>登录后配置的参数将保存在你自己的私有 Gist 中，可跨设备同步。</p>
+            <button type="button" class="translator-primary" data-translator-login>登录 GitHub 后配置</button>
+          </div>
+          <div class="translator-config-fields" id="translator-config-fields">
+          <p class="translator-help">支持腾讯混元翻译模型（<code>hunyuan-translation</code> / <code>HY-MT</code> 等）及任意 OpenAI 兼容接口。配置保存在你的 GitHub 私有同步数据（Gist）中。</p>
           <div class="translator-presets">
             <span>快速预设：</span>
             <button type="button" data-translator-preset="hunyuan">腾讯混元（推荐）</button>
@@ -405,7 +480,8 @@
             </select>
           </label>
           <label class="translator-check"><input id="translator-vision" type="checkbox"> 发送页面图像（仅视觉模型，纯文本 MT 模式自动忽略）</label>
-          <p class="translator-help">API Key 不会上传到本站服务器。PDF 通过 Cloudflare Worker 代理拉取官网原文后送入你配置的模型；若接口不允许浏览器跨域，请使用支持 CORS 的代理或中转服务。</p>
+          <p class="translator-help">API Key 仅保存在你本人账号的 GitHub 私有 Gist 中，退出登录后自动从本机清除。PDF 通过 Cloudflare Worker 代理拉取官网原文后送入你配置的模型；若接口不允许浏览器跨域，请使用支持 CORS 的代理或中转服务。</p>
+          </div>
         </div>
         <footer>
           <button type="button" class="translator-primary" data-translator-save>保存设置</button>
@@ -415,6 +491,17 @@
     document.body.appendChild(modal);
     modal.addEventListener('click', e => {
       if (e.target.closest('[data-translator-close]')) closeSettings();
+      if (e.target.closest('[data-translator-login]')) {
+        closeSettings();
+        if (window.EEIdxSync && typeof window.EEIdxSync.login === 'function') {
+          window.EEIdxSync.login();
+        } else {
+          const btn = document.querySelector('[data-gh-login]');
+          if (btn) btn.click();
+          else toast('请先点击右上角「GitHub 登录」', 'error');
+        }
+        return;
+      }
       const presetBtn = e.target.closest('[data-translator-preset]');
       if (presetBtn) applyPreset(presetBtn.dataset.translatorPreset);
       if (e.target.closest('[data-translator-toggle-models]')) toggleModelList();
@@ -422,12 +509,13 @@
       if (e.target.closest('[data-translator-test-model]')) testModel();
       if (e.target.closest('[data-translator-save]')) {
         const settings = saveSettings(formSettings());
+        if (!settings) return;
         if (!settings.baseUrl || !settings.apiKey || !settings.model) {
           toast('请完整填写 Base URL、API Key 和模型', 'error');
           return;
         }
         closeSettings();
-        toast('翻译模型已保存', 'success');
+        toast('翻译模型已保存并同步到你的账号', 'success');
       }
     });
     modal.addEventListener('input', e => {
@@ -436,18 +524,32 @@
     return modal;
   }
 
+  function syncModalAuthState() {
+    if (!modal) return;
+    const loggedIn = isLoggedIn();
+    const gate = modal.querySelector('#translator-login-gate');
+    const fields = modal.querySelector('#translator-config-fields');
+    const saveBtn = modal.querySelector('[data-translator-save]');
+    if (gate) gate.hidden = loggedIn;
+    if (fields) fields.hidden = !loggedIn;
+    if (saveBtn) saveBtn.hidden = !loggedIn;
+    if (loggedIn) {
+      const settings = getSettings();
+      modal.querySelector('#translator-base-url').value = settings.baseUrl;
+      modal.querySelector('#translator-api-key').value = settings.apiKey;
+      modal.querySelector('#translator-model').value = settings.model;
+      modal.querySelector('#translator-mode').value = settings.translationMode || 'auto';
+      modal.querySelector('#translator-vision').checked = settings.vision;
+      setModelStatus('');
+      hideModelList();
+    }
+  }
+
   function openSettings() {
     const m = ensureModal();
-    const settings = getSettings();
-    m.querySelector('#translator-base-url').value = settings.baseUrl;
-    m.querySelector('#translator-api-key').value = settings.apiKey;
-    m.querySelector('#translator-model').value = settings.model;
-    m.querySelector('#translator-mode').value = settings.translationMode || 'auto';
-    m.querySelector('#translator-vision').checked = settings.vision;
-    setModelStatus('');
-    hideModelList();
+    syncModalAuthState();
     m.hidden = false;
-    setTimeout(() => m.querySelector('#translator-base-url').focus(), 30);
+    if (isLoggedIn()) setTimeout(() => m.querySelector('#translator-base-url').focus(), 30);
   }
 
   function closeSettings() { if (modal) modal.hidden = true; }
@@ -465,10 +567,17 @@
     if (!start) return;
     e.preventDefault();
     const id = start.dataset.bilingualStart;
-    if (!isConfigured() && !BUNDLED_DOCS.has(id)) {
-      toast('请先配置翻译模型 API', 'error');
-      openSettings();
-      return;
+    if (!BUNDLED_DOCS.has(id)) {
+      if (!isLoggedIn()) {
+        toast('请先登录 GitHub 后再使用翻译功能', 'error');
+        openSettings();
+        return;
+      }
+      if (!isConfigured()) {
+        toast('请先配置翻译模型 API', 'error');
+        openSettings();
+        return;
+      }
     }
     const task = createTask(id);
     if (!task) return;
@@ -501,6 +610,8 @@
   });
 
   window.addEventListener('eeidx:translation-task-change', syncBilingualControls);
+  window.addEventListener('eeidx:auth-change', syncModalAuthState);
+  clearLegacyGlobalKey();
   syncBilingualControls();
 
   window.addEventListener('storage', e => {
@@ -523,6 +634,10 @@
   window.EEIdxTranslator = {
     getSettings,
     saveSettings,
+    getSyncData,
+    applyRemoteSettings,
+    clearLocalSettings,
+    isLoggedIn,
     isConfigured,
     isMtModel,
     resolveMode,

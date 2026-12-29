@@ -40,6 +40,18 @@
 .translator-check{display:flex;align-items:center;gap:6px;color:var(--ink-2);font-size:12px}
 .translator-check input{accent-color:var(--accent)}
 .translator-help{margin:8px 0 0;color:var(--ink-3);font-size:11.5px;line-height:1.65}
+.translator-login-gate{
+  margin:8px 0 4px;padding:22px 18px;border:1px dashed var(--line-strong);border-radius:12px;
+  background:var(--panel-2);text-align:center;
+}
+.translator-login-gate p{margin:0 0 14px;color:var(--ink-2);font-size:13px;line-height:1.7}
+.translator-login-gate .translator-primary{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:36px;padding:0 18px;border:1px solid var(--accent);border-radius:8px;
+  background:var(--accent);color:var(--accent-ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;
+}
+.translator-login-gate[hidden]{display:none}
+.translator-config-fields[hidden]{display:none}
 .translator-dialog>footer{display:flex;gap:9px;justify-content:flex-end;padding:14px 22px 20px;border-top:1px solid var(--line)}
 .translator-dialog>footer button{border:1px solid var(--line);background:var(--panel);color:var(--ink-2);border-radius:8px;padding:8px 13px;font:inherit;font-size:12.5px;cursor:pointer}
 .translator-dialog>footer .translator-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}

@@ -7,8 +7,9 @@
 <script>
 (function(){try{var t=localStorage.getItem('eeidx.theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
 </script>
-<link rel="stylesheet" href="assets/theme.css?v=theme-2">
-<link rel="stylesheet" href="assets/translator-settings.css?v=translator-7">
+<link rel="stylesheet" href="assets/sync.css">
+<link rel="stylesheet" href="assets/theme.css?v=theme-4">
+<link rel="stylesheet" href="assets/translator-settings.css?v=translator-8">
 <link rel="stylesheet" href="assets/reader.css?v=reader-ai-4">
 </head>
 <body>
@@ -31,6 +32,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
         <span>翻译设置</span>
       </button>
+      <span id="sync-widget"></span>
       <a class="reader-original" id="original-link" href="#" target="_blank" rel="noopener">英文原版 ↗</a>
     </div>
   </div>
@@ -63,9 +65,11 @@
 </div>
 
 <script id="doc-data" type="application/json">__DATA__</script>
-<script src="assets/sync-config.js"></script>
+<script src="assets/sync-config.js?v=oauth-3"></script>
 <script src="assets/theme.js"></script>
-<script src="assets/translator-settings.js?v=translator-7"></script>
+<script src="assets/translator-settings.js?v=translator-8"></script>
+<script src="assets/sync.js?v=oauth-3"></script>
+<script src="assets/sync-pat.js?v=oauth-3"></script>
 <script type="module" src="assets/reader.js?v=reader-ai-4"></script>
 </body>
 </html>
