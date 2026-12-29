@@ -147,7 +147,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   body{background:#fff}
 }
 </style>
-<link rel="stylesheet" href="assets/theme.css?v=theme-2">
+<link rel="stylesheet" href="assets/theme.css?v=theme-3">
 <link rel="stylesheet" href="assets/achievements.css?v=achv-2">
 <link rel="stylesheet" href="assets/translator-settings.css?v=translator-7">
 </head>
@@ -464,7 +464,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <div class="foot">
           <a href="${esc(d.url)}" target="_blank" rel="noopener">${d.gated?'登录后下载 ↗':'打开原文 ↗'}</a>
           ${pdfUrl
-            ? `<button type="button" class="card-download-btn" data-download-pdf="${esc(pdfUrl)}" data-download-name="${esc(dlName)}" data-download-id="${esc(d.bundledBilingual?d.id:'')}" title="一键下载保存 PDF（${esc(dlName)}）" aria-label="下载 ${esc(dlName)}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11"/></svg><span>下载</span></button>`
+            ? `<button type="button" class="card-download-btn" data-download-pdf="${esc(pdfUrl)}" data-download-name="${esc(dlName)}" data-download-id="${esc(d.bundledBilingual?d.id:'')}" title="一键下载保存 PDF（${esc(dlName)}）" aria-label="下载 ${esc(dlName)}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11"/></svg></button>`
             : ''}
           ${d.translatedHtmlUrl
             ? `<a class="card-translate-btn is-done" href="${esc(d.translatedHtmlUrl)}" target="_blank" rel="noopener" title="打开预置的 datasheet-cn-reader 中文网页阅读版">查看译文 ↗</a>`
@@ -507,6 +507,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     a.remove();
     setTimeout(()=>URL.revokeObjectURL(blobUrl), 2500);
   }
+  const DL_ICONS = {
+    idle: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11"/></svg>',
+    loading: '<svg class="dl-spin" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 2.5a5.5 5.5 0 1 1-4.8 2.8"/></svg>',
+    done: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-6.5"/></svg>',
+    fail: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4.5 4.5 7 7m0-7-7 7"/></svg>'
+  };
   listEl.addEventListener('click', async e=>{
     const btn = e.target.closest('button[data-download-pdf]');
     if(!btn || btn.disabled) return;
@@ -514,12 +520,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     const filename = btn.dataset.downloadName || 'document.pdf';
     const docId = btn.dataset.downloadId || '';
     const workerBase = (window.EEIDX_SYNC_CONFIG && window.EEIDX_SYNC_CONFIG.workerUrl || '').replace(/\/$/, '');
-    const labelEl = btn.querySelector('span');
-    const origText = labelEl ? labelEl.textContent : '下载';
     btn.disabled = true;
     btn.classList.remove('is-done', 'is-failed');
     btn.classList.add('is-downloading');
-    if(labelEl) labelEl.textContent = '下载中…';
+    btn.innerHTML = DL_ICONS.loading;
     try{
       if(!workerBase) throw new Error('未配置 PDF 下载代理');
       const params = new URLSearchParams(docId ? { id: docId } : { url: pdfUrl });
@@ -537,21 +541,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       triggerBlobDownload(blob, filename);
       btn.classList.remove('is-downloading');
       btn.classList.add('is-done');
-      if(labelEl) labelEl.textContent = '已下载';
+      btn.innerHTML = DL_ICONS.done;
       notifyToast(`已保存：${filename}`, 'success');
       setTimeout(()=>{
         btn.classList.remove('is-done');
-        if(labelEl) labelEl.textContent = origText;
+        btn.innerHTML = DL_ICONS.idle;
       }, 2200);
     }catch(err){
       btn.classList.remove('is-downloading');
       btn.classList.add('is-failed');
-      if(labelEl) labelEl.textContent = '失败';
+      btn.innerHTML = DL_ICONS.fail;
       const msg = err && err.message ? err.message : '无法下载';
       notifyToast(`PDF 下载失败（${msg}），可点击右侧链接直接打开`, 'error', { href: pdfUrl, label: '打开原文' });
       setTimeout(()=>{
         btn.classList.remove('is-failed');
-        if(labelEl) labelEl.textContent = origText;
+        btn.innerHTML = DL_ICONS.idle;
       }, 2600);
     }finally{
       btn.disabled = false;
